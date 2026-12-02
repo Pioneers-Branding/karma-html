@@ -1,3 +1,18 @@
 node_modules/
 serve.ps1
 router.php
+
+# Private working files: keep on disk, never in the repo or on the public site
+.DS_Store
+.claude/
+04_Karma*/
+backup_blogs/
+*.docx
+*.doc
+*.ps1
+*.py
+*.heic
+*.HEIC
+*.bak
+/htaccess
+/generate_location_pages.php
