@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Is TMS Shock Therapy? TMS vs. ECT Explained | Karma TMS</title>
+    <title>Is TMS Shock Therapy? The Facts for Patients | Karma TMS</title>
     <meta name="description" content="Is TMS shock therapy? No. Learn how magnetic stimulation differs from ECT: no anesthesia, no induced seizure, and you can drive yourself home.">
     <meta name="keywords"
         content="is TMS shock therapy, TMS vs ECT, transcranial magnetic stimulation, TMS side effects, ECT vs TMS, TMS depression treatment, TMS therapy safety">
     <link rel="canonical" href="https://www.karmatms.com/is-tms-shock-therapy">
-    <meta property="og:title" content="Is TMS Shock Therapy? TMS vs. ECT Explained | Karma TMS">
+    <meta property="og:title" content="Is TMS Shock Therapy? The Facts for Patients | Karma TMS">
     <meta property="og:description" content="Is TMS shock therapy? No. Learn how magnetic stimulation differs from ECT: no anesthesia, no induced seizure, and you can drive yourself home.">
     <meta property="og:image" content="https://www.karmatms.com/images/blog/is-tms-shock-therapy-intro.png">
     <meta property="og:type" content="article">

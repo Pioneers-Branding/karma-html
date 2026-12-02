@@ -1310,6 +1310,71 @@ function initBlogPage() {
     // COMPLETE LIST from blog-posts.json
     const localBlogData = [
       {
+        id: 73,
+        title: "Does Medicare Cover TMS Therapy?",
+        excerpt:
+          "Medicare Part B covers TMS for depression when criteria are met. What you may pay, what Medicare Advantage needs, and how we check your benefits.",
+        category: "insurance",
+        author: "Karma TMS Team",
+        date: "December 3, 2026",
+        readTime: "8 min read",
+        image: "images/blog/is-tms-therapy-covered-by-insurance-intro.png",
+        featured: false,
+        url: "/does-medicare-cover-tms-therapy",
+      },
+      {
+        id: 72,
+        title: "TMS vs. ECT: How the Two Treatments Compare",
+        excerpt:
+          "How TMS and ECT work, what each involves, memory effects, recovery and who each suits, so you can talk it through with a psychiatrist.",
+        category: "tms-therapy",
+        author: "Karma TMS Team",
+        date: "December 3, 2026",
+        readTime: "8 min read",
+        image: "images/blog/is-tms-shock-therapy-banner.png",
+        featured: false,
+        url: "/tms-vs-ect",
+      },
+      {
+        id: 71,
+        title: "What to Expect During TMS Therapy",
+        excerpt:
+          "From the first call and evaluation to mapping, daily sessions, side effects and what comes after your course, step by step.",
+        category: "tms-therapy",
+        author: "Karma TMS Team",
+        date: "December 3, 2026",
+        readTime: "6 min read",
+        image: "assets/images/img-0ab12df02fae.webp",
+        featured: false,
+        url: "/what-to-expect-tms-therapy",
+      },
+      {
+        id: 70,
+        title: "TMS Therapy for Seniors and Older Adults",
+        excerpt:
+          "Depression is not a normal part of aging. How TMS treats it without new pills or anesthesia, safety checks for older adults, and Medicare.",
+        category: "depression",
+        author: "Karma TMS Team",
+        date: "December 3, 2026",
+        readTime: "8 min read",
+        image: "assets/images/img-40bc88067423.jpg",
+        featured: false,
+        url: "/tms-therapy-for-seniors",
+      },
+      {
+        id: 69,
+        title: "TMS for Anxious Depression",
+        excerpt:
+          "When depression comes with heavy anxiety: what TMS is FDA-cleared for, what is off-label, and how we evaluate you.",
+        category: "tms-therapy",
+        author: "Karma TMS Team",
+        date: "December 3, 2026",
+        readTime: "6 min read",
+        image: "images/blog/does-tms-therapy-work-for-anxiety-intro.png",
+        featured: false,
+        url: "/tms-for-anxious-depression",
+      },
+      {
         id: 68,
         title: "Is PTSD Considered a Disability? What You Need to Know",
         excerpt:
