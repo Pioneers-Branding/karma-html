@@ -14,9 +14,13 @@
     <meta property="og:description"
         content="Uncover the truth about Medicaid coverage for TMS therapy. Learn about eligibility, requirements, and how to get approved.">
     <meta property="og:image"
-        content="images/blog/is-tms-therapy-covered-by-insurance-intro.png">
+        content="https://www.karmatms.com/images/blog/is-tms-therapy-covered-by-insurance-intro.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/does-medicaid-cover-tms-therapy">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/does-medicaid-cover-tms-therapy#webpage", "url": "https://www.karmatms.com/does-medicaid-cover-tms-therapy", "name": "Does Medicaid Cover TMS Therapy? 2026 Guide | Karma TMS", "description": "Uncover the truth about Medicaid coverage for TMS therapy. Learn about eligibility, requirements, and how to get approved for treatment in Palm Springs.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Does Medicaid Cover TMS Therapy? 2026 Guide", "item": "https://www.karmatms.com/does-medicaid-cover-tms-therapy"}]}]}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>

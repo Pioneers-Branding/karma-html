@@ -29,6 +29,13 @@
 
     <link rel="canonical" href="https://www.karmatms.com/palm-springs">
 
+    <meta property="og:title" content="TMS Therapy in Palm Springs, CA | Karma TMS">
+    <meta property="og:description" content="TMS therapy in Palm Springs, CA for depression and OCD (FDA-cleared), plus anxiety and PTSD care. Serving Deepwell Estates, Tahquitz Canyon and the valley.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/palm-springs">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: LocalBusiness for Palm Springs Location -->

@@ -14,9 +14,12 @@
     <meta property="og:description"
         content="Complete guide to disability benefits for depression, including eligibility requirements, application process, and treatment options">
     <meta property="og:image"
-        content="images/blog/can-you-get-disability-for-depression-intro.png">
+        content="https://www.karmatms.com/images/blog/can-you-get-disability-for-depression-intro.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/can-you-get-disability-for-depression">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

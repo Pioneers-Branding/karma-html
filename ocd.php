@@ -11,6 +11,13 @@
 
     <link rel="canonical" href="https://www.karmatms.com/ocd">
 
+    <meta property="og:title" content="OCD Treatment &amp; TMS Therapy in Palm Springs | Karma TMS">
+    <meta property="og:description" content="Expert OCD treatment and FDA-cleared TMS therapy in Palm Springs. Personalized, non-invasive care to reduce OCD symptoms and regain control.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/ocd">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: MedicalCondition + MedicalTherapy -->

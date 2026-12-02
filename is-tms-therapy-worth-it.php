@@ -14,9 +14,13 @@
     <meta property="og:description"
         content="Wondering if TMS therapy is worth it? We provide a transparent, no-hype review of costs, effectiveness, side effects, and long-term results to help you decide.">
     <meta property="og:image"
-        content="images/blog/is-tms-therapy-permanent-banner.png">
+        content="https://www.karmatms.com/images/blog/is-tms-therapy-permanent-banner.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/is-tms-therapy-worth-it">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/is-tms-therapy-worth-it#webpage", "url": "https://www.karmatms.com/is-tms-therapy-worth-it", "name": "Is TMS Therapy Worth It? A Transparent Review | Karma TMS", "description": "Wondering if TMS therapy is worth it? We provide a transparent, no-hype review of costs, effectiveness, side effects, and long-term results to help you decide.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Is TMS Therapy Worth It? A Transparent Review", "item": "https://www.karmatms.com/is-tms-therapy-worth-it"}]}]}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>

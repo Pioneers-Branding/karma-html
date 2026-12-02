@@ -4,18 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Is TMS Shock Therapy? The Truth About TMS vs. ECT | Karma TMS</title>
-    <meta name="description"
-        content="Is TMS shock therapy? Discover the truth about Transcranial Magnetic Stimulation, how it differs from ECT, and why it's a safe, non-invasive treatment for depression.">
+    <title>Is TMS Shock Therapy? TMS vs. ECT Explained | Karma TMS</title>
+    <meta name="description" content="Is TMS shock therapy? No. Learn how magnetic stimulation differs from ECT: no anesthesia, no induced seizure, and you can drive yourself home.">
     <meta name="keywords"
         content="is TMS shock therapy, TMS vs ECT, transcranial magnetic stimulation, TMS side effects, ECT vs TMS, TMS depression treatment, TMS therapy safety">
     <link rel="canonical" href="https://www.karmatms.com/is-tms-shock-therapy">
-    <meta property="og:title" content="Is TMS Shock Therapy? The Truth About TMS vs. ECT | Karma TMS">
-    <meta property="og:description"
-        content="Is TMS shock therapy? Discover the truth about Transcranial Magnetic Stimulation, how it differs from ECT, and why it's a safe, non-invasive treatment for depression.">
-    <meta property="og:image" content="images/blog/is-tms-shock-therapy-intro.png">
+    <meta property="og:title" content="Is TMS Shock Therapy? TMS vs. ECT Explained | Karma TMS">
+    <meta property="og:description" content="Is TMS shock therapy? No. Learn how magnetic stimulation differs from ECT: no anesthesia, no induced seizure, and you can drive yourself home.">
+    <meta property="og:image" content="https://www.karmatms.com/images/blog/is-tms-shock-therapy-intro.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/is-tms-shock-therapy">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: Article -->

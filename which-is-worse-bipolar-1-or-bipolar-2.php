@@ -14,9 +14,12 @@
     <meta property="og:description"
         content="A detailed psychiatric breakdown of bipolar 1 vs bipolar 2: acute manic emergencies vs. chronic depressive burden, functional disability, and advanced neuromodulation.">
     <meta property="og:image"
-        content="images/blog/which-is-worse-bipolar-1-or-bipolar-2-thumb.jpg">
+        content="https://www.karmatms.com/images/blog/which-is-worse-bipolar-1-or-bipolar-2-thumb.jpg">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

@@ -13,9 +13,12 @@
     <meta property="og:title" content="TMS Therapy Pros and Cons: A Complete Patient Guide | Karma TMS Blog">
     <meta property="og:description"
         content="Discover the comprehensive pros and cons of TMS therapy. Compare benefits, side effects, costs, and commitment to decide if TMS is right for you.">
-    <meta property="og:image" content="images/blog/tms-therapy-pros-and-cons-photo.webp">
+    <meta property="og:image" content="https://www.karmatms.com/images/blog/tms-therapy-pros-and-cons-photo.webp">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-pros-and-cons">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

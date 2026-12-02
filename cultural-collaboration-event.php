@@ -17,9 +17,12 @@ $pageDescription = "Join us for A Celebration of Cultural Collaboration on Augus
     <meta property="og:title" content="A Celebration of Cultural Collaboration in Joshua Tree | Karma TMS">
     <meta property="og:description"
         content="Indian classical traditions met American jazz in the high desert. A look back at an unforgettable evening of live music and dance by the Sunder Foundation and Karma TMS.">
-    <meta property="og:image" content="images/f30da5d6-629d-4d49-9453-c9de8f87edb6.jpeg">
+    <meta property="og:image" content="https://www.karmatms.com/images/f30da5d6-629d-4d49-9453-c9de8f87edb6.jpeg">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/cultural-collaboration-event">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

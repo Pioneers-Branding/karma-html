@@ -17,6 +17,9 @@
         content="https://www.karmatms.com/assets/images/img-5d843761216c.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/screen-time-mental-health">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

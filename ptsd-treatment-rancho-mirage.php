@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PTSD Treatment Rancho Mirage CA | Trauma TMS Care | Karma TMS</title>
+    <title>PTSD Treatment in Rancho Mirage, CA | Karma TMS</title>
     <meta name="description" content="Advanced PTSD treatment in Rancho Mirage, CA. Non-invasive TMS therapy for complex trauma, medical PTSD, and chronic stress. Insurance accepted.">
     <meta name="keywords" content="PTSD treatment Rancho Mirage CA, trauma therapy Coachella Valley, medical PTSD Eisenhower Health, psychiatrist Rancho Mirage trauma">
     <link rel="canonical" href="https://www.karmatms.com/ptsd-treatment-rancho-mirage">
-    <meta property="og:title" content="PTSD Treatment Rancho Mirage CA | Trauma TMS Care | Karma TMS">
+    <meta property="og:title" content="PTSD Treatment in Rancho Mirage, CA | Karma TMS">
     <meta property="og:description" content="Advanced PTSD treatment in Rancho Mirage, CA. Non-invasive TMS therapy for complex trauma, medical PTSD, and chronic stress. Insurance accepted.">
     <meta property="og:url" content="https://www.karmatms.com/ptsd-treatment-rancho-mirage">
     <meta property="og:type" content="website">
@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="Advanced PTSD treatment in Rancho Mirage, CA. Non-invasive TMS therapy for complex trauma, medical PTSD, and chronic stress. Insurance accepted.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="FDA-cleared depression treatment in Twentynine Palms &amp; Morongo Basin. Non-invasive TMS therapy for military personnel, veterans &amp; residents. TRICARE accepted.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

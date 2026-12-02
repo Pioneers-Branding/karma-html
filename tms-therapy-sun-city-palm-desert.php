@@ -3,18 +3,20 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>TMS Therapy in Sun City Palm Desert | Karma TMS</title>
- <meta name="description" content="TMS therapy near Sun City Palm Desert — Karma TMS Rancho Mirage hub offers Medicare-covered, non-pharmaceutical treatment for depression &amp; anxiety in River...">
+ <title>TMS Therapy near Sun City Palm Desert, CA | Karma TMS</title>
+ <meta name="description" content="Looking for TMS therapy near Sun City Palm Desert? Karma TMS in Rancho Mirage treats depression and OCD with FDA-cleared TMS. No sedation needed.">
  <meta name="keywords" content="TMS therapy Sun City Palm Desert, depression treatment Sun City Palm Desert, psychiatrist near Sun City Palm Desert, anxiety treatment Sun City Palm Desert, mental health Sun City Palm Desert CA, TMS Rancho Mirage hub, FDA-cleared TMS riverside county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-sun-city-palm-desert">
- <meta property="og:title" content="TMS Therapy in Sun City Palm Desert, CA | Karma TMS – Rancho Mirage Hub">
- <meta property="og:description" content="TMS therapy near Sun City Palm Desert — Karma TMS Rancho Mirage hub offers Medicare-covered, non-pharmaceutical treatment for depression &amp; anxiety in River...">
+ <meta property="og:title" content="TMS Therapy near Sun City Palm Desert, CA | Karma TMS">
+ <meta property="og:description" content="Looking for TMS therapy near Sun City Palm Desert? Karma TMS in Rancho Mirage treats depression and OCD with FDA-cleared TMS. No sedation needed.">
  <meta property="og:type" content="website">
  <meta property="og:url" content="https://www.karmatms.com/tms-therapy-sun-city-palm-desert">
- <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
+ <meta property="og:image" content="https://www.karmatms.com/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Sun City Palm Desert, California">
- <?php include 'includes/header-links.php'; ?>
+ <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
+    <?php include 'includes/header-links.php'; ?>
  <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -556,6 +558,13 @@
  </div>
 </section>
 
+<section class="loc-hub-link" style="background:#f8f7ff;padding:2.5rem 1rem;border-top:1px solid #ede9fe">
+ <div style="max-width:900px;margin:0 auto;color:#374151;line-height:1.7">
+  <h2 style="font-size:1.4rem;font-weight:700;color:#3b0764;margin-bottom:.75rem">Your nearest Karma TMS clinic from Sun City Palm Desert</h2>
+  <p>Patients from Sun City Palm Desert are seen at our <a href="/rancho-mirage" style="color:#7c3aed;text-decoration:underline">Rancho Mirage TMS clinic</a> at 35400 Bob Hope Dr., Suite 206-B, Rancho Mirage, CA 92270. To learn more first, read <a href="/tms-therapy" style="color:#7c3aed;text-decoration:underline">how TMS therapy works</a>, <a href="/depression" style="color:#7c3aed;text-decoration:underline">TMS for depression</a>, <a href="/ocd" style="color:#7c3aed;text-decoration:underline">OCD treatment</a> and <a href="/is-tms-therapy-covered-by-insurance" style="color:#7c3aed;text-decoration:underline">insurance coverage for TMS</a>, or see <a href="/areas-we-serve" style="color:#7c3aed;text-decoration:underline">all areas we serve</a>.</p>
+  <p style="margin-top:1rem"><a href="tel:760-760-5675" style="display:inline-block;background:#7c3aed;color:#fff;padding:.7rem 1.4rem;border-radius:9999px;font-weight:700;text-decoration:none;margin:0 .5rem .5rem 0">Call 760-760-5675</a><a href="/contact-us" style="display:inline-block;border:2px solid #7c3aed;color:#7c3aed;padding:.6rem 1.3rem;border-radius:9999px;font-weight:700;text-decoration:none">Request a consult</a></p>
+ </div>
+</section>
 <?php include 'includes/footer.php'; ?>
 <script>
 (function(){

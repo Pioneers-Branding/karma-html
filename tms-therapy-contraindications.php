@@ -13,9 +13,12 @@
     <meta property="og:title" content="TMS Therapy Contraindications: Who Should Avoid TMS? | Karma TMS Blog">
     <meta property="og:description"
         content="Is TMS therapy safe for everyone? Explore the absolute and relative contraindications of TMS therapy, including metal implants, seizures, and other risk factors.">
-    <meta property="og:image" content="images/blog/tms-therapy-contraindications-photo.webp">
+    <meta property="og:image" content="https://www.karmatms.com/images/blog/tms-therapy-contraindications-photo.webp">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-contraindications">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

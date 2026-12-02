@@ -3,17 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TMS Therapy for Depression Near MCAGCC 29 Palms | TRICARE Covered</title>
+    <title>TMS for Depression near MCAGCC 29 Palms | TRICARE | Karma TMS</title>
     <meta name="description" content="Confidential TMS therapy for depression near MCAGCC Twentynine Palms. 6 minutes down Adobe Rd. Duty-preserving, covered by TRICARE &amp; TriWest.">
     <meta name="keywords" content="tms therapy for depression near mcagcc 29 palms, marine corps base depression treatment, tricare tms 29 palms, military ptsd depression clinic adobe rd, active duty tms therapy">
     <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-mcagcc-29-palms">
     
-    <meta property="og:title" content="TMS Therapy for Depression Near MCAGCC 29 Palms | TRICARE Covered">
+    <meta property="og:title" content="TMS for Depression near MCAGCC 29 Palms | TRICARE | Karma TMS">
     <meta property="og:description" content="Confidential TMS therapy for depression near MCAGCC Twentynine Palms. 6 minutes down Adobe Road. Non-sedating, duty-preserving, fully covered by TRICARE & TriWest.">
     <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-mcagcc-29-palms">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD -->

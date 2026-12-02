@@ -4,18 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Depression vs Burnout: How to Tell the Difference | Karma TMS</title>
+    <title>Depression vs. Burnout: How to Tell Them Apart | Karma TMS</title>
     <meta name="description"
         content="Depression vs. burnout share symptoms but require different treatments. Learn how to tell them apart and when to seek professional mental health care.">
     <meta name="keywords"
         content="depression vs burnout, difference between depression and burnout, burnout symptoms, depression symptoms, work burnout mental health, TMS for depression, Palm Springs mental health">
     <link rel="canonical" href="https://www.karmatms.com/depression-vs-burnout">
-    <meta property="og:title" content="Depression vs Burnout: How to Tell the Difference | Karma TMS">
+    <meta property="og:title" content="Depression vs. Burnout: How to Tell Them Apart | Karma TMS">
     <meta property="og:description"
         content="Depression and burnout overlap in many ways — but knowing which one you're dealing with is critical for getting the right treatment.">
-    <meta property="og:image" content="images/blog/Depression vs Burnout How to Tell the Difference.png">
+    <meta property="og:image" content="https://www.karmatms.com/images/blog/Depression vs Burnout How to Tell the Difference.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/depression-vs-burnout">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD -->

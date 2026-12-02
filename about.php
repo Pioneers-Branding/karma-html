@@ -4,11 +4,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us | Karma TMS - Innovative Mental Health Care</title>
+    <title>About Karma TMS | TMS &amp; Psychiatry in Palm Springs, CA</title>
     <meta name="description"
         content="Learn about Karma TMS, our mission, and our dedicated team of mental health professionals providing cutting-edge TMS therapy in Palm Springs, CA.">
     <link rel="canonical" href="https://www.karmatms.com/about">
 
+    <meta property="og:title" content="About Karma TMS | TMS &amp; Psychiatry in Palm Springs, CA">
+    <meta property="og:description" content="Learn about Karma TMS, our mission, and our dedicated team of mental health professionals providing cutting-edge TMS therapy in Palm Springs, CA.">
+    <meta property="og:title" content="About Karma TMS | TMS &amp; Psychiatry in Palm Springs, CA">
+    <meta property="og:description" content="Learn about Karma TMS, our mission, and our dedicated team of mental health professionals providing cutting-edge TMS therapy in Palm Springs, CA.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.karmatms.com/about">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: MedicalOrganization + AboutPage -->

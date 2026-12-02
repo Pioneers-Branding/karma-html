@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="Comprehensive qEEG brain mapping in Palm Springs, CA. Visualize brainwave activity, identify neurological imbalances, and guide precision treatment. Call today.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

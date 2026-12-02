@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="FDA-cleared OCD treatment in Palm Springs, CA. Non-invasive Deep TMS therapy to break obsessive loops and compulsive rituals. Insurance accepted.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

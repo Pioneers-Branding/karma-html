@@ -29,6 +29,13 @@
 
     <link rel="canonical" href="https://www.karmatms.com/twentynine-palms">
 
+    <meta property="og:title" content="TMS Therapy in Twentynine Palms, CA | Karma TMS">
+    <meta property="og:description" content="TMS therapy in Twentynine Palms, CA near MCAGCC for veterans and families: depression, OCD, PTSD and anxiety care. TRICARE and IEHP accepted.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/twentynine-palms">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: LocalBusiness for Twentynine Palms Location -->

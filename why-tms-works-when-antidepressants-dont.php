@@ -17,6 +17,9 @@
         content="https://www.karmatms.com/images/blog/why-tms-works-when-antidepressants-dont-banner.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/why-tms-works-when-antidepressants-dont">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

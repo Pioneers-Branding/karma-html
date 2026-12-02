@@ -18,6 +18,7 @@
     <meta name="twitter:description" content="Looking for FDA-cleared TMS therapy near you? Karma TMS operates accredited clinics in Palm Springs, Rancho Mirage, & 29 Palms. Covered by Medicare & major insurance.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD -->

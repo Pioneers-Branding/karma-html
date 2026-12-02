@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anxiety Treatment in Palm Springs & Coachella Valley | Karma TMS</title>
+    <title>Anxiety Treatment &amp; TMS in Palm Springs, CA | Karma TMS</title>
     <meta name="description"
         content="Anxiety treatment in Palm Springs, including TMS for anxious depression (an FDA-cleared use) and medication management. Insurance accepted. Call 760-760-5675.">
     <meta name="keywords"
@@ -12,6 +12,15 @@
 
     <link rel="canonical" href="https://www.karmatms.com/anxiety">
 
+    <meta property="og:title" content="Anxiety Treatment &amp; TMS in Palm Springs, CA | Karma TMS">
+    <meta property="og:description" content="Anxiety treatment in Palm Springs, including TMS for anxious depression (an FDA-cleared use) and medication management. Insurance accepted. Call 760-760-5675.">
+    <meta property="og:title" content="Anxiety Treatment &amp; TMS in Palm Springs, CA | Karma TMS">
+    <meta property="og:description" content="Anxiety treatment in Palm Springs, including TMS for anxious depression (an FDA-cleared use) and medication management. Insurance accepted. Call 760-760-5675.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/anxiety">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: MedicalCondition + MedicalTherapy -->

@@ -4,12 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Insurance & Pricing | KarmaTMS Mental Health Center</title>
-    <meta name="description"
-        content="Learn about insurance coverage and pricing for TMS therapy at KarmaTMS. We accept most major insurance plans and offer flexible financing options.">
+    <title>TMS Insurance &amp; Pricing | Karma TMS Palm Springs</title>
+    <meta name="description" content="Karma TMS works with most major plans, including Medicare, Tricare, Aetna, Anthem and Cigna, and offers CareCredit and payment plans. Verify your coverage.">
 
     <link rel="canonical" href="https://www.karmatms.com/insurance-pricing">
 
+    <meta property="og:title" content="TMS Insurance &amp; Pricing | Karma TMS Palm Springs">
+    <meta property="og:description" content="Karma TMS works with most major plans, including Medicare, Tricare, Aetna, Anthem and Cigna, and offers CareCredit and payment plans. Verify your coverage.">
+    <meta property="og:title" content="TMS Insurance &amp; Pricing | Karma TMS Palm Springs">
+    <meta property="og:description" content="Karma TMS works with most major plans, including Medicare, Tricare, Aetna, Anthem and Cigna, and offers CareCredit and payment plans. Verify your coverage.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/insurance-pricing">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/insurance-pricing#webpage", "url": "https://www.karmatms.com/insurance-pricing", "name": "TMS Insurance & Pricing | Karma TMS Palm Springs", "description": "Karma TMS works with most major plans, including Medicare, Tricare, Aetna, Anthem and Cigna, and offers CareCredit and payment plans. Verify your coverage.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "TMS Insurance & Pricing", "item": "https://www.karmatms.com/insurance-pricing"}]}]}</script>
     <?php include 'includes/header-links.php'; ?>
 </head>
 

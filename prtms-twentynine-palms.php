@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="qEEG-guided PrTMS therapy in Twentynine Palms &amp; Morongo Basin. Personalized brain stimulation for veterans, military personnel, and civilians. Call (760) 760-5675.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

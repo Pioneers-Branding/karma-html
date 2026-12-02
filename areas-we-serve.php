@@ -12,6 +12,14 @@
 
     <link rel="canonical" href="https://www.karmatms.com/areas-we-serve">
 
+    <meta property="og:title" content="Areas We Serve | Karma TMS - Coachella Valley &amp; High Desert">
+    <meta property="og:description" content="Karma TMS provides advanced TMS therapy and psychiatric care across the Coachella Valley, High Desert, and Riverside County. Find a clinic near you.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.karmatms.com/areas-we-serve">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.karmatms.com/areas-we-serve#webpage", "url": "https://www.karmatms.com/areas-we-serve", "name": "Areas We Serve | Karma TMS - Coachella Valley & High Desert", "description": "Karma TMS provides advanced TMS therapy and psychiatric care across the Coachella Valley, High Desert, and Riverside County. Find a clinic near you.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Areas We Serve", "item": "https://www.karmatms.com/areas-we-serve"}]}]}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>

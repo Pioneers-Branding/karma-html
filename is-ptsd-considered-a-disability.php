@@ -24,6 +24,7 @@
     <meta name="twitter:description" content="How Social Security, the VA, and the ADA treat PTSD, what evidence you need, and where to find PTSD care in the Coachella Valley.">
     <meta name="twitter:image" content="https://www.karmatms.com/images/blog/is-ptsd-considered-a-disability-thumb.jpg">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Article / BlogPosting Schema.org JSON-LD -->

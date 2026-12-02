@@ -4,19 +4,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Does TRICARE Cover TMS Therapy? Coverage, Costs & Requirements</title>
+    <title>Does TRICARE Cover TMS Therapy? Costs &amp; Rules | Karma TMS</title>
     <meta name="description"
         content="Does TRICARE cover TMS therapy? Learn about TRICARE TMS coverage, eligibility requirements, costs, and how to access TMS for depression and OCD.">
     <meta name="keywords"
         content="does tricare cover tms therapy, tricare tms coverage, tms therapy cost, transcranial magnetic stimulation insurance, does insurance cover tms">
     <link rel="canonical" href="https://www.karmatms.com/does-tricare-cover-tms-therapy">
-    <meta property="og:title" content="Does TRICARE Cover TMS Therapy? Coverage, Costs & Requirements">
+    <meta property="og:title" content="Does TRICARE Cover TMS Therapy? Costs &amp; Rules | Karma TMS">
     <meta property="og:description"
         content="Exploring TRICARE coverage for Transcranial Magnetic Stimulation (TMS). Find out if you're eligible for this life-changing depression treatment.">
     <meta property="og:image"
         content="https://www.karmatms.com/images/blog/does tricare cover tms therapy--.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/does-tricare-cover-tms-therapy">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

@@ -4,12 +4,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TMS Therapy in Palm Springs | Karma TMS PC</title>
-    <meta name="description"
-        content="Karma TMS PC offers advanced TMS Therapy in Palm Springs to treat depression and anxiety safely, helping you achieve lasting mental wellness and balance.">
+    <title>TMS Therapy in Palm Springs &amp; Rancho Mirage | Karma TMS</title>
+    <meta name="description" content="TMS therapy at Karma TMS: FDA-cleared for depression and OCD, with no sedation and short daily sessions. Clinics in Palm Springs, Rancho Mirage and 29 Palms.">
 
     <link rel="canonical" href="https://www.karmatms.com/tms-therapy">
 
+    <meta property="og:title" content="TMS Therapy in Palm Springs &amp; Rancho Mirage | Karma TMS">
+    <meta property="og:description" content="TMS therapy at Karma TMS: FDA-cleared for depression and OCD, with no sedation and short daily sessions. Clinics in Palm Springs, Rancho Mirage and 29 Palms.">
+    <meta property="og:title" content="TMS Therapy in Palm Springs &amp; Rancho Mirage | Karma TMS">
+    <meta property="og:description" content="TMS therapy at Karma TMS: FDA-cleared for depression and OCD, with no sedation and short daily sessions. Clinics in Palm Springs, Rancho Mirage and 29 Palms.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: MedicalTherapy + MedicalProcedure -->

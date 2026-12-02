@@ -14,9 +14,12 @@
     <meta property="og:description"
         content="Wondering if TMS therapy is right for you? Learn the key signs of a good candidate, including treatment-resistant depression and medication side effects.">
     <meta property="og:image"
-        content="images/blog/is-tms-therapy-covered-by-insurance-intro.png">
+        content="https://www.karmatms.com/images/blog/is-tms-therapy-covered-by-insurance-intro.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/who-is-a-good-candidate-for-tms-therapy">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

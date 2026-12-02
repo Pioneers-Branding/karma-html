@@ -3,17 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TMS Therapy for Depression in Twentynine Palms, CA | Karma TMS</title>
+    <title>TMS for Depression in Twentynine Palms, CA | Karma TMS</title>
     <meta name="description" content="Accredited TMS therapy for depression in Twentynine Palms, CA on 29 Palms Hwy. In-network with TRICARE, Medicare, and commercial insurance.">
     <meta name="keywords" content="tms therapy for depression near twentynine palms, 29 palms depression clinic, military depression treatment 29 palms, tricare tms clinic high desert">
     <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-twentynine-palms">
     
-    <meta property="og:title" content="TMS Therapy for Depression in Twentynine Palms, CA | Karma TMS">
+    <meta property="og:title" content="TMS for Depression in Twentynine Palms, CA | Karma TMS">
     <meta property="og:description" content="Accredited TMS therapy for depression in Twentynine Palms, CA. Located on 29 Palms Hwy. In-network with TRICARE, Medicare, & commercial insurance. Call (760) 904-4530.">
     <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-twentynine-palms">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD -->

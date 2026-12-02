@@ -14,9 +14,12 @@
     <meta property="og:description"
         content="Explore the dual impact of technology on mental health. Understand how digital connection, social media, and screen time affect well-being.">
     <meta property="og:image"
-        content="images/blog/tech-mental-health-banner.png">
+        content="https://www.karmatms.com/images/blog/tech-mental-health-banner.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/tech-mental-health-impact">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

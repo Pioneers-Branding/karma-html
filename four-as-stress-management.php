@@ -5,18 +5,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Four A's of Stress Management | Karma TMS Blog</title>
-    <meta name="description"
-        content="Master stress management with the Four A's: Avoid, Alter, Adapt, and Accept. Learn practical strategies to improve your mental wellbeing and lower cortisol levels.">
+    <meta name="description" content="Learn the Four A&#x27;s of stress management: avoid, alter, adapt and accept. Practical steps to lower daily stress, from the Karma TMS team in Palm Springs.">
     <meta name="keywords"
         content="Stress management techniques, Four As of stress, relieve stress, coping with stress, mental wellness, anxiety relief Palm Springs">
     <link rel="canonical" href="https://www.karmatms.com/four-as-stress-management">
-    <meta property="og:title" content="The Four A's of Stress Management | Karma TMS Blog">
-    <meta property="og:description"
-        content="Master stress management with the Four A's: Avoid, Alter, Adapt, and Accept. Learn practical strategies to improve your mental wellbeing.">
+    <meta property="og:title" content="The Four A&#x27;s of Stress Management | Karma TMS Blog">
+    <meta property="og:description" content="Learn the Four A&#x27;s of stress management: avoid, alter, adapt and accept. Practical steps to lower daily stress, from the Karma TMS team in Palm Springs.">
     <meta property="og:image"
-        content="/assets/images/img-bee8ae415c8f.png">
+        content="https://www.karmatms.com/assets/images/img-bee8ae415c8f.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/four-as-stress-management">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -503,10 +504,10 @@
                                 alt="Managing Anxiety Triggers" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
-                                    <a href="anxiety.html" class="block">Managing Anxiety Triggers</a>
+                                    <a href="/anxiety" class="block">Managing Anxiety Triggers</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Learn practical strategies to identify and manage anxiety triggers in your everyday life.</p>
-                                <a href="anxiety.html" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline">
+                                <a href="/anxiety" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                 </a>
                             </div>

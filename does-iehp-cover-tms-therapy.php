@@ -4,15 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Does IEHP Cover TMS Therapy? What Patients Should Know</title>
-    <meta name="description"
-        content="Wondering if IEHP covers TMS therapy? Learn about Inland Empire Health Plan's coverage for TMS, prior authorization requirements, and how to access treatment at Karma TMS.">
+    <title>Does IEHP Cover TMS Therapy? What to Know | Karma TMS</title>
+    <meta name="description" content="Does IEHP cover TMS therapy? Learn the coverage criteria and prior authorization steps, and how to start TMS at Karma TMS in Rancho Mirage or 29 Palms.">
     <meta name="keywords"
         content="does IEHP cover TMS therapy, IEHP TMS coverage, Inland Empire Health Plan TMS, IEHP mental health benefits, TMS therapy insurance coverage, does Medi-Cal cover TMS, IEHP prior authorization TMS, TMS therapy Palm Springs, TMS for depression IEHP, IEHP psychiatry coverage, is TMS covered by insurance, TMS therapy Inland Empire">
     <link rel="canonical" href="https://www.karmatms.com/does-iehp-cover-tms-therapy">
-    <meta property="og:title" content="Does IEHP Cover TMS Therapy? What Patients Should Know">
-    <meta property="og:description"
-        content="Wondering if IEHP covers TMS therapy? Learn about Inland Empire Health Plan's coverage for TMS, prior authorization requirements, and how to access treatment at Karma TMS.">
+    <meta property="og:title" content="Does IEHP Cover TMS Therapy? What to Know | Karma TMS">
+    <meta property="og:description" content="Does IEHP cover TMS therapy? Learn the coverage criteria and prior authorization steps, and how to start TMS at Karma TMS in Rancho Mirage or 29 Palms.">
     <meta property="og:image" content="https://www.karmatms.com/images/blog/does-iehp-cover-tms-therapy-thumb.jpg">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.karmatms.com/does-iehp-cover-tms-therapy">
@@ -21,6 +19,7 @@
     <meta name="twitter:description" content="Wondering if IEHP covers TMS therapy? Learn about Inland Empire Health Plan's TMS coverage and how to get started at Karma TMS.">
     <meta name="twitter:image" content="https://www.karmatms.com/images/blog/does-iehp-cover-tms-therapy-thumb.jpg">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Article / BlogPosting Schema.org JSON-LD -->

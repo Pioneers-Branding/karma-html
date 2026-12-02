@@ -4,19 +4,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Is TMS a Hoax? Science, Myths & Real Outcomes | Karma TMS Blog</title>
+    <title>Is TMS a Hoax? Science, Myths &amp; Outcomes | Karma TMS</title>
     <meta name="description"
         content="Is TMS a hoax? We dive deep into the science, debark myths, and explore the real evidence behind Transcranial Magnetic Stimulation therapy.">
     <meta name="keywords"
         content="Is TMS a hoax, TMS therapy scam, TMS effectiveness, TMS scientific evidence, TMS myths vs facts, depression treatment, mental health palm springs">
     <link rel="canonical" href="https://www.karmatms.com/is-tms-a-hoax">
-    <meta property="og:title" content="Is TMS a Hoax? Science, Myths & Real Outcomes | Karma TMS Blog">
+    <meta property="og:title" content="Is TMS a Hoax? Science, Myths &amp; Outcomes | Karma TMS">
     <meta property="og:description"
         content="Is TMS a hoax? We dive deep into the science, debark myths, and explore the real evidence behind Transcranial Magnetic Stimulation therapy.">
     <meta property="og:image"
         content="https://www.karmatms.com/images/blog/is-tms-a-hoax-card.svg">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/is-tms-a-hoax">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

@@ -4,19 +4,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>What Is PrTMS & How Does It Work? A Complete Guide | Karma TMS</title>
+    <title>What Is PrTMS and How Does It Work? | Karma TMS</title>
     <meta name="description"
         content="Discover PrTMS (Personalized rTMS), a non-invasive, drug-free brain stimulation treatment in Palm Springs tailored to your qEEG brain patterns.">
     <meta name="keywords"
         content="What Is PrTMS, How Does PrTMS Work, Personalized Repetitive Transcranial Magnetic Stimulation, PrTMS vs TMS, drug-free depression treatment, Palm Springs mental health, qEEG brain mapping">
     <link rel="canonical" href="https://www.karmatms.com/what-is-prtms">
-    <meta property="og:title" content="What Is PrTMS & How Does It Work? A Complete Guide | Karma TMS">
+    <meta property="og:title" content="What Is PrTMS and How Does It Work? | Karma TMS">
     <meta property="og:description"
         content="Discover PrTMS (Personalized Repetitive Transcranial Magnetic Stimulation), a non-invasive, drug-free mental health treatment in Palm Springs. Learn how it works, what conditions it treats, and how it differs from traditional TMS.">
     <meta property="og:image"
-        content="images/blog/how-successful-is-tms-treatment-banner.png">
+        content="https://www.karmatms.com/images/blog/how-successful-is-tms-treatment-banner.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/what-is-prtms">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/what-is-prtms#webpage", "url": "https://www.karmatms.com/what-is-prtms", "name": "What Is PrTMS & How Does It Work? A Complete Guide | Karma TMS", "description": "Discover PrTMS (Personalized rTMS), a non-invasive, drug-free brain stimulation treatment in Palm Springs tailored to your qEEG brain patterns.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "What Is PrTMS & How Does It Work? A Complete Guide", "item": "https://www.karmatms.com/what-is-prtms"}]}]}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>

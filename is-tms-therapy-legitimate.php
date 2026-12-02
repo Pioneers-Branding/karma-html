@@ -14,9 +14,12 @@
     <meta property="og:description"
         content="Explaining the legitimacy of TMS therapy outcomes. Is it FDA-cleared? What about success rates? Get the facts here.">
     <meta property="og:image"
-        content="/assets/images/img-bbfd41cb5565.png">
+        content="https://www.karmatms.com/assets/images/img-bbfd41cb5565.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/is-tms-therapy-legitimate">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

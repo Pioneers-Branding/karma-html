@@ -29,6 +29,13 @@
 
     <link rel="canonical" href="https://www.karmatms.com/rancho-mirage">
 
+    <meta property="og:title" content="TMS Therapy in Rancho Mirage, CA | Karma TMS">
+    <meta property="og:description" content="TMS therapy in Rancho Mirage, CA for depression and OCD (FDA-cleared), plus anxiety and PTSD care. On Bob Hope Drive, serving the Coachella Valley.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/rancho-mirage">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: LocalBusiness for Rancho Mirage Location -->

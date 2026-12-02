@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Addiction Treatment Rancho Mirage CA | Dual Diagnosis | Karma TMS</title>
+    <title>Addiction &amp; Dual Diagnosis Care, Rancho Mirage | Karma TMS</title>
     <meta name="description" content="Discrete addiction recovery &amp; dual diagnosis treatment in Rancho Mirage, CA. Outpatient TMS to reduce cravings and heal depression. Insurance accepted.">
     <meta name="keywords" content="addiction treatment Rancho Mirage CA, dual diagnosis Coachella Valley, executive addiction recovery, alcohol craving TMS therapy, psychiatrist addiction">
     <link rel="canonical" href="https://www.karmatms.com/addiction-treatment-rancho-mirage">
-    <meta property="og:title" content="Addiction Treatment Rancho Mirage CA | Dual Diagnosis | Karma TMS">
+    <meta property="og:title" content="Addiction &amp; Dual Diagnosis Care, Rancho Mirage | Karma TMS">
     <meta property="og:description" content="Discrete addiction recovery &amp; dual diagnosis treatment in Rancho Mirage, CA. Outpatient TMS to reduce cravings and heal depression. Insurance accepted.">
     <meta property="og:url" content="https://www.karmatms.com/addiction-treatment-rancho-mirage">
     <meta property="og:type" content="website">
@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="Discrete addiction recovery &amp; dual diagnosis treatment in Rancho Mirage, CA. Outpatient TMS to reduce cravings and heal depression. Insurance accepted.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

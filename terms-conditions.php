@@ -5,11 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Terms & Conditions | Karma TMS Mental Health Center</title>
-    <meta name="description"
-        content="Our Terms & Conditions govern the use of the Karma TMS website and services, including SMS communication terms and guidelines.">
+    <meta name="description" content="The terms and conditions for using the Karma TMS website and services, including our SMS messaging terms. Questions? Call our clinic at 760-760-5675.">
 
     <link rel="canonical" href="https://www.karmatms.com/terms-conditions">
 
+    <meta property="og:title" content="Terms &amp; Conditions | Karma TMS Mental Health Center">
+    <meta property="og:description" content="The terms and conditions for using the Karma TMS website and services, including our SMS messaging terms. Questions? Call our clinic at 760-760-5675.">
+    <meta property="og:title" content="Terms &amp; Conditions | Karma TMS Mental Health Center">
+    <meta property="og:description" content="The terms and conditions for using the Karma TMS website and services, including our SMS messaging terms. Questions? Call our clinic at 760-760-5675.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/terms-conditions">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.karmatms.com/terms-conditions#webpage", "url": "https://www.karmatms.com/terms-conditions", "name": "Terms & Conditions | Karma TMS Mental Health Center", "description": "The terms and conditions for using the Karma TMS website and services, including our SMS messaging terms. Questions? Call our clinic at 760-760-5675.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Terms & Conditions", "item": "https://www.karmatms.com/terms-conditions"}]}]}</script>
     <?php include 'includes/header-links.php'; ?>
 </head>
 

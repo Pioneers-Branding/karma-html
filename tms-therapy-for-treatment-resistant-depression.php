@@ -10,13 +10,15 @@
     <meta name="keywords"
         content="TMS therapy, treatment resistant depression, TRD, depression treatment, TMS success rates, non-invasive depression treatment">
     <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-treatment-resistant-depression">
-    <meta property="og:title" content="TMS Therapy for Treatment Resistant Depression - Complete Guide">
-    <meta property="og:description"
-        content="Discover how TMS offers new hope for those who haven't found relief with traditional depression treatments.">
+    <meta property="og:title" content="TMS for Treatment-Resistant Depression | Karma TMS">
+    <meta property="og:description" content="Comprehensive guide to TMS therapy as an effective treatment for treatment-resistant depression, including success rates, benefits, and what to expect.">
     <meta property="og:image"
         content="https://images.unsplash.com/photo-1704650334658-11e83f293ff3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MTg3MTl8MHwxfHNlYXJjaHwxfHxBbiUyMGltYWdlJTIwZGVwaWN0aW5nJTIwVE1TJTIwdGhlcmFweSUyMGZvciUyMHRyZWF0bWVudC1yZXNpc3RhbnQlMjBkZXByZXNzaW9uJTJDJTIwc2hvd2Nhc2luZyUyMGElMjBzZXJlbmUlMjBhbmQlMjBwcm9mZXNzaW9uYWwlMjBzZXR0aW5nLnxlbnwwfHx8fDE3NjQxMzc5ODh8MA&ixlib=rb-4.1.0&q=80&w=1200">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-treatment-resistant-depression">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

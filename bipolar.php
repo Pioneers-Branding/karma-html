@@ -11,6 +11,14 @@
 
     <link rel="canonical" href="https://www.karmatms.com/bipolar">
 
+    <meta property="og:title" content="TMS Therapy for Bipolar Depression Palm Springs | Karma TMS">
+    <meta property="og:description" content="Specialized TMS treatment for bipolar depression in Palm Springs. Our expert protocols maintain stability while effectively treating depressive episodes.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/bipolar">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/bipolar#webpage", "url": "https://www.karmatms.com/bipolar", "name": "TMS Therapy for Bipolar Depression Palm Springs | Karma TMS", "description": "Specialized TMS treatment for bipolar depression in Palm Springs. Our expert protocols maintain stability while effectively treating depressive episodes.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "TMS Therapy for Bipolar Depression Palm Springs", "item": "https://www.karmatms.com/bipolar"}]}]}</script>
     <?php include 'includes/header-links.php'; ?>
 </head>
 

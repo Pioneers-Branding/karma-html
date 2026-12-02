@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Addiction Treatment Palm Springs CA | TMS Recovery | Karma TMS</title>
+    <title>Addiction Treatment in Palm Springs, CA | Karma TMS</title>
     <meta name="description" content="Dual diagnosis and addiction recovery in Palm Springs, CA. TMS therapy to curb substance cravings, treat underlying depression, and support lasting sobriety.">
     <meta name="keywords" content="addiction treatment Palm Springs CA, TMS craving reduction, dual diagnosis Palm Springs, alcohol addiction TMS therapy, sober living mental health">
     <link rel="canonical" href="https://www.karmatms.com/addiction-treatment-palm-springs">
-    <meta property="og:title" content="Addiction Treatment Palm Springs CA | TMS Recovery | Karma TMS">
+    <meta property="og:title" content="Addiction Treatment in Palm Springs, CA | Karma TMS">
     <meta property="og:description" content="Dual diagnosis and addiction recovery in Palm Springs, CA. TMS therapy to curb substance cravings, treat underlying depression, and support lasting sobriety.">
     <meta property="og:url" content="https://www.karmatms.com/addiction-treatment-palm-springs">
     <meta property="og:type" content="website">
@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="Dual diagnosis and addiction recovery in Palm Springs, CA. TMS therapy to curb substance cravings, treat underlying depression, and support lasting sobriety.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

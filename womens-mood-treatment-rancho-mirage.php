@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Women&#039;s Mood Disorders Rancho Mirage CA | TMS Care | Karma TMS</title>
+    <title>Women&#x27;s Mood Disorder Care, Rancho Mirage CA | Karma TMS</title>
     <meta name="description" content="Specialized treatment for perimenopausal depression, PMDD, and women&#039;s mood disorders in Rancho Mirage, CA. Non-invasive TMS therapy on Bob Hope Drive.">
     <meta name="keywords" content="womens mood disorders Rancho Mirage CA, perimenopause depression Coachella Valley, PMDD treatment Rancho Mirage, hormonal mood shifts psychiatrist">
     <link rel="canonical" href="https://www.karmatms.com/womens-mood-treatment-rancho-mirage">
-    <meta property="og:title" content="Women&#039;s Mood Disorders Rancho Mirage CA | TMS Care | Karma TMS">
+    <meta property="og:title" content="Women&#x27;s Mood Disorder Care, Rancho Mirage CA | Karma TMS">
     <meta property="og:description" content="Specialized treatment for perimenopausal depression, PMDD, and women&#039;s mood disorders in Rancho Mirage, CA. Non-invasive TMS therapy on Bob Hope Drive.">
     <meta property="og:url" content="https://www.karmatms.com/womens-mood-treatment-rancho-mirage">
     <meta property="og:type" content="website">
@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="Specialized treatment for perimenopausal depression, PMDD, and women&#039;s mood disorders in Rancho Mirage, CA. Non-invasive TMS therapy on Bob Hope Drive.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

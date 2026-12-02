@@ -17,6 +17,9 @@
         content="https://images.unsplash.com/photo-1512474932049-78ea6961d742?auto=format&fit=crop&q=80&w=2000&ixlib=rb-4.0.3">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/how-to-avoid-stress-during-holidays">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

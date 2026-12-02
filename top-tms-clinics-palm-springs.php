@@ -14,7 +14,7 @@
     <meta property="og:description"
         content="Expert-reviewed guide to the best TMS therapy providers in Palm Springs and the Coachella Valley. Compare specialization, insurance coverage, and patient outcomes for 2025.">
     <meta property="og:image"
-        content="/assets/images/img-95afa2479a54.png">
+        content="https://www.karmatms.com/assets/images/img-95afa2479a54.png">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.karmatms.com/top-tms-clinics-palm-springs">
     <meta property="article:published_time" content="2026-01-24">
@@ -168,6 +168,8 @@
     }
     </script>
 
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

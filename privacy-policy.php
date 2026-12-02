@@ -10,6 +10,14 @@
 
     <link rel="canonical" href="https://www.karmatms.com/privacy-policy">
 
+    <meta property="og:title" content="Privacy Policy | Karma TMS Mental Health Center">
+    <meta property="og:description" content="Our Privacy Policy explains how Karma TMS collects, uses, and safeguards your personal and medical information, including SMS communication guidelines.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/privacy-policy">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.karmatms.com/privacy-policy#webpage", "url": "https://www.karmatms.com/privacy-policy", "name": "Privacy Policy | Karma TMS Mental Health Center", "description": "Our Privacy Policy explains how Karma TMS collects, uses, and safeguards your personal and medical information, including SMS communication guidelines.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://www.karmatms.com/privacy-policy"}]}]}</script>
     <?php include 'includes/header-links.php'; ?>
 </head>
 

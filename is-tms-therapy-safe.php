@@ -5,18 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Is TMS Therapy Safe? What Patients Should Know | Karma TMS</title>
-    <meta name="description"
-        content="Is TMS therapy safe? Discover how this FDA-cleared treatment works, its side effects, and why it's a safe option for depression in Palm Springs and Rancho Mirage.">
+    <meta name="description" content="Is TMS therapy safe? How this FDA-cleared depression treatment works, its usual side effects, who should avoid it, and TMS care in Palm Springs.">
     <meta name="keywords"
         content="Is TMS therapy safe, TMS therapy side effects, TMS vs medication safety, TMS safety Palm Springs, Transcranial Magnetic Stimulation risks">
     <link rel="canonical" href="https://www.karmatms.com/is-tms-therapy-safe">
     <meta property="og:title" content="Is TMS Therapy Safe? What Patients Should Know | Karma TMS">
-    <meta property="og:description"
-        content="Is TMS therapy safe? Discover how this FDA-cleared treatment works, its side effects, and why it's a safe option for depression in Palm Springs and Rancho Mirage.">
+    <meta property="og:description" content="Is TMS therapy safe? How this FDA-cleared depression treatment works, its usual side effects, who should avoid it, and TMS care in Palm Springs.">
     <meta property="og:image"
-        content="images/blog/is-tms-therapy-safe-intro.png">
+        content="https://www.karmatms.com/images/blog/is-tms-therapy-safe-intro.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/is-tms-therapy-safe">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/is-tms-therapy-safe#webpage", "url": "https://www.karmatms.com/is-tms-therapy-safe", "name": "Is TMS Therapy Safe? What Patients Should Know | Karma TMS", "description": "Is TMS therapy safe? How this FDA-cleared depression treatment works, its usual side effects, who should avoid it, and TMS care in Palm Springs.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Is TMS Therapy Safe? What Patients Should Know", "item": "https://www.karmatms.com/is-tms-therapy-safe"}]}]}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>

@@ -14,9 +14,12 @@
     <meta property="og:description"
         content="Dive deeper into the clinical outcomes and success rates of TMS. What defines success? How long does it last? Get the stats here.">
     <meta property="og:image"
-        content="/assets/images/img-5f2d44271549.png">
+        content="https://www.karmatms.com/assets/images/img-5f2d44271549.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/how-successful-is-tms-treatment">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

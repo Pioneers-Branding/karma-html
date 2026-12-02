@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="Leading anxiety treatment in Rancho Mirage, CA. Non-invasive TMS therapy to relieve chronic anxiety, somatic stress, and panic. Insurance accepted.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

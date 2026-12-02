@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="Comprehensive PTSD treatment in Palm Springs, CA. Non-invasive TMS therapy for civilian trauma, first responders, and complex PTSD. Insurance accepted.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

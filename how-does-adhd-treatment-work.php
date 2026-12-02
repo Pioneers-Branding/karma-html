@@ -14,9 +14,12 @@
     <meta property="og:description"
         content="Understand the comprehensive approach to ADHD treatment, including medication, behavioral therapy, and innovative options like TMS. Learn how to manage symptoms effectively.">
     <meta property="og:image"
-        content="/assets/images/img-4d547f28c7e0.png">
+        content="https://www.karmatms.com/assets/images/img-4d547f28c7e0.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/how-does-adhd-treatment-work">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -809,10 +812,10 @@
                                 alt="TMS Therapy for Treatment Resistant Depression" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="depression.html" class="block text-black" style="color: black !important;">TMS Therapy for Treatment Resistant Depression</a>
+                                    <a href="/depression" class="block text-black" style="color: black !important;">TMS Therapy for Treatment Resistant Depression</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Comprehensive guide to TMS therapy as an effective treatment for treatment-resistant depression.</p>
-                                <a href="depression.html" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -824,10 +827,10 @@
                                 alt="Managing Anxiety Triggers" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="anxiety.html" class="block text-black" style="color: black !important;">Managing Anxiety Triggers in Everyday Life</a>
+                                    <a href="/anxiety" class="block text-black" style="color: black !important;">Managing Anxiety Triggers in Everyday Life</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Learn practical strategies to identify and manage anxiety triggers effectively in your daily routine.</p>
-                                <a href="anxiety.html" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/anxiety" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -839,10 +842,10 @@
                                 alt="Psychiatrists Boost Well-Being" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="about.html" class="block text-black" style="color: black !important;">Psychiatrists Boost Well-Being Through Expert Care</a>
+                                    <a href="/about" class="block text-black" style="color: black !important;">Psychiatrists Boost Well-Being Through Expert Care</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Discover how psychiatrists provide comprehensive mental health care through evidence-based treatments.</p>
-                                <a href="about.html" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/about" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

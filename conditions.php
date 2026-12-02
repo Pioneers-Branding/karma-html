@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mental Health Conditions Treated | Karma TMS</title>
+    <title>Conditions We Treat with TMS in Palm Springs | Karma TMS</title>
     <meta name="description"
         content="TMS therapy in Palm Springs for depression and OCD (FDA-cleared uses), plus anxiety and PTSD care, without the systemic side effects of medication.">
     <meta name="keywords"
@@ -12,6 +12,16 @@
 
     <link rel="canonical" href="https://www.karmatms.com/conditions">
 
+    <meta property="og:title" content="Conditions We Treat with TMS in Palm Springs | Karma TMS">
+    <meta property="og:description" content="TMS therapy in Palm Springs for depression and OCD (FDA-cleared uses), plus anxiety and PTSD care, without the systemic side effects of medication.">
+    <meta property="og:title" content="Conditions We Treat with TMS in Palm Springs | Karma TMS">
+    <meta property="og:description" content="TMS therapy in Palm Springs for depression and OCD (FDA-cleared uses), plus anxiety and PTSD care, without the systemic side effects of medication.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/conditions">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/conditions#webpage", "url": "https://www.karmatms.com/conditions", "name": "Conditions We Treat with TMS in Palm Springs | Karma TMS", "description": "TMS therapy in Palm Springs for depression and OCD (FDA-cleared uses), plus anxiety and PTSD care, without the systemic side effects of medication.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Conditions We Treat with TMS in Palm Springs", "item": "https://www.karmatms.com/conditions"}]}]}</script>
     <?php include 'includes/header-links.php'; ?>
 </head>
 

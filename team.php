@@ -4,12 +4,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Our Team - Karma TMS | Compassionate & Expert Mental Health Care</title>
+    <title>Our Team | Psychiatrists &amp; TMS Staff | Karma TMS</title>
     <meta name="description"
         content="Meet our expert team of board-certified psychiatrists, mental health professionals, and support staff dedicated to your mental wellness journey at Karma TMS.">
 
     <link rel="canonical" href="https://www.karmatms.com/team">
 
+    <meta property="og:title" content="Our Team | Psychiatrists &amp; TMS Staff | Karma TMS">
+    <meta property="og:description" content="Meet our expert team of board-certified psychiatrists, mental health professionals, and support staff dedicated to your mental wellness journey at Karma TMS.">
+    <meta property="og:title" content="Our Team | Psychiatrists &amp; TMS Staff | Karma TMS">
+    <meta property="og:description" content="Meet our expert team of board-certified psychiatrists, mental health professionals, and support staff dedicated to your mental wellness journey at Karma TMS.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.karmatms.com/team">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.karmatms.com/team#webpage", "url": "https://www.karmatms.com/team", "name": "Our Team | Psychiatrists & TMS Staff | Karma TMS", "description": "Meet our expert team of board-certified psychiatrists, mental health professionals, and support staff dedicated to your mental wellness journey at Karma TMS.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Our Team", "item": "https://www.karmatms.com/team"}]}]}</script>
     <?php include 'includes/header-links.php'; ?>
 </head>
 

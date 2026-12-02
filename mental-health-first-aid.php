@@ -14,9 +14,12 @@
     <meta property="og:description"
         content="Learn about Mental Health First Aid (MHFA), the ALGEE action plan, and how to support someone experiencing a mental health crisis. Expert guide from Karma TMS.">
     <meta property="og:image"
-        content="/assets/images/img-be3ac70d8b7f.png">
+        content="https://www.karmatms.com/assets/images/img-be3ac70d8b7f.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/mental-health-first-aid">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

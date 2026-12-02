@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Addiction Treatment Twentynine Palms | Dual Diagnosis | Karma TMS</title>
-    <meta name="description" content="Dual diagnosis &amp; addiction recovery support in Twentynine Palms &amp; Morongo Basin. Outpatient TMS therapy to diminish cravings. TRICARE &amp; insurance accepted.">
+    <title>Addiction Treatment in Twentynine Palms, CA | Karma TMS</title>
+    <meta name="description" content="Dual diagnosis and addiction recovery support in Twentynine Palms and the Morongo Basin, with outpatient TMS. TRICARE and most major insurance accepted.">
     <meta name="keywords" content="addiction treatment Twentynine Palms, dual diagnosis 29 Palms, veteran substance recovery, alcohol addiction High Desert, TMS craving treatment">
     <link rel="canonical" href="https://www.karmatms.com/addiction-treatment-twentynine-palms">
-    <meta property="og:title" content="Addiction Treatment Twentynine Palms | Dual Diagnosis | Karma TMS">
-    <meta property="og:description" content="Dual diagnosis &amp; addiction recovery support in Twentynine Palms &amp; Morongo Basin. Outpatient TMS therapy to diminish cravings. TRICARE &amp; insurance accepted.">
+    <meta property="og:title" content="Addiction Treatment in Twentynine Palms, CA | Karma TMS">
+    <meta property="og:description" content="Dual diagnosis and addiction recovery support in Twentynine Palms and the Morongo Basin, with outpatient TMS. TRICARE and most major insurance accepted.">
     <meta property="og:url" content="https://www.karmatms.com/addiction-treatment-twentynine-palms">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="Dual diagnosis &amp; addiction recovery support in Twentynine Palms &amp; Morongo Basin. Outpatient TMS therapy to diminish cravings. TRICARE &amp; insurance accepted.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="Looking for depression treatment in Palm Springs, CA? Karma TMS offers FDA-cleared, non-invasive TMS therapy for treatment-resistant depression. Insurance accepted.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

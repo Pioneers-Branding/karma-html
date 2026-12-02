@@ -3,18 +3,20 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>TMS Therapy in Daggett, CA | Karma TMS – Twentynine Palms Hub</title>
- <meta name="description" content="TMS therapy for Daggett residents — Karma TMS Twentynine Palms hub brings FDA-cleared psychiatric care to San Bernardino County. Depression, anxiety &amp; PTS...">
+ <title>TMS Therapy near Daggett, CA | Karma TMS Twentynine Palms</title>
+ <meta name="description" content="Looking for TMS therapy near Daggett? Karma TMS in Twentynine Palms treats depression and OCD with FDA-cleared TMS. No sedation needed. Call 760-760-5675.">
  <meta name="keywords" content="TMS therapy Daggett, depression treatment Daggett, psychiatrist near Daggett, anxiety treatment Daggett, mental health Daggett CA, TMS Twentynine Palms hub, FDA-cleared TMS san bernardino county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-daggett">
- <meta property="og:title" content="TMS Therapy in Daggett, CA | Karma TMS – Twentynine Palms Hub">
- <meta property="og:description" content="TMS therapy for Daggett residents — Karma TMS Twentynine Palms hub brings FDA-cleared psychiatric care to San Bernardino County. Depression, anxiety &amp; PTS...">
+ <meta property="og:title" content="TMS Therapy near Daggett, CA | Karma TMS Twentynine Palms">
+ <meta property="og:description" content="Looking for TMS therapy near Daggett? Karma TMS in Twentynine Palms treats depression and OCD with FDA-cleared TMS. No sedation needed. Call 760-760-5675.">
  <meta property="og:type" content="website">
  <meta property="og:url" content="https://www.karmatms.com/tms-therapy-daggett">
- <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
+ <meta property="og:image" content="https://www.karmatms.com/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Daggett, California">
- <?php include 'includes/header-links.php'; ?>
+ <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
+    <?php include 'includes/header-links.php'; ?>
  <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -556,6 +558,13 @@
  </div>
 </section>
 
+<section class="loc-hub-link" style="background:#f8f7ff;padding:2.5rem 1rem;border-top:1px solid #ede9fe">
+ <div style="max-width:900px;margin:0 auto;color:#374151;line-height:1.7">
+  <h2 style="font-size:1.4rem;font-weight:700;color:#3b0764;margin-bottom:.75rem">Your nearest Karma TMS clinic from Daggett</h2>
+  <p>Patients from Daggett are seen at our <a href="/twentynine-palms" style="color:#7c3aed;text-decoration:underline">Twentynine Palms TMS clinic</a> at 72724 29 Palms Hwy., Suite 107-B, Twentynine Palms, CA 92277. To learn more first, read <a href="/tms-therapy" style="color:#7c3aed;text-decoration:underline">how TMS therapy works</a>, <a href="/depression" style="color:#7c3aed;text-decoration:underline">TMS for depression</a>, <a href="/ocd" style="color:#7c3aed;text-decoration:underline">OCD treatment</a> and <a href="/is-tms-therapy-covered-by-insurance" style="color:#7c3aed;text-decoration:underline">insurance coverage for TMS</a>, or see <a href="/areas-we-serve" style="color:#7c3aed;text-decoration:underline">all areas we serve</a>.</p>
+  <p style="margin-top:1rem"><a href="tel:760-760-5675" style="display:inline-block;background:#7c3aed;color:#fff;padding:.7rem 1.4rem;border-radius:9999px;font-weight:700;text-decoration:none;margin:0 .5rem .5rem 0">Call 760-760-5675</a><a href="/contact-us" style="display:inline-block;border:2px solid #7c3aed;color:#7c3aed;padding:.6rem 1.3rem;border-radius:9999px;font-weight:700;text-decoration:none">Request a consult</a></p>
+ </div>
+</section>
 <?php include 'includes/footer.php'; ?>
 <script>
 (function(){

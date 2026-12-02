@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Medication Management Palm Springs CA | Psychiatrist | Karma TMS</title>
+    <title>Medication Management in Palm Springs, CA | Karma TMS</title>
     <meta name="description" content="Expert psychiatric medication management in Palm Springs, CA. Board-certified psychiatric care to optimize, reduce, or safely adjust prescriptions. Call today.">
     <meta name="keywords" content="medication management Palm Springs CA, psychiatrist Palm Springs, psychiatric evaluation Coachella Valley, antidepressant optimization Palm Springs">
     <link rel="canonical" href="https://www.karmatms.com/medication-management-palm-springs">
-    <meta property="og:title" content="Medication Management Palm Springs CA | Psychiatrist | Karma TMS">
+    <meta property="og:title" content="Medication Management in Palm Springs, CA | Karma TMS">
     <meta property="og:description" content="Expert psychiatric medication management in Palm Springs, CA. Board-certified psychiatric care to optimize, reduce, or safely adjust prescriptions. Call today.">
     <meta property="og:url" content="https://www.karmatms.com/medication-management-palm-springs">
     <meta property="og:type" content="website">
@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="Expert psychiatric medication management in Palm Springs, CA. Board-certified psychiatric care to optimize, reduce, or safely adjust prescriptions. Call today.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

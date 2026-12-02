@@ -18,6 +18,7 @@
     <meta name="twitter:description" content="Looking for depression TMS therapy near you? Karma TMS offers proven, non-medication Transcranial Magnetic Stimulation with an 80%+ response rate across Southern California desert centers.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD -->

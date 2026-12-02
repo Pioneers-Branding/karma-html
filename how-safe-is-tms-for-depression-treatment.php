@@ -13,9 +13,12 @@
     <meta property="og:title" content="How Safe Is TMS for Depression Treatment? Risks &amp; Benefits">
     <meta property="og:description"
         content="Learn how safe TMS therapy is for depression, including its benefits, side effects, and potential risks. Discover what to expect at Karma TMS.">
-    <meta property="og:image" content="images/blog/how-safe-is-tms-for-depression-treatment-thumb.jpg">
+    <meta property="og:image" content="https://www.karmatms.com/images/blog/how-safe-is-tms-for-depression-treatment-thumb.jpg">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/how-safe-is-tms-for-depression-treatment">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Article / BlogPosting Schema.org JSON-LD -->

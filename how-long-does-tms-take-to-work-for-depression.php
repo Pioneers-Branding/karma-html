@@ -13,9 +13,12 @@
     <meta property="og:title" content="How Long Does TMS Therapy Take to Work for Depression? | Karma TMS">
     <meta property="og:description"
         content="Wondering how long TMS therapy takes to work for depression? Learn about the timeline, what to expect week by week, and why results vary for each patient.">
-    <meta property="og:image" content="images/blog/KARMA TMS_Blog 1.png">
+    <meta property="og:image" content="https://www.karmatms.com/images/blog/KARMA TMS_Blog 1.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/how-long-does-tms-take-to-work-for-depression">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD -->

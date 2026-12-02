@@ -5,11 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Research & Evidence | KarmaTMS Scientific Studies</title>
-    <meta name="description"
-        content="Comprehensive scientific research supporting the efficacy and safety of TMS therapy. Peer-reviewed studies, FDA approvals, and clinical evidence.">
+    <meta name="description" content="Research behind TMS therapy: peer-reviewed studies on safety and results, FDA clearances, and clinical evidence, collected by Karma TMS in Palm Springs.">
 
     <link rel="canonical" href="https://www.karmatms.com/research">
 
+    <meta property="og:title" content="Research &amp; Evidence | KarmaTMS Scientific Studies">
+    <meta property="og:description" content="Research behind TMS therapy: peer-reviewed studies on safety and results, FDA clearances, and clinical evidence, collected by Karma TMS in Palm Springs.">
+    <meta property="og:title" content="Research &amp; Evidence | KarmaTMS Scientific Studies">
+    <meta property="og:description" content="Research behind TMS therapy: peer-reviewed studies on safety and results, FDA clearances, and clinical evidence, collected by Karma TMS in Palm Springs.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/research">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/research#webpage", "url": "https://www.karmatms.com/research", "name": "Research & Evidence | KarmaTMS Scientific Studies", "description": "Research behind TMS therapy: peer-reviewed studies on safety and results, FDA clearances, and clinical evidence, collected by Karma TMS in Palm Springs.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Research & Evidence", "item": "https://www.karmatms.com/research"}]}]}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>

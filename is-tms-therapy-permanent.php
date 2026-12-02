@@ -14,9 +14,12 @@
     <meta property="og:description"
         content="Explaining the durability of TMS therapy results. Does it last forever? What about maintenance? Get the facts here.">
     <meta property="og:image"
-        content="/assets/images/img-d46107c32975.png">
+        content="https://www.karmatms.com/assets/images/img-d46107c32975.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/is-tms-therapy-permanent">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

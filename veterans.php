@@ -4,12 +4,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Veterans Services | KarmaTMS Mental Health Center</title>
+    <title>TMS for Veterans &amp; TRICARE Patients | Karma TMS</title>
     <meta name="description"
         content="Specialized TMS therapy for veterans and military personnel. PTSD treatment, depression care near Marine Corps Base. TRICARE accepted.">
 
     <link rel="canonical" href="https://www.karmatms.com/veterans">
 
+    <meta property="og:title" content="TMS for Veterans &amp; TRICARE Patients | Karma TMS">
+    <meta property="og:description" content="Specialized TMS therapy for veterans and military personnel. PTSD treatment, depression care near Marine Corps Base. TRICARE accepted.">
+    <meta property="og:title" content="TMS for Veterans &amp; TRICARE Patients | Karma TMS">
+    <meta property="og:description" content="Specialized TMS therapy for veterans and military personnel. PTSD treatment, depression care near Marine Corps Base. TRICARE accepted.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/veterans">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/veterans#webpage", "url": "https://www.karmatms.com/veterans", "name": "TMS for Veterans & TRICARE Patients | Karma TMS", "description": "Specialized TMS therapy for veterans and military personnel. PTSD treatment, depression care near Marine Corps Base. TRICARE accepted.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "TMS for Veterans & TRICARE Patients", "item": "https://www.karmatms.com/veterans"}]}]}</script>
     <?php include 'includes/header-links.php'; ?>
 </head>
 

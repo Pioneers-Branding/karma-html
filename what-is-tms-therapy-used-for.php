@@ -4,18 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>What Is TMS Therapy Used For? Complete Guide | Karma TMS Blog</title>
+    <title>What Is TMS Therapy Used For? Full Guide | Karma TMS</title>
     <meta name="description"
         content="What is TMS therapy used for? Discover the FDA-cleared and off-label uses of Transcranial Magnetic Stimulation for depression, anxiety, OCD, PTSD, and more.">
     <meta name="keywords"
         content="what is TMS used for, TMS therapy applications, TMS treatment conditions, transcranial magnetic stimulation uses, TMS for depression anxiety OCD">
     <link rel="canonical" href="https://www.karmatms.com/what-is-tms-therapy-used-for">
-    <meta property="og:title" content="What Is TMS Therapy Used For? Complete Guide | Karma TMS Blog">
+    <meta property="og:title" content="What Is TMS Therapy Used For? Full Guide | Karma TMS">
     <meta property="og:description"
         content="What is TMS therapy used for? Discover the FDA-cleared and off-label uses of Transcranial Magnetic Stimulation for depression, anxiety, OCD, PTSD, and more.">
-    <meta property="og:image" content="images/blog/what-is-tms-therapy-used-for-photo.webp">
+    <meta property="og:image" content="https://www.karmatms.com/images/blog/what-is-tms-therapy-used-for-photo.webp">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/what-is-tms-therapy-used-for">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

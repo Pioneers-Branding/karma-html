@@ -4,13 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Psychiatric Medication Management in Palm Springs | Karma TMS</title>
+    <title>Psychiatric Medication Management, Palm Springs | Karma TMS</title>
     <meta name="description"
         content="Expert psychiatric medication management in Palm Springs. Get personalized treatment plans to ensure safe, effective, and balanced mental health care.">
     <meta name="keywords" content="medication management Palm Springs, psychiatric medication management Coachella Valley, psychiatric care, Karma TMS">
 
     <link rel="canonical" href="https://www.karmatms.com/medication-management">
 
+    <meta property="og:title" content="Psychiatric Medication Management, Palm Springs | Karma TMS">
+    <meta property="og:description" content="Expert psychiatric medication management in Palm Springs. Get personalized treatment plans to ensure safe, effective, and balanced mental health care.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/medication-management">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/medication-management#webpage", "url": "https://www.karmatms.com/medication-management", "name": "Psychiatric Medication Management in Palm Springs | Karma TMS", "description": "Expert psychiatric medication management in Palm Springs. Get personalized treatment plans to ensure safe, effective, and balanced mental health care.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Psychiatric Medication Management in Palm Springs", "item": "https://www.karmatms.com/medication-management"}]}]}</script>
     <?php include 'includes/header-links.php'; ?>
 </head>
 

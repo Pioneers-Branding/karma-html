@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="Specialized PTSD treatment in Twentynine Palms, CA. Non-invasive TMS therapy near Marine Corps Base MCAGCC. TRICARE accepted for veterans &amp; active duty.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

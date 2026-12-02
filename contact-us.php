@@ -21,14 +21,22 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact KarmaTMS | TMS Therapy in Palm Springs | 760-760-5675</title>
-    <meta name="description"
-        content="Contact KarmaTMS for depression treatment & mental health services in Palm Springs. Call 760-760-5675. Multiple locations serving Southern California.">
+    <title>Contact Karma TMS | Palm Springs TMS Clinic | 760-760-5675</title>
+    <meta name="description" content="Contact Karma TMS to book a TMS or psychiatry consult in Palm Springs, Rancho Mirage or Twentynine Palms. Call 760-760-5675 or send us a message today.">
     <meta name="keywords"
         content="contact KarmaTMS, TMS therapy Palm Springs, mental health consultation, KarmaTMS locations, depression treatment contact">
 
     <link rel="canonical" href="https://www.karmatms.com/contact-us">
 
+    <meta property="og:title" content="Contact Karma TMS | Palm Springs TMS Clinic | 760-760-5675">
+    <meta property="og:description" content="Contact Karma TMS to book a TMS or psychiatry consult in Palm Springs, Rancho Mirage or Twentynine Palms. Call 760-760-5675 or send us a message today.">
+    <meta property="og:title" content="Contact Karma TMS | Palm Springs TMS Clinic | 760-760-5675">
+    <meta property="og:description" content="Contact Karma TMS to book a TMS or psychiatry consult in Palm Springs, Rancho Mirage or Twentynine Palms. Call 760-760-5675 or send us a message today.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.karmatms.com/contact-us">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: ContactPage + LocalBusiness -->

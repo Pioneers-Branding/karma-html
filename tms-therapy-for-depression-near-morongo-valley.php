@@ -3,17 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TMS Therapy for Depression Near Morongo Valley, CA | Karma TMS</title>
+    <title>TMS for Depression near Morongo Valley, CA | Karma TMS</title>
     <meta name="description" content="Find TMS therapy for depression near Morongo Valley, CA. Easy access to both our Palm Springs and Twentynine Palms centers. Non-invasive, FDA-cleared relief.">
     <meta name="keywords" content="tms therapy for depression near morongo valley, morongo valley depression doctor, mental health morongo basin ca, non drug depression clinic">
     <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-morongo-valley">
     
-    <meta property="og:title" content="TMS Therapy for Depression Near Morongo Valley, CA | Karma TMS">
+    <meta property="og:title" content="TMS for Depression near Morongo Valley, CA | Karma TMS">
     <meta property="og:description" content="Find TMS therapy for depression near Morongo Valley, CA. Easy access to both our Palm Springs and Twentynine Palms centers. Non-invasive, FDA-cleared relief.">
     <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-morongo-valley">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD -->

@@ -14,9 +14,13 @@
     <meta property="og:description"
         content="Learn the early signs of schizophrenia, from social withdrawal to subtle paranoia. Discover the prodromal phase, risk factors, and treatment options in Palm Springs.">
     <meta property="og:image"
-        content="images/blog/mental-health-first-aid.png">
+        content="https://www.karmatms.com/images/blog/mental-health-first-aid.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/what-are-the-first-signs-of-schizophrenia">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/what-are-the-first-signs-of-schizophrenia#webpage", "url": "https://www.karmatms.com/what-are-the-first-signs-of-schizophrenia", "name": "First Signs of Schizophrenia: Early Guide | Karma TMS", "description": "Learn the early signs of schizophrenia, from social withdrawal to subtle paranoia, plus prodromal symptoms and treatment options in Palm Springs.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "First Signs of Schizophrenia: Early Guide", "item": "https://www.karmatms.com/what-are-the-first-signs-of-schizophrenia"}]}]}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>

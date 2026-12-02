@@ -4,19 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Do Psychiatrists Do Therapy? Understanding Their Role | Karma TMS</title>
+    <title>Do Psychiatrists Do Therapy? Roles Explained | Karma TMS</title>
     <meta name="description"
         content="Do psychiatrists do therapy? Learn what psychiatrists do, whether they provide talk therapy, and how they differ from psychologists in California.">
     <meta name="keywords"
         content="do psychiatrists do therapy, psychiatrist vs therapist, psychiatry and psychotherapy, medication management, mental health professionals, cognitive behavioral therapy, Palm Springs psychiatrist">
     <link rel="canonical" href="https://www.karmatms.com/do-psychiatrists-do-therapy">
-    <meta property="og:title" content="Do Psychiatrists Do Therapy? Understanding Their Role | Karma TMS">
-    <meta property="og:description"
-        content="Do psychiatrists do therapy? Learn about the role of a psychiatrist, whether they offer talk therapy, and how they differ from psychologists and therapists in California.">
+    <meta property="og:title" content="Do Psychiatrists Do Therapy? Roles Explained | Karma TMS">
+    <meta property="og:description" content="Do psychiatrists do therapy? Learn what psychiatrists do, whether they provide talk therapy, and how they differ from psychologists in California.">
     <meta property="og:image"
-        content="images/blog/do-psychiatrists-do-therapy-photo.webp">
+        content="https://www.karmatms.com/images/blog/do-psychiatrists-do-therapy-photo.webp">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/do-psychiatrists-do-therapy">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- JSON-LD Schema for Article and FAQs -->

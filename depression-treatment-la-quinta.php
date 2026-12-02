@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="Compassionate depression treatment serving La Quinta, CA. Non-invasive, FDA-cleared TMS therapy for long-lasting mood recovery. Insurance accepted.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

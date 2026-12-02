@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="High-resolution qEEG brain mapping in Rancho Mirage, CA. Objective neurological evaluation on Bob Hope Drive for depression, anxiety, and cognitive health.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

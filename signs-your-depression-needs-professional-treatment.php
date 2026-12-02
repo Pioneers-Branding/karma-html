@@ -4,18 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Signs Your Depression Needs Professional Treatment | Karma TMS</title>
+    <title>Signs Your Depression Needs Professional Help | Karma TMS</title>
     <meta name="description"
         content="Not sure if your depression needs professional help? Learn the warning signs that indicate it is time to seek expert psychiatric care.">
     <meta name="keywords"
         content="signs depression needs professional treatment, when to seek help for depression, severe depression symptoms, depression warning signs, mental health treatment Palm Springs, TMS for depression">
     <link rel="canonical" href="https://www.karmatms.com/signs-your-depression-needs-professional-treatment">
-    <meta property="og:title" content="Signs Your Depression Needs Professional Treatment | Karma TMS">
+    <meta property="og:title" content="Signs Your Depression Needs Professional Help | Karma TMS">
     <meta property="og:description"
         content="Not sure if your depression requires professional help? Learn the warning signs that your depression has crossed into a medical condition requiring expert care.">
-    <meta property="og:image" content="images/blog/Karma blog 2.png">
+    <meta property="og:image" content="https://www.karmatms.com/images/blog/Karma blog 2.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/signs-your-depression-needs-professional-treatment">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD -->

@@ -18,6 +18,7 @@
     <meta name="twitter:description" content="Seeking TMS therapy near you in the High Desert? Our Twentynine Palms center serves Yucca Valley, Joshua Tree, Landers, Morongo Valley, & the Marine Corps Combat Center. TRICARE accepted.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD -->

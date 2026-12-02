@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="Effective anxiety &amp; panic relief in Twentynine Palms &amp; Morongo Basin. Non-drug TMS therapy for military families, veterans &amp; civilians. TRICARE accepted.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

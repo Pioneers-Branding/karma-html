@@ -17,6 +17,9 @@
         content="https://www.karmatms.com/images/blog/Is OCD a Disability.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/is-ocd-a-disability">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

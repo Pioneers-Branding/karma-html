@@ -18,6 +18,7 @@
     <meta name="twitter:description" content="Find FDA-cleared TMS therapy near you in the Coachella Valley. Convenient Palm Springs and Rancho Mirage clinics serving Palm Desert, La Quinta, Indio, Cathedral City, & Desert Hot Springs.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD -->

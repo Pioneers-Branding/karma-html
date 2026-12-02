@@ -13,9 +13,12 @@
     <meta property="og:title" content="How Long Does TMS Therapy Last? Treatment Timeline">
     <meta property="og:description"
         content="Learn how long TMS therapy lasts, including treatment sessions, duration, and what to expect from TMS therapy at Karma TMS in Palm Springs.">
-    <meta property="og:image" content="images/blog/how-long-does-tms-therapy-last-thumb.jpg">
+    <meta property="og:image" content="https://www.karmatms.com/images/blog/how-long-does-tms-therapy-last-thumb.jpg">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/how-long-does-tms-therapy-last">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Article / BlogPosting Schema.org JSON-LD -->

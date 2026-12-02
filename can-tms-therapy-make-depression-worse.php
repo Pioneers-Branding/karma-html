@@ -13,9 +13,12 @@
     <meta property="og:title" content="Can TMS Therapy Make Depression Worse? | Karma TMS Blog">
     <meta property="og:description"
         content="Can TMS therapy make depression worse? Learn about potential temporary worsening symptoms, how to recognize them, and why TMS remains a safe, effective treatment for most patients.">
-    <meta property="og:image" content="images/blog/can-tms-therapy-make-depression-worse-photo.webp">
+    <meta property="og:image" content="https://www.karmatms.com/images/blog/can-tms-therapy-make-depression-worse-photo.webp">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/can-tms-therapy-make-depression-worse">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

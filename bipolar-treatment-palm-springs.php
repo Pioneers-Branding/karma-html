@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="Expert bipolar depression treatment in Palm Springs, CA. Precision TMS therapy under board-certified psychiatric care to treat depressive episodes safely.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

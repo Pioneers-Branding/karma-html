@@ -7,7 +7,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>How Much Does Depression Treatment Cost? (2026 Guide) | Karma TMS</title>
+    <title>How Much Does Depression Treatment Cost? | Karma TMS</title>
     <meta name="description"
         content="Explore 2026 costs for depression treatment—therapy, medications, and TMS—plus insurance coverage in Palm Springs, Rancho Mirage, and 29 Palms.">
     <meta name="keywords"
@@ -16,11 +16,10 @@
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="article">
-    <meta property="og:title" content="How Much Does Depression Treatment Cost? (2026 Guide) | Karma TMS">
-    <meta property="og:description"
-        content="A transparent breakdown of the financial costs of depression care—from talk therapy and medications to advanced TMS therapy across Southern California.">
+    <meta property="og:title" content="How Much Does Depression Treatment Cost? | Karma TMS">
+    <meta property="og:description" content="Explore 2026 costs for depression treatment—therapy, medications, and TMS—plus insurance coverage in Palm Springs, Rancho Mirage, and 29 Palms.">
     <meta property="og:url" content="https://www.karmatms.com/how-much-does-depression-treatment-cost">
-    <meta property="og:image" content="images/blog/how-much-does-depression-treatment-cost-photo.jpg">
+    <meta property="og:image" content="https://www.karmatms.com/images/blog/how-much-does-depression-treatment-cost-photo.jpg">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
@@ -29,6 +28,7 @@
         content="Understand the real costs of treating depression in 2026: out-of-pocket expenses, insurance copays, Medicare & TRICARE coverage, and long-term value.">
     <meta name="twitter:image" content="images/blog/how-much-does-depression-treatment-cost-photo.jpg">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

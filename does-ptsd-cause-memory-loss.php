@@ -13,9 +13,12 @@
     <meta property="og:title" content="Does PTSD Cause Memory Loss? What to Know">
     <meta property="og:description"
         content="Learn how PTSD may affect memory and explore treatment options with Karma TMS in Palm Springs, Rancho Mirage, and 29 Palms, CA.">
-    <meta property="og:image" content="images/blog/does-ptsd-cause-memory-loss-thumb.jpg">
+    <meta property="og:image" content="https://www.karmatms.com/images/blog/does-ptsd-cause-memory-loss-thumb.jpg">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/does-ptsd-cause-memory-loss">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Article / BlogPosting Schema.org JSON-LD -->

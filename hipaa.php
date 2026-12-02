@@ -5,11 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HIPAA Notice of Privacy Practices | KarmaTMS</title>
-    <meta name="description"
-        content="Notice of Privacy Practices - Learn how KarmaTMS protects your health information and your rights under HIPAA.">
+    <meta name="description" content="Karma TMS Notice of Privacy Practices: how we use and protect your health information, and your rights under HIPAA as a patient at our clinics.">
 
     <link rel="canonical" href="https://www.karmatms.com/hipaa">
 
+    <meta property="og:title" content="HIPAA Notice of Privacy Practices | KarmaTMS">
+    <meta property="og:description" content="Karma TMS Notice of Privacy Practices: how we use and protect your health information, and your rights under HIPAA as a patient at our clinics.">
+    <meta property="og:title" content="HIPAA Notice of Privacy Practices | KarmaTMS">
+    <meta property="og:description" content="Karma TMS Notice of Privacy Practices: how we use and protect your health information, and your rights under HIPAA as a patient at our clinics.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/hipaa">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.karmatms.com/hipaa#webpage", "url": "https://www.karmatms.com/hipaa", "name": "HIPAA Notice of Privacy Practices | KarmaTMS", "description": "Karma TMS Notice of Privacy Practices: how we use and protect your health information, and your rights under HIPAA as a patient at our clinics.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "HIPAA Notice of Privacy Practices", "item": "https://www.karmatms.com/hipaa"}]}]}</script>
     <?php include 'includes/header-links.php'; ?>
 </head>
 

@@ -4,12 +4,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mental Health Insights - Karma TMS Blog</title>
-    <meta name="description"
-        content="Stay informed with the latest research, treatments, and expert insights in mental health care from our team of specialists at Karma TMS.">
+    <title>TMS &amp; Mental Health Blog | Karma TMS Palm Springs</title>
+    <meta name="description" content="Plain-English articles on TMS therapy, depression, anxiety, OCD, PTSD and insurance coverage from Karma TMS in Palm Springs, Rancho Mirage and 29 Palms.">
 
     <link rel="canonical" href="https://www.karmatms.com/blog">
 
+    <meta property="og:title" content="TMS &amp; Mental Health Blog | Karma TMS Palm Springs">
+    <meta property="og:description" content="Plain-English articles on TMS therapy, depression, anxiety, OCD, PTSD and insurance coverage from Karma TMS in Palm Springs, Rancho Mirage and 29 Palms.">
+    <meta property="og:title" content="TMS &amp; Mental Health Blog | Karma TMS Palm Springs">
+    <meta property="og:description" content="Plain-English articles on TMS therapy, depression, anxiety, OCD, PTSD and insurance coverage from Karma TMS in Palm Springs, Rancho Mirage and 29 Palms.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.karmatms.com/blog">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: Blog + CollectionPage -->

@@ -11,6 +11,13 @@
 
     <link rel="canonical" href="https://www.karmatms.com/ptsd">
 
+    <meta property="og:title" content="PTSD Treatment &amp; TMS Therapy in Palm Springs | Karma TMS">
+    <meta property="og:description" content="Compassionate, evidence-based TMS treatment for PTSD in Palm Springs &amp; Coachella Valley, helping trauma survivors and veterans find lasting relief.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/ptsd">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: MedicalCondition + MedicalTherapy -->

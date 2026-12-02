@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="Advanced PrTMS in Rancho Mirage, CA. qEEG-guided personalized brain stimulation on Bob Hope Drive. University-level neurological care for depression, anxiety &amp; cognitive focus.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

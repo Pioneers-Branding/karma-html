@@ -21,20 +21,22 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TMS Therapy California | Karma TMS – Palm Springs</title>
+    <title>TMS Therapy Palm Springs &amp; Rancho Mirage, CA | Karma TMS</title>
     <meta name="description"
         content="Karma TMS PC offers TMS therapy in Palm Springs, Rancho Mirage and Twentynine Palms. FDA-cleared for depression and OCD. Call 760-760-5675 to book a consult.">
     <meta name="keywords"
         content="TMS therapy California, mental health clinic California, TMS therapy Palm Springs, depression treatment California, TMS clinic Coachella Valley, psychiatrist California, mental health counselors Palm Springs CA, TMS for depression California, anxiety treatment California, Karma TMS PC">
     <link rel="canonical" href="https://www.karmatms.com/">
-    <meta property="og:title" content="TMS Therapy California | Karma TMS PC – Palm Springs & Coachella Valley">
-    <meta property="og:description"
-        content="Non-invasive TMS therapy, FDA-cleared for depression and OCD, with care for anxiety and PTSD. Clinics in Palm Springs, Rancho Mirage and Twentynine Palms.">
+    <meta property="og:title" content="TMS Therapy Palm Springs &amp; Rancho Mirage, CA | Karma TMS">
+    <meta property="og:description" content="Karma TMS PC offers TMS therapy in Palm Springs, Rancho Mirage and Twentynine Palms. FDA-cleared for depression and OCD. Call 760-760-5675 to book a consult.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.karmatms.com/">
     <meta name="geo.region" content="US-CA">
     <meta name="geo.placename" content="Palm Springs, California">
 
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
     <link rel="preload" as="image" href="videos/banner-poster.webp" type="image/webp" fetchpriority="high">
 

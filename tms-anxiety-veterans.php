@@ -14,9 +14,12 @@
     <meta property="og:description"
         content="Discover how TMS therapy offers a non-invasive, drug-free solution for veterans struggling with anxiety and PTSD. Learn about its benefits and effectiveness.">
     <meta property="og:image"
-        content="/assets/images/img-be3ac70d8b7f.png">
+        content="https://www.karmatms.com/assets/images/img-be3ac70d8b7f.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/tms-anxiety-veterans">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

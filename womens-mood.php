@@ -4,14 +4,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Women's Mood Disorders Treatment in Palm Springs | Karma TMS PC</title>
-    <meta name="description"
-        content="Karma TMS PC offers specialized treatment for women's mood disorders including postpartum depression, PMDD, and perinatal mood conditions with expert, compassionate care.">
+    <title>Women&#x27;s Mood Disorder Treatment, Palm Springs | Karma TMS</title>
+    <meta name="description" content="Care for women&#x27;s mood disorders in Palm Springs, including postpartum depression, PMDD and perinatal mood conditions, from the Karma TMS team.">
     <meta name="keywords"
         content="women's mood disorders palm springs, postpartum depression treatment, PMDD treatment palm springs, perinatal mood disorders">
 
     <link rel="canonical" href="https://www.karmatms.com/womens-mood">
 
+    <meta property="og:title" content="Women&#x27;s Mood Disorder Treatment, Palm Springs | Karma TMS">
+    <meta property="og:description" content="Care for women&#x27;s mood disorders in Palm Springs, including postpartum depression, PMDD and perinatal mood conditions, from the Karma TMS team.">
+    <meta property="og:title" content="Women&#x27;s Mood Disorder Treatment, Palm Springs | Karma TMS">
+    <meta property="og:description" content="Care for women&#x27;s mood disorders in Palm Springs, including postpartum depression, PMDD and perinatal mood conditions, from the Karma TMS team.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/womens-mood">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/womens-mood#webpage", "url": "https://www.karmatms.com/womens-mood", "name": "Women's Mood Disorder Treatment, Palm Springs | Karma TMS", "description": "Care for women's mood disorders in Palm Springs, including postpartum depression, PMDD and perinatal mood conditions, from the Karma TMS team.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Women's Mood Disorder Treatment, Palm Springs", "item": "https://www.karmatms.com/womens-mood"}]}]}</script>
     <?php include 'includes/header-links.php'; ?>
 </head>
 

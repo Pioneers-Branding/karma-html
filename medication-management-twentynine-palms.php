@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Medication Management Twentynine Palms | Psychiatrist | Karma TMS</title>
+    <title>Medication Management, Twentynine Palms | Karma TMS</title>
     <meta name="description" content="Psychiatric medication management in Twentynine Palms &amp; Morongo Basin. Board-certified psychiatric evaluations on Highway 62. TRICARE accepted.">
     <meta name="keywords" content="medication management Twentynine Palms, psychiatrist 29 Palms, military psychiatric care High Desert, TRICARE psychiatrist Morongo Basin">
     <link rel="canonical" href="https://www.karmatms.com/medication-management-twentynine-palms">
-    <meta property="og:title" content="Medication Management Twentynine Palms | Psychiatrist | Karma TMS">
+    <meta property="og:title" content="Medication Management, Twentynine Palms | Karma TMS">
     <meta property="og:description" content="Psychiatric medication management in Twentynine Palms &amp; Morongo Basin. Board-certified psychiatric evaluations on Highway 62. TRICARE accepted.">
     <meta property="og:url" content="https://www.karmatms.com/medication-management-twentynine-palms">
     <meta property="og:type" content="website">
@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="Psychiatric medication management in Twentynine Palms &amp; Morongo Basin. Board-certified psychiatric evaluations on Highway 62. TRICARE accepted.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

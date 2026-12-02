@@ -14,9 +14,12 @@
     <meta property="og:description"
         content="Discover how social media affects your mental health. Learn about negative effects, warning signs, and proven strategies for healthier social media habits to protect your wellbeing.">
     <meta property="og:image"
-        content="/assets/images/img-9983b2e38954.webp">
+        content="https://www.karmatms.com/assets/images/img-9983b2e38954.webp">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/social-media-mental-wellbeing">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

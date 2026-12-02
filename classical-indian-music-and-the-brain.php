@@ -20,6 +20,9 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
     <meta property="og:image" content="https://www.karmatms.com/images/blog/classical-indian-music-and-the-brain-hero.jpg">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/classical-indian-music-and-the-brain">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

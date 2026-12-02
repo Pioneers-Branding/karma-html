@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="Proven anxiety treatment serving Palm Desert, CA. Non-invasive TMS therapy just 8 minutes away at our Rancho Mirage clinic. Insurance accepted.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
+    <meta property="og:site_name" content="Karma TMS">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD Markup -->

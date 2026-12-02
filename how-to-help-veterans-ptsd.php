@@ -14,9 +14,12 @@
     <meta property="og:description"
         content="Learn practical ways to support veterans with PTSD. Discover recognizing symptoms, effective communication strategies, and treatment options like TMS therapy.">
     <meta property="og:image"
-        content="/assets/images/img-70937b3cbb7f.png">
+        content="https://www.karmatms.com/assets/images/img-70937b3cbb7f.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/how-to-help-veterans-ptsd">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

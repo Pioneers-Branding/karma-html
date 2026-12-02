@@ -4,19 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Brain on TMS: What Actually Happens During Those 20 Minutes</title>
+    <title>Your Brain on TMS: What Happens in a Session | Karma TMS</title>
     <meta name="description"
         content="What really happens inside your brain during a TMS session? We break down the neuroscience — from the magnetic pulse to the synaptic change — in plain English.">
     <meta name="keywords"
         content="what happens during TMS therapy, TMS brain science, how TMS works, transcranial magnetic stimulation neuroscience, TMS session experience, TMS prefrontal cortex, Palm Springs TMS">
     <link rel="canonical" href="https://www.karmatms.com/your-brain-on-tms">
-    <meta property="og:title" content="Your Brain on TMS: What Actually Happens During Those 20 Minutes">
-    <meta property="og:description"
-        content="A board-certified psychiatrist explains exactly what happens in your brain during a 20-minute TMS session — from the magnetic pulse to synaptic change.">
+    <meta property="og:title" content="Your Brain on TMS: What Happens in a Session | Karma TMS">
+    <meta property="og:description" content="What really happens inside your brain during a TMS session? We break down the neuroscience — from the magnetic pulse to the synaptic change — in plain English.">
     <meta property="og:image"
         content="https://www.karmatms.com/images/blog/your-brain-on-tms-banner.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/your-brain-on-tms">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

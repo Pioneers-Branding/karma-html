@@ -12,6 +12,13 @@
 
     <link rel="canonical" href="https://www.karmatms.com/depression">
 
+    <meta property="og:title" content="Depression Treatment in Palm Springs, CA | Karma TMS">
+    <meta property="og:description" content="Find relief with FDA-cleared TMS therapy for depression in Palm Springs &amp; Coachella Valley. Non-invasive, drug-free care. Major insurance accepted.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.karmatms.com/depression">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: MedicalCondition + MedicalTherapy -->

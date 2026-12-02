@@ -9,9 +9,12 @@
     <link rel="canonical" href="https://www.karmatms.com/when-anxiety-becomes-a-disorder">
     <meta property="og:title" content="When Anxiety Becomes a Disorder: Signs, Types & Treatment | Karma TMS">
     <meta property="og:description" content="When does everyday anxiety become a clinical disorder? Learn the warning signs, common anxiety disorder types, and modern treatment options.">
-    <meta property="og:image" content="images/blog/When Anxiety Becomes a Disorder.png">
+    <meta property="og:image" content="https://www.karmatms.com/images/blog/When Anxiety Becomes a Disorder.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/when-anxiety-becomes-a-disorder">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <script type="application/ld+json">

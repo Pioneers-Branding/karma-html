@@ -16,9 +16,12 @@
     <meta property="og:title" content="What Are the Treatments for Anxiety Disorders? A Complete Guide | Karma TMS">
     <meta property="og:description"
         content="Discover the most effective treatments for anxiety disorders, including cognitive behavioral therapy (CBT), medications, and innovative options like TMS therapy.">
-    <meta property="og:image" content="images/blog/what-are-the-treatments-for-anxiety-disorders-photo.png">
+    <meta property="og:image" content="https://www.karmatms.com/images/blog/what-are-the-treatments-for-anxiety-disorders-photo.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/what-are-the-treatments-for-anxiety-disorders">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <style>

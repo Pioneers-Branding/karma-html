@@ -5,17 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>How Much Does TMS Therapy Cost in the US? | Karma TMS</title>
-    <meta name="description"
-        content="Learn about the factors that influence the cost of TMS therapy in the US, including insurance coverage, treatment protocols, and why it's a valuable investment in your mental health.">
+    <meta name="description" content="What does TMS therapy cost in the US? See what drives the price, how insurance and Medicare cover it, and how Karma TMS helps you check your benefits.">
     <meta name="keywords"
         content="TMS therapy cost US, TMS insurance coverage, affordable TMS therapy, depression treatment cost, Medicare TMS coverage">
     <link rel="canonical" href="https://www.karmatms.com/how-much-does-tms-therapy-cost-in-the-us">
     <meta property="og:title" content="How Much Does TMS Therapy Cost in the US? | Karma TMS">
-    <meta property="og:description"
-        content="Learn about the factors that influence the cost of TMS therapy in the US, including insurance coverage, treatment protocols, and why it's a valuable investment in your mental health.">
-    <meta property="og:image" content="images/blog/How Much Does TMS Therapy Cost in the US.png">
+    <meta property="og:description" content="What does TMS therapy cost in the US? See what drives the price, how insurance and Medicare cover it, and how Karma TMS helps you check your benefits.">
+    <meta property="og:image" content="https://www.karmatms.com/images/blog/How Much Does TMS Therapy Cost in the US.png">
     <meta property="og:type" content="article">
 
+    <meta property="og:url" content="https://www.karmatms.com/how-much-does-tms-therapy-cost-in-the-us">
+    <meta property="og:site_name" content="Karma TMS">
+    <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD -->
