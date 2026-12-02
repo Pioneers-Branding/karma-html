@@ -7,7 +7,7 @@
     <title>About Us | Karma TMS - Innovative Mental Health Care</title>
     <meta name="description"
         content="Learn about Karma TMS, our mission, and our dedicated team of mental health professionals providing cutting-edge TMS therapy in Palm Springs, CA.">
-    <link rel="canonical" href="about.php">
+    <link rel="canonical" href="https://www.karmatms.com/about">
 
     <?php include 'includes/header-links.php'; ?>
 

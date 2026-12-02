@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Impact of Social Media on Mental Health | Social Media and Wellbeing</title>
+    <title>Social Media &amp; Mental Health Impact | Karma TMS</title>
     <meta name="description"
-        content="Discover how social media affects your mental health. Learn about negative effects, warning signs, and proven strategies for healthier social media habits to protect your wellbeing.">
+        content="Discover how social media affects mental health, warning signs of digital overload, and proven habits to protect your emotional wellbeing.">
     <meta name="keywords"
         content="social media mental health, social media anxiety, social media depression, digital wellbeing, FOMO, social comparison, healthy social media use">
-    <link rel="canonical" href="social-media-mental-wellbeing.php">
+    <link rel="canonical" href="https://www.karmatms.com/social-media-mental-wellbeing">
     <meta property="og:title" content="Impact of Social Media on Mental Health | Social Media and Wellbeing">
     <meta property="og:description"
         content="Discover how social media affects your mental health. Learn about negative effects, warning signs, and proven strategies for healthier social media habits to protect your wellbeing.">

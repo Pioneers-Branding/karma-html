@@ -4,9 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Professional Affiliations & Network | KarmaTMS Research Partnerships</title>
+    <title>Professional Affiliations &amp; Research | Karma TMS</title>
     <meta name="description"
-        content="Karma TMS maintains strong partnerships with leading research institutions, participates in major conferences, and receives recognition from respected medical publications for innovative mental health treatment.">
+        content="Karma TMS partners with leading research institutions and medical groups to advance evidence-based TMS therapy and innovative mental health care.">
+
+    <link rel="canonical" href="https://www.karmatms.com/affiliations">
 
     <?php include 'includes/header-links.php'; ?>
 </head>

@@ -6,10 +6,10 @@
     <title>OCD Treatment Twentynine Palms | TMS Therapy | Karma TMS</title>
     <meta name="description" content="FDA-cleared OCD treatment in Twentynine Palms &amp; Morongo Basin. Outpatient Deep TMS therapy for intrusive thoughts &amp; compulsions. Insurance accepted.">
     <meta name="keywords" content="OCD treatment Twentynine Palms, TMS OCD High Desert, obsessive compulsive therapy 29 Palms, military OCD treatment">
-    <link rel="canonical" href="https://www.karmatms.com/ocd-treatment-twentynine-palms.php">
+    <link rel="canonical" href="https://www.karmatms.com/ocd-treatment-twentynine-palms">
     <meta property="og:title" content="OCD Treatment Twentynine Palms | TMS Therapy | Karma TMS">
     <meta property="og:description" content="FDA-cleared OCD treatment in Twentynine Palms &amp; Morongo Basin. Outpatient Deep TMS therapy for intrusive thoughts &amp; compulsions. Insurance accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/ocd-treatment-twentynine-palms.php">
+    <meta property="og:url" content="https://www.karmatms.com/ocd-treatment-twentynine-palms">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

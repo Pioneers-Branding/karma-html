@@ -6,11 +6,11 @@
  <title>TMS Therapy in Sun City, CA | Karma TMS – Rancho Mirage Hub</title>
  <meta name="description" content="TMS therapy near Sun City — Karma TMS Rancho Mirage hub offers Medicare-covered, non-pharmaceutical treatment for depression &amp; anxiety in Riverside County&#039;...">
  <meta name="keywords" content="TMS therapy Sun City, depression treatment Sun City, psychiatrist near Sun City, anxiety treatment Sun City, mental health Sun City CA, TMS Rancho Mirage hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-sun-city.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-sun-city">
  <meta property="og:title" content="TMS Therapy in Sun City, CA | Karma TMS – Rancho Mirage Hub">
  <meta property="og:description" content="TMS therapy near Sun City — Karma TMS Rancho Mirage hub offers Medicare-covered, non-pharmaceutical treatment for depression &amp; anxiety in Riverside County&#039;...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-sun-city.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-sun-city">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Sun City, California">

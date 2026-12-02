@@ -9,7 +9,7 @@
         content="Explore the duplicate impact of technology on mental health. Understand how digital connection, social media, and screen time affect well-being.">
     <meta name="keywords"
         content="mental health and technology, social media anxiety, digital detox, screen time effects, TMS therapy palm springs, mental health apps">
-    <link rel="canonical" href="tech-mental-health-impact.php">
+    <link rel="canonical" href="https://www.karmatms.com/tech-mental-health-impact">
     <meta property="og:title" content="The Impact of Technology on Mental Health | Karma TMS">
     <meta property="og:description"
         content="Explore the dual impact of technology on mental health. Understand how digital connection, social media, and screen time affect well-being.">

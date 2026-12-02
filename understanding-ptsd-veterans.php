@@ -9,7 +9,7 @@
         content="Explore the complexities of PTSD in veterans, its impact on the brain, and how TMS therapy offers a new path to healing.">
     <meta name="keywords"
         content="PTSD veterans, TMS for PTSD, combat trauma, veteran mental health palm springs, Dr. Keerthy Sunder">
-    <link rel="canonical" href="understanding-ptsd-veterans.php">
+    <link rel="canonical" href="https://www.karmatms.com/understanding-ptsd-veterans">
     <meta property="og:title" content="Understanding PTSD in Veterans | Karma TMS Blog">
     <meta property="og:description"
         content="Explore the complexities of PTSD in veterans, its impact on the brain, and how TMS therapy offers a new path to healing.">

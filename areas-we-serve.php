@@ -6,9 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Areas We Serve | Karma TMS - Coachella Valley & High Desert</title>
     <meta name="description"
-        content="Karma TMS provides advanced TMS therapy and mental health care to cities across the Coachella Valley, High Desert, and Riverside County. Find a location near you.">
+        content="Karma TMS provides advanced TMS therapy and psychiatric care across the Coachella Valley, High Desert, and Riverside County. Find a clinic near you.">
     <meta name="keywords"
         content="TMS therapy Coachella Valley, mental health services California, Palm Springs TMS, High Desert psychiatry, 29 Palms mental health, Southern California TMS">
+
+    <link rel="canonical" href="https://www.karmatms.com/areas-we-serve">
 
     <?php include 'includes/header-links.php'; ?>
 

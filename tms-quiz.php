@@ -8,6 +8,8 @@
     <meta name="description"
         content="Take our brief TMS Candidacy Assessment to see if Transcranial Magnetic Stimulation therapy might be right for you.">
 
+    <link rel="canonical" href="https://www.karmatms.com/tms-quiz">
+
     <?php include 'includes/header-links.php'; ?>
 
     <style>

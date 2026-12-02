@@ -6,11 +6,11 @@
     <title>TMS Therapy for Depression Near Banning, CA | Karma TMS</title>
     <meta name="description" content="Seeking TMS therapy for depression near Banning, CA? Karma TMS in Palm Springs is a straightforward 24-minute drive east on I-10. Avoid long waits in Riverside.">
     <meta name="keywords" content="tms therapy for depression near banning, banning depression clinic, san gorgonio pass tms therapy, psychiatrist near banning ca, treatment resistant depression pass area">
-    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-banning.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-banning">
     
     <meta property="og:title" content="TMS Therapy for Depression Near Banning, CA | Karma TMS">
     <meta property="og:description" content="Seeking TMS therapy for depression near Banning, CA? Karma TMS in Palm Springs is a straightforward 24-minute drive east on I-10. Avoid long waits in Riverside.">
-    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-banning.php">
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-banning">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 

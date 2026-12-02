@@ -6,10 +6,10 @@
     <title>Depression Treatment Rancho Mirage CA | TMS Therapy | Karma TMS</title>
     <meta name="description" content="Leading depression treatment in Rancho Mirage, CA. FDA-approved TMS therapy for treatment-resistant depression near Eisenhower Health. Insurance accepted.">
     <meta name="keywords" content="depression treatment Rancho Mirage CA, TMS therapy Rancho Mirage, psychiatrist Rancho Mirage depression, Coachella Valley clinical depression">
-    <link rel="canonical" href="https://www.karmatms.com/depression-treatment-rancho-mirage.php">
+    <link rel="canonical" href="https://www.karmatms.com/depression-treatment-rancho-mirage">
     <meta property="og:title" content="Depression Treatment Rancho Mirage CA | TMS Therapy | Karma TMS">
     <meta property="og:description" content="Leading depression treatment in Rancho Mirage, CA. FDA-approved TMS therapy for treatment-resistant depression near Eisenhower Health. Insurance accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/depression-treatment-rancho-mirage.php">
+    <meta property="og:url" content="https://www.karmatms.com/depression-treatment-rancho-mirage">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

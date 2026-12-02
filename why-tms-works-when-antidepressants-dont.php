@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Reason TMS Works When 4 Antidepressants Didn't — A Psychiatrist Explains</title>
+    <title>Why TMS Works When Antidepressants Don&#039;t | Karma TMS</title>
     <meta name="description"
         content="If antidepressants haven't worked for you, you're not broken. A board-certified psychiatrist explains exactly why TMS succeeds where medication fails.">
     <meta name="keywords"
         content="TMS vs antidepressants, treatment resistant depression TMS, why antidepressants don't work, TMS therapy Palm Springs, TMS for failed antidepressants, transcranial magnetic stimulation depression">
-    <link rel="canonical" href="why-tms-works-when-antidepressants-dont.php">
+    <link rel="canonical" href="https://www.karmatms.com/why-tms-works-when-antidepressants-dont">
     <meta property="og:title" content="The Reason TMS Works When 4 Antidepressants Didn't — A Psychiatrist Explains">
     <meta property="og:description"
         content="A board-certified psychiatrist explains the neurological reason TMS succeeds where multiple antidepressants have failed.">
@@ -661,7 +661,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col">
                             <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 shrink-0">
-                                <img src="images/blog/your-brain-on-tms-banner.png" class="w-full h-full object-cover">
+                                <img src="images/blog/your-brain-on-tms-banner.png" alt="Your Brain on TMS" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -675,7 +675,7 @@
                         </div>
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col">
                             <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 shrink-0">
-                                <img src="/assets/images/img-a63632252039.png" class="w-full h-full object-cover">
+                                <img src="/assets/images/img-a63632252039.png" alt="TMS for Treatment-Resistant Depression" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -689,7 +689,7 @@
                         </div>
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col">
                             <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 shrink-0">
-                                <img src="images/blog/insurance-coverage-card.svg" class="w-full h-full object-cover">
+                                <img src="images/blog/insurance-coverage-card.svg" alt="Is TMS Covered by Insurance?" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">

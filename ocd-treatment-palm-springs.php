@@ -6,10 +6,10 @@
     <title>OCD Treatment Palm Springs CA | FDA-Cleared TMS | Karma TMS</title>
     <meta name="description" content="FDA-cleared OCD treatment in Palm Springs, CA. Non-invasive Deep TMS therapy to break obsessive loops and compulsive rituals. Insurance accepted.">
     <meta name="keywords" content="OCD treatment Palm Springs CA, TMS for OCD Palm Springs, intrusive thoughts therapy Coachella Valley, Deep TMS OCD specialist">
-    <link rel="canonical" href="https://www.karmatms.com/ocd-treatment-palm-springs.php">
+    <link rel="canonical" href="https://www.karmatms.com/ocd-treatment-palm-springs">
     <meta property="og:title" content="OCD Treatment Palm Springs CA | FDA-Cleared TMS | Karma TMS">
     <meta property="og:description" content="FDA-cleared OCD treatment in Palm Springs, CA. Non-invasive Deep TMS therapy to break obsessive loops and compulsive rituals. Insurance accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/ocd-treatment-palm-springs.php">
+    <meta property="og:url" content="https://www.karmatms.com/ocd-treatment-palm-springs">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

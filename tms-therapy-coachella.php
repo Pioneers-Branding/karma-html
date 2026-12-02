@@ -6,11 +6,11 @@
  <title>TMS Therapy in Coachella, CA | Karma TMS – Rancho Mirage Hub</title>
  <meta name="description" content="TMS therapy near Coachella, CA — Karma TMS serves Coachella Valley residents from our Rancho Mirage hub. FDA-approved treatment for depression &amp; anxiety. A...">
  <meta name="keywords" content="TMS therapy Coachella, depression treatment Coachella, psychiatrist near Coachella, anxiety treatment Coachella, mental health Coachella CA, TMS Rancho Mirage hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-coachella.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-coachella">
  <meta property="og:title" content="TMS Therapy in Coachella, CA | Karma TMS – Rancho Mirage Hub">
  <meta property="og:description" content="TMS therapy near Coachella, CA — Karma TMS serves Coachella Valley residents from our Rancho Mirage hub. FDA-approved treatment for depression &amp; anxiety. A...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-coachella.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-coachella">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Coachella, California">

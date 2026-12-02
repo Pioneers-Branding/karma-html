@@ -6,11 +6,11 @@
  <title>TMS Therapy in Grand Terrace, CA | Karma TMS – Rancho Mirage Hub</title>
  <meta name="description" content="Seeking TMS therapy near Grand Terrace? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving San Bernardino County....">
  <meta name="keywords" content="TMS therapy Grand Terrace, depression treatment Grand Terrace, psychiatrist near Grand Terrace, anxiety treatment Grand Terrace, mental health Grand Terrace CA, TMS Rancho Mirage hub, FDA approved TMS san bernardino county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-grand-terrace.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-grand-terrace">
  <meta property="og:title" content="TMS Therapy in Grand Terrace, CA | Karma TMS – Rancho Mirage Hub">
  <meta property="og:description" content="Seeking TMS therapy near Grand Terrace? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving San Bernardino County....">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-grand-terrace.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-grand-terrace">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Grand Terrace, California">

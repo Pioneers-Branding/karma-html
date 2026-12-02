@@ -6,10 +6,10 @@
     <title>Bipolar Depression Treatment Rancho Mirage CA | Karma TMS</title>
     <meta name="description" content="Leading bipolar depression treatment in Rancho Mirage, CA. Precision TMS therapy on Bob Hope Drive. Board-certified psychiatric oversight.">
     <meta name="keywords" content="bipolar depression treatment Rancho Mirage CA, TMS bipolar therapy Coachella Valley, psychiatrist Rancho Mirage bipolar, bipolar mood stabilization">
-    <link rel="canonical" href="https://www.karmatms.com/bipolar-treatment-rancho-mirage.php">
+    <link rel="canonical" href="https://www.karmatms.com/bipolar-treatment-rancho-mirage">
     <meta property="og:title" content="Bipolar Depression Treatment Rancho Mirage CA | Karma TMS">
     <meta property="og:description" content="Leading bipolar depression treatment in Rancho Mirage, CA. Precision TMS therapy on Bob Hope Drive. Board-certified psychiatric oversight.">
-    <meta property="og:url" content="https://www.karmatms.com/bipolar-treatment-rancho-mirage.php">
+    <meta property="og:url" content="https://www.karmatms.com/bipolar-treatment-rancho-mirage">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

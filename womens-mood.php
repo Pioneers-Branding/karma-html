@@ -10,6 +10,8 @@
     <meta name="keywords"
         content="women's mood disorders palm springs, postpartum depression treatment, PMDD treatment palm springs, perinatal mood disorders">
 
+    <link rel="canonical" href="https://www.karmatms.com/womens-mood">
+
     <?php include 'includes/header-links.php'; ?>
 </head>
 

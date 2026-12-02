@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Depression Treatment Palm Desert CA | Non-Drug TMS | Karma TMS</title>
-    <meta name="description" content="Advanced depression treatment serving Palm Desert, CA. FDA-cleared TMS therapy just minutes away at our Rancho Mirage hub. Medicare &amp; private insurance accepted.">
+    <meta name="description" content="Advanced depression treatment serving Palm Desert, CA. FDA-cleared TMS therapy minutes away at our Rancho Mirage hub. Medicare &amp; PPOs accepted.">
     <meta name="keywords" content="depression treatment Palm Desert CA, TMS therapy Palm Desert, psychiatrist Palm Desert depression, non drug depression relief Coachella Valley">
-    <link rel="canonical" href="https://www.karmatms.com/depression-treatment-palm-desert.php">
+    <link rel="canonical" href="https://www.karmatms.com/depression-treatment-palm-desert">
     <meta property="og:title" content="Depression Treatment Palm Desert CA | Non-Drug TMS | Karma TMS">
     <meta property="og:description" content="Advanced depression treatment serving Palm Desert, CA. FDA-cleared TMS therapy just minutes away at our Rancho Mirage hub. Medicare &amp; private insurance accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/depression-treatment-palm-desert.php">
+    <meta property="og:url" content="https://www.karmatms.com/depression-treatment-palm-desert">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

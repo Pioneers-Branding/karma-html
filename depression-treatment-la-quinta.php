@@ -6,10 +6,10 @@
     <title>Depression Treatment La Quinta CA | TMS Therapy | Karma TMS</title>
     <meta name="description" content="Compassionate depression treatment serving La Quinta, CA. Non-invasive, FDA-cleared TMS therapy for long-lasting mood recovery. Insurance accepted.">
     <meta name="keywords" content="depression treatment La Quinta CA, TMS therapy La Quinta, treatment resistant depression PGA West, psychiatrist La Quinta">
-    <link rel="canonical" href="https://www.karmatms.com/depression-treatment-la-quinta.php">
+    <link rel="canonical" href="https://www.karmatms.com/depression-treatment-la-quinta">
     <meta property="og:title" content="Depression Treatment La Quinta CA | TMS Therapy | Karma TMS">
     <meta property="og:description" content="Compassionate depression treatment serving La Quinta, CA. Non-invasive, FDA-cleared TMS therapy for long-lasting mood recovery. Insurance accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/depression-treatment-la-quinta.php">
+    <meta property="og:url" content="https://www.karmatms.com/depression-treatment-la-quinta">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

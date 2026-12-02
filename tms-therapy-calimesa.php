@@ -6,11 +6,11 @@
  <title>TMS Therapy in Calimesa, CA | Karma TMS – Rancho Mirage Hub</title>
  <meta name="description" content="Seeking TMS therapy near Calimesa? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving Riverside County. Board-cer...">
  <meta name="keywords" content="TMS therapy Calimesa, depression treatment Calimesa, psychiatrist near Calimesa, anxiety treatment Calimesa, mental health Calimesa CA, TMS Rancho Mirage hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-calimesa.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-calimesa">
  <meta property="og:title" content="TMS Therapy in Calimesa, CA | Karma TMS – Rancho Mirage Hub">
  <meta property="og:description" content="Seeking TMS therapy near Calimesa? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving Riverside County. Board-cer...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-calimesa.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-calimesa">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Calimesa, California">

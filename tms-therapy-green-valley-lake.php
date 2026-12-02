@@ -3,14 +3,14 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>TMS Therapy in Green Valley Lake, CA | Karma TMS – Twentynine Palms Hub</title>
+ <title>TMS Therapy in Green Valley Lake, CA | Karma TMS</title>
  <meta name="description" content="Karma TMS serves Green Valley Lake mountain residents from our Twentynine Palms facility. FDA-approved TMS for depression, anxiety &amp; PTSD. Board-certified ps...">
  <meta name="keywords" content="TMS therapy Green Valley Lake, depression treatment Green Valley Lake, psychiatrist near Green Valley Lake, anxiety treatment Green Valley Lake, mental health Green Valley Lake CA, TMS Twentynine Palms hub, FDA approved TMS san bernardino county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-green-valley-lake.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-green-valley-lake">
  <meta property="og:title" content="TMS Therapy in Green Valley Lake, CA | Karma TMS – Twentynine Palms Hub">
  <meta property="og:description" content="Karma TMS serves Green Valley Lake mountain residents from our Twentynine Palms facility. FDA-approved TMS for depression, anxiety &amp; PTSD. Board-certified ps...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-green-valley-lake.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-green-valley-lake">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Green Valley Lake, California">

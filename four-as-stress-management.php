@@ -9,7 +9,7 @@
         content="Master stress management with the Four A's: Avoid, Alter, Adapt, and Accept. Learn practical strategies to improve your mental wellbeing and lower cortisol levels.">
     <meta name="keywords"
         content="Stress management techniques, Four As of stress, relieve stress, coping with stress, mental wellness, anxiety relief Palm Springs">
-    <link rel="canonical" href="four-as-stress-management.php">
+    <link rel="canonical" href="https://www.karmatms.com/four-as-stress-management">
     <meta property="og:title" content="The Four A's of Stress Management | Karma TMS Blog">
     <meta property="og:description"
         content="Master stress management with the Four A's: Avoid, Alter, Adapt, and Accept. Learn practical strategies to improve your mental wellbeing.">

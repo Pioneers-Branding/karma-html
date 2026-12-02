@@ -6,10 +6,10 @@
     <title>Medication Management Twentynine Palms | Psychiatrist | Karma TMS</title>
     <meta name="description" content="Psychiatric medication management in Twentynine Palms &amp; Morongo Basin. Board-certified psychiatric evaluations on Highway 62. TRICARE accepted.">
     <meta name="keywords" content="medication management Twentynine Palms, psychiatrist 29 Palms, military psychiatric care High Desert, TRICARE psychiatrist Morongo Basin">
-    <link rel="canonical" href="https://www.karmatms.com/medication-management-twentynine-palms.php">
+    <link rel="canonical" href="https://www.karmatms.com/medication-management-twentynine-palms">
     <meta property="og:title" content="Medication Management Twentynine Palms | Psychiatrist | Karma TMS">
     <meta property="og:description" content="Psychiatric medication management in Twentynine Palms &amp; Morongo Basin. Board-certified psychiatric evaluations on Highway 62. TRICARE accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/medication-management-twentynine-palms.php">
+    <meta property="og:url" content="https://www.karmatms.com/medication-management-twentynine-palms">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Medication Management Rancho Mirage CA | Psychiatrist | Karma TMS</title>
-    <meta name="description" content="Board-certified psychiatric medication management in Rancho Mirage, CA. Expert prescription oversight on Bob Hope Drive near Eisenhower Health. Insurance accepted.">
+    <meta name="description" content="Board-certified psychiatric medication management in Rancho Mirage, CA on Bob Hope Drive near Eisenhower Health. Major insurance accepted.">
     <meta name="keywords" content="medication management Rancho Mirage CA, psychiatrist Rancho Mirage, psychiatric doctor Coachella Valley, senior psychopharmacology Palm Desert">
-    <link rel="canonical" href="https://www.karmatms.com/medication-management-rancho-mirage.php">
+    <link rel="canonical" href="https://www.karmatms.com/medication-management-rancho-mirage">
     <meta property="og:title" content="Medication Management Rancho Mirage CA | Psychiatrist | Karma TMS">
     <meta property="og:description" content="Board-certified psychiatric medication management in Rancho Mirage, CA. Expert prescription oversight on Bob Hope Drive near Eisenhower Health. Insurance accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/medication-management-rancho-mirage.php">
+    <meta property="og:url" content="https://www.karmatms.com/medication-management-rancho-mirage">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

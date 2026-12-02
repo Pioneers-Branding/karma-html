@@ -6,11 +6,11 @@
  <title>TMS Therapy in Nuevo, CA | Karma TMS – Rancho Mirage Hub</title>
  <meta name="description" content="TMS therapy for Nuevo, CA — Karma TMS Rancho Mirage hub brings FDA-approved depression &amp; anxiety treatment to Riverside County. No referral required. All m...">
  <meta name="keywords" content="TMS therapy Nuevo, depression treatment Nuevo, psychiatrist near Nuevo, anxiety treatment Nuevo, mental health Nuevo CA, TMS Rancho Mirage hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-nuevo.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-nuevo">
  <meta property="og:title" content="TMS Therapy in Nuevo, CA | Karma TMS – Rancho Mirage Hub">
  <meta property="og:description" content="TMS therapy for Nuevo, CA — Karma TMS Rancho Mirage hub brings FDA-approved depression &amp; anxiety treatment to Riverside County. No referral required. All m...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-nuevo.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-nuevo">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Nuevo, California">

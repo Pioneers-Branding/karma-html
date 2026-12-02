@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Clinic Near Me | Physician-Led Outpatient Centers | Karma TMS</title>
-    <meta name="description" content="Searching for an accredited TMS clinic near you? Karma TMS provides physician-led, FDA-cleared Transcranial Magnetic Stimulation in modern outpatient centers across Riverside and San Bernardino counties.">
+    <meta name="description" content="Searching for an accredited TMS clinic near you? Karma TMS provides physician-led, FDA-cleared TMS across Riverside and San Bernardino counties.">
     <meta name="keywords" content="tms clinic near me, tms medical center near me, tms outpatient clinic near me, psychiatrist doing tms near me, best tms clinic coachella valley, accredited tms centers near me">
-    <link rel="canonical" href="https://www.karmatms.com/tms-clinic-near-me.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-clinic-near-me">
     
     <meta property="og:title" content="TMS Clinic Near Me | Physician-Led Outpatient Centers | Karma TMS">
     <meta property="og:description" content="Searching for an accredited TMS clinic near you? Karma TMS provides physician-led, FDA-cleared Transcranial Magnetic Stimulation in modern outpatient centers across Riverside and San Bernardino counties.">
-    <meta property="og:url" content="https://www.karmatms.com/tms-clinic-near-me.php">
+    <meta property="og:url" content="https://www.karmatms.com/tms-clinic-near-me">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

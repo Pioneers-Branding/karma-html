@@ -6,10 +6,10 @@
     <title>Brain Mapping Twentynine Palms | qEEG Scan | Karma TMS</title>
     <meta name="description" content="qEEG brain mapping in Twentynine Palms &amp; Morongo Basin. Objective brainwave evaluation for veterans, active duty, and High Desert residents. Call today.">
     <meta name="keywords" content="brain mapping Twentynine Palms, qEEG scan High Desert, veteran brain evaluation 29 Palms, military TBI assessment Morongo Basin">
-    <link rel="canonical" href="https://www.karmatms.com/brain-mapping-twentynine-palms.php">
+    <link rel="canonical" href="https://www.karmatms.com/brain-mapping-twentynine-palms">
     <meta property="og:title" content="Brain Mapping Twentynine Palms | qEEG Scan | Karma TMS">
     <meta property="og:description" content="qEEG brain mapping in Twentynine Palms &amp; Morongo Basin. Objective brainwave evaluation for veterans, active duty, and High Desert residents. Call today.">
-    <meta property="og:url" content="https://www.karmatms.com/brain-mapping-twentynine-palms.php">
+    <meta property="og:url" content="https://www.karmatms.com/brain-mapping-twentynine-palms">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

@@ -21,11 +21,13 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TMS Therapy in Twentynine Palms, CA | Depression & Anxiety Treatment | Karma TMS</title>
+    <title>TMS Therapy in Twentynine Palms, CA | Karma TMS</title>
     <meta name="description"
-        content="TMS therapy in Twentynine Palms, CA near MCAGCC Marine Base. FDA-cleared treatment for veterans, depression, anxiety, PTSD, and OCD. Tricare and IEHP accepted. Serving the high desert and Southern California.">
+        content="TMS therapy in Twentynine Palms, CA near MCAGCC. FDA-cleared care for veterans, depression, anxiety, PTSD &amp; OCD. TRICARE and IEHP accepted.">
     <meta name="keywords"
         content="TMS therapy 29 Palms, Twentynine Palms CA, depression treatment 29 Palms, anxiety treatment Twentynine Palms, veterans TMS therapy, PTSD treatment Twentynine Palms, OCD treatment Twentynine Palms, MCAGCC mental health, Tricare TMS 29 Palms, karma TMS Twentynine Palms">
+
+    <link rel="canonical" href="https://www.karmatms.com/twentynine-palms">
 
     <?php include 'includes/header-links.php'; ?>
 

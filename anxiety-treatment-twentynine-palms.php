@@ -6,10 +6,10 @@
     <title>Anxiety Treatment Twentynine Palms | TMS Care | Karma TMS</title>
     <meta name="description" content="Effective anxiety &amp; panic relief in Twentynine Palms &amp; Morongo Basin. Non-drug TMS therapy for military families, veterans &amp; civilians. TRICARE accepted.">
     <meta name="keywords" content="anxiety treatment Twentynine Palms, TMS anxiety High Desert, TRICARE anxiety therapy 29 Palms, military panic disorder care">
-    <link rel="canonical" href="https://www.karmatms.com/anxiety-treatment-twentynine-palms.php">
+    <link rel="canonical" href="https://www.karmatms.com/anxiety-treatment-twentynine-palms">
     <meta property="og:title" content="Anxiety Treatment Twentynine Palms | TMS Care | Karma TMS">
     <meta property="og:description" content="Effective anxiety &amp; panic relief in Twentynine Palms &amp; Morongo Basin. Non-drug TMS therapy for military families, veterans &amp; civilians. TRICARE accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/anxiety-treatment-twentynine-palms.php">
+    <meta property="og:url" content="https://www.karmatms.com/anxiety-treatment-twentynine-palms">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

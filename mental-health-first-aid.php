@@ -9,7 +9,7 @@
         content="Learn about Mental Health First Aid (MHFA), the ALGEE action plan, and how to support someone experiencing a mental health crisis. Expert guide from Karma TMS.">
     <meta name="keywords"
         content="Mental Health First Aid, MHFA, ALGEE action plan, mental health support, crisis intervention, mental health awareness, help for depression">
-    <link rel="canonical" href="mental-health-first-aid.php">
+    <link rel="canonical" href="https://www.karmatms.com/mental-health-first-aid">
     <meta property="og:title" content="Mental Health First Aid: A Comprehensive Guide | Karma TMS">
     <meta property="og:description"
         content="Learn about Mental Health First Aid (MHFA), the ALGEE action plan, and how to support someone experiencing a mental health crisis. Expert guide from Karma TMS.">

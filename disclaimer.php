@@ -8,6 +8,8 @@
     <meta name="description"
         content="Important medical disclaimer and information about the use of the KarmaTMS website and services we provide.">
 
+    <link rel="canonical" href="https://www.karmatms.com/disclaimer">
+
     <?php include 'includes/header-links.php'; ?>
 </head>
 

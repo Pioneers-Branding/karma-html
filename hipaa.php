@@ -8,6 +8,8 @@
     <meta name="description"
         content="Notice of Privacy Practices - Learn how KarmaTMS protects your health information and your rights under HIPAA.">
 
+    <link rel="canonical" href="https://www.karmatms.com/hipaa">
+
     <?php include 'includes/header-links.php'; ?>
 </head>
 

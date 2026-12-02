@@ -10,14 +10,14 @@
     <meta name="keywords"
         content="is ptsd considered a disability, is ptsd a disability, ptsd disability benefits, can you get disability for ptsd, ptsd social security disability, ptsd va disability rating, is ptsd a disability under the ada, ptsd ssdi requirements, ptsd blue book listing 12.15, ptsd workplace accommodations, ptsd treatment palm springs, ptsd psychiatrist rancho mirage, veteran ptsd care 29 palms">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <link rel="canonical" href="https://www.karmatms.com/is-ptsd-considered-a-disability.php">
+    <link rel="canonical" href="https://www.karmatms.com/is-ptsd-considered-a-disability">
     <meta property="og:title" content="Is PTSD Considered a Disability? SSA, VA &amp; ADA Guide">
     <meta property="og:description"
         content="Is PTSD considered a disability? Learn how SSA, the VA, and the ADA treat PTSD, what evidence you need, and where to get PTSD care in Palm Springs, CA.">
     <meta property="og:image" content="https://www.karmatms.com/images/blog/is-ptsd-considered-a-disability-thumb.jpg">
     <meta property="og:image:alt" content="Veteran discussing PTSD disability documentation with a psychiatrist at Karma TMS in Palm Springs">
     <meta property="og:type" content="article">
-    <meta property="og:url" content="https://www.karmatms.com/is-ptsd-considered-a-disability.php">
+    <meta property="og:url" content="https://www.karmatms.com/is-ptsd-considered-a-disability">
     <meta property="article:published_time" content="2026-11-16">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Is PTSD Considered a Disability? SSA, VA &amp; ADA Guide">

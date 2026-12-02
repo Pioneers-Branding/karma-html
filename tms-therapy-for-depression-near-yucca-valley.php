@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy for Depression Near Yucca Valley, CA | Karma TMS</title>
-    <meta name="description" content="Seeking TMS therapy for depression near Yucca Valley, CA? Karma TMS in Twentynine Palms is just 22 mins east on Hwy 62. No mountain pass drive required. TRICARE accepted.">
+    <meta name="description" content="TMS therapy for depression near Yucca Valley, CA — 22 minutes east on Hwy 62 to Karma TMS Twentynine Palms. TRICARE and Medicare accepted.">
     <meta name="keywords" content="tms therapy for depression near yucca valley, yucca valley depression clinic, morongo basin tms therapy, high desert psychiatrist depression, tricare depression yucca valley">
-    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-yucca-valley.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-yucca-valley">
     
     <meta property="og:title" content="TMS Therapy for Depression Near Yucca Valley, CA | Karma TMS">
     <meta property="og:description" content="Seeking TMS therapy for depression near Yucca Valley, CA? Karma TMS in Twentynine Palms is just 22 mins east on Hwy 62. No mountain pass drive required. TRICARE accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-yucca-valley.php">
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-yucca-valley">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 

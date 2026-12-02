@@ -6,11 +6,11 @@
  <title>TMS Therapy in Desert Edge, CA | Karma TMS – Palm Springs Hub</title>
  <meta name="description" content="TMS therapy near Desert Edge, CA — Karma TMS serves Coachella Valley residents from our Palm Springs hub. FDA-approved treatment for depression &amp; anxiety. ...">
  <meta name="keywords" content="TMS therapy Desert Edge, depression treatment Desert Edge, psychiatrist near Desert Edge, anxiety treatment Desert Edge, mental health Desert Edge CA, TMS Palm Springs hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-desert-edge.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-desert-edge">
  <meta property="og:title" content="TMS Therapy in Desert Edge, CA | Karma TMS – Palm Springs Hub">
  <meta property="og:description" content="TMS therapy near Desert Edge, CA — Karma TMS serves Coachella Valley residents from our Palm Springs hub. FDA-approved treatment for depression &amp; anxiety. ...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-desert-edge.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-desert-edge">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Desert Edge, California">

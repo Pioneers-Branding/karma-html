@@ -9,7 +9,7 @@
         content="Learn how PTSD may affect memory and explore treatment options with Karma TMS in Palm Springs, Rancho Mirage, and 29 Palms, CA.">
     <meta name="keywords"
         content="does ptsd cause memory loss, ptsd memory loss, can ptsd cause short term memory loss, trauma and memory loss, ptsd brain changes hippocampus, ptsd memory gaps, dissociative amnesia ptsd, does trauma affect memory, ptsd treatment palm springs, tms for ptsd, rancho mirage ptsd therapy">
-    <link rel="canonical" href="https://karmatms.com/does-ptsd-cause-memory-loss.php">
+    <link rel="canonical" href="https://www.karmatms.com/does-ptsd-cause-memory-loss">
     <meta property="og:title" content="Does PTSD Cause Memory Loss? What to Know">
     <meta property="og:description"
         content="Learn how PTSD may affect memory and explore treatment options with Karma TMS in Palm Springs, Rancho Mirage, and 29 Palms, CA.">

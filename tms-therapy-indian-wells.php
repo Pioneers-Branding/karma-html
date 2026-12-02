@@ -6,11 +6,11 @@
  <title>TMS Therapy in Indian Wells, CA | Karma TMS – Rancho Mirage Hub</title>
  <meta name="description" content="TMS therapy near Indian Wells, CA — Karma TMS Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD. Serving the Coachella Valley&#039;s res...">
  <meta name="keywords" content="TMS therapy Indian Wells, depression treatment Indian Wells, psychiatrist near Indian Wells, anxiety treatment Indian Wells, mental health Indian Wells CA, TMS Rancho Mirage hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-indian-wells.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-indian-wells">
  <meta property="og:title" content="TMS Therapy in Indian Wells, CA | Karma TMS – Rancho Mirage Hub">
  <meta property="og:description" content="TMS therapy near Indian Wells, CA — Karma TMS Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD. Serving the Coachella Valley&#039;s res...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-indian-wells.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-indian-wells">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Indian Wells, California">

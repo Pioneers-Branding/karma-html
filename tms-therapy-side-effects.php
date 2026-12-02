@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TMS Therapy Side Effects: What to Expect in Palm Springs &amp; Rancho Mirage, CA</title>
-<meta name="description" content="Wondering about TMS therapy side effects? Our Palm Springs psychiatrists explain what to expect, how long side effects last, and why TMS is safer than antidepressants.">
+<title>TMS Therapy Side Effects: What to Expect | Karma TMS</title>
+<meta name="description" content="Wondering about TMS therapy side effects? Our Palm Springs psychiatrists explain what to expect and why TMS is safer than antidepressants.">
 <meta name="keywords" content="TMS therapy side effects, TMS side effects Palm Springs, transcranial magnetic stimulation side effects, TMS headache, TMS scalp discomfort, is TMS safe Rancho Mirage">
-<link rel="canonical" href="https://www.karmatms.com/tms-therapy-side-effects.php">
+<link rel="canonical" href="https://www.karmatms.com/tms-therapy-side-effects">
 <meta property="og:title" content="TMS Therapy Side Effects: What to Expect in Palm Springs &amp; Rancho Mirage, CA">
 <meta property="og:description" content="Wondering about TMS therapy side effects? Our Palm Springs psychiatrists explain what to expect, how long side effects last, and why TMS is safer than antidepressants.">
 <meta property="og:image" content="https://www.karmatms.com/images/blog/tms-therapy-side-effects-banner.png">

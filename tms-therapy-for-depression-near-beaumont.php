@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy for Depression Near Beaumont, CA | Karma TMS</title>
-    <meta name="description" content="Looking for TMS therapy for depression near Beaumont, CA? Direct 28-min highway drive to our Palm Springs clinic. FDA-cleared, no drugs, covered by Medicare & PPOs.">
+    <meta name="description" content="TMS therapy for depression near Beaumont, CA — 28 minutes from our Palm Springs clinic. FDA-cleared, drug-free, covered by Medicare &amp; PPOs.">
     <meta name="keywords" content="tms therapy for depression near beaumont, beaumont depression treatment, pass area tms doctor, psychiatrist near beaumont ca, non drug depression therapy pass area">
-    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-beaumont.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-beaumont">
     
     <meta property="og:title" content="TMS Therapy for Depression Near Beaumont, CA | Karma TMS">
     <meta property="og:description" content="Looking for TMS therapy for depression near Beaumont, CA? Direct 28-min highway drive to our Palm Springs clinic. FDA-cleared, no drugs, covered by Medicare & PPOs.">
-    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-beaumont.php">
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-beaumont">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 

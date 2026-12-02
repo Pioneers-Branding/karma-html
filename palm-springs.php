@@ -21,11 +21,13 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TMS Therapy in Palm Springs, CA | Depression & Anxiety Treatment | Karma TMS</title>
+    <title>TMS Therapy in Palm Springs, CA | Karma TMS</title>
     <meta name="description"
-        content="TMS therapy in Palm Springs and Coachella Valley. FDA-cleared treatment for depression, anxiety, OCD, and PTSD. Serving Deepwell Estates, Tahquitz Canyon, PSP Airport, and all of Southern California.">
+        content="FDA-cleared TMS therapy in Palm Springs, CA for depression, anxiety, OCD, and PTSD. Serving Deepwell Estates, Tahquitz Canyon, and Coachella Valley.">
     <meta name="keywords"
         content="TMS therapy Palm Springs, depression treatment Palm Springs CA, anxiety treatment Palm Springs, TMS Coachella Valley, OCD treatment Palm Springs, PTSD treatment Palm Springs, mental health Palm Springs, psychiatrist Palm Springs CA, transcranial magnetic stimulation Palm Springs, karma TMS Palm Springs">
+
+    <link rel="canonical" href="https://www.karmatms.com/palm-springs">
 
     <?php include 'includes/header-links.php'; ?>
 

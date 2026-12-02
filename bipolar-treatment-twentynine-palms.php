@@ -6,10 +6,10 @@
     <title>Bipolar Depression Treatment Twentynine Palms | Karma TMS</title>
     <meta name="description" content="Effective bipolar depression treatment in Twentynine Palms &amp; Morongo Basin. Outpatient TMS therapy under board-certified psychiatric care. Insurance accepted.">
     <meta name="keywords" content="bipolar depression treatment Twentynine Palms, TMS bipolar High Desert, psychiatric care 29 Palms, bipolar mood relief Joshua Tree">
-    <link rel="canonical" href="https://www.karmatms.com/bipolar-treatment-twentynine-palms.php">
+    <link rel="canonical" href="https://www.karmatms.com/bipolar-treatment-twentynine-palms">
     <meta property="og:title" content="Bipolar Depression Treatment Twentynine Palms | Karma TMS">
     <meta property="og:description" content="Effective bipolar depression treatment in Twentynine Palms &amp; Morongo Basin. Outpatient TMS therapy under board-certified psychiatric care. Insurance accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/bipolar-treatment-twentynine-palms.php">
+    <meta property="og:url" content="https://www.karmatms.com/bipolar-treatment-twentynine-palms">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

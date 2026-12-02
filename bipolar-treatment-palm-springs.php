@@ -6,10 +6,10 @@
     <title>Bipolar Depression Treatment Palm Springs CA | Karma TMS</title>
     <meta name="description" content="Expert bipolar depression treatment in Palm Springs, CA. Precision TMS therapy under board-certified psychiatric care to treat depressive episodes safely.">
     <meta name="keywords" content="bipolar depression treatment Palm Springs CA, TMS for bipolar depression, bipolar II therapy Palm Springs, psychiatrist bipolar disorder">
-    <link rel="canonical" href="https://www.karmatms.com/bipolar-treatment-palm-springs.php">
+    <link rel="canonical" href="https://www.karmatms.com/bipolar-treatment-palm-springs">
     <meta property="og:title" content="Bipolar Depression Treatment Palm Springs CA | Karma TMS">
     <meta property="og:description" content="Expert bipolar depression treatment in Palm Springs, CA. Precision TMS therapy under board-certified psychiatric care to treat depressive episodes safely.">
-    <meta property="og:url" content="https://www.karmatms.com/bipolar-treatment-palm-springs.php">
+    <meta property="og:url" content="https://www.karmatms.com/bipolar-treatment-palm-springs">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

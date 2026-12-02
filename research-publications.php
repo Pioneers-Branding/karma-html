@@ -4,9 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Research & Publications | Karma TMS Clinical Studies & Global Impact</title>
+    <title>Research &amp; Publications | Karma TMS Studies</title>
     <meta name="description"
         content="Explore Karma TMS's peer-reviewed research, clinical publications, honors, and global humanitarian work led by Dr. Keerthy Sunder.">
+
+    <link rel="canonical" href="https://www.karmatms.com/research-publications">
 
     <?php include 'includes/header-links.php'; ?>
     <script src="https://cdn.tailwindcss.com"></script>

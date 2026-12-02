@@ -6,10 +6,10 @@
     <title>Women&#039;s Mood &amp; Postpartum Twentynine Palms | Karma TMS</title>
     <meta name="description" content="Maternal mental health and women&#039;s mood treatment in Twentynine Palms &amp; Morongo Basin. Non-drug TMS for military spouses &amp; mothers. TRICARE accepted.">
     <meta name="keywords" content="womens mood Twentynine Palms, postpartum depression military base 29 Palms, military spouse mental health, maternal depression High Desert">
-    <link rel="canonical" href="https://www.karmatms.com/womens-mood-treatment-twentynine-palms.php">
+    <link rel="canonical" href="https://www.karmatms.com/womens-mood-treatment-twentynine-palms">
     <meta property="og:title" content="Women&#039;s Mood &amp; Postpartum Twentynine Palms | Karma TMS">
     <meta property="og:description" content="Maternal mental health and women&#039;s mood treatment in Twentynine Palms &amp; Morongo Basin. Non-drug TMS for military spouses &amp; mothers. TRICARE accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/womens-mood-treatment-twentynine-palms.php">
+    <meta property="og:url" content="https://www.karmatms.com/womens-mood-treatment-twentynine-palms">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

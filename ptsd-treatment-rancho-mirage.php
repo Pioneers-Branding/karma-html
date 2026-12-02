@@ -6,10 +6,10 @@
     <title>PTSD Treatment Rancho Mirage CA | Trauma TMS Care | Karma TMS</title>
     <meta name="description" content="Advanced PTSD treatment in Rancho Mirage, CA. Non-invasive TMS therapy for complex trauma, medical PTSD, and chronic stress. Insurance accepted.">
     <meta name="keywords" content="PTSD treatment Rancho Mirage CA, trauma therapy Coachella Valley, medical PTSD Eisenhower Health, psychiatrist Rancho Mirage trauma">
-    <link rel="canonical" href="https://www.karmatms.com/ptsd-treatment-rancho-mirage.php">
+    <link rel="canonical" href="https://www.karmatms.com/ptsd-treatment-rancho-mirage">
     <meta property="og:title" content="PTSD Treatment Rancho Mirage CA | Trauma TMS Care | Karma TMS">
     <meta property="og:description" content="Advanced PTSD treatment in Rancho Mirage, CA. Non-invasive TMS therapy for complex trauma, medical PTSD, and chronic stress. Insurance accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/ptsd-treatment-rancho-mirage.php">
+    <meta property="og:url" content="https://www.karmatms.com/ptsd-treatment-rancho-mirage">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

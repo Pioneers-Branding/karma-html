@@ -9,7 +9,7 @@
         content="Is TMS a hoax? We dive deep into the science, debark myths, and explore the real evidence behind Transcranial Magnetic Stimulation therapy.">
     <meta name="keywords"
         content="Is TMS a hoax, TMS therapy scam, TMS effectiveness, TMS scientific evidence, TMS myths vs facts, depression treatment, mental health palm springs">
-    <link rel="canonical" href="is-tms-a-hoax.php">
+    <link rel="canonical" href="https://www.karmatms.com/is-tms-a-hoax">
     <meta property="og:title" content="Is TMS a Hoax? Science, Myths & Real Outcomes | Karma TMS Blog">
     <meta property="og:description"
         content="Is TMS a hoax? We dive deep into the science, debark myths, and explore the real evidence behind Transcranial Magnetic Stimulation therapy.">
@@ -705,7 +705,7 @@
                         <!-- Post 1 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 shrink-0">
-                                <img src="images/blog/does-tms-work-anxiety-card.svg" class="w-full h-full object-cover">
+                                <img src="images/blog/does-tms-work-anxiety-card.svg" alt="Does TMS Therapy Work for Anxiety?" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -721,7 +721,7 @@
                         <!-- Post 2 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 shrink-0">
-                                <img src="images/blog/related-article-default.jpg" onerror="this.src='https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=800'" class="w-full h-full object-cover">
+                                <img src="images/blog/related-article-default.jpg" alt="Is TMS Therapy Permanent?" onerror="this.src='https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=800'" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -737,7 +737,7 @@
                         <!-- Post 3 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 shrink-0">
-                                <img src="images/blog/insurance-coverage-card.svg" class="w-full h-full object-cover">
+                                <img src="images/blog/insurance-coverage-card.svg" alt="Is TMS Therapy Covered By Insurance?" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">

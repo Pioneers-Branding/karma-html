@@ -9,7 +9,7 @@
         content="Is TMS therapy safe? Discover how this FDA-cleared treatment works, its side effects, and why it's a safe option for depression in Palm Springs and Rancho Mirage.">
     <meta name="keywords"
         content="Is TMS therapy safe, TMS therapy side effects, TMS vs medication safety, TMS safety Palm Springs, Transcranial Magnetic Stimulation risks">
-    <link rel="canonical" href="is-tms-therapy-safe.php">
+    <link rel="canonical" href="https://www.karmatms.com/is-tms-therapy-safe">
     <meta property="og:title" content="Is TMS Therapy Safe? What Patients Should Know | Karma TMS">
     <meta property="og:description"
         content="Is TMS therapy safe? Discover how this FDA-cleared treatment works, its side effects, and why it's a safe option for depression in Palm Springs and Rancho Mirage.">
@@ -573,7 +573,7 @@
                         <!-- Post 1: Four A's -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="/assets/images/img-bee8ae415c8f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img src="/assets/images/img-bee8ae415c8f.png" alt="The Four A's of Stress Management" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -589,7 +589,7 @@
                         <!-- Post 2: Social Media -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="/assets/images/img-ad8e84594761.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img src="/assets/images/img-ad8e84594761.png" alt="Social Media and Mental Wellbeing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -605,7 +605,7 @@
                         <!-- Post 3: Multiple Sessions -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="/assets/images/img-295dc00c0c2f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img src="/assets/images/img-295dc00c0c2f.png" alt="Why TMS Requires Multiple Sessions" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

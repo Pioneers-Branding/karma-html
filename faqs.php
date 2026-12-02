@@ -8,6 +8,8 @@
     <meta name="description"
         content="Get answers to common questions about TMS therapy, treatment process, insurance coverage, and eligibility. Expert answers from KarmaTMS.">
 
+    <link rel="canonical" href="https://www.karmatms.com/faqs">
+
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: FAQPage (Comprehensive) -->

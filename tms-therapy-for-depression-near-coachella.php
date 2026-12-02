@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy for Depression Near Coachella, CA | Karma TMS</title>
-    <meta name="description" content="TMS therapy for depression near Coachella, CA. Non-invasive, FDA-cleared treatment for Major Depressive Disorder 22 mins away at Karma TMS Rancho Mirage. Call today.">
+    <meta name="description" content="TMS therapy for depression near Coachella, CA. Non-invasive, FDA-cleared treatment 22 minutes away at Karma TMS Rancho Mirage. Call today.">
     <meta name="keywords" content="tms therapy for depression near coachella, coachella depression treatment, east valley tms clinic ca, psychiatrist near coachella, non medication mental health">
-    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-coachella.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-coachella">
     
     <meta property="og:title" content="TMS Therapy for Depression Near Coachella, CA | Karma TMS">
     <meta property="og:description" content="TMS therapy for depression near Coachella, CA. Non-invasive, FDA-cleared treatment for Major Depressive Disorder 22 mins away at Karma TMS Rancho Mirage. Call today.">
-    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-coachella.php">
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-coachella">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 

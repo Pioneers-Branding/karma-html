@@ -6,10 +6,10 @@
     <title>Medication Management Palm Springs CA | Psychiatrist | Karma TMS</title>
     <meta name="description" content="Expert psychiatric medication management in Palm Springs, CA. Board-certified psychiatric care to optimize, reduce, or safely adjust prescriptions. Call today.">
     <meta name="keywords" content="medication management Palm Springs CA, psychiatrist Palm Springs, psychiatric evaluation Coachella Valley, antidepressant optimization Palm Springs">
-    <link rel="canonical" href="https://www.karmatms.com/medication-management-palm-springs.php">
+    <link rel="canonical" href="https://www.karmatms.com/medication-management-palm-springs">
     <meta property="og:title" content="Medication Management Palm Springs CA | Psychiatrist | Karma TMS">
     <meta property="og:description" content="Expert psychiatric medication management in Palm Springs, CA. Board-certified psychiatric care to optimize, reduce, or safely adjust prescriptions. Call today.">
-    <meta property="og:url" content="https://www.karmatms.com/medication-management-palm-springs.php">
+    <meta property="og:url" content="https://www.karmatms.com/medication-management-palm-springs">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

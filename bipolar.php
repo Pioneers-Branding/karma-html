@@ -9,6 +9,8 @@
         content="Specialized TMS treatment for bipolar depression in Palm Springs. Our expert protocols maintain stability while effectively treating depressive episodes.">
     <meta name="keywords" content="TMS for bipolar depression Palm Springs, bipolar depression treatment Coachella Valley, Karma TMS">
 
+    <link rel="canonical" href="https://www.karmatms.com/bipolar">
+
     <?php include 'includes/header-links.php'; ?>
 </head>
 

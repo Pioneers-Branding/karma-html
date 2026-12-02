@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PTSD Treatment Twentynine Palms | Military &amp; Veteran TMS | Karma TMS</title>
+    <title>PTSD Treatment Twentynine Palms | TMS | Karma TMS</title>
     <meta name="description" content="Specialized PTSD treatment in Twentynine Palms, CA. Non-invasive TMS therapy near Marine Corps Base MCAGCC. TRICARE accepted for veterans &amp; active duty.">
     <meta name="keywords" content="PTSD treatment Twentynine Palms, military PTSD therapy 29 Palms, TRICARE PTSD coverage, veteran trauma treatment MCAGCC, TMS for PTSD High Desert">
-    <link rel="canonical" href="https://www.karmatms.com/ptsd-treatment-twentynine-palms.php">
+    <link rel="canonical" href="https://www.karmatms.com/ptsd-treatment-twentynine-palms">
     <meta property="og:title" content="PTSD Treatment Twentynine Palms | Military &amp; Veteran TMS | Karma TMS">
     <meta property="og:description" content="Specialized PTSD treatment in Twentynine Palms, CA. Non-invasive TMS therapy near Marine Corps Base MCAGCC. TRICARE accepted for veterans &amp; active duty.">
-    <meta property="og:url" content="https://www.karmatms.com/ptsd-treatment-twentynine-palms.php">
+    <meta property="og:url" content="https://www.karmatms.com/ptsd-treatment-twentynine-palms">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

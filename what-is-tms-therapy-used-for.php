@@ -9,7 +9,7 @@
         content="What is TMS therapy used for? Discover the FDA-approved and off-label uses of Transcranial Magnetic Stimulation for depression, anxiety, OCD, PTSD, and more.">
     <meta name="keywords"
         content="what is TMS used for, TMS therapy applications, TMS treatment conditions, transcranial magnetic stimulation uses, TMS for depression anxiety OCD">
-    <link rel="canonical" href="what-is-tms-therapy-used-for.php">
+    <link rel="canonical" href="https://www.karmatms.com/what-is-tms-therapy-used-for">
     <meta property="og:title" content="What Is TMS Therapy Used For? Complete Guide | Karma TMS Blog">
     <meta property="og:description"
         content="What is TMS therapy used for? Discover the FDA-approved and off-label uses of Transcranial Magnetic Stimulation for depression, anxiety, OCD, PTSD, and more.">

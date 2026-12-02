@@ -6,15 +6,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Is TMS Therapy Covered by Insurance? | Karma TMS Blog</title>
     <meta name="description"
-        content="Learn whether depression qualifies as a disability under the ADA and Social Security, and discover treatment options like TMS.">
+        content="Is TMS therapy covered by insurance? Learn eligibility criteria, prior authorization, out-of-pocket costs, and accepted plans at Karma TMS.">
     <meta name="keywords"
-        content="depression disability, ADA depression, social security disability depression, TMS therapy, mental health rights">
-    <link rel="canonical" href="is-depression-a-disability.php">
-    <meta property="og:title" content="Is Depression a Disability? | Karma TMS Blog">
+        content="TMS therapy insurance coverage, does insurance cover TMS, TMS prior authorization, TMS out-of-pocket cost, Medicare TMS coverage, Karma TMS">
+    <link rel="canonical" href="https://www.karmatms.com/is-tms-therapy-covered-by-insurance">
+    <meta property="og:title" content="Is TMS Therapy Covered by Insurance? | Karma TMS Blog">
     <meta property="og:description"
-        content="Learn whether depression qualifies as a disability under the ADA and Social Security, and discover treatment options like TMS.">
+        content="Learn eligibility criteria, prior authorization steps, and out-of-pocket costs for TMS therapy insurance coverage at Karma TMS.">
     <meta property="og:image"
-        content="/assets/images/img-be3ac70d8b7f.png">
+        content="https://www.karmatms.com/images/blog/is-tms-therapy-covered-by-insurance-intro.png">
     <meta property="og:type" content="article">
 
     <?php include 'includes/header-links.php'; ?>
@@ -234,31 +234,31 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "Is Depression a Disability?",
-      "description": "Learn whether depression qualifies as a disability under the ADA and Social Security, and discover treatment options like TMS.",
-      "image": "/assets/images/img-be3ac70d8b7f.png",
+      "headline": "Is TMS Therapy Covered by Insurance? A Complete Coverage Guide",
+      "description": "Is TMS therapy covered by insurance? Learn eligibility criteria, prior authorization, out-of-pocket costs, and accepted plans at Karma TMS.",
+      "image": "https://www.karmatms.com/images/blog/is-tms-therapy-covered-by-insurance-intro.png",
       "author": {
         "@type": "Person",
-        "name": "KarmaTMS",
-        "jobTitle": "Mental Health Clinic",
+        "name": "Dr. Keerthy Sunder",
+        "jobTitle": "Board-Certified Psychiatrist",
         "affiliation": {
           "@type": "Organization",
-          "name": "KarmaTMS"
+          "name": "Karma TMS"
         }
       },
       "publisher": {
         "@type": "Organization",
-        "name": "KarmaTMS",
+        "name": "Karma TMS",
         "logo": {
           "@type": "ImageObject",
-          "url": "/assets/images/img-135947b0fa55.png"
+          "url": "https://www.karmatms.com/assets/images/img-135947b0fa55.png"
         }
       },
-      "datePublished": "2025-05-20",
-      "dateModified": "2025-05-20",
+      "datePublished": "2026-01-01",
+      "dateModified": "2026-01-01",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/is-depression-a-disability"
+        "@id": "https://www.karmatms.com/is-tms-therapy-covered-by-insurance"
       }
     }
     </script>

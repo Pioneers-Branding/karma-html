@@ -6,11 +6,11 @@
  <title>TMS Therapy in Oasis, CA | Karma TMS – Palm Springs Hub</title>
  <meta name="description" content="TMS therapy for Oasis, CA — Karma TMS Palm Springs hub brings FDA-approved depression &amp; anxiety treatment to Riverside County. No referral required. All ma...">
  <meta name="keywords" content="TMS therapy Oasis, depression treatment Oasis, psychiatrist near Oasis, anxiety treatment Oasis, mental health Oasis CA, TMS Palm Springs hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-oasis.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-oasis">
  <meta property="og:title" content="TMS Therapy in Oasis, CA | Karma TMS – Palm Springs Hub">
  <meta property="og:description" content="TMS therapy for Oasis, CA — Karma TMS Palm Springs hub brings FDA-approved depression &amp; anxiety treatment to Riverside County. No referral required. All ma...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-oasis.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-oasis">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Oasis, California">

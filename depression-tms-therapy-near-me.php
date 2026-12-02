@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Depression TMS Therapy Near Me | FDA-Cleared Non-Drug Relief | Karma TMS</title>
-    <meta name="description" content="Looking for depression TMS therapy near you? Karma TMS offers proven, non-medication Transcranial Magnetic Stimulation with an 80%+ response rate across Southern California desert centers.">
+    <title>Depression TMS Therapy Near Me | Non-Drug | Karma TMS</title>
+    <meta name="description" content="Looking for depression TMS therapy near you? Karma TMS offers proven, non-drug Transcranial Magnetic Stimulation across Southern California desert clinics.">
     <meta name="keywords" content="depression tms therapy near me, tms for depression near me, treatment resistant depression clinic near me, depression specialist near me, non drug depression treatment coachella valley">
-    <link rel="canonical" href="https://www.karmatms.com/depression-tms-therapy-near-me.php">
+    <link rel="canonical" href="https://www.karmatms.com/depression-tms-therapy-near-me">
     
     <meta property="og:title" content="Depression TMS Therapy Near Me | FDA-Cleared Non-Drug Relief | Karma TMS">
     <meta property="og:description" content="Looking for depression TMS therapy near you? Karma TMS offers proven, non-medication Transcranial Magnetic Stimulation with an 80%+ response rate across Southern California desert centers.">
-    <meta property="og:url" content="https://www.karmatms.com/depression-tms-therapy-near-me.php">
+    <meta property="og:url" content="https://www.karmatms.com/depression-tms-therapy-near-me">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

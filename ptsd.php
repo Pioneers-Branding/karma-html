@@ -6,8 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PTSD Treatment & TMS Therapy in Palm Springs | Karma TMS</title>
     <meta name="description"
-        content="Compassionate, evidence-based TMS treatment for PTSD in Palm Springs and Coachella Valley. Helping trauma survivors and veterans find healing and recovery in a safe environment.">
+        content="Compassionate, evidence-based TMS treatment for PTSD in Palm Springs &amp; Coachella Valley, helping trauma survivors and veterans find lasting relief.">
     <meta name="keywords" content="PTSD treatment Palm Springs, trauma therapy Coachella Valley, TMS for PTSD, veteran PTSD treatment, Karma TMS">
+
+    <link rel="canonical" href="https://www.karmatms.com/ptsd">
 
     <?php include 'includes/header-links.php'; ?>
 

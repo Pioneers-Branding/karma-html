@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Which Is Worse: Bipolar 1 or Bipolar 2? A Clinical Comparison | Karma TMS Blog</title>
+    <title>Which Is Worse: Bipolar 1 or Bipolar 2? | Karma TMS</title>
     <meta name="description"
         content="Which is worse: bipolar 1 or bipolar 2? Compare mania vs. depression severity, hospitalization rates, suicide risk, daily impairment, and proven treatments.">
     <meta name="keywords"
         content="which is worse bipolar 1 or bipolar 2, bipolar 1 vs bipolar 2 which is worse, differences between bipolar 1 and bipolar 2, is bipolar 1 more severe than bipolar 2, bipolar depression treatment Palm Springs, TMS therapy for bipolar disorder">
-    <link rel="canonical" href="which-is-worse-bipolar-1-or-bipolar-2.php">
+    <link rel="canonical" href="https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2">
     <meta property="og:title" content="Which Is Worse: Bipolar 1 or Bipolar 2? A Clinical Comparison | Karma TMS Blog">
     <meta property="og:description"
         content="A detailed psychiatric breakdown of bipolar 1 vs bipolar 2: acute manic emergencies vs. chronic depressive burden, functional disability, and advanced neuromodulation.">

@@ -9,6 +9,8 @@
         content="Personalized addiction recovery treatment in Palm Springs. Our comprehensive program integrates advanced TMS therapy to help you achieve lasting recovery.">
     <meta name="keywords" content="addiction recovery center Palm Springs, addiction treatment Coachella Valley, TMS for addiction recovery, Karma TMS">
 
+    <link rel="canonical" href="https://www.karmatms.com/addiction">
+
     <?php include 'includes/header-links.php'; ?>
 </head>
 

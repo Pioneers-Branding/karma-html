@@ -9,7 +9,7 @@
         content="Learn how long TMS therapy lasts, including treatment sessions, duration, and what to expect from TMS therapy at Karma TMS in Palm Springs.">
     <meta name="keywords"
         content="how long does tms therapy last, tms therapy duration, how long do tms results last, how long are tms sessions, how long does tms treatment last, tms therapy timeline, tms therapy palm springs, how long do tms side effects last, tms remission duration, tms therapy coachella valley">
-    <link rel="canonical" href="https://karmatms.com/how-long-does-tms-therapy-last.php">
+    <link rel="canonical" href="https://www.karmatms.com/how-long-does-tms-therapy-last">
     <meta property="og:title" content="How Long Does TMS Therapy Last? Treatment Timeline">
     <meta property="og:description"
         content="Learn how long TMS therapy lasts, including treatment sessions, duration, and what to expect from TMS therapy at Karma TMS in Palm Springs.">

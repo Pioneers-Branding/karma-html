@@ -6,11 +6,11 @@
  <title>TMS Therapy in Joshua Tree, CA | Karma TMS – Twentynine Palms Hub</title>
  <meta name="description" content="TMS therapy for Joshua Tree, CA — Karma TMS Twentynine Palms hub serves the High Desert with FDA-approved treatment for depression, OCD &amp; PTSD. All major i...">
  <meta name="keywords" content="TMS therapy Joshua Tree, depression treatment Joshua Tree, psychiatrist near Joshua Tree, anxiety treatment Joshua Tree, mental health Joshua Tree CA, TMS Twentynine Palms hub, FDA approved TMS san bernardino county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-joshua-tree.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-joshua-tree">
  <meta property="og:title" content="TMS Therapy in Joshua Tree, CA | Karma TMS – Twentynine Palms Hub">
  <meta property="og:description" content="TMS therapy for Joshua Tree, CA — Karma TMS Twentynine Palms hub serves the High Desert with FDA-approved treatment for depression, OCD &amp; PTSD. All major i...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-joshua-tree.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-joshua-tree">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Joshua Tree, California">

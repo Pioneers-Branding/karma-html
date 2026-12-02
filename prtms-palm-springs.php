@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PrTMS in Palm Springs CA | Personalized Brain Mapping TMS | Karma TMS</title>
+    <title>PrTMS in Palm Springs CA | Brain Mapping | Karma TMS</title>
     <meta name="description" content="Experience PrTMS (Personalized TMS) in Palm Springs, CA. Proprietary qEEG-guided brain stimulation tailored to your brain’s exact alpha frequency. Call today.">
     <meta name="keywords" content="PrTMS Palm Springs CA, personalized TMS Palm Springs, qEEG brain mapping Coachella Valley, customized transcranial magnetic stimulation">
-    <link rel="canonical" href="https://www.karmatms.com/prtms-palm-springs.php">
+    <link rel="canonical" href="https://www.karmatms.com/prtms-palm-springs">
     <meta property="og:title" content="PrTMS in Palm Springs CA | Personalized Brain Mapping TMS | Karma TMS">
     <meta property="og:description" content="Experience PrTMS (Personalized TMS) in Palm Springs, CA. Proprietary qEEG-guided brain stimulation tailored to your brain’s exact alpha frequency. Call today.">
-    <meta property="og:url" content="https://www.karmatms.com/prtms-palm-springs.php">
+    <meta property="og:url" content="https://www.karmatms.com/prtms-palm-springs">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

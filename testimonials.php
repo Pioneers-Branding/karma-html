@@ -8,6 +8,8 @@
     <meta name="description"
         content="Real stories from real patients who have transformed their lives with TMS therapy at Karma TMS. Watch video testimonials and read success stories.">
 
+    <link rel="canonical" href="https://www.karmatms.com/testimonials">
+
     <?php include 'includes/header-links.php'; ?>
 
     <style>

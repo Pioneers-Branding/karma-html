@@ -6,11 +6,11 @@
  <title>TMS Therapy in Riverside, CA | Karma TMS – Rancho Mirage Hub</title>
  <meta name="description" content="FDA-approved TMS therapy for Riverside, CA — Karma TMS Rancho Mirage hub treats depression, anxiety &amp; OCD for Riverside County residents. Board-certified p...">
  <meta name="keywords" content="TMS therapy Riverside, depression treatment Riverside, psychiatrist near Riverside, anxiety treatment Riverside, mental health Riverside CA, TMS Rancho Mirage hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-riverside.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-riverside">
  <meta property="og:title" content="TMS Therapy in Riverside, CA | Karma TMS – Rancho Mirage Hub">
  <meta property="og:description" content="FDA-approved TMS therapy for Riverside, CA — Karma TMS Rancho Mirage hub treats depression, anxiety &amp; OCD for Riverside County residents. Board-certified p...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-riverside.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-riverside">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Riverside, California">

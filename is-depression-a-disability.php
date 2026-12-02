@@ -9,7 +9,7 @@
         content="Learn whether depression qualifies as a disability under the ADA and Social Security, and discover treatment options like TMS.">
     <meta name="keywords"
         content="depression disability, ADA depression, social security disability depression, TMS therapy, mental health rights">
-    <link rel="canonical" href="is-depression-a-disability.php">
+    <link rel="canonical" href="https://www.karmatms.com/is-depression-a-disability">
     <meta property="og:title" content="Is Depression a Disability? | Karma TMS Blog">
     <meta property="og:description"
         content="Learn whether depression qualifies as a disability under the ADA and Social Security, and discover treatment options like TMS.">

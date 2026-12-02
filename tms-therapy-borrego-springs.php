@@ -4,13 +4,13 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy in Borrego Springs, CA | Karma TMS – San Diego Hub</title>
- <meta name="description" content="TMS therapy for Borrego Springs, CA — Karma TMS brings FDA-approved depression and anxiety treatment to the Borrego Valley. No referral required. All major insurance accepted.">
+ <meta name="description" content="TMS therapy for Borrego Springs, CA — Karma TMS offers FDA-cleared depression and anxiety treatment for Borrego Valley. Major insurance accepted.">
  <meta name="keywords" content="TMS therapy Borrego Springs, depression treatment Borrego Springs, anxiety treatment San Diego County, mental health Borrego Springs CA, TMS therapy California, FDA approved TMS">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-borrego-springs.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-borrego-springs">
  <meta property="og:title" content="TMS Therapy in Borrego Springs, CA | Karma TMS – San Diego Hub">
  <meta property="og:description" content="TMS therapy for Borrego Springs, CA — Karma TMS brings FDA-approved depression and anxiety treatment to the Borrego Valley.">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-borrego-springs.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-borrego-springs">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Borrego Springs, California">

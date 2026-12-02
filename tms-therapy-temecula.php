@@ -6,11 +6,11 @@
  <title>TMS Therapy in Temecula, CA | Karma TMS – Rancho Mirage Hub</title>
  <meta name="description" content="Seeking TMS therapy near Temecula? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving Riverside County. Board-cer...">
  <meta name="keywords" content="TMS therapy Temecula, depression treatment Temecula, psychiatrist near Temecula, anxiety treatment Temecula, mental health Temecula CA, TMS Rancho Mirage hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-temecula.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-temecula">
  <meta property="og:title" content="TMS Therapy in Temecula, CA | Karma TMS – Rancho Mirage Hub">
  <meta property="og:description" content="Seeking TMS therapy near Temecula? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving Riverside County. Board-cer...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-temecula.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-temecula">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Temecula, California">

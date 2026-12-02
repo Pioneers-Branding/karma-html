@@ -6,11 +6,11 @@
  <title>TMS Therapy in Sugarloaf, CA | Karma TMS – Twentynine Palms Hub</title>
  <meta name="description" content="Karma TMS serves Sugarloaf mountain residents from our Twentynine Palms facility. FDA-approved TMS for depression, anxiety &amp; PTSD. Board-certified psychiatri...">
  <meta name="keywords" content="TMS therapy Sugarloaf, depression treatment Sugarloaf, psychiatrist near Sugarloaf, anxiety treatment Sugarloaf, mental health Sugarloaf CA, TMS Twentynine Palms hub, FDA approved TMS san bernardino county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-sugarloaf.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-sugarloaf">
  <meta property="og:title" content="TMS Therapy in Sugarloaf, CA | Karma TMS – Twentynine Palms Hub">
  <meta property="og:description" content="Karma TMS serves Sugarloaf mountain residents from our Twentynine Palms facility. FDA-approved TMS for depression, anxiety &amp; PTSD. Board-certified psychiatri...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-sugarloaf.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-sugarloaf">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Sugarloaf, California">

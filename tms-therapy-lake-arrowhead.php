@@ -3,14 +3,14 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>TMS Therapy in Lake Arrowhead, CA | Karma TMS – Twentynine Palms Hub</title>
+ <title>TMS Therapy in Lake Arrowhead, CA | Karma TMS</title>
  <meta name="description" content="Karma TMS serves Lake Arrowhead mountain residents from our Twentynine Palms facility. FDA-approved TMS for depression, anxiety &amp; PTSD. Board-certified psych...">
  <meta name="keywords" content="TMS therapy Lake Arrowhead, depression treatment Lake Arrowhead, psychiatrist near Lake Arrowhead, anxiety treatment Lake Arrowhead, mental health Lake Arrowhead CA, TMS Twentynine Palms hub, FDA approved TMS san bernardino county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-lake-arrowhead.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-lake-arrowhead">
  <meta property="og:title" content="TMS Therapy in Lake Arrowhead, CA | Karma TMS – Twentynine Palms Hub">
  <meta property="og:description" content="Karma TMS serves Lake Arrowhead mountain residents from our Twentynine Palms facility. FDA-approved TMS for depression, anxiety &amp; PTSD. Board-certified psych...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-lake-arrowhead.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-lake-arrowhead">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Lake Arrowhead, California">

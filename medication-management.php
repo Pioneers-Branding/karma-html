@@ -9,6 +9,8 @@
         content="Expert psychiatric medication management in Palm Springs. Get personalized treatment plans to ensure safe, effective, and balanced mental health care.">
     <meta name="keywords" content="medication management Palm Springs, psychiatric medication management Coachella Valley, psychiatric care, Karma TMS">
 
+    <link rel="canonical" href="https://www.karmatms.com/medication-management">
+
     <?php include 'includes/header-links.php'; ?>
 </head>
 

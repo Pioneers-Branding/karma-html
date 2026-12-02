@@ -3,14 +3,14 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>TMS Therapy in Newberry Springs, CA | Karma TMS – Twentynine Palms Hub</title>
+ <title>TMS Therapy in Newberry Springs, CA | Karma TMS</title>
  <meta name="description" content="TMS therapy for Newberry Springs residents — Karma TMS Twentynine Palms hub brings FDA-approved psychiatric care to San Bernardino County. Depression, anxi...">
  <meta name="keywords" content="TMS therapy Newberry Springs, depression treatment Newberry Springs, psychiatrist near Newberry Springs, anxiety treatment Newberry Springs, mental health Newberry Springs CA, TMS Twentynine Palms hub, FDA approved TMS san bernardino county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-newberry-springs.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-newberry-springs">
  <meta property="og:title" content="TMS Therapy in Newberry Springs, CA | Karma TMS – Twentynine Palms Hub">
  <meta property="og:description" content="TMS therapy for Newberry Springs residents — Karma TMS Twentynine Palms hub brings FDA-approved psychiatric care to San Bernardino County. Depression, anxi...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-newberry-springs.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-newberry-springs">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Newberry Springs, California">

@@ -6,10 +6,10 @@
     <title>PTSD Treatment Palm Springs CA | Trauma Therapy | Karma TMS</title>
     <meta name="description" content="Comprehensive PTSD treatment in Palm Springs, CA. Non-invasive TMS therapy for civilian trauma, first responders, and complex PTSD. Insurance accepted.">
     <meta name="keywords" content="PTSD treatment Palm Springs CA, trauma therapy Palm Springs, first responder PTSD Coachella Valley, TMS for trauma Palm Springs">
-    <link rel="canonical" href="https://www.karmatms.com/ptsd-treatment-palm-springs.php">
+    <link rel="canonical" href="https://www.karmatms.com/ptsd-treatment-palm-springs">
     <meta property="og:title" content="PTSD Treatment Palm Springs CA | Trauma Therapy | Karma TMS">
     <meta property="og:description" content="Comprehensive PTSD treatment in Palm Springs, CA. Non-invasive TMS therapy for civilian trauma, first responders, and complex PTSD. Insurance accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/ptsd-treatment-palm-springs.php">
+    <meta property="og:url" content="https://www.karmatms.com/ptsd-treatment-palm-springs">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

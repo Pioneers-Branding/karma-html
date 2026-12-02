@@ -6,11 +6,11 @@
  <title>TMS Therapy in Sky Valley, CA | Karma TMS – Palm Springs Hub</title>
  <meta name="description" content="TMS therapy near Sky Valley, CA — Karma TMS serves Coachella Valley Foothills residents from our Palm Springs hub. FDA-approved treatment for depression &amp; ...">
  <meta name="keywords" content="TMS therapy Sky Valley, depression treatment Sky Valley, psychiatrist near Sky Valley, anxiety treatment Sky Valley, mental health Sky Valley CA, TMS Palm Springs hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-sky-valley.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-sky-valley">
  <meta property="og:title" content="TMS Therapy in Sky Valley, CA | Karma TMS – Palm Springs Hub">
  <meta property="og:description" content="TMS therapy near Sky Valley, CA — Karma TMS serves Coachella Valley Foothills residents from our Palm Springs hub. FDA-approved treatment for depression &amp; ...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-sky-valley.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-sky-valley">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Sky Valley, California">

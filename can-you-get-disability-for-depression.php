@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Can You Get Disability for Depression? Understanding Your Rights, Benefits, and Treatment Options | Karma TMS Blog</title>
+    <title>Can You Get Disability for Depression? | Karma TMS Blog</title>
     <meta name="description"
         content="Complete guide to disability benefits for depression, including eligibility requirements, application process, and treatment options">
     <meta name="keywords"
         content="disability for depression, SSDI for depression, is depression a disability, mental health disability benefits, TMS therapy and disability, severe depression help">
-    <link rel="canonical" href="can-you-get-disability-for-depression.php">
+    <link rel="canonical" href="https://www.karmatms.com/can-you-get-disability-for-depression">
     <meta property="og:title" content="Can You Get Disability for Depression? Understanding Your Rights, Benefits, and Treatment Options | Karma TMS Blog">
     <meta property="og:description"
         content="Complete guide to disability benefits for depression, including eligibility requirements, application process, and treatment options">

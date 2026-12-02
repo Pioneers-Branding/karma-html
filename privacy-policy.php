@@ -8,6 +8,8 @@
     <meta name="description"
         content="Our Privacy Policy explains how Karma TMS collects, uses, and safeguards your personal and medical information, including SMS communication guidelines.">
 
+    <link rel="canonical" href="https://www.karmatms.com/privacy-policy">
+
     <?php include 'includes/header-links.php'; ?>
 </head>
 

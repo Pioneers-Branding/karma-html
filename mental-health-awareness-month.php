@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mental Health Awareness Month: Why It Matters More Than Ever | Karma TMS</title>
+    <title>Mental Health Awareness Month Guide | Karma TMS</title>
     <meta name="description"
-        content="Mental Health Awareness Month every May is a reminder that mental health is health. Learn why awareness matters, how to reduce stigma, and what resources are available.">
+        content="Mental Health Awareness Month highlights why mental health matters. Learn how to reduce stigma, spot warning signs, and find support.">
     <meta name="keywords"
         content="Mental Health Awareness Month, mental health month, mental health stigma, depression awareness, anxiety awareness, mental health resources, TMS therapy, Palm Springs mental health">
-    <link rel="canonical" href="mental-health-awareness-month.php">
+    <link rel="canonical" href="https://www.karmatms.com/mental-health-awareness-month">
     <meta property="og:title" content="Mental Health Awareness Month: Why It Matters More Than Ever | Karma TMS">
     <meta property="og:description"
         content="Mental Health Awareness Month every May is a reminder that mental health is health. Learn why awareness matters, how to reduce stigma, and what resources are available.">

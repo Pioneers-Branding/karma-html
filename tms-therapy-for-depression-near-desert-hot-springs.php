@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TMS Therapy for Depression Near Desert Hot Springs, CA | Karma TMS</title>
-    <meta name="description" content="Seeking TMS therapy for depression near Desert Hot Springs, CA? Visit our Palm Springs center just 18 mins away via Gene Autry Trail. FDA-cleared, no drugs, insurance covered.">
+    <title>TMS for Depression Near Desert Hot Springs | Karma TMS</title>
+    <meta name="description" content="TMS therapy for depression near Desert Hot Springs, CA — 18 minutes to our Palm Springs clinic. FDA-cleared, drug-free, insurance covered.">
     <meta name="keywords" content="tms therapy for depression near desert hot springs, desert hot springs depression doctor, non drug depression treatment dhs ca, psychiatrist near desert hot springs">
-    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-desert-hot-springs.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-desert-hot-springs">
     
     <meta property="og:title" content="TMS Therapy for Depression Near Desert Hot Springs, CA | Karma TMS">
     <meta property="og:description" content="Seeking TMS therapy for depression near Desert Hot Springs, CA? Visit our Palm Springs center just 18 mins away via Gene Autry Trail. FDA-cleared, no drugs, insurance covered.">
-    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-desert-hot-springs.php">
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-desert-hot-springs">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 

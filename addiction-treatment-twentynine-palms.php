@@ -6,10 +6,10 @@
     <title>Addiction Treatment Twentynine Palms | Dual Diagnosis | Karma TMS</title>
     <meta name="description" content="Dual diagnosis &amp; addiction recovery support in Twentynine Palms &amp; Morongo Basin. Outpatient TMS therapy to diminish cravings. TRICARE &amp; insurance accepted.">
     <meta name="keywords" content="addiction treatment Twentynine Palms, dual diagnosis 29 Palms, veteran substance recovery, alcohol addiction High Desert, TMS craving treatment">
-    <link rel="canonical" href="https://www.karmatms.com/addiction-treatment-twentynine-palms.php">
+    <link rel="canonical" href="https://www.karmatms.com/addiction-treatment-twentynine-palms">
     <meta property="og:title" content="Addiction Treatment Twentynine Palms | Dual Diagnosis | Karma TMS">
     <meta property="og:description" content="Dual diagnosis &amp; addiction recovery support in Twentynine Palms &amp; Morongo Basin. Outpatient TMS therapy to diminish cravings. TRICARE &amp; insurance accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/addiction-treatment-twentynine-palms.php">
+    <meta property="og:url" content="https://www.karmatms.com/addiction-treatment-twentynine-palms">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

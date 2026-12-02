@@ -8,6 +8,8 @@
     <meta name="description"
         content="Comprehensive scientific research supporting the efficacy and safety of TMS therapy. Peer-reviewed studies, FDA approvals, and clinical evidence.">
 
+    <link rel="canonical" href="https://www.karmatms.com/research">
+
     <?php include 'includes/header-links.php'; ?>
 
     <style>

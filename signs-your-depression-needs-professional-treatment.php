@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Signs Your Depression Needs Professional Treatment | Karma TMS</title>
     <meta name="description"
-        content="Not sure if your depression requires professional help? Learn the warning signs that your depression has crossed into a medical condition requiring expert care and treatment.">
+        content="Not sure if your depression needs professional help? Learn the warning signs that indicate it is time to seek expert psychiatric care.">
     <meta name="keywords"
         content="signs depression needs professional treatment, when to seek help for depression, severe depression symptoms, depression warning signs, mental health treatment Palm Springs, TMS for depression">
-    <link rel="canonical" href="https://karmatms.com/signs-your-depression-needs-professional-treatment.php">
+    <link rel="canonical" href="https://www.karmatms.com/signs-your-depression-needs-professional-treatment">
     <meta property="og:title" content="Signs Your Depression Needs Professional Treatment | Karma TMS">
     <meta property="og:description"
         content="Not sure if your depression requires professional help? Learn the warning signs that your depression has crossed into a medical condition requiring expert care.">

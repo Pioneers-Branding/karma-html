@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy for Depression in Rancho Mirage, CA | Karma TMS</title>
-    <meta name="description" content="Accredited TMS therapy for depression in Rancho Mirage, CA. Dr. Keerthy Sunder offers FDA-cleared MagVenture TMS on Bob Hope Dr. Covered by Medicare & commercial PPOs.">
+    <meta name="description" content="Accredited TMS therapy for depression in Rancho Mirage, CA on Bob Hope Dr. Led by Dr. Keerthy Sunder. Medicare &amp; commercial PPOs accepted.">
     <meta name="keywords" content="tms therapy for depression near rancho mirage, rancho mirage depression doctor, bob hope drive tms clinic, eisenhower area depression treatment rancho mirage">
-    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-rancho-mirage.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-rancho-mirage">
     
     <meta property="og:title" content="TMS Therapy for Depression in Rancho Mirage, CA | Karma TMS">
     <meta property="og:description" content="Accredited TMS therapy for depression in Rancho Mirage, CA. Dr. Keerthy Sunder offers FDA-cleared MagVenture TMS on Bob Hope Dr. Covered by Medicare & commercial PPOs.">
-    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-rancho-mirage.php">
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-rancho-mirage">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 

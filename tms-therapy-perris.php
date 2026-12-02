@@ -6,11 +6,11 @@
  <title>TMS Therapy in Perris, CA | Karma TMS – Rancho Mirage Hub</title>
  <meta name="description" content="Seeking TMS therapy near Perris? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving Riverside County. Board-certi...">
  <meta name="keywords" content="TMS therapy Perris, depression treatment Perris, psychiatrist near Perris, anxiety treatment Perris, mental health Perris CA, TMS Rancho Mirage hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-perris.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-perris">
  <meta property="og:title" content="TMS Therapy in Perris, CA | Karma TMS – Rancho Mirage Hub">
  <meta property="og:description" content="Seeking TMS therapy near Perris? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving Riverside County. Board-certi...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-perris.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-perris">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Perris, California">

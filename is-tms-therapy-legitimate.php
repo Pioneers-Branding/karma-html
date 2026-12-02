@@ -9,7 +9,7 @@
         content="Learn about the scientific evidence, FDA approval, and clinical legitimacy of TMS therapy. Discover why it is a trusted treatment for depression.">
     <meta name="keywords"
         content="Is TMS legitimate, TMS therapy FDA approval, TMS effectiveness, Transcranial Magnetic Stimulation research, depression treatment evidence, Karma TMS">
-    <link rel="canonical" href="is-tms-therapy-legitimate.php">
+    <link rel="canonical" href="https://www.karmatms.com/is-tms-therapy-legitimate">
     <meta property="og:title" content="Is TMS Therapy Legitimate? | Karma TMS Blog">
     <meta property="og:description"
         content="Explaining the legitimacy of TMS therapy outcomes. Is it FDA approved? What about success rates? Get the facts here.">

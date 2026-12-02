@@ -6,11 +6,11 @@
  <title>TMS Therapy in Cabazon, CA | Karma TMS – Palm Springs Hub</title>
  <meta name="description" content="Seeking TMS therapy near Cabazon? Karma TMS at Palm Springs offers FDA-approved treatment for depression, anxiety &amp; OCD serving Riverside County. Board-certi...">
  <meta name="keywords" content="TMS therapy Cabazon, depression treatment Cabazon, psychiatrist near Cabazon, anxiety treatment Cabazon, mental health Cabazon CA, TMS Palm Springs hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-cabazon.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-cabazon">
  <meta property="og:title" content="TMS Therapy in Cabazon, CA | Karma TMS – Palm Springs Hub">
  <meta property="og:description" content="Seeking TMS therapy near Cabazon? Karma TMS at Palm Springs offers FDA-approved treatment for depression, anxiety &amp; OCD serving Riverside County. Board-certi...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-cabazon.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-cabazon">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Cabazon, California">

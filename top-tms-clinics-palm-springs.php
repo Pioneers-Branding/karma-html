@@ -4,19 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Top 5 TMS Therapy Clinics in Palm Springs, CA (2025 Guide) | Karma TMS</title>
+    <title>Top 5 TMS Clinics in Palm Springs, CA | Karma TMS</title>
     <meta name="description"
-        content="Comparing the best TMS therapy clinics in Palm Springs, CA & the Coachella Valley? Our 2025 expert guide reviews the top 5 providers — including Karma TMS PC — on specialization, personalization, insurance, and patient outcomes.">
+        content="Comparing TMS clinics in Palm Springs, CA? Our guide reviews top Coachella Valley providers—including Karma TMS PC—on outcomes and insurance.">
     <meta name="keywords"
         content="TMS therapy Palm Springs, best TMS clinics Coachella Valley, depression treatment Palm Springs CA, TMS clinic near me Palm Springs, Karma TMS PC, brain stimulation therapy California, top TMS providers 2025, TMS for treatment resistant depression Palm Springs, mental health clinics Coachella Valley">
-    <link rel="canonical" href="https://www.karmatms.com/top-tms-clinics-palm-springs.php">
+    <link rel="canonical" href="https://www.karmatms.com/top-tms-clinics-palm-springs">
     <meta property="og:title" content="Top 5 TMS Therapy Clinics in Palm Springs, CA (2025 Guide) | Karma TMS">
     <meta property="og:description"
         content="Expert-reviewed guide to the best TMS therapy providers in Palm Springs and the Coachella Valley. Compare specialization, insurance coverage, and patient outcomes for 2025.">
     <meta property="og:image"
         content="/assets/images/img-95afa2479a54.png">
     <meta property="og:type" content="article">
-    <meta property="og:url" content="https://www.karmatms.com/top-tms-clinics-palm-springs.php">
+    <meta property="og:url" content="https://www.karmatms.com/top-tms-clinics-palm-springs">
     <meta property="article:published_time" content="2026-01-24">
     <meta property="article:modified_time" content="2026-03-16">
     <meta property="article:author" content="Dr. Keerthy Sunder">
@@ -734,7 +734,7 @@
                         <!-- Post 1: Four A's -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="/assets/images/img-bee8ae415c8f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img src="/assets/images/img-bee8ae415c8f.png" alt="The Four A's of Stress Management" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -750,7 +750,7 @@
                         <!-- Post 2: Social Media -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="/assets/images/img-ad8e84594761.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img src="/assets/images/img-ad8e84594761.png" alt="Social Media and Mental Wellbeing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -766,7 +766,7 @@
                         <!-- Post 3: Multiple Sessions -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="/assets/images/img-295dc00c0c2f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img src="/assets/images/img-295dc00c0c2f.png" alt="Why TMS Requires Multiple Sessions" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

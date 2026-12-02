@@ -9,7 +9,7 @@
         content="Is OCD a disability? Learn about OCD disability benefits, ADA coverage, severe OCD symptoms, and treatment options including TMS therapy.">
     <meta name="keywords"
         content="is ocd a disability, ocd disability benefits, is ocd covered under ada, obsessive compulsive disorder disability, severe ocd symptoms">
-    <link rel="canonical" href="is-ocd-a-disability.php">
+    <link rel="canonical" href="https://www.karmatms.com/is-ocd-a-disability">
     <meta property="og:title" content="Is OCD a Disability? ADA Rights, Benefits & Treatment Options">
     <meta property="og:description"
         content="Exploring OCD as a disability. Understand your rights under the ADA, how to qualify for benefits, and effective treatments for severe OCD.">
@@ -470,7 +470,7 @@
 
                 <!-- Author -->
                 <div class="bg-purple-50 border border-purple-100 rounded-xl p-8 mb-12 flex gap-8 items-start">
-                    <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" style="width:120px;height:120px;border-radius:50%" class="object-cover">
+                    <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" alt="Dr. Keerthy Sunder, Board-Certified Psychiatrist" style="width:120px;height:120px;border-radius:50%" class="object-cover">
                     <div>
                         <h4 class="text-2xl font-bold text-primary">Dr. Keerthy Sunder</h4>
                         <p class="text-gray-500 mb-4">Board-Certified Psychiatrist</p>

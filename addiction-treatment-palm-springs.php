@@ -6,10 +6,10 @@
     <title>Addiction Treatment Palm Springs CA | TMS Recovery | Karma TMS</title>
     <meta name="description" content="Dual diagnosis and addiction recovery in Palm Springs, CA. TMS therapy to curb substance cravings, treat underlying depression, and support lasting sobriety.">
     <meta name="keywords" content="addiction treatment Palm Springs CA, TMS craving reduction, dual diagnosis Palm Springs, alcohol addiction TMS therapy, sober living mental health">
-    <link rel="canonical" href="https://www.karmatms.com/addiction-treatment-palm-springs.php">
+    <link rel="canonical" href="https://www.karmatms.com/addiction-treatment-palm-springs">
     <meta property="og:title" content="Addiction Treatment Palm Springs CA | TMS Recovery | Karma TMS">
     <meta property="og:description" content="Dual diagnosis and addiction recovery in Palm Springs, CA. TMS therapy to curb substance cravings, treat underlying depression, and support lasting sobriety.">
-    <meta property="og:url" content="https://www.karmatms.com/addiction-treatment-palm-springs.php">
+    <meta property="og:url" content="https://www.karmatms.com/addiction-treatment-palm-springs">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

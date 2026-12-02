@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TMS Therapy Near Me in High Desert & Morongo Basin | Karma TMS 29 Palms</title>
-    <meta name="description" content="Seeking TMS therapy near you in the High Desert? Our Twentynine Palms center serves Yucca Valley, Joshua Tree, Landers, Morongo Valley, & the Marine Corps Combat Center. TRICARE accepted.">
+    <title>TMS Therapy Near Me in High Desert, CA | Karma TMS</title>
+    <meta name="description" content="TMS therapy near you in the High Desert. Our 29 Palms clinic serves Yucca Valley, Joshua Tree, Landers, and MCAGCC. TRICARE accepted.">
     <meta name="keywords" content="tms therapy near me high desert, tms near me yucca valley, tms near me 29 palms, tms clinic near me joshua tree, military tms near me tricare, ptsd tms morongo basin">
-    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-near-me-high-desert.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-near-me-high-desert">
     
     <meta property="og:title" content="TMS Therapy Near Me in High Desert & Morongo Basin | Karma TMS 29 Palms">
     <meta property="og:description" content="Seeking TMS therapy near you in the High Desert? Our Twentynine Palms center serves Yucca Valley, Joshua Tree, Landers, Morongo Valley, & the Marine Corps Combat Center. TRICARE accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-near-me-high-desert.php">
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-near-me-high-desert">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

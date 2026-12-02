@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy for Depression Near Indio, CA | Karma TMS</title>
-    <meta name="description" content="Find proven TMS therapy for depression near Indio, CA. Quick 18-minute drive via I-10 to our Rancho Mirage center. Board-certified psychiatric care, bilingual staff, Medicare.">
+    <meta name="description" content="Proven TMS therapy for depression near Indio, CA — 18 minutes via I-10 to Karma TMS Rancho Mirage. Board-certified care, Medicare accepted.">
     <meta name="keywords" content="tms therapy for depression near indio, indio depression doctor, treatment resistant depression indio ca, tms clinic east valley, psychiatric clinic near indio">
-    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-indio.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-indio">
     
     <meta property="og:title" content="TMS Therapy for Depression Near Indio, CA | Karma TMS">
     <meta property="og:description" content="Find proven TMS therapy for depression near Indio, CA. Quick 18-minute drive via I-10 to our Rancho Mirage center. Board-certified psychiatric care, bilingual staff, Medicare.">
-    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-indio.php">
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-indio">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 

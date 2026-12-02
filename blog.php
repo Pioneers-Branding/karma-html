@@ -8,6 +8,8 @@
     <meta name="description"
         content="Stay informed with the latest research, treatments, and expert insights in mental health care from our team of specialists at Karma TMS.">
 
+    <link rel="canonical" href="https://www.karmatms.com/blog">
+
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: Blog + CollectionPage -->

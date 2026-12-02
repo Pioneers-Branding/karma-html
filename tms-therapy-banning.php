@@ -6,11 +6,11 @@
  <title>TMS Therapy in Banning, CA | Karma TMS – Rancho Mirage Hub</title>
  <meta name="description" content="Seeking TMS therapy near Banning? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving Riverside County. Board-cert...">
  <meta name="keywords" content="TMS therapy Banning, depression treatment Banning, psychiatrist near Banning, anxiety treatment Banning, mental health Banning CA, TMS Rancho Mirage hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-banning.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-banning">
  <meta property="og:title" content="TMS Therapy in Banning, CA | Karma TMS – Rancho Mirage Hub">
  <meta property="og:description" content="Seeking TMS therapy near Banning? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving Riverside County. Board-cert...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-banning.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-banning">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Banning, California">

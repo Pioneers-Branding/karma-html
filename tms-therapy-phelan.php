@@ -6,11 +6,11 @@
  <title>TMS Therapy in Phelan, CA | Karma TMS – Twentynine Palms Hub</title>
  <meta name="description" content="TMS therapy for Phelan, CA — Karma TMS Twentynine Palms hub serves the High Desert with FDA-approved treatment for depression, OCD &amp; PTSD. All major insura...">
  <meta name="keywords" content="TMS therapy Phelan, depression treatment Phelan, psychiatrist near Phelan, anxiety treatment Phelan, mental health Phelan CA, TMS Twentynine Palms hub, FDA approved TMS san bernardino county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-phelan.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-phelan">
  <meta property="og:title" content="TMS Therapy in Phelan, CA | Karma TMS – Twentynine Palms Hub">
  <meta property="og:description" content="TMS therapy for Phelan, CA — Karma TMS Twentynine Palms hub serves the High Desert with FDA-approved treatment for depression, OCD &amp; PTSD. All major insura...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-phelan.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-phelan">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Phelan, California">

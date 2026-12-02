@@ -3,14 +3,14 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>TMS Therapy in Sun City Palm Desert, CA | Karma TMS – Rancho Mirage Hub</title>
+ <title>TMS Therapy in Sun City Palm Desert | Karma TMS</title>
  <meta name="description" content="TMS therapy near Sun City Palm Desert — Karma TMS Rancho Mirage hub offers Medicare-covered, non-pharmaceutical treatment for depression &amp; anxiety in River...">
  <meta name="keywords" content="TMS therapy Sun City Palm Desert, depression treatment Sun City Palm Desert, psychiatrist near Sun City Palm Desert, anxiety treatment Sun City Palm Desert, mental health Sun City Palm Desert CA, TMS Rancho Mirage hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-sun-city-palm-desert.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-sun-city-palm-desert">
  <meta property="og:title" content="TMS Therapy in Sun City Palm Desert, CA | Karma TMS – Rancho Mirage Hub">
  <meta property="og:description" content="TMS therapy near Sun City Palm Desert — Karma TMS Rancho Mirage hub offers Medicare-covered, non-pharmaceutical treatment for depression &amp; anxiety in River...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-sun-city-palm-desert.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-sun-city-palm-desert">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Sun City Palm Desert, California">

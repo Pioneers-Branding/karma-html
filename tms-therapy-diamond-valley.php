@@ -6,11 +6,11 @@
  <title>TMS Therapy in Diamond Valley, CA | Karma TMS – Rancho Mirage Hub</title>
  <meta name="description" content="TMS therapy for Diamond Valley, CA — Karma TMS Rancho Mirage hub brings FDA-approved depression &amp; anxiety treatment to Riverside County. No referral requir...">
  <meta name="keywords" content="TMS therapy Diamond Valley, depression treatment Diamond Valley, psychiatrist near Diamond Valley, anxiety treatment Diamond Valley, mental health Diamond Valley CA, TMS Rancho Mirage hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-diamond-valley.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-diamond-valley">
  <meta property="og:title" content="TMS Therapy in Diamond Valley, CA | Karma TMS – Rancho Mirage Hub">
  <meta property="og:description" content="TMS therapy for Diamond Valley, CA — Karma TMS Rancho Mirage hub brings FDA-approved depression &amp; anxiety treatment to Riverside County. No referral requir...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-diamond-valley.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-diamond-valley">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Diamond Valley, California">

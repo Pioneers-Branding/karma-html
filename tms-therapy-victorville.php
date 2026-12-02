@@ -6,11 +6,11 @@
  <title>TMS Therapy in Victorville, CA | Karma TMS – Twentynine Palms Hub</title>
  <meta name="description" content="FDA-approved TMS therapy for Victorville, CA — Karma TMS Twentynine Palms hub treats depression, anxiety &amp; OCD for San Bernardino County residents. Board-c...">
  <meta name="keywords" content="TMS therapy Victorville, depression treatment Victorville, psychiatrist near Victorville, anxiety treatment Victorville, mental health Victorville CA, TMS Twentynine Palms hub, FDA approved TMS san bernardino county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-victorville.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-victorville">
  <meta property="og:title" content="TMS Therapy in Victorville, CA | Karma TMS – Twentynine Palms Hub">
  <meta property="og:description" content="FDA-approved TMS therapy for Victorville, CA — Karma TMS Twentynine Palms hub treats depression, anxiety &amp; OCD for San Bernardino County residents. Board-c...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-victorville.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-victorville">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Victorville, California">

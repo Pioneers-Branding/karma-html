@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>How Long Does TMS Therapy Take to Work for Depression? | Karma TMS</title>
+    <title>How Long Does TMS Take to Work? Timeline | Karma TMS</title>
     <meta name="description"
         content="Wondering how long TMS therapy takes to work for depression? Learn about the timeline, what to expect week by week, and why results vary for each patient.">
     <meta name="keywords"
         content="how long does TMS therapy take to work, TMS therapy timeline, TMS depression results, when does TMS start working, TMS treatment duration, TMS Palm Springs">
-    <link rel="canonical" href="https://karmatms.com/how-long-does-tms-take-to-work-for-depression.php">
+    <link rel="canonical" href="https://www.karmatms.com/how-long-does-tms-take-to-work-for-depression">
     <meta property="og:title" content="How Long Does TMS Therapy Take to Work for Depression? | Karma TMS">
     <meta property="og:description"
         content="Wondering how long TMS therapy takes to work for depression? Learn about the timeline, what to expect week by week, and why results vary for each patient.">

@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Depression vs Burnout: How to Tell the Difference | Karma TMS</title>
     <meta name="description"
-        content="Depression vs burnout — they share symptoms but require very different treatments. Learn how to tell them apart and what to do if you think you have one or both.">
+        content="Depression vs. burnout share symptoms but require different treatments. Learn how to tell them apart and when to seek professional mental health care.">
     <meta name="keywords"
         content="depression vs burnout, difference between depression and burnout, burnout symptoms, depression symptoms, work burnout mental health, TMS for depression, Palm Springs mental health">
-    <link rel="canonical" href="https://karmatms.com/depression-vs-burnout.php">
+    <link rel="canonical" href="https://www.karmatms.com/depression-vs-burnout">
     <meta property="og:title" content="Depression vs Burnout: How to Tell the Difference | Karma TMS">
     <meta property="og:description"
         content="Depression and burnout overlap in many ways — but knowing which one you're dealing with is critical for getting the right treatment.">

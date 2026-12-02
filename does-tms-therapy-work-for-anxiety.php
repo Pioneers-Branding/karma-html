@@ -9,7 +9,7 @@
         content="Discover how TMS therapy can help treat anxiety disorders. Learn about the science, benefits, and effectiveness of this non-invasive treatment option.">
     <meta name="keywords"
         content="TMS therapy for anxiety, anxiety treatment, non-invasive anxiety treatment, TMS benefits, anxiety relief, mental health palm springs">
-    <link rel="canonical" href="does-tms-therapy-work-for-anxiety.php">
+    <link rel="canonical" href="https://www.karmatms.com/does-tms-therapy-work-for-anxiety">
     <meta property="og:title" content="Does TMS Therapy Work for Anxiety? | Karma TMS Blog">
     <meta property="og:description"
         content="Discover how TMS therapy can help treat anxiety disorders. Learn about the science, benefits, and effectiveness of this non-invasive treatment option.">

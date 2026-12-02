@@ -9,7 +9,7 @@
         content="Learn about the factors that influence the cost of TMS therapy in the US, including insurance coverage, treatment protocols, and why it's a valuable investment in your mental health.">
     <meta name="keywords"
         content="TMS therapy cost US, TMS insurance coverage, affordable TMS therapy, depression treatment cost, Medicare TMS coverage">
-    <link rel="canonical" href="https://karmatms.com/how-much-does-tms-therapy-cost-in-the-us.php">
+    <link rel="canonical" href="https://www.karmatms.com/how-much-does-tms-therapy-cost-in-the-us">
     <meta property="og:title" content="How Much Does TMS Therapy Cost in the US? | Karma TMS">
     <meta property="og:description"
         content="Learn about the factors that influence the cost of TMS therapy in the US, including insurance coverage, treatment protocols, and why it's a valuable investment in your mental health.">

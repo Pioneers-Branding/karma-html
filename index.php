@@ -21,12 +21,12 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TMS Therapy California | Karma TMS PC – Palm Springs & Coachella Valley</title>
+    <title>TMS Therapy California | Karma TMS – Palm Springs</title>
     <meta name="description"
-        content="Karma TMS PC is California's trusted TMS therapy clinic, serving Palm Springs, Rancho Mirage, and the greater Coachella Valley. FDA-cleared treatment for depression, anxiety, OCD & PTSD with expert, personalized care.">
+        content="Karma TMS PC offers FDA-cleared TMS therapy for depression, anxiety, OCD &amp; PTSD in Palm Springs, Rancho Mirage, and the Coachella Valley.">
     <meta name="keywords"
         content="TMS therapy California, mental health clinic California, TMS therapy Palm Springs, depression treatment California, TMS clinic Coachella Valley, psychiatrist California, mental health counselors Palm Springs CA, TMS for depression California, anxiety treatment California, Karma TMS PC">
-    <link rel="canonical" href="index.php">
+    <link rel="canonical" href="https://www.karmatms.com/">
     <meta property="og:title" content="TMS Therapy California | Karma TMS PC – Palm Springs & Coachella Valley">
     <meta property="og:description"
         content="California's leading TMS therapy clinic. FDA-cleared, non-invasive treatment for depression, anxiety, OCD and PTSD. Serving Palm Springs, Rancho Mirage & Twentynine Palms.">

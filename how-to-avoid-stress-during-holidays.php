@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>How to Avoid Stress During Holidays | Karma TMS Blog</title>
     <meta name="description"
-        content="Discover 7 practical, evidence-based strategies to manage stress and anxiety during the holiday season. Learn how to navigate financial pressure, family dynamics, and self-care.">
+        content="Discover 7 evidence-based strategies to manage holiday stress and anxiety. Learn how to handle financial pressure, family dynamics, and self-care.">
     <meta name="keywords"
         content="holiday stress, managing anxiety, mental health tips, holiday depression, self-care, mental wellness palm springs, karma tms">
-    <link rel="canonical" href="how-to-avoid-stress-during-holidays.php">
+    <link rel="canonical" href="https://www.karmatms.com/how-to-avoid-stress-during-holidays">
     <meta property="og:title" content="How to Avoid Stress During Holidays | Karma TMS Blog">
     <meta property="og:description"
         content="Discover 7 practical, evidence-based strategies to manage stress and anxiety during the holiday season. Learn how to navigate financial pressure, family dynamics, and self-care.">

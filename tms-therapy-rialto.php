@@ -6,11 +6,11 @@
  <title>TMS Therapy in Rialto, CA | Karma TMS – Rancho Mirage Hub</title>
  <meta name="description" content="Seeking TMS therapy near Rialto? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving San Bernardino County. Board-...">
  <meta name="keywords" content="TMS therapy Rialto, depression treatment Rialto, psychiatrist near Rialto, anxiety treatment Rialto, mental health Rialto CA, TMS Rancho Mirage hub, FDA approved TMS san bernardino county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-rialto.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-rialto">
  <meta property="og:title" content="TMS Therapy in Rialto, CA | Karma TMS – Rancho Mirage Hub">
  <meta property="og:description" content="Seeking TMS therapy near Rialto? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving San Bernardino County. Board-...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-rialto.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-rialto">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Rialto, California">

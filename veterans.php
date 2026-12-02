@@ -8,6 +8,8 @@
     <meta name="description"
         content="Specialized TMS therapy for veterans and military personnel. PTSD treatment, depression care near Marine Corps Base. TRICARE accepted.">
 
+    <link rel="canonical" href="https://www.karmatms.com/veterans">
+
     <?php include 'includes/header-links.php'; ?>
 </head>
 

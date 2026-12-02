@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy for Depression Near La Quinta, CA | Karma TMS</title>
-    <meta name="description" content="Looking for TMS therapy for depression near La Quinta, CA? Rediscover energy and emotional vitality 16 mins away at our Rancho Mirage center. Covered by Medicare.">
+    <meta name="description" content="TMS therapy for depression near La Quinta, CA. Non-drug depression care 16 minutes away at our Rancho Mirage clinic. Covered by Medicare.">
     <meta name="keywords" content="tms therapy for depression near la quinta, la quinta depression clinic, pga west depression treatment, non drug tms therapy la quinta ca, medicare depression treatment">
-    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-la-quinta.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-la-quinta">
     
     <meta property="og:title" content="TMS Therapy for Depression Near La Quinta, CA | Karma TMS">
     <meta property="og:description" content="Looking for TMS therapy for depression near La Quinta, CA? Rediscover energy and emotional vitality 16 mins away at our Rancho Mirage center. Covered by Medicare.">
-    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-la-quinta.php">
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-la-quinta">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 

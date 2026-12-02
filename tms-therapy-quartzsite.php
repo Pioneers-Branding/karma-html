@@ -6,11 +6,11 @@
  <title>TMS Therapy in Quartzsite, CA | Karma TMS – Twentynine Palms Hub</title>
  <meta name="description" content="TMS therapy for Quartzsite residents — Karma TMS Twentynine Palms hub brings FDA-approved psychiatric care to La Paz County, AZ. Depression, anxiety &amp; PTSD...">
  <meta name="keywords" content="TMS therapy Quartzsite, depression treatment Quartzsite, psychiatrist near Quartzsite, anxiety treatment Quartzsite, mental health Quartzsite CA, TMS Twentynine Palms hub, FDA approved TMS la paz county, az">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-quartzsite.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-quartzsite">
  <meta property="og:title" content="TMS Therapy in Quartzsite, CA | Karma TMS – Twentynine Palms Hub">
  <meta property="og:description" content="TMS therapy for Quartzsite residents — Karma TMS Twentynine Palms hub brings FDA-approved psychiatric care to La Paz County, AZ. Depression, anxiety &amp; PTSD...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-quartzsite.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-quartzsite">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Quartzsite, California">

@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>What Is PrTMS & How Does It Work? A Complete Guide | Karma TMS</title>
     <meta name="description"
-        content="Discover PrTMS (Personalized Repetitive Transcranial Magnetic Stimulation), a non-invasive, drug-free mental health treatment in Palm Springs. Learn how it works, what conditions it treats, and how it differs from traditional TMS.">
+        content="Discover PrTMS (Personalized rTMS), a non-invasive, drug-free brain stimulation treatment in Palm Springs tailored to your qEEG brain patterns.">
     <meta name="keywords"
         content="What Is PrTMS, How Does PrTMS Work, Personalized Repetitive Transcranial Magnetic Stimulation, PrTMS vs TMS, drug-free depression treatment, Palm Springs mental health, qEEG brain mapping">
-    <link rel="canonical" href="what-is-prtms.php">
+    <link rel="canonical" href="https://www.karmatms.com/what-is-prtms">
     <meta property="og:title" content="What Is PrTMS & How Does It Work? A Complete Guide | Karma TMS">
     <meta property="og:description"
         content="Discover PrTMS (Personalized Repetitive Transcranial Magnetic Stimulation), a non-invasive, drug-free mental health treatment in Palm Springs. Learn how it works, what conditions it treats, and how it differs from traditional TMS.">

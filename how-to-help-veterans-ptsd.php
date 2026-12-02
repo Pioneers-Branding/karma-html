@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>How to Help Veterans with PTSD: Therapy, TMS, and Beyond | Karma TMS Blog</title>
+    <title>How to Help Veterans with PTSD | Karma TMS Blog</title>
     <meta name="description"
         content="Learn practical ways to support veterans with PTSD. Discover recognizing symptoms, effective communication strategies, and treatment options like TMS therapy.">
     <meta name="keywords"
         content="veterans PTSD support, help veteran with PTSD, PTSD symptoms in veterans, TMS for PTSD, mental health palm springs, karma tms, veteran mental health">
-    <link rel="canonical" href="how-to-help-veterans-ptsd.php">
+    <link rel="canonical" href="https://www.karmatms.com/how-to-help-veterans-ptsd">
     <meta property="og:title" content="How to Help Veterans with PTSD: Therapy, TMS, and Beyond | Karma TMS Blog">
     <meta property="og:description"
         content="Learn practical ways to support veterans with PTSD. Discover recognizing symptoms, effective communication strategies, and treatment options like TMS therapy.">

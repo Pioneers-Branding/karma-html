@@ -9,7 +9,7 @@
         content="What really happens inside your brain during a TMS session? We break down the neuroscience — from the magnetic pulse to the synaptic change — in plain English.">
     <meta name="keywords"
         content="what happens during TMS therapy, TMS brain science, how TMS works, transcranial magnetic stimulation neuroscience, TMS session experience, TMS prefrontal cortex, Palm Springs TMS">
-    <link rel="canonical" href="your-brain-on-tms.php">
+    <link rel="canonical" href="https://www.karmatms.com/your-brain-on-tms">
     <meta property="og:title" content="Your Brain on TMS: What Actually Happens During Those 20 Minutes">
     <meta property="og:description"
         content="A board-certified psychiatrist explains exactly what happens in your brain during a 20-minute TMS session — from the magnetic pulse to synaptic change.">
@@ -666,7 +666,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col">
                             <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 shrink-0">
-                                <img src="images/blog/why-tms-works-when-antidepressants-dont-banner.png" class="w-full h-full object-cover">
+                                <img src="images/blog/why-tms-works-when-antidepressants-dont-banner.png" alt="Why TMS Works When Antidepressants Don't" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -680,7 +680,7 @@
                         </div>
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col">
                             <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 shrink-0">
-                                <img src="/assets/images/img-cbff17e75158.jpg" class="w-full h-full object-cover">
+                                <img src="/assets/images/img-cbff17e75158.jpg" alt="What Is PrTMS?" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -694,7 +694,7 @@
                         </div>
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col">
                             <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 shrink-0">
-                                <img src="/assets/images/img-47a17a2656ac.png" class="w-full h-full object-cover">
+                                <img src="/assets/images/img-47a17a2656ac.png" alt="Is TMS Therapy Safe?" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">

@@ -3,14 +3,14 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>TMS Therapy in Apple Valley, CA | Karma TMS – Twentynine Palms Hub</title>
+ <title>TMS Therapy in Apple Valley, CA | Karma TMS</title>
  <meta name="description" content="Seeking TMS therapy near Apple Valley? Karma TMS at Twentynine Palms offers FDA-approved treatment for depression, anxiety &amp; OCD serving San Bernardino Count...">
  <meta name="keywords" content="TMS therapy Apple Valley, depression treatment Apple Valley, psychiatrist near Apple Valley, anxiety treatment Apple Valley, mental health Apple Valley CA, TMS Twentynine Palms hub, FDA approved TMS san bernardino county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-apple-valley.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-apple-valley">
  <meta property="og:title" content="TMS Therapy in Apple Valley, CA | Karma TMS – Twentynine Palms Hub">
  <meta property="og:description" content="Seeking TMS therapy near Apple Valley? Karma TMS at Twentynine Palms offers FDA-approved treatment for depression, anxiety &amp; OCD serving San Bernardino Count...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-apple-valley.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-apple-valley">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Apple Valley, California">

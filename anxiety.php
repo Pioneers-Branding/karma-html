@@ -10,6 +10,8 @@
     <meta name="keywords"
         content="TMS anxiety treatment Palm Springs, anxiety treatment Coachella Valley, TMS for anxiety, anxiety treatment without medication, Karma TMS">
 
+    <link rel="canonical" href="https://www.karmatms.com/anxiety">
+
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: MedicalCondition + MedicalTherapy -->

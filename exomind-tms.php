@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
     <title>Exomind TMS Rancho Mirage | Unlock Your Brain's Potential at BraintuneTMS</title>
     <meta name="description"
         content="Experience Exomind TMS at BraintuneTMS Rancho Mirage - Advanced ExoTMS&trade; technology for brain fog, burnout, and cognitive enhancement. 30-minute sessions, FDA-cleared for MDD.">

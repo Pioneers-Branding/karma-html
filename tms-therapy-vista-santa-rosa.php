@@ -3,14 +3,14 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>TMS Therapy in Vista Santa Rosa, CA | Karma TMS – Palm Springs Hub</title>
+ <title>TMS Therapy in Vista Santa Rosa, CA | Karma TMS</title>
  <meta name="description" content="TMS therapy for Vista Santa Rosa, CA — Karma TMS Palm Springs hub brings FDA-approved depression &amp; anxiety treatment to Riverside County. No referral requi...">
  <meta name="keywords" content="TMS therapy Vista Santa Rosa, depression treatment Vista Santa Rosa, psychiatrist near Vista Santa Rosa, anxiety treatment Vista Santa Rosa, mental health Vista Santa Rosa CA, TMS Palm Springs hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-vista-santa-rosa.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-vista-santa-rosa">
  <meta property="og:title" content="TMS Therapy in Vista Santa Rosa, CA | Karma TMS – Palm Springs Hub">
  <meta property="og:description" content="TMS therapy for Vista Santa Rosa, CA — Karma TMS Palm Springs hub brings FDA-approved depression &amp; anxiety treatment to Riverside County. No referral requi...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-vista-santa-rosa.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-vista-santa-rosa">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Vista Santa Rosa, California">

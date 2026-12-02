@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy for Depression in Palm Springs, CA | Karma TMS</title>
-    <meta name="description" content="Looking for TMS therapy for depression in Palm Springs, CA? Visit Karma TMS on Paseo Dorotea for compassionate, non-drug depression relief. Schedule your free evaluation.">
+    <meta name="description" content="TMS therapy for depression in Palm Springs, CA. Visit Karma TMS on Paseo Dorotea for non-drug depression relief. Schedule a free evaluation.">
     <meta name="keywords" content="tms therapy for depression near palm springs, palm springs depression specialist, tms clinic paseo dorotea palm springs, psychiatrist palm springs depression">
-    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-palm-springs.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-palm-springs">
     
     <meta property="og:title" content="TMS Therapy for Depression in Palm Springs, CA | Karma TMS">
     <meta property="og:description" content="Looking for TMS therapy for depression in Palm Springs, CA? Visit Karma TMS on Paseo Dorotea for compassionate, non-drug depression relief. Schedule your free evaluation.">
-    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-palm-springs.php">
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-palm-springs">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 

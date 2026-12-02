@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy for Depression Near Landers, CA | Karma TMS</title>
-    <meta name="description" content="Seeking TMS therapy for depression near Landers, CA? Our Twentynine Palms clinic is less than 30 mins away via Reche Rd. Non-drug psychiatric care covered by Medicare.">
+    <meta name="description" content="TMS therapy for depression near Landers, CA. Our Twentynine Palms clinic is under 30 minutes away via Reche Rd. Medicare &amp; TRICARE accepted.">
     <meta name="keywords" content="tms therapy for depression near landers ca, landers depression treatment, high desert non medication tms, integratron area mental health">
-    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-landers.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-landers">
     
     <meta property="og:title" content="TMS Therapy for Depression Near Landers, CA | Karma TMS">
     <meta property="og:description" content="Seeking TMS therapy for depression near Landers, CA? Our Twentynine Palms clinic is less than 30 mins away via Reche Rd. Non-drug psychiatric care covered by Medicare.">
-    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-landers.php">
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-landers">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 

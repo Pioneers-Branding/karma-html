@@ -8,12 +8,12 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Classical Indian Music and the Brain: Neuroscience, Relaxation & Brain Health | Karma TMS Blog</title>
+    <title>Classical Indian Music &amp; the Brain | Karma TMS Blog</title>
     <meta name="description"
-        content="Karma TMS and the Sunder Foundation explore what happens inside the brain when centuries-old Indian musical traditions meet modern neuroscience and EEG brain mapping.">
+        content="Karma TMS and the Sunder Foundation explore how classical Indian music affects the brain, stress regulation, and relaxation using EEG insights.">
     <meta name="keywords"
         content="classical Indian music brain, neuroscience of music, EEG brain mapping music, alpha brain waves music, relaxation and brain health, Karma TMS, Sunder Foundation, Dr Cameron Good, Dr Keerthy Sunder, Hindustani Carnatic music brain">
-    <link rel="canonical" href="https://www.karmatms.com/classical-indian-music-and-the-brain.php">
+    <link rel="canonical" href="https://www.karmatms.com/classical-indian-music-and-the-brain">
     <meta property="og:title" content="Classical Indian Music and the Brain: Exploring the Neuroscience of Music, Relaxation and Brain Health">
     <meta property="og:description"
         content="Karma TMS and the Sunder Foundation explore what happens inside the human brain when centuries-old Indian musical traditions meet modern neuroscience and live EEG brain mapping.">

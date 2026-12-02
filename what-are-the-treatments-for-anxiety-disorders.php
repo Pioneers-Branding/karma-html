@@ -7,12 +7,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>What Are the Treatments for Anxiety Disorders? A Complete Guide | Karma TMS</title>
+    <title>Treatments for Anxiety Disorders: Guide | Karma TMS</title>
     <meta name="description"
-        content="Discover the most effective treatments for anxiety disorders, including cognitive behavioral therapy (CBT), medications, and innovative options like TMS therapy.">
+        content="Discover effective treatments for anxiety disorders, including CBT, medication management, and non-invasive TMS therapy at Karma TMS.">
     <meta name="keywords"
         content="treatments for anxiety disorders, anxiety treatment, TMS for anxiety, CBT for anxiety, anxiety medication, generalized anxiety disorder treatment, panic disorder treatment">
-    <link rel="canonical" href="what-are-the-treatments-for-anxiety-disorders.php">
+    <link rel="canonical" href="https://www.karmatms.com/what-are-the-treatments-for-anxiety-disorders">
     <meta property="og:title" content="What Are the Treatments for Anxiety Disorders? A Complete Guide | Karma TMS">
     <meta property="og:description"
         content="Discover the most effective treatments for anxiety disorders, including cognitive behavioral therapy (CBT), medications, and innovative options like TMS therapy.">

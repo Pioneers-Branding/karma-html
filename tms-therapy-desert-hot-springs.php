@@ -3,14 +3,14 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>TMS Therapy in Desert Hot Springs, CA | Karma TMS – Palm Springs Hub</title>
+ <title>TMS Therapy in Desert Hot Springs, CA | Karma TMS</title>
  <meta name="description" content="TMS therapy near Desert Hot Springs, CA — Karma TMS serves Coachella Valley residents from our Palm Springs hub. FDA-approved treatment for depression &amp; an...">
  <meta name="keywords" content="TMS therapy Desert Hot Springs, depression treatment Desert Hot Springs, psychiatrist near Desert Hot Springs, anxiety treatment Desert Hot Springs, mental health Desert Hot Springs CA, TMS Palm Springs hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-desert-hot-springs.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-desert-hot-springs">
  <meta property="og:title" content="TMS Therapy in Desert Hot Springs, CA | Karma TMS – Palm Springs Hub">
  <meta property="og:description" content="TMS therapy near Desert Hot Springs, CA — Karma TMS serves Coachella Valley residents from our Palm Springs hub. FDA-approved treatment for depression &amp; an...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-desert-hot-springs.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-desert-hot-springs">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Desert Hot Springs, California">

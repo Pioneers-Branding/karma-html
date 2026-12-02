@@ -9,7 +9,7 @@
         content="Is TMS shock therapy? Discover the truth about Transcranial Magnetic Stimulation, how it differs from ECT, and why it's a safe, non-invasive treatment for depression.">
     <meta name="keywords"
         content="is TMS shock therapy, TMS vs ECT, transcranial magnetic stimulation, TMS side effects, ECT vs TMS, TMS depression treatment, TMS therapy safety">
-    <link rel="canonical" href="is-tms-shock-therapy.php">
+    <link rel="canonical" href="https://www.karmatms.com/is-tms-shock-therapy">
     <meta property="og:title" content="Is TMS Shock Therapy? The Truth About TMS vs. ECT | Karma TMS">
     <meta property="og:description"
         content="Is TMS shock therapy? Discover the truth about Transcranial Magnetic Stimulation, how it differs from ECT, and why it's a safe, non-invasive treatment for depression.">

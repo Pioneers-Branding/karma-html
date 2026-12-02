@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TMS Therapy Pros and Cons: A Complete Patient Guide | Karma TMS Blog</title>
+    <title>TMS Therapy Pros and Cons: Patient Guide | Karma TMS</title>
     <meta name="description"
         content="Discover the comprehensive pros and cons of TMS therapy. Compare benefits, side effects, costs, and commitment to decide if TMS is right for you.">
     <meta name="keywords"
         content="TMS therapy pros and cons, benefits of TMS, side effects of TMS, TMS vs antidepressants, is TMS worth it">
-    <link rel="canonical" href="tms-therapy-pros-and-cons.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-pros-and-cons">
     <meta property="og:title" content="TMS Therapy Pros and Cons: A Complete Patient Guide | Karma TMS Blog">
     <meta property="og:description"
         content="Discover the comprehensive pros and cons of TMS therapy. Compare benefits, side effects, costs, and commitment to decide if TMS is right for you.">

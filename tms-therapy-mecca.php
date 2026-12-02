@@ -6,11 +6,11 @@
  <title>TMS Therapy in Mecca, CA | Karma TMS – Palm Springs Hub</title>
  <meta name="description" content="TMS therapy for Mecca, CA — Karma TMS Palm Springs hub brings FDA-approved depression &amp; anxiety treatment to Riverside County. No referral required. All ma...">
  <meta name="keywords" content="TMS therapy Mecca, depression treatment Mecca, psychiatrist near Mecca, anxiety treatment Mecca, mental health Mecca CA, TMS Palm Springs hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-mecca.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-mecca">
  <meta property="og:title" content="TMS Therapy in Mecca, CA | Karma TMS – Palm Springs Hub">
  <meta property="og:description" content="TMS therapy for Mecca, CA — Karma TMS Palm Springs hub brings FDA-approved depression &amp; anxiety treatment to Riverside County. No referral required. All ma...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-mecca.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-mecca">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Mecca, California">

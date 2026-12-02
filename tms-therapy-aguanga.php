@@ -6,11 +6,11 @@
  <title>TMS Therapy in Aguanga, CA | Karma TMS – Rancho Mirage Hub</title>
  <meta name="description" content="TMS therapy for Aguanga, CA — Karma TMS Rancho Mirage hub brings FDA-approved depression &amp; anxiety treatment to Riverside County. No referral required. All...">
  <meta name="keywords" content="TMS therapy Aguanga, depression treatment Aguanga, psychiatrist near Aguanga, anxiety treatment Aguanga, mental health Aguanga CA, TMS Rancho Mirage hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-aguanga.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-aguanga">
  <meta property="og:title" content="TMS Therapy in Aguanga, CA | Karma TMS – Rancho Mirage Hub">
  <meta property="og:description" content="TMS therapy for Aguanga, CA — Karma TMS Rancho Mirage hub brings FDA-approved depression &amp; anxiety treatment to Riverside County. No referral required. All...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-aguanga.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-aguanga">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Aguanga, California">

@@ -9,7 +9,7 @@
         content="Wondering if TMS therapy is worth it? We provide a transparent, no-hype review of costs, effectiveness, side effects, and long-term results to help you decide.">
     <meta name="keywords"
         content="is tms therapy worth it, tms therapy effectiveness, cost of tms therapy, tms side effects, tms pros and cons, tms therapy review, depression treatment palm springs">
-    <link rel="canonical" href="is-tms-therapy-worth-it.php">
+    <link rel="canonical" href="https://www.karmatms.com/is-tms-therapy-worth-it">
     <meta property="og:title" content="Is TMS Therapy Worth It? A Transparent Review | Karma TMS">
     <meta property="og:description"
         content="Wondering if TMS therapy is worth it? We provide a transparent, no-hype review of costs, effectiveness, side effects, and long-term results to help you decide.">

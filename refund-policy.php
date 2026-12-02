@@ -8,6 +8,8 @@
     <meta name="description"
         content="Transparent refund policies for KarmaTMS services including consultations, TMS treatments, and brain mapping.">
 
+    <link rel="canonical" href="https://www.karmatms.com/refund-policy">
+
     <?php include 'includes/header-links.php'; ?>
 </head>
 

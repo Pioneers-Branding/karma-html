@@ -8,6 +8,8 @@
     <meta name="description"
         content="Our Terms & Conditions govern the use of the Karma TMS website and services, including SMS communication terms and guidelines.">
 
+    <link rel="canonical" href="https://www.karmatms.com/terms-conditions">
+
     <?php include 'includes/header-links.php'; ?>
 </head>
 

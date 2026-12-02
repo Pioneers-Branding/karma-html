@@ -8,6 +8,8 @@
     <meta name="description"
         content="Karma TMS PC offers advanced TMS Therapy in Palm Springs to treat depression and anxiety safely, helping you achieve lasting mental wellness and balance.">
 
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy">
+
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: MedicalTherapy + MedicalProcedure -->

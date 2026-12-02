@@ -12,6 +12,7 @@
     <!-- End Google Tag Manager -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
     <title>Thank You | KarmaTMS Mental Health Center</title>
     <meta name="description"
         content="Thank you for contacting KarmaTMS. We have received your message and will be in touch shortly.">

@@ -8,6 +8,8 @@
     <meta name="description"
         content="Meet our expert team of board-certified psychiatrists, mental health professionals, and support staff dedicated to your mental wellness journey at Karma TMS.">
 
+    <link rel="canonical" href="https://www.karmatms.com/team">
+
     <?php include 'includes/header-links.php'; ?>
 </head>
 

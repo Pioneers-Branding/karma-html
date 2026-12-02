@@ -6,11 +6,11 @@
     <title>TMS Therapy for Depression Near Palm Desert, CA | Karma TMS</title>
     <meta name="description" content="Searching for TMS therapy for depression near Palm Desert, CA? Karma TMS at nearby Rancho Mirage provides FDA-cleared, non-drug relief 6 mins from El Paseo.">
     <meta name="keywords" content="tms therapy for depression near palm desert, depression tms clinic palm desert ca, treatment resistant depression palm desert, psychiatrist palm desert depression, non medication depression relief coachella valley">
-    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-palm-desert.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-palm-desert">
     
     <meta property="og:title" content="TMS Therapy for Depression Near Palm Desert, CA | Karma TMS">
     <meta property="og:description" content="Searching for TMS therapy for depression near Palm Desert, CA? Karma TMS at nearby Rancho Mirage provides FDA-cleared, non-drug relief 6 mins from El Paseo.">
-    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-palm-desert.php">
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-palm-desert">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 

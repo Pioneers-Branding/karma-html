@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Is TMS Therapy Permanent? | Karma TMS Blog</title>
     <meta name="description"
-        content="Discover the long-term effectiveness of TMS therapy. Learn about remission rates, maintenance sessions, and whether TMS provides permanent relief for depression.">
+        content="Discover the long-term effectiveness of TMS therapy. Learn about remission rates, maintenance sessions, and lasting depression relief at Karma TMS.">
     <meta name="keywords"
         content="Is TMS permanent, TMS therapy duration, TMS maintenance sessions, depression remission, long-term mental health relief, TMS Palm Springs">
-    <link rel="canonical" href="is-tms-therapy-permanent.php">
+    <link rel="canonical" href="https://www.karmatms.com/is-tms-therapy-permanent">
     <meta property="og:title" content="Is TMS Therapy Permanent? | Karma TMS Blog">
     <meta property="og:description"
         content="Explaining the durability of TMS therapy results. Does it last forever? What about maintenance? Get the facts here.">

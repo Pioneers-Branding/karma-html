@@ -6,8 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OCD Treatment & TMS Therapy in Palm Springs | Karma TMS</title>
     <meta name="description"
-        content="Expert OCD treatment and FDA-cleared TMS therapy in Palm Springs. Personalized, non-invasive therapy to help you manage OCD symptoms and regain control of your life.">
+        content="Expert OCD treatment and FDA-cleared TMS therapy in Palm Springs. Personalized, non-invasive care to reduce OCD symptoms and regain control.">
     <meta name="keywords" content="OCD treatment Palm Springs, TMS for OCD, OCD therapist Palm Springs CA, OCD expert Coachella Valley, Karma TMS">
+
+    <link rel="canonical" href="https://www.karmatms.com/ocd">
 
     <?php include 'includes/header-links.php'; ?>
 

@@ -6,10 +6,10 @@
     <title>Anxiety Treatment Palm Desert CA | Non-Drug TMS | Karma TMS</title>
     <meta name="description" content="Proven anxiety treatment serving Palm Desert, CA. Non-invasive TMS therapy just 8 minutes away at our Rancho Mirage clinic. Insurance accepted.">
     <meta name="keywords" content="anxiety treatment Palm Desert CA, TMS therapy for anxiety Palm Desert, social anxiety therapy Coachella Valley, psychiatrist Palm Desert">
-    <link rel="canonical" href="https://www.karmatms.com/anxiety-treatment-palm-desert.php">
+    <link rel="canonical" href="https://www.karmatms.com/anxiety-treatment-palm-desert">
     <meta property="og:title" content="Anxiety Treatment Palm Desert CA | Non-Drug TMS | Karma TMS">
     <meta property="og:description" content="Proven anxiety treatment serving Palm Desert, CA. Non-invasive TMS therapy just 8 minutes away at our Rancho Mirage clinic. Insurance accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/anxiety-treatment-palm-desert.php">
+    <meta property="og:url" content="https://www.karmatms.com/anxiety-treatment-palm-desert">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

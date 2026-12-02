@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PrTMS Twentynine Palms | Military &amp; Veteran Brain Care | Karma TMS</title>
-    <meta name="description" content="qEEG-guided PrTMS therapy in Twentynine Palms &amp; Morongo Basin. Personalized brain stimulation for veterans, military personnel, and civilians. Call (760) 760-5675.">
+    <title>PrTMS Twentynine Palms | Veteran Care | Karma TMS</title>
+    <meta name="description" content="qEEG-guided PrTMS therapy in Twentynine Palms &amp; Morongo Basin for veterans, military personnel, and civilians. Call (760) 760-5675.">
     <meta name="keywords" content="PrTMS Twentynine Palms, personalized TMS High Desert, veteran brain mapping 29 Palms, military concussion therapy, TRICARE PrTMS">
-    <link rel="canonical" href="https://www.karmatms.com/prtms-twentynine-palms.php">
+    <link rel="canonical" href="https://www.karmatms.com/prtms-twentynine-palms">
     <meta property="og:title" content="PrTMS Twentynine Palms | Military &amp; Veteran Brain Care | Karma TMS">
     <meta property="og:description" content="qEEG-guided PrTMS therapy in Twentynine Palms &amp; Morongo Basin. Personalized brain stimulation for veterans, military personnel, and civilians. Call (760) 760-5675.">
-    <meta property="og:url" content="https://www.karmatms.com/prtms-twentynine-palms.php">
+    <meta property="og:url" content="https://www.karmatms.com/prtms-twentynine-palms">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

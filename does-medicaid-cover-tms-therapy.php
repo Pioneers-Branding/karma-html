@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Does Medicaid Cover TMS Therapy? A Complete Guide 2026 | Karma TMS</title>
+    <title>Does Medicaid Cover TMS Therapy? 2026 Guide | Karma TMS</title>
     <meta name="description"
         content="Uncover the truth about Medicaid coverage for TMS therapy. Learn about eligibility, requirements, and how to get approved for treatment in Palm Springs.">
     <meta name="keywords"
         content="medicaid tms coverage, does medicaid pay for tms, tms therapy depression medicaid, medi-cal tms coverage, mental health medicaid palm springs">
-    <link rel="canonical" href="does-medicaid-cover-tms-therapy.php">
+    <link rel="canonical" href="https://www.karmatms.com/does-medicaid-cover-tms-therapy">
     <meta property="og:title" content="Does Medicaid Cover TMS Therapy? A Complete Guide 2026 | Karma TMS">
     <meta property="og:description"
         content="Uncover the truth about Medicaid coverage for TMS therapy. Learn about eligibility, requirements, and how to get approved.">

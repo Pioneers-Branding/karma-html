@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>How Does ADHD Treatment Work? | Karma TMS Blog</title>
     <meta name="description"
-        content="Understand the comprehensive approach to ADHD treatment, including medication, behavioral therapy, and innovative options like TMS. Learn how to manage symptoms effectively.">
+        content="Understand comprehensive ADHD treatment, including medication, behavioral therapy, and innovative options like TMS to manage focus and daily symptoms.">
     <meta name="keywords"
         content="ADHD treatment, adult ADHD, ADHD medication, behavioral therapy, TMS for ADHD, mental health palm springs, karma tms, focus and attention">
-    <link rel="canonical" href="how-does-adhd-treatment-work.php">
+    <link rel="canonical" href="https://www.karmatms.com/how-does-adhd-treatment-work">
     <meta property="og:title" content="How Does ADHD Treatment Work? | Karma TMS Blog">
     <meta property="og:description"
         content="Understand the comprehensive approach to ADHD treatment, including medication, behavioral therapy, and innovative options like TMS. Learn how to manage symptoms effectively.">

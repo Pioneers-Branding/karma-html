@@ -6,10 +6,10 @@
     <title>OCD Treatment Palm Desert CA | FDA-Cleared TMS | Karma TMS</title>
     <meta name="description" content="Effective OCD treatment serving Palm Desert, CA. Non-invasive Deep TMS therapy just 8 minutes away in Rancho Mirage. Medicare &amp; insurance accepted.">
     <meta name="keywords" content="OCD treatment Palm Desert CA, TMS therapy for OCD Palm Desert, obsessive compulsive specialist Coachella Valley, intrusive thoughts relief">
-    <link rel="canonical" href="https://www.karmatms.com/ocd-treatment-palm-desert.php">
+    <link rel="canonical" href="https://www.karmatms.com/ocd-treatment-palm-desert">
     <meta property="og:title" content="OCD Treatment Palm Desert CA | FDA-Cleared TMS | Karma TMS">
     <meta property="og:description" content="Effective OCD treatment serving Palm Desert, CA. Non-invasive Deep TMS therapy just 8 minutes away in Rancho Mirage. Medicare &amp; insurance accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/ocd-treatment-palm-desert.php">
+    <meta property="og:url" content="https://www.karmatms.com/ocd-treatment-palm-desert">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

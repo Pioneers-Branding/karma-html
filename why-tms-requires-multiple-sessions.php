@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Why TMS Requires Multiple Sessions | Karma TMS Blog</title>
     <meta name="description"
-        content="Understand why TMS therapy requires multiple sessions for lasting results. Learn about neuroplasticity, treatment protocols, and what to expect during your TMS journey.">
+        content="Understand why TMS therapy requires multiple sessions for lasting relief. Learn how neuroplasticity works across a 36-session treatment plan.">
     <meta name="keywords"
         content="TMS therapy sessions, neuroplasticity, depression treatment, mental health recovery, TMS protocol, brain stimulation duration">
-    <link rel="canonical" href="why-tms-requires-multiple-sessions.php">
+    <link rel="canonical" href="https://www.karmatms.com/why-tms-requires-multiple-sessions">
     <meta property="og:title" content="Why TMS Requires Multiple Sessions | Karma TMS Blog">
     <meta property="og:description"
         content="Understand why TMS therapy requires multiple sessions for lasting results. Learn about neuroplasticity, treatment protocols, and what to expect during your TMS journey.">

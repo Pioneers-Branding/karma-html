@@ -4,11 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mental Health Conditions Treated at KarmaTMS | Depression, Anxiety, OCD & More</title>
+    <title>Mental Health Conditions Treated | Karma TMS</title>
     <meta name="description"
-        content="Why TMS therapy works for Palm Springs residents: directly targets brain regions causing depression, anxiety, OCD, PTSD, and more — without medication side effects. 60-70% response rate.">
+        content="FDA-cleared TMS therapy in Palm Springs targets brain regions driving depression, anxiety, OCD, and PTSD without systemic medication side effects.">
     <meta name="keywords"
         content="TMS therapy Palm Springs, depression treatment Coachella Valley, anxiety treatment desert, OCD treatment California, why TMS works, TMS vs medication">
+
+    <link rel="canonical" href="https://www.karmatms.com/conditions">
 
     <?php include 'includes/header-links.php'; ?>
 </head>

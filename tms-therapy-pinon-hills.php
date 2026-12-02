@@ -6,11 +6,11 @@
  <title>TMS Therapy in Pinon Hills, CA | Karma TMS – Twentynine Palms Hub</title>
  <meta name="description" content="TMS therapy for Pinon Hills, CA — Karma TMS Twentynine Palms hub serves the High Desert with FDA-approved treatment for depression, OCD &amp; PTSD. All major i...">
  <meta name="keywords" content="TMS therapy Pinon Hills, depression treatment Pinon Hills, psychiatrist near Pinon Hills, anxiety treatment Pinon Hills, mental health Pinon Hills CA, TMS Twentynine Palms hub, FDA approved TMS san bernardino county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-pinon-hills.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-pinon-hills">
  <meta property="og:title" content="TMS Therapy in Pinon Hills, CA | Karma TMS – Twentynine Palms Hub">
  <meta property="og:description" content="TMS therapy for Pinon Hills, CA — Karma TMS Twentynine Palms hub serves the High Desert with FDA-approved treatment for depression, OCD &amp; PTSD. All major i...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-pinon-hills.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-pinon-hills">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Pinon Hills, California">

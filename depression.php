@@ -4,11 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Depression Treatment in Palm Springs & Coachella Valley | Karma TMS</title>
+    <title>Depression Treatment in Palm Springs, CA | Karma TMS</title>
     <meta name="description"
-        content="Find relief with FDA-cleared TMS therapy for depression in Palm Springs and Coachella Valley. A non-invasive, medication-free treatment for treatment-resistant depression. Insurance accepted.">
+        content="Find relief with FDA-cleared TMS therapy for depression in Palm Springs &amp; Coachella Valley. Non-invasive, drug-free care. Major insurance accepted.">
     <meta name="keywords"
         content="TMS depression treatment Palm Springs, treatment-resistant depression Coachella Valley, TMS for depression, brain stimulation depression therapy, Karma TMS">
+
+    <link rel="canonical" href="https://www.karmatms.com/depression">
 
     <?php include 'includes/header-links.php'; ?>
 

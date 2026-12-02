@@ -6,11 +6,11 @@
     <title>TMS Therapy for Depression Near Morongo Valley, CA | Karma TMS</title>
     <meta name="description" content="Find TMS therapy for depression near Morongo Valley, CA. Easy access to both our Palm Springs and Twentynine Palms centers. Non-invasive, FDA-cleared relief.">
     <meta name="keywords" content="tms therapy for depression near morongo valley, morongo valley depression doctor, mental health morongo basin ca, non drug depression clinic">
-    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-morongo-valley.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-morongo-valley">
     
     <meta property="og:title" content="TMS Therapy for Depression Near Morongo Valley, CA | Karma TMS">
     <meta property="og:description" content="Find TMS therapy for depression near Morongo Valley, CA. Easy access to both our Palm Springs and Twentynine Palms centers. Non-invasive, FDA-cleared relief.">
-    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-morongo-valley.php">
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-morongo-valley">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 

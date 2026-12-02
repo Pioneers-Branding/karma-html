@@ -3,14 +3,14 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>TMS Therapy in Lucerne Valley, CA | Karma TMS – Twentynine Palms Hub</title>
+ <title>TMS Therapy in Lucerne Valley, CA | Karma TMS</title>
  <meta name="description" content="TMS therapy for Lucerne Valley, CA — Karma TMS Twentynine Palms hub serves the High Desert with FDA-approved treatment for depression, OCD &amp; PTSD. All majo...">
  <meta name="keywords" content="TMS therapy Lucerne Valley, depression treatment Lucerne Valley, psychiatrist near Lucerne Valley, anxiety treatment Lucerne Valley, mental health Lucerne Valley CA, TMS Twentynine Palms hub, FDA approved TMS san bernardino county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-lucerne-valley.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-lucerne-valley">
  <meta property="og:title" content="TMS Therapy in Lucerne Valley, CA | Karma TMS – Twentynine Palms Hub">
  <meta property="og:description" content="TMS therapy for Lucerne Valley, CA — Karma TMS Twentynine Palms hub serves the High Desert with FDA-approved treatment for depression, OCD &amp; PTSD. All majo...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-lucerne-valley.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-lucerne-valley">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Lucerne Valley, California">

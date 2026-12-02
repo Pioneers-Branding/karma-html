@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Depression Treatment Palm Springs CA | Non-Drug TMS Therapy | Karma TMS</title>
-    <meta name="description" content="Looking for depression treatment in Palm Springs, CA? Karma TMS offers FDA-cleared, non-invasive TMS therapy for treatment-resistant depression. Insurance accepted.">
+    <title>Depression Treatment Palm Springs CA | TMS | Karma TMS</title>
+    <meta name="description" content="Looking for depression treatment in Palm Springs, CA? Karma TMS offers FDA-cleared, non-invasive TMS for treatment-resistant depression. Insurance accepted.">
     <meta name="keywords" content="depression treatment Palm Springs CA, TMS depression therapy Palm Springs, treatment resistant depression Coachella Valley, psychiatrist Palm Springs depression">
-    <link rel="canonical" href="https://www.karmatms.com/depression-treatment-palm-springs.php">
+    <link rel="canonical" href="https://www.karmatms.com/depression-treatment-palm-springs">
     <meta property="og:title" content="Depression Treatment Palm Springs CA | Non-Drug TMS Therapy | Karma TMS">
     <meta property="og:description" content="Looking for depression treatment in Palm Springs, CA? Karma TMS offers FDA-cleared, non-invasive TMS therapy for treatment-resistant depression. Insurance accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/depression-treatment-palm-springs.php">
+    <meta property="og:url" content="https://www.karmatms.com/depression-treatment-palm-springs">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

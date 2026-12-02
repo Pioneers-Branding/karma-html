@@ -6,11 +6,11 @@
  <title>TMS Therapy in Bermuda Dunes, CA | Karma TMS – Rancho Mirage Hub</title>
  <meta name="description" content="TMS therapy near Bermuda Dunes, CA — Karma TMS Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD. Serving the Coachella Valley&#039;s re...">
  <meta name="keywords" content="TMS therapy Bermuda Dunes, depression treatment Bermuda Dunes, psychiatrist near Bermuda Dunes, anxiety treatment Bermuda Dunes, mental health Bermuda Dunes CA, TMS Rancho Mirage hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-bermuda-dunes.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-bermuda-dunes">
  <meta property="og:title" content="TMS Therapy in Bermuda Dunes, CA | Karma TMS – Rancho Mirage Hub">
  <meta property="og:description" content="TMS therapy near Bermuda Dunes, CA — Karma TMS Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD. Serving the Coachella Valley&#039;s re...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-bermuda-dunes.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-bermuda-dunes">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Bermuda Dunes, California">

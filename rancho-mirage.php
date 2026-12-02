@@ -21,11 +21,13 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TMS Therapy in Rancho Mirage, CA | Depression & Anxiety Treatment | Karma TMS</title>
+    <title>TMS Therapy in Rancho Mirage, CA | Karma TMS</title>
     <meta name="description"
-        content="TMS therapy in Rancho Mirage and Coachella Valley. FDA-cleared treatment for depression, anxiety, OCD, and PTSD. Serving Bob Hope Drive, Thunderbird Country Club, and all of Southern California.">
+        content="FDA-cleared TMS therapy in Rancho Mirage, CA for depression, anxiety, OCD, and PTSD. Serving Bob Hope Drive and the greater Coachella Valley.">
     <meta name="keywords"
         content="TMS therapy Rancho Mirage, depression treatment Rancho Mirage CA, anxiety treatment Rancho Mirage, TMS Coachella Valley, OCD treatment Rancho Mirage, PTSD treatment Rancho Mirage, mental health Rancho Mirage, psychiatrist Rancho Mirage CA, transcranial magnetic stimulation Rancho Mirage, karma TMS Rancho Mirage">
+
+    <link rel="canonical" href="https://www.karmatms.com/rancho-mirage">
 
     <?php include 'includes/header-links.php'; ?>
 

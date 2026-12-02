@@ -6,10 +6,10 @@
     <title>Brain Mapping Rancho Mirage CA | qEEG Scan | Karma TMS</title>
     <meta name="description" content="High-resolution qEEG brain mapping in Rancho Mirage, CA. Objective neurological evaluation on Bob Hope Drive for depression, anxiety, and cognitive health.">
     <meta name="keywords" content="brain mapping Rancho Mirage CA, qEEG scan Coachella Valley, quantitative EEG Palm Desert, brain health evaluation Rancho Mirage">
-    <link rel="canonical" href="https://www.karmatms.com/brain-mapping-rancho-mirage.php">
+    <link rel="canonical" href="https://www.karmatms.com/brain-mapping-rancho-mirage">
     <meta property="og:title" content="Brain Mapping Rancho Mirage CA | qEEG Scan | Karma TMS">
     <meta property="og:description" content="High-resolution qEEG brain mapping in Rancho Mirage, CA. Objective neurological evaluation on Bob Hope Drive for depression, anxiety, and cognitive health.">
-    <meta property="og:url" content="https://www.karmatms.com/brain-mapping-rancho-mirage.php">
+    <meta property="og:url" content="https://www.karmatms.com/brain-mapping-rancho-mirage">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

@@ -6,10 +6,10 @@
     <title>Addiction Treatment Rancho Mirage CA | Dual Diagnosis | Karma TMS</title>
     <meta name="description" content="Discrete addiction recovery &amp; dual diagnosis treatment in Rancho Mirage, CA. Outpatient TMS to reduce cravings and heal depression. Insurance accepted.">
     <meta name="keywords" content="addiction treatment Rancho Mirage CA, dual diagnosis Coachella Valley, executive addiction recovery, alcohol craving TMS therapy, psychiatrist addiction">
-    <link rel="canonical" href="https://www.karmatms.com/addiction-treatment-rancho-mirage.php">
+    <link rel="canonical" href="https://www.karmatms.com/addiction-treatment-rancho-mirage">
     <meta property="og:title" content="Addiction Treatment Rancho Mirage CA | Dual Diagnosis | Karma TMS">
     <meta property="og:description" content="Discrete addiction recovery &amp; dual diagnosis treatment in Rancho Mirage, CA. Outpatient TMS to reduce cravings and heal depression. Insurance accepted.">
-    <meta property="og:url" content="https://www.karmatms.com/addiction-treatment-rancho-mirage.php">
+    <meta property="og:url" content="https://www.karmatms.com/addiction-treatment-rancho-mirage">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

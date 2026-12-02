@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Brain Mapping Palm Springs CA | qEEG Neurological Scan | Karma TMS</title>
+    <title>Brain Mapping Palm Springs CA | qEEG Scan | Karma TMS</title>
     <meta name="description" content="Comprehensive qEEG brain mapping in Palm Springs, CA. Visualize brainwave activity, identify neurological imbalances, and guide precision treatment. Call today.">
     <meta name="keywords" content="brain mapping Palm Springs CA, qEEG scan Palm Springs, quantitative EEG Coachella Valley, neurological brain evaluation, neurofeedback Palm Springs">
-    <link rel="canonical" href="https://www.karmatms.com/brain-mapping-palm-springs.php">
+    <link rel="canonical" href="https://www.karmatms.com/brain-mapping-palm-springs">
     <meta property="og:title" content="Brain Mapping Palm Springs CA | qEEG Neurological Scan | Karma TMS">
     <meta property="og:description" content="Comprehensive qEEG brain mapping in Palm Springs, CA. Visualize brainwave activity, identify neurological imbalances, and guide precision treatment. Call today.">
-    <meta property="og:url" content="https://www.karmatms.com/brain-mapping-palm-springs.php">
+    <meta property="og:url" content="https://www.karmatms.com/brain-mapping-palm-springs">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

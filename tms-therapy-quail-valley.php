@@ -6,11 +6,11 @@
  <title>TMS Therapy in Quail Valley, CA | Karma TMS – Rancho Mirage Hub</title>
  <meta name="description" content="TMS therapy for Quail Valley, CA — Karma TMS Rancho Mirage hub brings FDA-approved depression &amp; anxiety treatment to Riverside County. No referral required...">
  <meta name="keywords" content="TMS therapy Quail Valley, depression treatment Quail Valley, psychiatrist near Quail Valley, anxiety treatment Quail Valley, mental health Quail Valley CA, TMS Rancho Mirage hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-quail-valley.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-quail-valley">
  <meta property="og:title" content="TMS Therapy in Quail Valley, CA | Karma TMS – Rancho Mirage Hub">
  <meta property="og:description" content="TMS therapy for Quail Valley, CA — Karma TMS Rancho Mirage hub brings FDA-approved depression &amp; anxiety treatment to Riverside County. No referral required...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-quail-valley.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-quail-valley">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Quail Valley, California">

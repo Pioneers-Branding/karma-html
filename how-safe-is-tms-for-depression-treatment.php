@@ -9,7 +9,7 @@
         content="Learn how safe TMS therapy is for depression, including its benefits, side effects, and potential risks. Discover what to expect at Karma TMS.">
     <meta name="keywords"
         content="how safe is tms for depression treatment, is tms safe for depression, tms therapy safety profile, transcranial magnetic stimulation side effects, tms safety vs antidepressants, fda cleared tms depression, tms seizure risk, tms safety palm springs, who cannot get tms, is tms safe long term">
-    <link rel="canonical" href="https://karmatms.com/how-safe-is-tms-for-depression-treatment.php">
+    <link rel="canonical" href="https://www.karmatms.com/how-safe-is-tms-for-depression-treatment">
     <meta property="og:title" content="How Safe Is TMS for Depression Treatment? Risks &amp; Benefits">
     <meta property="og:description"
         content="Learn how safe TMS therapy is for depression, including its benefits, side effects, and potential risks. Discover what to expect at Karma TMS.">

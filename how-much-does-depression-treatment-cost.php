@@ -9,17 +9,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>How Much Does Depression Treatment Cost? (2026 Guide) | Karma TMS</title>
     <meta name="description"
-        content="Wondering how much depression treatment costs? Explore 2026 prices for psychotherapy, medications, inpatient care, and TMS therapy, plus insurance coverage in Palm Springs, 29 Palms, & Rancho Mirage.">
+        content="Explore 2026 costs for depression treatment—therapy, medications, and TMS—plus insurance coverage in Palm Springs, Rancho Mirage, and 29 Palms.">
     <meta name="keywords"
         content="how much does depression treatment cost, depression treatment cost, TMS therapy for depression in Palm Springs, TMS therapy in 29 Palms, TMS therapy Rancho Mirage, cost of therapy for depression, antidepressant costs vs TMS, Medicare depression coverage, TRICARE TMS coverage, treatment resistant depression cost">
-    <link rel="canonical" href="https://karmatms.com/how-much-does-depression-treatment-cost.php">
+    <link rel="canonical" href="https://www.karmatms.com/how-much-does-depression-treatment-cost">
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="article">
     <meta property="og:title" content="How Much Does Depression Treatment Cost? (2026 Guide) | Karma TMS">
     <meta property="og:description"
         content="A transparent breakdown of the financial costs of depression care—from talk therapy and medications to advanced TMS therapy across Southern California.">
-    <meta property="og:url" content="https://karmatms.com/how-much-does-depression-treatment-cost.php">
+    <meta property="og:url" content="https://www.karmatms.com/how-much-does-depression-treatment-cost">
     <meta property="og:image" content="images/blog/how-much-does-depression-treatment-cost-photo.jpg">
 
     <!-- Twitter Card -->

@@ -27,6 +27,8 @@
     <meta name="keywords"
         content="contact KarmaTMS, TMS therapy Palm Springs, mental health consultation, KarmaTMS locations, depression treatment contact">
 
+    <link rel="canonical" href="https://www.karmatms.com/contact-us">
+
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: ContactPage + LocalBusiness -->

@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PrTMS Rancho Mirage CA | Precision Brain Mapping &amp; TMS | Karma TMS</title>
-    <meta name="description" content="Advanced PrTMS in Rancho Mirage, CA. qEEG-guided personalized brain stimulation on Bob Hope Drive. University-level neurological care for depression, anxiety &amp; cognitive focus.">
+    <title>PrTMS Rancho Mirage CA | Brain Mapping | Karma TMS</title>
+    <meta name="description" content="Advanced PrTMS in Rancho Mirage, CA. qEEG-guided personalized brain stimulation on Bob Hope Drive for depression, anxiety, and cognitive focus.">
     <meta name="keywords" content="PrTMS Rancho Mirage CA, personalized TMS Coachella Valley, qEEG brain stimulation Palm Desert, cognitive enhancement Rancho Mirage">
-    <link rel="canonical" href="https://www.karmatms.com/prtms-rancho-mirage.php">
+    <link rel="canonical" href="https://www.karmatms.com/prtms-rancho-mirage">
     <meta property="og:title" content="PrTMS Rancho Mirage CA | Precision Brain Mapping &amp; TMS | Karma TMS">
     <meta property="og:description" content="Advanced PrTMS in Rancho Mirage, CA. qEEG-guided personalized brain stimulation on Bob Hope Drive. University-level neurological care for depression, anxiety &amp; cognitive focus.">
-    <meta property="og:url" content="https://www.karmatms.com/prtms-rancho-mirage.php">
+    <meta property="og:url" content="https://www.karmatms.com/prtms-rancho-mirage">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">

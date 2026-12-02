@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TMS Therapy Contraindications: Who Should Avoid TMS? | Karma TMS Blog</title>
+    <title>TMS Therapy Contraindications: Who Avoids TMS? | Karma TMS</title>
     <meta name="description"
-        content="Is TMS therapy safe for everyone? Explore the absolute and relative contraindications of TMS therapy, including metal implants, seizures, and other risk factors.">
+        content="Is TMS therapy safe for everyone? Explore absolute and relative TMS contraindications, including metal implants, seizure risks, and screening criteria.">
     <meta name="keywords"
         content="TMS therapy contraindications, who should not get TMS, TMS contraindications, TMS seizure risk, transcranial magnetic stimulation safety">
-    <link rel="canonical" href="tms-therapy-contraindications.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-contraindications">
     <meta property="og:title" content="TMS Therapy Contraindications: Who Should Avoid TMS? | Karma TMS Blog">
     <meta property="og:description"
         content="Is TMS therapy safe for everyone? Explore the absolute and relative contraindications of TMS therapy, including metal implants, seizures, and other risk factors.">

@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy for Depression Near Indian Wells, CA | Karma TMS</title>
-    <meta name="description" content="Looking for premier TMS therapy for depression near Indian Wells, CA? Experience private, physician-led neuromodulation 10 mins away at our Rancho Mirage center.">
+    <meta name="description" content="Premier TMS therapy for depression near Indian Wells, CA. Private, physician-led neuromodulation 10 minutes away at our Rancho Mirage center.">
     <meta name="keywords" content="tms therapy for depression near indian wells, indian wells depression clinic, private tms therapy coachella valley, executive depression treatment indian wells ca">
-    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-indian-wells.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-indian-wells">
     
     <meta property="og:title" content="TMS Therapy for Depression Near Indian Wells, CA | Karma TMS">
     <meta property="og:description" content="Looking for premier TMS therapy for depression near Indian Wells, CA? Experience private, physician-led neuromodulation 10 mins away at our Rancho Mirage center.">
-    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-indian-wells.php">
+    <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-indian-wells">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 

@@ -3,14 +3,14 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>TMS Therapy in Big Bear Lake, CA | Karma TMS – Twentynine Palms Hub</title>
+ <title>TMS Therapy in Big Bear Lake, CA | Karma TMS</title>
  <meta name="description" content="Karma TMS serves Big Bear Lake mountain residents from our Twentynine Palms facility. FDA-approved TMS for depression, anxiety &amp; PTSD. Board-certified psychi...">
  <meta name="keywords" content="TMS therapy Big Bear Lake, depression treatment Big Bear Lake, psychiatrist near Big Bear Lake, anxiety treatment Big Bear Lake, mental health Big Bear Lake CA, TMS Twentynine Palms hub, FDA approved TMS san bernardino county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-big-bear-lake.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-big-bear-lake">
  <meta property="og:title" content="TMS Therapy in Big Bear Lake, CA | Karma TMS – Twentynine Palms Hub">
  <meta property="og:description" content="Karma TMS serves Big Bear Lake mountain residents from our Twentynine Palms facility. FDA-approved TMS for depression, anxiety &amp; PTSD. Board-certified psychi...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-big-bear-lake.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-big-bear-lake">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Big Bear Lake, California">

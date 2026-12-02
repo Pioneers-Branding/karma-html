@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>When Anxiety Becomes a Disorder: Signs, Types & Treatment | Karma TMS</title>
-    <meta name="description" content="When does everyday anxiety become an anxiety disorder? Learn the signs, types of anxiety disorders, and effective treatments including TMS therapy in Palm Springs.">
+    <title>When Anxiety Becomes a Disorder: Signs | Karma TMS</title>
+    <meta name="description" content="When does everyday anxiety become an anxiety disorder? Learn the signs, types, and effective treatments including TMS therapy in Palm Springs.">
     <meta name="keywords" content="when anxiety becomes a disorder, anxiety disorder symptoms, anxiety disorder types, anxiety treatment Palm Springs, TMS for anxiety, generalized anxiety disorder, panic disorder treatment">
-    <link rel="canonical" href="https://karmatms.com/when-anxiety-becomes-a-disorder.php">
+    <link rel="canonical" href="https://www.karmatms.com/when-anxiety-becomes-a-disorder">
     <meta property="og:title" content="When Anxiety Becomes a Disorder: Signs, Types & Treatment | Karma TMS">
     <meta property="og:description" content="When does everyday anxiety become a clinical disorder? Learn the warning signs, common anxiety disorder types, and modern treatment options.">
     <meta property="og:image" content="images/blog/When Anxiety Becomes a Disorder.png">

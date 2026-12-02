@@ -9,13 +9,13 @@
         content="Wondering if IEHP covers TMS therapy? Learn about Inland Empire Health Plan's coverage for TMS, prior authorization requirements, and how to access treatment at Karma TMS.">
     <meta name="keywords"
         content="does IEHP cover TMS therapy, IEHP TMS coverage, Inland Empire Health Plan TMS, IEHP mental health benefits, TMS therapy insurance coverage, does Medi-Cal cover TMS, IEHP prior authorization TMS, TMS therapy Palm Springs, TMS for depression IEHP, IEHP psychiatry coverage, is TMS covered by insurance, TMS therapy Inland Empire">
-    <link rel="canonical" href="https://karmatms.com/does-iehp-cover-tms-therapy.php">
+    <link rel="canonical" href="https://www.karmatms.com/does-iehp-cover-tms-therapy">
     <meta property="og:title" content="Does IEHP Cover TMS Therapy? What Patients Should Know">
     <meta property="og:description"
         content="Wondering if IEHP covers TMS therapy? Learn about Inland Empire Health Plan's coverage for TMS, prior authorization requirements, and how to access treatment at Karma TMS.">
     <meta property="og:image" content="https://karmatms.com/images/blog/does-iehp-cover-tms-therapy-thumb.jpg">
     <meta property="og:type" content="article">
-    <meta property="og:url" content="https://karmatms.com/does-iehp-cover-tms-therapy.php">
+    <meta property="og:url" content="https://www.karmatms.com/does-iehp-cover-tms-therapy">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Does IEHP Cover TMS Therapy? What Patients Should Know">
     <meta name="twitter:description" content="Wondering if IEHP covers TMS therapy? Learn about Inland Empire Health Plan's TMS coverage and how to get started at Karma TMS.">

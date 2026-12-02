@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TMS for Anxiety in Veterans: Beyond Medication Treatment | Karma TMS</title>
+    <title>TMS for Anxiety in Veterans | Karma TMS</title>
     <meta name="description"
         content="Discover how TMS therapy offers a non-invasive, drug-free solution for veterans struggling with anxiety and PTSD. Learn about its benefits and effectiveness.">
     <meta name="keywords"
         content="TMS for veterans, anxiety treatment for veterans, PTSD treatment, transcranial magnetic stimulation, Karma TMS, veteran mental health">
-    <link rel="canonical" href="tms-anxiety-veterans.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-anxiety-veterans">
     <meta property="og:title" content="TMS for Anxiety in Veterans: Beyond Medication Treatment | Karma TMS">
     <meta property="og:description"
         content="Discover how TMS therapy offers a non-invasive, drug-free solution for veterans struggling with anxiety and PTSD. Learn about its benefits and effectiveness.">

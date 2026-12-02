@@ -6,11 +6,11 @@
  <title>TMS Therapy in Oak Glen, CA | Karma TMS – Twentynine Palms Hub</title>
  <meta name="description" content="TMS therapy for Oak Glen, CA — Karma TMS Twentynine Palms hub brings FDA-approved depression &amp; anxiety treatment to San Bernardino County. No referral requ...">
  <meta name="keywords" content="TMS therapy Oak Glen, depression treatment Oak Glen, psychiatrist near Oak Glen, anxiety treatment Oak Glen, mental health Oak Glen CA, TMS Twentynine Palms hub, FDA approved TMS san bernardino county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-oak-glen.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-oak-glen">
  <meta property="og:title" content="TMS Therapy in Oak Glen, CA | Karma TMS – Twentynine Palms Hub">
  <meta property="og:description" content="TMS therapy for Oak Glen, CA — Karma TMS Twentynine Palms hub brings FDA-approved depression &amp; anxiety treatment to San Bernardino County. No referral requ...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-oak-glen.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-oak-glen">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Oak Glen, California">

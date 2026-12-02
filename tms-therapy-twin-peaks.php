@@ -6,11 +6,11 @@
  <title>TMS Therapy in Twin Peaks, CA | Karma TMS – Twentynine Palms Hub</title>
  <meta name="description" content="Karma TMS serves Twin Peaks mountain residents from our Twentynine Palms facility. FDA-approved TMS for depression, anxiety &amp; PTSD. Board-certified psychiatr...">
  <meta name="keywords" content="TMS therapy Twin Peaks, depression treatment Twin Peaks, psychiatrist near Twin Peaks, anxiety treatment Twin Peaks, mental health Twin Peaks CA, TMS Twentynine Palms hub, FDA approved TMS san bernardino county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-twin-peaks.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-twin-peaks">
  <meta property="og:title" content="TMS Therapy in Twin Peaks, CA | Karma TMS – Twentynine Palms Hub">
  <meta property="og:description" content="Karma TMS serves Twin Peaks mountain residents from our Twentynine Palms facility. FDA-approved TMS for depression, anxiety &amp; PTSD. Board-certified psychiatr...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-twin-peaks.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-twin-peaks">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Twin Peaks, California">

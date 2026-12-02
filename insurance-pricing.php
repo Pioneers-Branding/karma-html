@@ -8,6 +8,8 @@
     <meta name="description"
         content="Learn about insurance coverage and pricing for TMS therapy at KarmaTMS. We accept most major insurance plans and offer flexible financing options.">
 
+    <link rel="canonical" href="https://www.karmatms.com/insurance-pricing">
+
     <?php include 'includes/header-links.php'; ?>
 </head>
 

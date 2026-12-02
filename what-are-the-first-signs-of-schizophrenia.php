@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>What Are the First Signs of Schizophrenia? Early Warning Guide | Karma TMS</title>
+    <title>First Signs of Schizophrenia: Early Guide | Karma TMS</title>
     <meta name="description"
-        content="Learn the early signs of schizophrenia, from social withdrawal to subtle paranoia. Discover the prodromal phase, risk factors, and treatment options in Palm Springs.">
+        content="Learn the early signs of schizophrenia, from social withdrawal to subtle paranoia, plus prodromal symptoms and treatment options in Palm Springs.">
     <meta name="keywords"
         content="first signs of schizophrenia, early warning signs of schizophrenia, prodromal phase schizophrenia, schizophrenia symptoms, schizophrenia treatment Palm Springs, prodromal symptoms">
-    <link rel="canonical" href="what-are-the-first-signs-of-schizophrenia.php">
+    <link rel="canonical" href="https://www.karmatms.com/what-are-the-first-signs-of-schizophrenia">
     <meta property="og:title" content="What Are the First Signs of Schizophrenia? Early Warning Guide | Karma TMS">
     <meta property="og:description"
         content="Learn the early signs of schizophrenia, from social withdrawal to subtle paranoia. Discover the prodromal phase, risk factors, and treatment options in Palm Springs.">

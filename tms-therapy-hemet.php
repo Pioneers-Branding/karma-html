@@ -6,11 +6,11 @@
  <title>TMS Therapy in Hemet, CA | Karma TMS – Rancho Mirage Hub</title>
  <meta name="description" content="Seeking TMS therapy near Hemet? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving Riverside County. Board-certif...">
  <meta name="keywords" content="TMS therapy Hemet, depression treatment Hemet, psychiatrist near Hemet, anxiety treatment Hemet, mental health Hemet CA, TMS Rancho Mirage hub, FDA approved TMS riverside county">
- <link rel="canonical" href="https://karmatms.com/tms-therapy-hemet.php">
+ <link rel="canonical" href="https://www.karmatms.com/tms-therapy-hemet">
  <meta property="og:title" content="TMS Therapy in Hemet, CA | Karma TMS – Rancho Mirage Hub">
  <meta property="og:description" content="Seeking TMS therapy near Hemet? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving Riverside County. Board-certif...">
  <meta property="og:type" content="website">
- <meta property="og:url" content="https://karmatms.com/tms-therapy-hemet.php">
+ <meta property="og:url" content="https://www.karmatms.com/tms-therapy-hemet">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
  <meta name="geo.region" content="US-CA">
  <meta name="geo.placename" content="Hemet, California">

@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TMS Therapy for Treatment Resistant Depression - Complete Guide | Karma TMS</title>
+    <title>TMS for Treatment-Resistant Depression | Karma TMS</title>
     <meta name="description"
         content="Comprehensive guide to TMS therapy as an effective treatment for treatment-resistant depression, including success rates, benefits, and what to expect.">
     <meta name="keywords"
         content="TMS therapy, treatment resistant depression, TRD, depression treatment, TMS success rates, non-invasive depression treatment">
-    <link rel="canonical" href="tms-therapy-for-treatment-resistant-depression.php">
+    <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-treatment-resistant-depression">
     <meta property="og:title" content="TMS Therapy for Treatment Resistant Depression - Complete Guide">
     <meta property="og:description"
         content="Discover how TMS offers new hope for those who haven't found relief with traditional depression treatments.">

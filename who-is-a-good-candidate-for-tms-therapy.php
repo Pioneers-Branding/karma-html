@@ -9,7 +9,7 @@
         content="Wondering if TMS therapy is right for you? Learn the key signs of a good candidate, including treatment-resistant depression and medication side effects.">
     <meta name="keywords"
         content="TMS candidate, TMS therapy eligibility, treatment resistant depression, depression treatment palm springs, TMS contraindications">
-    <link rel="canonical" href="who-is-a-good-candidate-for-tms-therapy.php">
+    <link rel="canonical" href="https://www.karmatms.com/who-is-a-good-candidate-for-tms-therapy">
     <meta property="og:title" content="Who Is a Good Candidate for TMS Therapy? | Karma TMS Blog">
     <meta property="og:description"
         content="Wondering if TMS therapy is right for you? Learn the key signs of a good candidate, including treatment-resistant depression and medication side effects.">

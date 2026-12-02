@@ -9,7 +9,7 @@
         content="Discover the success rates of TMS therapy for depression and anxiety. Learn about response and remission rates, and long-term outcomes.">
     <meta name="keywords"
         content="TMS success rate, TMS effectiveness, depression treatment outcomes, TMS remission rate, Karma TMS success, mental health recovery">
-    <link rel="canonical" href="how-successful-is-tms-treatment.php">
+    <link rel="canonical" href="https://www.karmatms.com/how-successful-is-tms-treatment">
     <meta property="og:title" content="How Successful is TMS Treatment? | Karma TMS Blog">
     <meta property="og:description"
         content="Dive deeper into the clinical outcomes and success rates of TMS. What defines success? How long does it last? Get the stats here.">
