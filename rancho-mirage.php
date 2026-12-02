@@ -23,7 +23,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy in Rancho Mirage, CA | Karma TMS</title>
     <meta name="description"
-        content="FDA-cleared TMS therapy in Rancho Mirage, CA for depression, anxiety, OCD, and PTSD. Serving Bob Hope Drive and the greater Coachella Valley.">
+        content="TMS therapy in Rancho Mirage, CA for depression and OCD (FDA-cleared), plus anxiety and PTSD care. On Bob Hope Drive, serving the Coachella Valley.">
     <meta name="keywords"
         content="TMS therapy Rancho Mirage, depression treatment Rancho Mirage CA, anxiety treatment Rancho Mirage, TMS Coachella Valley, OCD treatment Rancho Mirage, PTSD treatment Rancho Mirage, mental health Rancho Mirage, psychiatrist Rancho Mirage CA, transcranial magnetic stimulation Rancho Mirage, karma TMS Rancho Mirage">
 
@@ -40,7 +40,7 @@
       "name": "Karma TMS PC - Rancho Mirage",
       "url": "https://www.karmatms.com/rancho-mirage",
       "image": "https://i.ibb.co/svRMccr4/rancho-mirage-rancho-mirage-ca-primaryphoto.webp",
-      "description": "Premier TMS therapy center in Rancho Mirage, CA. Advanced FDA-approved depression treatment, anxiety therapy, and psychiatric care. Luxury mental health services in the Coachella Valley.",
+      "description": "Premier TMS therapy center in Rancho Mirage, CA. Advanced FDA-cleared depression treatment, anxiety therapy, and psychiatric care. Luxury mental health services in the Coachella Valley.",
       "telephone": "+17607605675",
       "email": "contact@karmatms.com",
       "address": {

@@ -4,17 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OCD Treatment Rancho Mirage CA | Deep TMS Care | Karma TMS</title>
-    <meta name="description" content="Advanced OCD treatment in Rancho Mirage, CA. FDA-approved Deep TMS therapy for treatment-resistant OCD and intrusive thoughts. Insurance accepted.">
+    <meta name="description" content="Advanced OCD treatment in Rancho Mirage, CA. FDA-cleared Deep TMS therapy for treatment-resistant OCD and intrusive thoughts. Insurance accepted.">
     <meta name="keywords" content="OCD treatment Rancho Mirage CA, Deep TMS OCD Coachella Valley, psychiatrist Rancho Mirage OCD, obsessive compulsive disorder therapy">
     <link rel="canonical" href="https://www.karmatms.com/ocd-treatment-rancho-mirage">
     <meta property="og:title" content="OCD Treatment Rancho Mirage CA | Deep TMS Care | Karma TMS">
-    <meta property="og:description" content="Advanced OCD treatment in Rancho Mirage, CA. FDA-approved Deep TMS therapy for treatment-resistant OCD and intrusive thoughts. Insurance accepted.">
+    <meta property="og:description" content="Advanced OCD treatment in Rancho Mirage, CA. FDA-cleared Deep TMS therapy for treatment-resistant OCD and intrusive thoughts. Insurance accepted.">
     <meta property="og:url" content="https://www.karmatms.com/ocd-treatment-rancho-mirage">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="OCD Treatment Rancho Mirage CA | Deep TMS Care | Karma TMS">
-    <meta name="twitter:description" content="Advanced OCD treatment in Rancho Mirage, CA. FDA-approved Deep TMS therapy for treatment-resistant OCD and intrusive thoughts. Insurance accepted.">
+    <meta name="twitter:description" content="Advanced OCD treatment in Rancho Mirage, CA. FDA-cleared Deep TMS therapy for treatment-resistant OCD and intrusive thoughts. Insurance accepted.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
     <?php include 'includes/header-links.php'; ?>
@@ -62,7 +62,7 @@
     "name": "Karma TMS PC \u2013 Rancho Mirage",
     "url": "https://www.karmatms.com/ocd-treatment-rancho-mirage",
     "image": "https://www.karmatms.com/assets/images/img-0ab12df02fae.webp",
-    "description": "Advanced OCD treatment in Rancho Mirage, CA. FDA-approved Deep TMS therapy for treatment-resistant OCD and intrusive thoughts. Insurance accepted.",
+    "description": "Advanced OCD treatment in Rancho Mirage, CA. FDA-cleared Deep TMS therapy for treatment-resistant OCD and intrusive thoughts. Insurance accepted.",
     "telephone": "+17607605675",
     "email": "contact@karmatms.com",
     "address": {

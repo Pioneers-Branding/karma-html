@@ -21,7 +21,7 @@
       "name": "TMS Therapy (Transcranial Magnetic Stimulation)",
       "alternateName": "TMS Treatment",
       "url": "https://www.karmatms.com/tms-therapy",
-      "description": "Transcranial Magnetic Stimulation (TMS) is an FDA-cleared, non-invasive brain stimulation therapy using targeted magnetic pulses to treat depression, anxiety, OCD, and PTSD. Sessions last 20-40 minutes with no anesthesia or sedation required.",
+      "description": "Transcranial Magnetic Stimulation (TMS) is an Non-invasive brain stimulation using targeted magnetic pulses. FDA-cleared for major depression and OCD; also used off-label for anxiety and PTSD. Sessions last 20-40 minutes with no anesthesia or sedation required.",
       "legalStatus": "FDA Cleared since 2008",
       "relevantSpecialty": "Psychiatry",
       "recognizingAuthority": {
@@ -69,7 +69,7 @@
           "name": "Is TMS therapy safe?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. TMS is FDA-approved and has been rigorously studied since 2008. It is non-invasive, requires no anesthesia, and produces no systemic side effects. The most common side effect is mild scalp discomfort during the first few sessions."
+            "text": "Yes. TMS is FDA-cleared and has been rigorously studied since 2008. It is non-invasive, requires no anesthesia, and produces no systemic side effects. The most common side effect is mild scalp discomfort during the first few sessions."
           }
         },
         {

@@ -4,18 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy Near Me | Coachella Valley &amp; High Desert</title>
-    <meta name="description" content="Looking for FDA-approved TMS therapy near you? Karma TMS has clinics in Palm Springs, Rancho Mirage &amp; 29 Palms. Medicare &amp; major plans accepted.">
+    <meta name="description" content="Looking for FDA-cleared TMS therapy near you? Karma TMS has clinics in Palm Springs, Rancho Mirage &amp; 29 Palms. Medicare &amp; major plans accepted.">
     <meta name="keywords" content="tms therapy near me, tms clinic near me, transcranial magnetic stimulation near me, tms centers near me, find tms therapy near me, tms providers near me southern california">
     <link rel="canonical" href="https://www.karmatms.com/tms-therapy-near-me">
     
     <meta property="og:title" content="TMS Therapy Near Me | Accredited Clinics in Coachella Valley & High Desert | Karma TMS">
-    <meta property="og:description" content="Looking for FDA-approved TMS therapy near you? Karma TMS operates accredited clinics in Palm Springs, Rancho Mirage, & 29 Palms. Covered by Medicare & major insurance.">
+    <meta property="og:description" content="Looking for FDA-cleared TMS therapy near you? Karma TMS operates accredited clinics in Palm Springs, Rancho Mirage, & 29 Palms. Covered by Medicare & major insurance.">
     <meta property="og:url" content="https://www.karmatms.com/tms-therapy-near-me">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="TMS Therapy Near Me | Accredited Clinics in Coachella Valley & High Desert | Karma TMS">
-    <meta name="twitter:description" content="Looking for FDA-approved TMS therapy near you? Karma TMS operates accredited clinics in Palm Springs, Rancho Mirage, & 29 Palms. Covered by Medicare & major insurance.">
+    <meta name="twitter:description" content="Looking for FDA-cleared TMS therapy near you? Karma TMS operates accredited clinics in Palm Springs, Rancho Mirage, & 29 Palms. Covered by Medicare & major insurance.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
     <?php include 'includes/header-links.php'; ?>
@@ -30,7 +30,7 @@
             "@id": "https://www.karmatms.com/tms-therapy-near-me#webpage",
             "url": "https://www.karmatms.com/tms-therapy-near-me",
             "name": "TMS Therapy Near Me | Accredited Clinics in Coachella Valley & High Desert | Karma TMS",
-            "description": "Looking for FDA-approved TMS therapy near you? Karma TMS operates accredited clinics in Palm Springs, Rancho Mirage, & 29 Palms. Covered by Medicare & major insurance.",
+            "description": "Looking for FDA-cleared TMS therapy near you? Karma TMS operates accredited clinics in Palm Springs, Rancho Mirage, & 29 Palms. Covered by Medicare & major insurance.",
             "breadcrumb": {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
@@ -278,7 +278,7 @@
                     <span>3 Accredited Centers Across Southern California</span>
                 </div>
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight tracking-tight">
-                    FDA-Approved <span style="color: #d8b4fe;">TMS Therapy Near You</span>
+                    FDA-cleared <span style="color: #d8b4fe;">TMS Therapy Near You</span>
                 </h1>
                 <p class="text-xl md:text-2xl text-purple-100 mb-10 max-w-3xl mx-auto leading-relaxed">
                     Breakthrough, medication-free neurostimulation for depression, anxiety, OCD & PTSD. Serving Coachella Valley, High Desert, and surrounding Southern California communities with same-week appointments.

@@ -63,7 +63,7 @@
           "name": "Does insurance cover TMS therapy?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, Transcranial Magnetic Stimulation (TMS) is FDA-approved and covered by nearly all major insurance carriers, including Medicare and Tricare, for patients who meet the clinical criteria for treatment-resistant depression."
+            "text": "Yes, Transcranial Magnetic Stimulation (TMS) is FDA-cleared and covered by nearly all major insurance carriers, including Medicare and Tricare, for patients who meet the clinical criteria for treatment-resistant depression."
           }
         },
         {
@@ -338,7 +338,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    Yes, TMS is FDA-approved and covered by nearly all major insurance carriers, including Medicare and Tricare, for patients who meet the clinical criteria for treatment-resistant depression.
+                                    Yes, TMS is FDA-cleared and covered by nearly all major insurance carriers, including Medicare and Tricare, for patients who meet the clinical criteria for treatment-resistant depression.
                                 </div>
                             </div>
                         </div>

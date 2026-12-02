@@ -23,7 +23,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy in Palm Springs, CA | Karma TMS</title>
     <meta name="description"
-        content="FDA-cleared TMS therapy in Palm Springs, CA for depression, anxiety, OCD, and PTSD. Serving Deepwell Estates, Tahquitz Canyon, and Coachella Valley.">
+        content="TMS therapy in Palm Springs, CA for depression and OCD (FDA-cleared), plus anxiety and PTSD care. Serving Deepwell Estates, Tahquitz Canyon and the valley.">
     <meta name="keywords"
         content="TMS therapy Palm Springs, depression treatment Palm Springs CA, anxiety treatment Palm Springs, TMS Coachella Valley, OCD treatment Palm Springs, PTSD treatment Palm Springs, mental health Palm Springs, psychiatrist Palm Springs CA, transcranial magnetic stimulation Palm Springs, karma TMS Palm Springs">
 
@@ -40,7 +40,7 @@
       "name": "Karma TMS PC – Palm Springs",
       "url": "https://www.karmatms.com/palm-springs",
       "image": "/assets/images/img-0ab12df02fae.jpg",
-      "description": "Leading TMS therapy center in Palm Springs, CA. FDA-approved depression treatment, anxiety therapy, and mental health services serving the Coachella Valley. Veterans welcome.",
+      "description": "Leading TMS therapy center in Palm Springs, CA. FDA-cleared depression treatment, anxiety therapy, and mental health services serving the Coachella Valley. Veterans welcome.",
       "telephone": "+17607605675",
       "email": "contact@karmatms.com",
       "address": {
@@ -148,7 +148,7 @@
           "name": "Is TMS therapy covered by insurance in California?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, TMS therapy is FDA-approved and covered by most insurance plans for treatment-resistant depression. We handle all insurance verification and pre-authorization for you."
+            "text": "Yes, TMS therapy is FDA-cleared and covered by most insurance plans for treatment-resistant depression. We handle all insurance verification and pre-authorization for you."
           }
         }
       ]
@@ -225,7 +225,7 @@
                     <p class="text-xl text-gray-700 leading-relaxed max-w-4xl mx-auto">
                         KarmaTMS is proud to serve the Palm Springs and Coachella Valley communities with cutting-edge
                         mental health treatment. Our two state-of-the-art facilities offer convenient access to
-                        FDA-approved TMS therapy and comprehensive psychiatric care.
+                        FDA-cleared TMS therapy and comprehensive psychiatric care.
                     </p>
                 </div>
 
@@ -255,7 +255,7 @@
                             </div>
                             <div class="flex items-center gap-2 fade-up">
                                 <i data-lucide="shield" class="w-5 h-5 text-purple-600 float-anim"></i>
-                                <span class="font-medium">FDA-Approved Treatment</span>
+                                <span class="font-medium">FDA-cleared Treatment</span>
                             </div>
                             <div class="flex items-center gap-2 fade-up">
                                 <i data-lucide="star" class="w-5 h-5 text-purple-600 float-anim"></i>
@@ -336,7 +336,7 @@
             <div class="max-w-4xl mx-auto">
                 <h2 class="text-3xl lg:text-4xl font-bold text-center mb-8">Relief for Treatment-Resistant Depression and Anxiety in the Coachella Valley</h2>
                 <p class="text-xl text-gray-700 text-center mb-8 leading-relaxed">
-                    If you've tried "pills, pills, pills" - as many of our patients describe - and still feel stuck, you're not alone, and you're not out of options. TMS (Transcranial Magnetic Stimulation) is an FDA-cleared, non-invasive therapy that targets the root of depression and anxiety when medications haven't worked.
+                    If you've tried "pills, pills, pills" - as many of our patients describe - and still feel stuck, you're not alone, and you're not out of options. TMS (Transcranial Magnetic Stimulation) is an FDA-cleared, non-invasive therapy for depression, including depression with anxiety, when medications haven't worked.
                 </p>
                 <div class="grid md:grid-cols-3 gap-6 mb-8">
                     <div class="text-center p-6 rounded-xl scale-in" style="background-color: #fff; border: 1px solid #e9d5ff;">
@@ -378,7 +378,7 @@
                         style="border-top: 4px solid #9333ea;">
                         <i data-lucide="check-circle" class="w-8 h-8 text-purple-600 mb-4"></i>
                         <h3 class="text-xl font-bold mb-2">TMS Therapy</h3>
-                        <p class="text-gray-600">FDA-approved treatment for depression and anxiety</p>
+                        <p class="text-gray-600">FDA-cleared for depression, including anxious depression</p>
                     </div>
 
                     <!-- Service 2 -->
@@ -694,7 +694,7 @@
                                 style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
                                 <div style="padding-bottom: 1rem; padding-top: 0; text-align: left;">
                                     <p style="color: #6b7280; line-height: 1.75; text-align: left;">
-                                        Yes, TMS therapy is FDA-approved and covered by most insurance plans for
+                                        Yes, TMS therapy is FDA-cleared and covered by most insurance plans for
                                         treatment-resistant depression. We handle all insurance verification and
                                         pre-authorization for you.
                                     </p>

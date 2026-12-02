@@ -355,7 +355,7 @@
                         <strong>For millions of people living with depression, finding the right treatment is a frustrating journey.</strong> You may have tried multiple antidepressants, attended therapy sessions, and adjusted your lifestyle, yet the heavy fog of depression remains. If this sounds familiar, you might be asking: <em>"Am I a good candidate for TMS therapy?"</em>
                     </p>
                     <p class="mt-4 text-gray-700">
-                        Transcranial Magnetic Stimulation (TMS) has emerged as a life-changing solution for <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant depression</a>. It is non-invasive, FDA-approved, and does not require surgery or sedation. But it’s not for everyone. Understanding the criteria for candidacy is the first step toward reclaiming your mental health.
+                        Transcranial Magnetic Stimulation (TMS) has emerged as a life-changing solution for <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant depression</a>. It is non-invasive, FDA-cleared, and does not require surgery or sedation. But it’s not for everyone. Understanding the criteria for candidacy is the first step toward reclaiming your mental health.
                     </p>
                 </div>
 

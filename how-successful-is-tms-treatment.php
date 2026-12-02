@@ -536,7 +536,7 @@
                                 <ul class="space-y-2 text-gray-700 text-sm">
                                     <li class="flex items-start gap-2"><span class="text-gray-400">•</span> <strong>Generalized Anxiety:</strong> 50-70% response rate</li>
                                     <li class="flex items-start gap-2"><span class="text-gray-400">•</span> <strong>Panic Disorder:</strong> 40-60% symptom reduction</li>
-                                    <li class="flex items-start gap-2"><span class="text-gray-400">•</span> <strong>Anxious Depression:</strong> FDA-approved indication with 55% response rate</li>
+                                    <li class="flex items-start gap-2"><span class="text-gray-400">•</span> <strong>Anxious Depression:</strong> FDA-cleared indication with 55% response rate</li>
                                     <li class="flex items-start gap-2"><span class="text-gray-400">•</span> Significant reduction in worry, tension, and physical anxiety symptoms</li>
                                 </ul>
                             </div>
@@ -609,12 +609,12 @@
                         <!-- Q1 -->
                         <div class="accordion-item" data-state="closed">
                             <button class="accordion-trigger" onclick="toggleBlogFAQ(this)">
-                                <span>Is TMS therapy FDA approved?</span>
+                                <span>Is TMS therapy FDA-cleared?</span>
                                 <i data-lucide="chevron-down" class="accordion-icon w-5 h-5"></i>
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    Yes, TMS therapy is FDA-approved. It was deemed safe and effective for the treatment of Major Depressive Disorder (MDD) in 2008. Since then, the FDA has also cleared TMS for treating Obsessive-Compulsive Disorder (OCD), smoking cessation, and anxiety symptoms associated with depression.
+                                    Yes, TMS therapy is FDA-cleared. It was deemed safe and effective for the treatment of Major Depressive Disorder (MDD) in 2008. Since then, the FDA has also cleared TMS for treating Obsessive-Compulsive Disorder (OCD), smoking cessation, and anxiety symptoms associated with depression.
                                 </div>
                             </div>
                         </div>
@@ -693,7 +693,7 @@
                         Ready to Try a Proven Treatment?
                     </h3>
                     <p class="text-lg mb-8 text-white/90 max-w-2xl mx-auto">
-                        Schedule a free consultation to discuss if FDA-approved TMS therapy is right for you.
+                        Schedule a free consultation to discuss if FDA-cleared TMS therapy is right for you.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
                         <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">

@@ -406,7 +406,7 @@
                         therapy provide significant relief. However, approximately 30-40% of individuals with major
                         depressive disorder experience treatment-resistant depression (TRD), meaning they haven't found
                         adequate relief after trying multiple antidepressants. For these individuals, Transcranial
-                        Magnetic Stimulation (TMS) therapy offers a scientifically proven, FDA-approved alternative
+                        Magnetic Stimulation (TMS) therapy offers a scientifically proven, FDA-cleared alternative
                         that's transforming lives.
                     </p>
                 </div>
@@ -489,7 +489,7 @@
                             <div class="mb-4">
                                 <i data-lucide="check-circle" class="w-8 h-8 text-green-600"></i>
                             </div>
-                            <h4 class="font-bold text-lg mb-2 text-gray-900">FDA-Approved</h4>
+                            <h4 class="font-bold text-lg mb-2 text-gray-900">FDA-cleared</h4>
                             <p class="text-sm text-gray-600 leading-relaxed">Cleared for treatment-resistant depression since 2008</p>
                         </div>
 

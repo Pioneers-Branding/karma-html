@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Anxiety Treatment in Palm Springs & Coachella Valley | Karma TMS</title>
     <meta name="description"
-        content="Discover FDA-cleared TMS therapy for anxiety in Palm Springs. Our non-invasive, medication-free treatment targets the brain's fear center for lasting relief. Insurance accepted.">
+        content="Anxiety treatment in Palm Springs, including TMS for anxious depression (an FDA-cleared use) and medication management. Insurance accepted. Call 760-760-5675.">
     <meta name="keywords"
         content="TMS anxiety treatment Palm Springs, anxiety treatment Coachella Valley, TMS for anxiety, anxiety treatment without medication, Karma TMS">
 
@@ -80,7 +80,7 @@
         },
         {
           "@type": "Question",
-          "name": "Is TMS FDA-approved for anxiety?",
+          "name": "Is TMS FDA-cleared for anxiety?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Deep TMS has received FDA clearance for the treatment of Anxious Depression (depression with anxiety symptoms). For pure anxiety disorders, it is often used effectively off-label, supported by a growing body of clinical research."
@@ -717,7 +717,7 @@
                 <!-- Item 5 -->
                 <div class="accordion-item">
                     <button class="accordion-trigger" onclick="toggleAccordion(this)">
-                        <span class="question-text">Is TMS FDA-approved for anxiety?</span>
+                        <span class="question-text">Is TMS FDA-cleared for anxiety?</span>
                         <i data-lucide="chevron-down" class="accordion-icon w-5 h-5"></i>
                     </button>
                     <div class="accordion-content">

@@ -4,11 +4,11 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy in Vidal, CA | Karma TMS – Twentynine Palms Hub</title>
- <meta name="description" content="TMS therapy for Vidal residents — Karma TMS Twentynine Palms hub brings FDA-approved psychiatric care to San Bernardino County. Depression, anxiety &amp; PTSD ...">
- <meta name="keywords" content="TMS therapy Vidal, depression treatment Vidal, psychiatrist near Vidal, anxiety treatment Vidal, mental health Vidal CA, TMS Twentynine Palms hub, FDA approved TMS san bernardino county">
+ <meta name="description" content="TMS therapy for Vidal residents — Karma TMS Twentynine Palms hub brings FDA-cleared psychiatric care to San Bernardino County. Depression, anxiety &amp; PTSD ...">
+ <meta name="keywords" content="TMS therapy Vidal, depression treatment Vidal, psychiatrist near Vidal, anxiety treatment Vidal, mental health Vidal CA, TMS Twentynine Palms hub, FDA-cleared TMS san bernardino county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-vidal">
  <meta property="og:title" content="TMS Therapy in Vidal, CA | Karma TMS – Twentynine Palms Hub">
- <meta property="og:description" content="TMS therapy for Vidal residents — Karma TMS Twentynine Palms hub brings FDA-approved psychiatric care to San Bernardino County. Depression, anxiety &amp; PTSD ...">
+ <meta property="og:description" content="TMS therapy for Vidal residents — Karma TMS Twentynine Palms hub brings FDA-cleared psychiatric care to San Bernardino County. Depression, anxiety &amp; PTSD ...">
  <meta property="og:type" content="website">
  <meta property="og:url" content="https://www.karmatms.com/tms-therapy-vidal">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
@@ -345,7 +345,7 @@
 <div class="loc-trust-bar">
  <div class="container mx-auto px-4">
   <div class="loc-trust-grid">
-   <div class="loc-trust-item d1"><i data-lucide="check-circle"></i>FDA-Approved Since 2008</div>
+   <div class="loc-trust-item d1"><i data-lucide="check-circle"></i>FDA-cleared Since 2008</div>
    <div class="loc-trust-item d2"><i data-lucide="trending-up"></i>80%+ Patient Success Rate</div>
    <div class="loc-trust-item d3"><i data-lucide="shield-check"></i>All Major Insurance Accepted</div>
    <div class="loc-trust-item d4"><i data-lucide="award"></i>Board-Certified Psychiatrists</div>
@@ -358,7 +358,7 @@
 <div class="loc-stats-bar">
  <div class="loc-stats-grid">
   <div class="reveal d1"><span class="loc-stat-num" data-target="80">0</span><span>%</span><div class="loc-stat-label">Patient Success Rate</div></div>
-  <div class="reveal d2"><span class="loc-stat-num" data-target="2008">1990</span><div class="loc-stat-label">FDA Approved Year</div></div>
+  <div class="reveal d2"><span class="loc-stat-num" data-target="2008">1990</span><div class="loc-stat-label">FDA-cleared Year</div></div>
   <div class="reveal d3"><span class="loc-stat-num" data-target="36">0</span><span>+</span><div class="loc-stat-label">Sessions per Course</div></div>
   <div class="reveal d4"><span class="loc-stat-num" data-target="3">0</span><div class="loc-stat-label">Southern CA Locations</div></div>
  </div>
@@ -371,7 +371,7 @@
   <!-- LEFT: Content -->
   <div class="loc-content reveal-left">
    <h2>TMS Therapy for Vidal Residents</h2>
-   <p>The wide-open spaces around Vidal offer a rare freedom from urban congestion—but geographic isolation has long meant making difficult choices about which healthcare needs justify the journey. Karma TMS eliminates that dilemma for mental health. Our Twentynine Palms facility serves even the most remote communities in San Bernardino County, bringing FDA-approved TMS therapy within reach for Vidal residents who are willing to make the 100-mile drive to access treatment that can genuinely change lives.</p>
+   <p>The wide-open spaces around Vidal offer a rare freedom from urban congestion—but geographic isolation has long meant making difficult choices about which healthcare needs justify the journey. Karma TMS eliminates that dilemma for mental health. Our Twentynine Palms facility serves even the most remote communities in San Bernardino County, bringing FDA-cleared TMS therapy within reach for Vidal residents who are willing to make the 100-mile drive to access treatment that can genuinely change lives.</p>
 
    <h3>When Antidepressants Aren't Enough</h3>
    <p>For many Vidal residents, conventional antidepressants provide only partial relief—or come with side effects that make them difficult to tolerate. Transcranial Magnetic Stimulation (TMS) addresses this gap by working directly at the neurological level, stimulating the specific brain circuits involved in mood regulation using precisely calibrated magnetic pulses. The result: meaningful, lasting improvement in depression and anxiety without the systemic side effects of pharmaceutical treatment.</p>

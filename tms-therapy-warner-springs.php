@@ -5,10 +5,10 @@
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy in Warner Springs, CA | Karma TMS – Temecula Hub</title>
  <meta name="description" content="TMS therapy for Warner Springs, CA — Karma TMS provides FDA-cleared depression and anxiety treatment for San Diego County. Insurance accepted.">
- <meta name="keywords" content="TMS therapy Warner Springs, depression treatment Warner Springs, anxiety treatment San Diego County, mental health Warner Springs CA, TMS therapy California, FDA approved TMS">
+ <meta name="keywords" content="TMS therapy Warner Springs, depression treatment Warner Springs, anxiety treatment San Diego County, mental health Warner Springs CA, TMS therapy California, FDA-cleared TMS">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-warner-springs">
  <meta property="og:title" content="TMS Therapy in Warner Springs, CA | Karma TMS – Temecula Hub">
- <meta property="og:description" content="TMS therapy for Warner Springs, CA — Karma TMS brings FDA-approved depression and anxiety treatment to the valley community.">
+ <meta property="og:description" content="TMS therapy for Warner Springs, CA — Karma TMS brings FDA-cleared depression and anxiety treatment to the valley community.">
  <meta property="og:type" content="website">
  <meta property="og:url" content="https://www.karmatms.com/tms-therapy-warner-springs">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
@@ -327,7 +327,7 @@
 <div class="loc-trust-bar">
  <div class="container mx-auto px-4">
   <div class="loc-trust-grid">
-   <div class="loc-trust-item d1"><i data-lucide="check-circle"></i>FDA-Approved Since 2008</div>
+   <div class="loc-trust-item d1"><i data-lucide="check-circle"></i>FDA-cleared Since 2008</div>
    <div class="loc-trust-item d2"><i data-lucide="trending-up"></i>80%+ Patient Success Rate</div>
    <div class="loc-trust-item d3"><i data-lucide="shield-check"></i>All Major Insurance Accepted</div>
    <div class="loc-trust-item d4"><i data-lucide="award"></i>Board-Certified Psychiatrists</div>
@@ -339,7 +339,7 @@
 <div class="loc-stats-bar">
  <div class="loc-stats-grid">
   <div class="reveal d1"><span class="loc-stat-num" data-target="80">0</span><span>%</span><div class="loc-stat-label">Patient Success Rate</div></div>
-  <div class="reveal d2"><span class="loc-stat-num" data-target="2008">1990</span><div class="loc-stat-label">FDA Approved Year</div></div>
+  <div class="reveal d2"><span class="loc-stat-num" data-target="2008">1990</span><div class="loc-stat-label">FDA-cleared Year</div></div>
   <div class="reveal d3"><span class="loc-stat-num" data-target="36">0</span><span>+</span><div class="loc-stat-label">Sessions per Course</div></div>
   <div class="reveal d4"><span class="loc-stat-num" data-target="3">0</span><div class="loc-stat-label">Southern CA Locations</div></div>
  </div>

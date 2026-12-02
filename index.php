@@ -23,13 +23,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy California | Karma TMS – Palm Springs</title>
     <meta name="description"
-        content="Karma TMS PC offers FDA-cleared TMS therapy for depression, anxiety, OCD &amp; PTSD in Palm Springs, Rancho Mirage, and the Coachella Valley.">
+        content="Karma TMS PC offers TMS therapy in Palm Springs, Rancho Mirage and Twentynine Palms. FDA-cleared for depression and OCD. Call 760-760-5675 to book a consult.">
     <meta name="keywords"
         content="TMS therapy California, mental health clinic California, TMS therapy Palm Springs, depression treatment California, TMS clinic Coachella Valley, psychiatrist California, mental health counselors Palm Springs CA, TMS for depression California, anxiety treatment California, Karma TMS PC">
     <link rel="canonical" href="https://www.karmatms.com/">
     <meta property="og:title" content="TMS Therapy California | Karma TMS PC – Palm Springs & Coachella Valley">
     <meta property="og:description"
-        content="California's leading TMS therapy clinic. FDA-cleared, non-invasive treatment for depression, anxiety, OCD and PTSD. Serving Palm Springs, Rancho Mirage & Twentynine Palms.">
+        content="Non-invasive TMS therapy, FDA-cleared for depression and OCD, with care for anxiety and PTSD. Clinics in Palm Springs, Rancho Mirage and Twentynine Palms.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.karmatms.com/">
     <meta name="geo.region" content="US-CA">
@@ -106,7 +106,7 @@
           "@id": "https://www.karmatms.com/#tms-service",
           "name": "TMS Therapy (Transcranial Magnetic Stimulation)",
           "url": "https://www.karmatms.com/tms-therapy",
-          "description": "FDA-cleared, non-invasive brain stimulation therapy using targeted magnetic pulses to treat depression, anxiety, OCD, and PTSD. Sessions are approximately 20 minutes, Monday through Friday for 6-8 weeks (36 total sessions)."
+          "description": "Non-invasive brain stimulation using targeted magnetic pulses. FDA-cleared for major depression and OCD; also used off-label for anxiety and PTSD. Sessions are approximately 20 minutes, Monday through Friday for 6-8 weeks (36 total sessions)."
         },
         {
           "@type": "MedicalBusiness",
@@ -200,7 +200,7 @@
           "@id": "https://www.karmatms.com/#website",
           "url": "https://www.karmatms.com/",
           "name": "Karma TMS PC",
-          "description": "California's most trusted FDA-cleared TMS therapy clinic for depression, anxiety, OCD, and PTSD.",
+          "description": "TMS therapy clinic in Palm Springs, Rancho Mirage and Twentynine Palms. TMS is FDA-cleared for depression and OCD.",
           "inLanguage": "en-US",
           "publisher": {
             "@id": "https://www.karmatms.com/#organization"
@@ -214,7 +214,7 @@
               "name": "What is TMS therapy?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "TMS (Transcranial Magnetic Stimulation) is an FDA-cleared, non-invasive brain stimulation therapy using targeted magnetic pulses to stimulate underactive brain regions tied to mood regulation. It is effective for depression, anxiety, OCD, and PTSD."
+                "text": "TMS (Transcranial Magnetic Stimulation) is an FDA-cleared, non-invasive brain stimulation therapy using targeted magnetic pulses to stimulate underactive brain regions tied to mood regulation. It is FDA-cleared for major depression and OCD, and is also used off-label for anxiety and PTSD."
               }
             },
             {
@@ -300,7 +300,7 @@
                     </h1>
 
                     <p class="hero-description">
-                        California's most trusted FDA-cleared TMS therapy for depression, anxiety, OCD, and PTSD.
+                        TMS therapy for depression, OCD, anxiety and PTSD in the Coachella Valley and High Desert. FDA-cleared for depression and OCD.
                         Karma TMS PC serves patients across the Coachella Valley and greater Southern California
                         with breakthrough brain stimulation technology and compassionate, personalized care.
                     </p>

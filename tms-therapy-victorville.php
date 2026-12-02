@@ -4,11 +4,11 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy in Victorville, CA | Karma TMS – Twentynine Palms Hub</title>
- <meta name="description" content="FDA-approved TMS therapy for Victorville, CA — Karma TMS Twentynine Palms hub treats depression, anxiety &amp; OCD for San Bernardino County residents. Board-c...">
- <meta name="keywords" content="TMS therapy Victorville, depression treatment Victorville, psychiatrist near Victorville, anxiety treatment Victorville, mental health Victorville CA, TMS Twentynine Palms hub, FDA approved TMS san bernardino county">
+ <meta name="description" content="FDA-cleared TMS therapy for Victorville, CA — Karma TMS Twentynine Palms hub treats depression, anxiety &amp; OCD for San Bernardino County residents. Board-c...">
+ <meta name="keywords" content="TMS therapy Victorville, depression treatment Victorville, psychiatrist near Victorville, anxiety treatment Victorville, mental health Victorville CA, TMS Twentynine Palms hub, FDA-cleared TMS san bernardino county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-victorville">
  <meta property="og:title" content="TMS Therapy in Victorville, CA | Karma TMS – Twentynine Palms Hub">
- <meta property="og:description" content="FDA-approved TMS therapy for Victorville, CA — Karma TMS Twentynine Palms hub treats depression, anxiety &amp; OCD for San Bernardino County residents. Board-c...">
+ <meta property="og:description" content="FDA-cleared TMS therapy for Victorville, CA — Karma TMS Twentynine Palms hub treats depression, anxiety &amp; OCD for San Bernardino County residents. Board-c...">
  <meta property="og:type" content="website">
  <meta property="og:url" content="https://www.karmatms.com/tms-therapy-victorville">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
@@ -333,7 +333,7 @@
  <div class="container mx-auto loc-hero-inner">
   <span class="loc-badge"><i data-lucide="map-pin" style="width:12px;height:12px"></i>Serving Victorville, San Bernardino County</span>
   <h1>TMS Therapy Near <span class="grad">Victorville</span>, CA</h1>
-  <p class="loc-hero-sub">Victorville is the High Desert&#039;s most populous city, where a large community now has access to FDA-approved TMS therapy for depression, anxiety, and OCD at our Twentynine Palms hub. Karma TMS does not have an office in Victorville; patients travel to one of our three clinics in Palm Springs, Rancho Mirage, or Twentynine Palms—no referral required.</p>
+  <p class="loc-hero-sub">Victorville is the High Desert&#039;s most populous city, where a large community now has access to FDA-cleared TMS therapy for depression and OCD at our Twentynine Palms hub. Karma TMS does not have an office in Victorville; patients travel to one of our three clinics in Palm Springs, Rancho Mirage, or Twentynine Palms—no referral required.</p>
   <div class="loc-hero-btns">
    <a href="/contact-us" class="btn-primary-hero"><i data-lucide="calendar-check" style="width:16px;height:16px"></i>Schedule Free Assessment</a>
    <a href="/tms-quiz" class="btn-outline-hero"><i data-lucide="clipboard-list" style="width:16px;height:16px"></i>Am I a Candidate?</a>
@@ -345,7 +345,7 @@
 <div class="loc-trust-bar">
  <div class="container mx-auto px-4">
   <div class="loc-trust-grid">
-   <div class="loc-trust-item d1"><i data-lucide="check-circle"></i>FDA-Approved Since 2008</div>
+   <div class="loc-trust-item d1"><i data-lucide="check-circle"></i>FDA-cleared Since 2008</div>
    <div class="loc-trust-item d2"><i data-lucide="trending-up"></i>80%+ Patient Success Rate</div>
    <div class="loc-trust-item d3"><i data-lucide="shield-check"></i>All Major Insurance Accepted</div>
    <div class="loc-trust-item d4"><i data-lucide="award"></i>Board-Certified Psychiatrists</div>
@@ -358,7 +358,7 @@
 <div class="loc-stats-bar">
  <div class="loc-stats-grid">
   <div class="reveal d1"><span class="loc-stat-num" data-target="80">0</span><span>%</span><div class="loc-stat-label">Patient Success Rate</div></div>
-  <div class="reveal d2"><span class="loc-stat-num" data-target="2008">1990</span><div class="loc-stat-label">FDA Approved Year</div></div>
+  <div class="reveal d2"><span class="loc-stat-num" data-target="2008">1990</span><div class="loc-stat-label">FDA-cleared Year</div></div>
   <div class="reveal d3"><span class="loc-stat-num" data-target="36">0</span><span>+</span><div class="loc-stat-label">Sessions per Course</div></div>
   <div class="reveal d4"><span class="loc-stat-num" data-target="3">0</span><div class="loc-stat-label">Southern CA Locations</div></div>
  </div>
@@ -371,7 +371,7 @@
   <!-- LEFT: Content -->
   <div class="loc-content reveal-left">
    <h2>TMS Therapy for Victorville Residents</h2>
-   <p>As one of San Bernardino County's major urban centers, Victorville is home to a large and diverse population navigating the full spectrum of mental health challenges. Urban environments create concentrated demand for advanced, effective treatments beyond standard antidepressants. Karma TMS brings FDA-approved TMS therapy within reach of Victorville residents who have not found adequate relief through conventional medications, at our Twentynine Palms facility just 45 miles away.</p>
+   <p>As one of San Bernardino County's major urban centers, Victorville is home to a large and diverse population navigating the full spectrum of mental health challenges. Urban environments create concentrated demand for advanced, effective treatments beyond standard antidepressants. Karma TMS brings FDA-cleared TMS therapy within reach of Victorville residents who have not found adequate relief through conventional medications, at our Twentynine Palms facility just 45 miles away.</p>
 
    <h3>When Antidepressants Aren't Enough</h3>
    <p>For many Victorville residents, conventional antidepressants provide only partial relief—or come with side effects that make them difficult to tolerate. Transcranial Magnetic Stimulation (TMS) addresses this gap by working directly at the neurological level, stimulating the specific brain circuits involved in mood regulation using precisely calibrated magnetic pulses. The result: meaningful, lasting improvement in depression and anxiety without the systemic side effects of pharmaceutical treatment.</p>

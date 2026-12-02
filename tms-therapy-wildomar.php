@@ -4,11 +4,11 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy in Wildomar, CA | Karma TMS – Rancho Mirage Hub</title>
- <meta name="description" content="Seeking TMS therapy near Wildomar? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving Riverside County. Board-cer...">
- <meta name="keywords" content="TMS therapy Wildomar, depression treatment Wildomar, psychiatrist near Wildomar, anxiety treatment Wildomar, mental health Wildomar CA, TMS Rancho Mirage hub, FDA approved TMS riverside county">
+ <meta name="description" content="Seeking TMS therapy near Wildomar? Karma TMS at Rancho Mirage offers FDA-cleared treatment for depression, anxiety &amp; OCD serving Riverside County. Board-cer...">
+ <meta name="keywords" content="TMS therapy Wildomar, depression treatment Wildomar, psychiatrist near Wildomar, anxiety treatment Wildomar, mental health Wildomar CA, TMS Rancho Mirage hub, FDA-cleared TMS riverside county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-wildomar">
  <meta property="og:title" content="TMS Therapy in Wildomar, CA | Karma TMS – Rancho Mirage Hub">
- <meta property="og:description" content="Seeking TMS therapy near Wildomar? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving Riverside County. Board-cer...">
+ <meta property="og:description" content="Seeking TMS therapy near Wildomar? Karma TMS at Rancho Mirage offers FDA-cleared treatment for depression, anxiety &amp; OCD serving Riverside County. Board-cer...">
  <meta property="og:type" content="website">
  <meta property="og:url" content="https://www.karmatms.com/tms-therapy-wildomar">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
@@ -345,7 +345,7 @@
 <div class="loc-trust-bar">
  <div class="container mx-auto px-4">
   <div class="loc-trust-grid">
-   <div class="loc-trust-item d1"><i data-lucide="check-circle"></i>FDA-Approved Since 2008</div>
+   <div class="loc-trust-item d1"><i data-lucide="check-circle"></i>FDA-cleared Since 2008</div>
    <div class="loc-trust-item d2"><i data-lucide="trending-up"></i>80%+ Patient Success Rate</div>
    <div class="loc-trust-item d3"><i data-lucide="shield-check"></i>All Major Insurance Accepted</div>
    <div class="loc-trust-item d4"><i data-lucide="award"></i>Board-Certified Psychiatrists</div>
@@ -358,7 +358,7 @@
 <div class="loc-stats-bar">
  <div class="loc-stats-grid">
   <div class="reveal d1"><span class="loc-stat-num" data-target="80">0</span><span>%</span><div class="loc-stat-label">Patient Success Rate</div></div>
-  <div class="reveal d2"><span class="loc-stat-num" data-target="2008">1990</span><div class="loc-stat-label">FDA Approved Year</div></div>
+  <div class="reveal d2"><span class="loc-stat-num" data-target="2008">1990</span><div class="loc-stat-label">FDA-cleared Year</div></div>
   <div class="reveal d3"><span class="loc-stat-num" data-target="36">0</span><span>+</span><div class="loc-stat-label">Sessions per Course</div></div>
   <div class="reveal d4"><span class="loc-stat-num" data-target="3">0</span><div class="loc-stat-label">Southern CA Locations</div></div>
  </div>
@@ -371,7 +371,7 @@
   <!-- LEFT: Content -->
   <div class="loc-content reveal-left">
    <h2>TMS Therapy for Wildomar Residents</h2>
-   <p>Wildomar has grown rapidly in recent years—from a quiet Southwest Riverside County community to one of Southern California's most dynamic suburban cities. Rapid growth brings opportunity alongside real stressors: longer commutes, economic pressure, and the mental health demands of modern suburban life. For Wildomar residents dealing with treatment-resistant depression or anxiety, Karma TMS provides the advanced neurological treatment—FDA-approved TMS therapy—that conventional psychiatry alone often cannot deliver. Our Rancho Mirage hub is just 62 miles from Wildomar.</p>
+   <p>Wildomar has grown rapidly in recent years—from a quiet Southwest Riverside County community to one of Southern California's most dynamic suburban cities. Rapid growth brings opportunity alongside real stressors: longer commutes, economic pressure, and the mental health demands of modern suburban life. For Wildomar residents dealing with treatment-resistant depression or anxiety, Karma TMS provides the advanced neurological treatment—FDA-cleared TMS therapy—that conventional psychiatry alone often cannot deliver. Our Rancho Mirage hub is just 62 miles from Wildomar.</p>
 
    <h3>When Antidepressants Aren't Enough</h3>
    <p>For many Wildomar residents, conventional antidepressants provide only partial relief—or come with side effects that make them difficult to tolerate. Transcranial Magnetic Stimulation (TMS) addresses this gap by working directly at the neurological level, stimulating the specific brain circuits involved in mood regulation using precisely calibrated magnetic pulses. The result: meaningful, lasting improvement in depression and anxiety without the systemic side effects of pharmaceutical treatment.</p>

@@ -4,11 +4,11 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy in Grand Terrace, CA | Karma TMS – Rancho Mirage Hub</title>
- <meta name="description" content="Seeking TMS therapy near Grand Terrace? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving San Bernardino County....">
- <meta name="keywords" content="TMS therapy Grand Terrace, depression treatment Grand Terrace, psychiatrist near Grand Terrace, anxiety treatment Grand Terrace, mental health Grand Terrace CA, TMS Rancho Mirage hub, FDA approved TMS san bernardino county">
+ <meta name="description" content="Seeking TMS therapy near Grand Terrace? Karma TMS at Rancho Mirage offers FDA-cleared treatment for depression, anxiety &amp; OCD serving San Bernardino County....">
+ <meta name="keywords" content="TMS therapy Grand Terrace, depression treatment Grand Terrace, psychiatrist near Grand Terrace, anxiety treatment Grand Terrace, mental health Grand Terrace CA, TMS Rancho Mirage hub, FDA-cleared TMS san bernardino county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-grand-terrace">
  <meta property="og:title" content="TMS Therapy in Grand Terrace, CA | Karma TMS – Rancho Mirage Hub">
- <meta property="og:description" content="Seeking TMS therapy near Grand Terrace? Karma TMS at Rancho Mirage offers FDA-approved treatment for depression, anxiety &amp; OCD serving San Bernardino County....">
+ <meta property="og:description" content="Seeking TMS therapy near Grand Terrace? Karma TMS at Rancho Mirage offers FDA-cleared treatment for depression, anxiety &amp; OCD serving San Bernardino County....">
  <meta property="og:type" content="website">
  <meta property="og:url" content="https://www.karmatms.com/tms-therapy-grand-terrace">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
@@ -333,7 +333,7 @@
  <div class="container mx-auto loc-hero-inner">
   <span class="loc-badge"><i data-lucide="map-pin" style="width:12px;height:12px"></i>Serving Grand Terrace, San Bernardino County</span>
   <h1>TMS Therapy Near <span class="grad">Grand Terrace</span>, CA</h1>
-  <p class="loc-hero-sub">Grand Terrace is a tight-knit Inland Empire city between Colton and Riverside, where community-minded residents can now access FDA-approved TMS therapy nearby. Karma TMS does not have an office in Grand Terrace; patients travel to one of our three clinics in Palm Springs, Rancho Mirage, or Twentynine Palms—no referral required.</p>
+  <p class="loc-hero-sub">Grand Terrace is a tight-knit Inland Empire city between Colton and Riverside, where community-minded residents can now access FDA-cleared TMS therapy nearby. Karma TMS does not have an office in Grand Terrace; patients travel to one of our three clinics in Palm Springs, Rancho Mirage, or Twentynine Palms—no referral required.</p>
   <div class="loc-hero-btns">
    <a href="/contact-us" class="btn-primary-hero"><i data-lucide="calendar-check" style="width:16px;height:16px"></i>Schedule Free Assessment</a>
    <a href="/tms-quiz" class="btn-outline-hero"><i data-lucide="clipboard-list" style="width:16px;height:16px"></i>Am I a Candidate?</a>
@@ -345,7 +345,7 @@
 <div class="loc-trust-bar">
  <div class="container mx-auto px-4">
   <div class="loc-trust-grid">
-   <div class="loc-trust-item d1"><i data-lucide="check-circle"></i>FDA-Approved Since 2008</div>
+   <div class="loc-trust-item d1"><i data-lucide="check-circle"></i>FDA-cleared Since 2008</div>
    <div class="loc-trust-item d2"><i data-lucide="trending-up"></i>80%+ Patient Success Rate</div>
    <div class="loc-trust-item d3"><i data-lucide="shield-check"></i>All Major Insurance Accepted</div>
    <div class="loc-trust-item d4"><i data-lucide="award"></i>Board-Certified Psychiatrists</div>
@@ -358,7 +358,7 @@
 <div class="loc-stats-bar">
  <div class="loc-stats-grid">
   <div class="reveal d1"><span class="loc-stat-num" data-target="80">0</span><span>%</span><div class="loc-stat-label">Patient Success Rate</div></div>
-  <div class="reveal d2"><span class="loc-stat-num" data-target="2008">1990</span><div class="loc-stat-label">FDA Approved Year</div></div>
+  <div class="reveal d2"><span class="loc-stat-num" data-target="2008">1990</span><div class="loc-stat-label">FDA-cleared Year</div></div>
   <div class="reveal d3"><span class="loc-stat-num" data-target="36">0</span><span>+</span><div class="loc-stat-label">Sessions per Course</div></div>
   <div class="reveal d4"><span class="loc-stat-num" data-target="3">0</span><div class="loc-stat-label">Southern CA Locations</div></div>
  </div>
@@ -371,7 +371,7 @@
   <!-- LEFT: Content -->
   <div class="loc-content reveal-left">
    <h2>TMS Therapy for Grand Terrace Residents</h2>
-   <p>Grand Terrace has grown rapidly in recent years—from a quiet Inland Empire community to one of Southern California's most dynamic suburban cities. Rapid growth brings opportunity alongside real stressors: longer commutes, economic pressure, and the mental health demands of modern suburban life. For Grand Terrace residents dealing with treatment-resistant depression or anxiety, Karma TMS provides the advanced neurological treatment—FDA-approved TMS therapy—that conventional psychiatry alone often cannot deliver. Our Rancho Mirage hub is just 38 miles from Grand Terrace.</p>
+   <p>Grand Terrace has grown rapidly in recent years—from a quiet Inland Empire community to one of Southern California's most dynamic suburban cities. Rapid growth brings opportunity alongside real stressors: longer commutes, economic pressure, and the mental health demands of modern suburban life. For Grand Terrace residents dealing with treatment-resistant depression or anxiety, Karma TMS provides the advanced neurological treatment—FDA-cleared TMS therapy—that conventional psychiatry alone often cannot deliver. Our Rancho Mirage hub is just 38 miles from Grand Terrace.</p>
 
    <h3>When Antidepressants Aren't Enough</h3>
    <p>For many Grand Terrace residents, conventional antidepressants provide only partial relief—or come with side effects that make them difficult to tolerate. Transcranial Magnetic Stimulation (TMS) addresses this gap by working directly at the neurological level, stimulating the specific brain circuits involved in mood regulation using precisely calibrated magnetic pulses. The result: meaningful, lasting improvement in depression and anxiety without the systemic side effects of pharmaceutical treatment.</p>

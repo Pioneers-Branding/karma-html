@@ -1003,7 +1003,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    With in-network commercial insurance, standard outpatient therapy and psychiatric copays typically range from <strong>$15 to $50 per session</strong> once your deductible is satisfied. For FDA-approved treatments like TMS therapy, insurance covers the majority of the treatment cost, meaning patients only pay their routine specialist copay per visit or $0 once their annual out-of-pocket maximum is met.
+                                    With in-network commercial insurance, standard outpatient therapy and psychiatric copays typically range from <strong>$15 to $50 per session</strong> once your deductible is satisfied. For FDA-cleared treatments like TMS therapy, insurance covers the majority of the treatment cost, meaning patients only pay their routine specialist copay per visit or $0 once their annual out-of-pocket maximum is met.
                                 </div>
                             </div>
                         </div>

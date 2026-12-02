@@ -667,7 +667,7 @@
                     <div class="bg-[#ecfdf5] border border-[#d1fae5] rounded-xl p-8 mb-8">
                         <h3 class="text-xl font-bold mb-4 text-[#059669]">Why TMS Works When Other Treatments Fail</h3>
                         <p class="mb-6 text-gray-700 leading-relaxed">
-                            Transcranial Magnetic Stimulation (TMS) is an FDA-approved, non-invasive treatment that uses magnetic pulses to stimulate underactive brain regions associated with depression. Unlike medications, TMS directly targets the neurological basis of depression without systemic side effects.
+                            Transcranial Magnetic Stimulation (TMS) is an FDA-cleared, non-invasive treatment that uses magnetic pulses to stimulate underactive brain regions associated with depression. Unlike medications, TMS directly targets the neurological basis of depression without systemic side effects.
                         </p>
                         <ul class="space-y-3 text-gray-700 list-disc pl-5 marker:text-[#059669]">
                             <li>50-60% response rate for treatment-resistant depression</li>

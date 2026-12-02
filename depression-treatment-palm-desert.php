@@ -535,7 +535,7 @@
             <h1 class="loc-hero-title">
                 Precision Depression Care for <span class="gradient-text">Palm Desert, CA</span>            </h1>
             <p class="loc-hero-sub">
-                Conveniently located just 5 miles from El Paseo at our accredited Rancho Mirage clinical hub. Rediscover vitality with FDA-approved, medication-free TMS therapy.            </p>
+                Conveniently located just 5 miles from El Paseo at our accredited Rancho Mirage clinical hub. Rediscover vitality with FDA-cleared, medication-free TMS therapy.            </p>
             <div class="flex flex-wrap gap-4 items-center">
                 <a href="/contact-us" class="btn-hero-primary">
                     <i data-lucide="calendar-check" style="width: 18px; height: 18px;"></i>

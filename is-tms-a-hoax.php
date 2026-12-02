@@ -565,7 +565,7 @@
                                 </tr>
                                 <tr>
                                     <td class="myth-col">It’s experimental</td>
-                                    <td class="reality-col">TMS is FDA-approved and widely used clinically across the world.</td>
+                                    <td class="reality-col">TMS is FDA-cleared and widely used clinically across the world.</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -610,7 +610,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    No. TMS is an FDA-approved, evidence-based treatment with numerous clinical trials showing its effectiveness for depression and other conditions.
+                                    No. TMS is an FDA-cleared, evidence-based treatment with numerous clinical trials showing its effectiveness for depression and other conditions.
                                 </div>
                             </div>
                         </div>

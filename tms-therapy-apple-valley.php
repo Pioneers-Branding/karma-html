@@ -4,11 +4,11 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy in Apple Valley, CA | Karma TMS</title>
- <meta name="description" content="Seeking TMS therapy near Apple Valley? Karma TMS at Twentynine Palms offers FDA-approved treatment for depression, anxiety &amp; OCD serving San Bernardino Count...">
- <meta name="keywords" content="TMS therapy Apple Valley, depression treatment Apple Valley, psychiatrist near Apple Valley, anxiety treatment Apple Valley, mental health Apple Valley CA, TMS Twentynine Palms hub, FDA approved TMS san bernardino county">
+ <meta name="description" content="Seeking TMS therapy near Apple Valley? Karma TMS at Twentynine Palms offers FDA-cleared treatment for depression, anxiety &amp; OCD serving San Bernardino Count...">
+ <meta name="keywords" content="TMS therapy Apple Valley, depression treatment Apple Valley, psychiatrist near Apple Valley, anxiety treatment Apple Valley, mental health Apple Valley CA, TMS Twentynine Palms hub, FDA-cleared TMS san bernardino county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-apple-valley">
  <meta property="og:title" content="TMS Therapy in Apple Valley, CA | Karma TMS – Twentynine Palms Hub">
- <meta property="og:description" content="Seeking TMS therapy near Apple Valley? Karma TMS at Twentynine Palms offers FDA-approved treatment for depression, anxiety &amp; OCD serving San Bernardino Count...">
+ <meta property="og:description" content="Seeking TMS therapy near Apple Valley? Karma TMS at Twentynine Palms offers FDA-cleared treatment for depression, anxiety &amp; OCD serving San Bernardino Count...">
  <meta property="og:type" content="website">
  <meta property="og:url" content="https://www.karmatms.com/tms-therapy-apple-valley">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
@@ -345,7 +345,7 @@
 <div class="loc-trust-bar">
  <div class="container mx-auto px-4">
   <div class="loc-trust-grid">
-   <div class="loc-trust-item d1"><i data-lucide="check-circle"></i>FDA-Approved Since 2008</div>
+   <div class="loc-trust-item d1"><i data-lucide="check-circle"></i>FDA-cleared Since 2008</div>
    <div class="loc-trust-item d2"><i data-lucide="trending-up"></i>80%+ Patient Success Rate</div>
    <div class="loc-trust-item d3"><i data-lucide="shield-check"></i>All Major Insurance Accepted</div>
    <div class="loc-trust-item d4"><i data-lucide="award"></i>Board-Certified Psychiatrists</div>
@@ -358,7 +358,7 @@
 <div class="loc-stats-bar">
  <div class="loc-stats-grid">
   <div class="reveal d1"><span class="loc-stat-num" data-target="80">0</span><span>%</span><div class="loc-stat-label">Patient Success Rate</div></div>
-  <div class="reveal d2"><span class="loc-stat-num" data-target="2008">1990</span><div class="loc-stat-label">FDA Approved Year</div></div>
+  <div class="reveal d2"><span class="loc-stat-num" data-target="2008">1990</span><div class="loc-stat-label">FDA-cleared Year</div></div>
   <div class="reveal d3"><span class="loc-stat-num" data-target="36">0</span><span>+</span><div class="loc-stat-label">Sessions per Course</div></div>
   <div class="reveal d4"><span class="loc-stat-num" data-target="3">0</span><div class="loc-stat-label">Southern CA Locations</div></div>
  </div>
@@ -371,7 +371,7 @@
   <!-- LEFT: Content -->
   <div class="loc-content reveal-left">
    <h2>TMS Therapy for Apple Valley Residents</h2>
-   <p>Apple Valley has grown rapidly in recent years—from a quiet High Desert community to one of Southern California's most dynamic suburban cities. Rapid growth brings opportunity alongside real stressors: longer commutes, economic pressure, and the mental health demands of modern suburban life. For Apple Valley residents dealing with treatment-resistant depression or anxiety, Karma TMS provides the advanced neurological treatment—FDA-approved TMS therapy—that conventional psychiatry alone often cannot deliver. Our Twentynine Palms hub is just 55 miles from Apple Valley.</p>
+   <p>Apple Valley has grown rapidly in recent years—from a quiet High Desert community to one of Southern California's most dynamic suburban cities. Rapid growth brings opportunity alongside real stressors: longer commutes, economic pressure, and the mental health demands of modern suburban life. For Apple Valley residents dealing with treatment-resistant depression or anxiety, Karma TMS provides the advanced neurological treatment—FDA-cleared TMS therapy—that conventional psychiatry alone often cannot deliver. Our Twentynine Palms hub is just 55 miles from Apple Valley.</p>
 
    <h3>When Antidepressants Aren't Enough</h3>
    <p>For many Apple Valley residents, conventional antidepressants provide only partial relief—or come with side effects that make them difficult to tolerate. Transcranial Magnetic Stimulation (TMS) addresses this gap by working directly at the neurological level, stimulating the specific brain circuits involved in mood regulation using precisely calibrated magnetic pulses. The result: meaningful, lasting improvement in depression and anxiety without the systemic side effects of pharmaceutical treatment.</p>

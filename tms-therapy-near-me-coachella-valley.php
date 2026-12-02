@@ -4,18 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy Near Me in Coachella Valley | Karma TMS</title>
-    <meta name="description" content="Find FDA-approved TMS therapy near you in the Coachella Valley. Palm Springs and Rancho Mirage clinics serving Palm Desert, La Quinta &amp; Indio.">
+    <meta name="description" content="Find FDA-cleared TMS therapy near you in the Coachella Valley. Palm Springs and Rancho Mirage clinics serving Palm Desert, La Quinta &amp; Indio.">
     <meta name="keywords" content="tms therapy near me coachella valley, tms near me palm springs, tms near me rancho mirage, tms near me palm desert, tms clinic near me la quinta, depression tms indio">
     <link rel="canonical" href="https://www.karmatms.com/tms-therapy-near-me-coachella-valley">
     
     <meta property="og:title" content="TMS Therapy Near Me in Coachella Valley | Palm Springs & Rancho Mirage | Karma TMS">
-    <meta property="og:description" content="Find FDA-approved TMS therapy near you in the Coachella Valley. Convenient Palm Springs and Rancho Mirage clinics serving Palm Desert, La Quinta, Indio, Cathedral City, & Desert Hot Springs.">
+    <meta property="og:description" content="Find FDA-cleared TMS therapy near you in the Coachella Valley. Convenient Palm Springs and Rancho Mirage clinics serving Palm Desert, La Quinta, Indio, Cathedral City, & Desert Hot Springs.">
     <meta property="og:url" content="https://www.karmatms.com/tms-therapy-near-me-coachella-valley">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="TMS Therapy Near Me in Coachella Valley | Palm Springs & Rancho Mirage | Karma TMS">
-    <meta name="twitter:description" content="Find FDA-approved TMS therapy near you in the Coachella Valley. Convenient Palm Springs and Rancho Mirage clinics serving Palm Desert, La Quinta, Indio, Cathedral City, & Desert Hot Springs.">
+    <meta name="twitter:description" content="Find FDA-cleared TMS therapy near you in the Coachella Valley. Convenient Palm Springs and Rancho Mirage clinics serving Palm Desert, La Quinta, Indio, Cathedral City, & Desert Hot Springs.">
     <meta name="twitter:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
 
     <?php include 'includes/header-links.php'; ?>
@@ -30,7 +30,7 @@
             "@id": "https://www.karmatms.com/tms-therapy-near-me-coachella-valley#webpage",
             "url": "https://www.karmatms.com/tms-therapy-near-me-coachella-valley",
             "name": "TMS Therapy Near Me in Coachella Valley | Palm Springs & Rancho Mirage | Karma TMS",
-            "description": "Find FDA-approved TMS therapy near you in the Coachella Valley. Convenient Palm Springs and Rancho Mirage clinics serving Palm Desert, La Quinta, Indio, Cathedral City, & Desert Hot Springs.",
+            "description": "Find FDA-cleared TMS therapy near you in the Coachella Valley. Convenient Palm Springs and Rancho Mirage clinics serving Palm Desert, La Quinta, Indio, Cathedral City, & Desert Hot Springs.",
             "breadcrumb": {
                 "@type": "BreadcrumbList",
                 "itemListElement": [

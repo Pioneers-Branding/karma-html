@@ -654,7 +654,7 @@
                     <div class="bg-purple-50 rounded-xl p-6 border border-purple-100 mb-8">
                         <h4 class="text-xl font-bold text-primary mb-3">TMS Therapy: A Breakthrough</h4>
                         <p class="mb-4">
-                            <a href="/tms-therapy" class="text-primary hover:underline font-semibold">Transcranial Magnetic Stimulation (TMS)</a> is an FDA-approved, non-invasive treatment that uses magnetic pulses to stimulate underactive brain regions.
+                            <a href="/tms-therapy" class="text-primary hover:underline font-semibold">Transcranial Magnetic Stimulation (TMS)</a> is an FDA-cleared, non-invasive treatment that uses magnetic pulses to stimulate underactive brain regions.
                         </p>
                         <div class="grid sm:grid-cols-2 gap-4 mb-4">
                             <ul class="space-y-2 text-sm text-gray-700">

@@ -6,13 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>What Is TMS Therapy Used For? Complete Guide | Karma TMS Blog</title>
     <meta name="description"
-        content="What is TMS therapy used for? Discover the FDA-approved and off-label uses of Transcranial Magnetic Stimulation for depression, anxiety, OCD, PTSD, and more.">
+        content="What is TMS therapy used for? Discover the FDA-cleared and off-label uses of Transcranial Magnetic Stimulation for depression, anxiety, OCD, PTSD, and more.">
     <meta name="keywords"
         content="what is TMS used for, TMS therapy applications, TMS treatment conditions, transcranial magnetic stimulation uses, TMS for depression anxiety OCD">
     <link rel="canonical" href="https://www.karmatms.com/what-is-tms-therapy-used-for">
     <meta property="og:title" content="What Is TMS Therapy Used For? Complete Guide | Karma TMS Blog">
     <meta property="og:description"
-        content="What is TMS therapy used for? Discover the FDA-approved and off-label uses of Transcranial Magnetic Stimulation for depression, anxiety, OCD, PTSD, and more.">
+        content="What is TMS therapy used for? Discover the FDA-cleared and off-label uses of Transcranial Magnetic Stimulation for depression, anxiety, OCD, PTSD, and more.">
     <meta property="og:image" content="images/blog/what-is-tms-therapy-used-for-photo.webp">
     <meta property="og:type" content="article">
 
@@ -289,7 +289,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "What Is TMS Therapy Used For? Complete Guide to TMS Treatment Applications",
-      "description": "What is TMS therapy used for? Discover the FDA-approved and off-label uses of Transcranial Magnetic Stimulation for depression, anxiety, OCD, PTSD, and more.",
+      "description": "What is TMS therapy used for? Discover the FDA-cleared and off-label uses of Transcranial Magnetic Stimulation for depression, anxiety, OCD, PTSD, and more.",
       "image": "images/blog/what-is-tms-therapy-used-for-photo.webp",
       "author": {
         "@type": "Person",
@@ -328,7 +328,7 @@
           "name": "What is TMS therapy used for?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "TMS therapy is primarily used for treatment-resistant depression and OCD. It is FDA-approved for Major Depressive Disorder and Obsessive-Compulsive Disorder. Off-label uses include anxiety, PTSD, migraines, and smoking cessation."
+            "text": "TMS therapy is primarily used for treatment-resistant depression and OCD. It is FDA-cleared for Major Depressive Disorder and Obsessive-Compulsive Disorder. Off-label uses include anxiety, PTSD, migraines, and smoking cessation."
           }
         },
         {
@@ -336,7 +336,7 @@
           "name": "What conditions does TMS treat?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "FDA-approved conditions include Major Depressive Disorder and OCD. TMS is also used off-label for anxiety, PTSD, chronic pain, migraines, tinnitus, and cognitive enhancement."
+            "text": "FDA-cleared conditions include Major Depressive Disorder and OCD. TMS is also used off-label for anxiety, PTSD, chronic pain, migraines, tinnitus, and cognitive enhancement."
           }
         },
         {
@@ -344,7 +344,7 @@
           "name": "Is TMS therapy only for depression?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No, while most commonly associated with depression, TMS is FDA-approved for OCD and has shown promise for various other neurological and psychiatric conditions through clinical research and off-label use."
+            "text": "No, while most commonly associated with depression, TMS is FDA-cleared for OCD and has shown promise for various other neurological and psychiatric conditions through clinical research and off-label use."
           }
         },
         {
@@ -399,7 +399,7 @@
                     What Is TMS Therapy Used For?
                 </h1>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
-                    A comprehensive guide to the FDA-approved and emerging applications of Transcranial Magnetic Stimulation therapy.
+                    A comprehensive guide to the FDA-cleared and emerging applications of Transcranial Magnetic Stimulation therapy.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
                     <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
@@ -421,7 +421,7 @@
                             <h3 class="font-bold text-lg mb-4 text-primary">Table of Contents</h3>
                             <nav class="space-y-2" id="toc-nav">
                                 <button class="toc-button" onclick="scrollToSection('intro')">Introduction</button>
-                                <button class="toc-button" onclick="scrollToSection('fda-approved')">FDA-Approved Uses</button>
+                                <button class="toc-button" onclick="scrollToSection('fda-approved')">FDA-cleared Uses</button>
                                 <button class="toc-button" onclick="scrollToSection('depression')">Depression (MDD)</button>
                                 <button class="toc-button" onclick="scrollToSection('ocd')">Obsessive-Compulsive Disorder</button>
                                 <button class="toc-button" onclick="scrollToSection('off-label')">Off-Label Uses</button>
@@ -455,13 +455,13 @@
                         Transcranial Magnetic Stimulation (TMS) is a FDA-cleared therapy that uses focused magnetic pulses to stimulate specific areas of the brain. While it's best known for treating <strong>treatment-resistant depression</strong>, the applications extend far beyond that single diagnosis.
                     </p>
                     <p class="mt-4 text-gray-700">
-                        This guide provides a comprehensive overview of what TMS therapy is used for—both FDA-approved indications and promising off-label applications based on current research.
+                        This guide provides a comprehensive overview of what TMS therapy is used for—both FDA-cleared indications and promising off-label applications based on current research.
                     </p>
                 </div>
 
-                <!-- Section: FDA-Approved Uses -->
+                <!-- Section: FDA-cleared Uses -->
                 <section id="fda-approved" class="mb-12 scroll-target">
-                    <h2 class="text-3xl font-bold text-primary mb-6">FDA-Approved Uses of TMS Therapy</h2>
+                    <h2 class="text-3xl font-bold text-primary mb-6">FDA-cleared Uses of TMS Therapy</h2>
                     <p class="mb-6">
                         The FDA has cleared TMS for specific conditions based on extensive clinical trials demonstrating safety and efficacy:
                     </p>
@@ -579,7 +579,7 @@
                 <section id="off-label" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Off-Label Uses of TMS</h2>
                     <p class="mb-6">
-                        Beyond FDA-approved indications, TMS is used "off-label" by clinicians based on emerging research and clinical experience. While not FDA-cleared for these conditions, studies show promising results:
+                        Beyond FDA-cleared indications, TMS is used "off-label" by clinicians based on emerging research and clinical experience. While not FDA-cleared for these conditions, studies show promising results:
                     </p>
 
                     <div class="comparison-table-wrapper">
@@ -766,7 +766,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    TMS therapy is primarily used for treatment-resistant depression and OCD. It is FDA-approved for Major Depressive Disorder and Obsessive-Compulsive Disorder. Off-label uses include anxiety, PTSD, migraines, chronic pain, and smoking cessation.
+                                    TMS therapy is primarily used for treatment-resistant depression and OCD. It is FDA-cleared for Major Depressive Disorder and Obsessive-Compulsive Disorder. Off-label uses include anxiety, PTSD, migraines, chronic pain, and smoking cessation.
                                 </div>
                             </div>
                         </div>
@@ -779,7 +779,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    FDA-approved conditions include Major Depressive Disorder and OCD. TMS is also used off-label for anxiety, PTSD, chronic pain, migraines, tinnitus, and cognitive enhancement. Clinical trials are ongoing for many additional applications.
+                                    FDA-cleared conditions include Major Depressive Disorder and OCD. TMS is also used off-label for anxiety, PTSD, chronic pain, migraines, tinnitus, and cognitive enhancement. Clinical trials are ongoing for many additional applications.
                                 </div>
                             </div>
                         </div>
@@ -792,7 +792,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    No, while most commonly associated with depression, TMS is FDA-approved for OCD and has shown promise for various other neurological and psychiatric conditions through clinical research and off-label use. The scope of TMS applications continues to expand as research progresses.
+                                    No, while most commonly associated with depression, TMS is FDA-cleared for OCD and has shown promise for various other neurological and psychiatric conditions through clinical research and off-label use. The scope of TMS applications continues to expand as research progresses.
                                 </div>
                             </div>
                         </div>

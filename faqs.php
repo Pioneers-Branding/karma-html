@@ -31,7 +31,7 @@
           "name": "Is TMS therapy safe?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, TMS therapy is FDA-approved and considered very safe. It's non-invasive, requires no anesthesia, and has minimal side effects. The most common side effect is mild scalp discomfort during treatment, which typically decreases over time."
+            "text": "Yes, TMS therapy is FDA-cleared and considered very safe. It's non-invasive, requires no anesthesia, and has minimal side effects. The most common side effect is mild scalp discomfort during treatment, which typically decreases over time."
           }
         },
         {
@@ -320,7 +320,7 @@
                                 <div class="accordion-content">
                                     <div class="accordion-content-inner">
                                         <p class="answer-text">
-                                            Yes, TMS therapy is FDA-approved and considered very safe. It's
+                                            Yes, TMS therapy is FDA-cleared and considered very safe. It's
                                             non-invasive, requires no anesthesia, and has minimal side effects. The most
                                             common side effect is mild scalp discomfort during treatment, which
                                             typically decreases over time.

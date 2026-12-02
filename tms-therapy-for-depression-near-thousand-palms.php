@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy for Depression Near Thousand Palms, CA | Karma TMS</title>
-    <meta name="description" content="TMS therapy for depression near Thousand Palms, CA — 7 minutes to our Rancho Mirage clinic via Ramon Rd. FDA-approved, Medicare accepted.">
+    <meta name="description" content="TMS therapy for depression near Thousand Palms, CA — 7 minutes to our Rancho Mirage clinic via Ramon Rd. FDA-cleared, Medicare accepted.">
     <meta name="keywords" content="tms therapy for depression near thousand palms, thousand palms depression clinic, tms therapy ramon rd, psychiatrist near thousand palms ca">
     <link rel="canonical" href="https://www.karmatms.com/tms-therapy-for-depression-near-thousand-palms">
     
     <meta property="og:title" content="TMS Therapy for Depression Near Thousand Palms, CA | Karma TMS">
-    <meta property="og:description" content="Find TMS therapy for depression near Thousand Palms, CA. Only 7 minutes to our Rancho Mirage clinic via Ramon Rd. FDA-approved, Medicare accepted. Schedule today.">
+    <meta property="og:description" content="Find TMS therapy for depression near Thousand Palms, CA. Only 7 minutes to our Rancho Mirage clinic via Ramon Rd. FDA-cleared, Medicare accepted. Schedule today.">
     <meta property="og:url" content="https://www.karmatms.com/tms-therapy-for-depression-near-thousand-palms">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://www.karmatms.com/assets/images/img-0ab12df02fae.webp">
@@ -26,7 +26,7 @@
             "@id": "https://www.karmatms.com/tms-therapy-for-depression-near-thousand-palms#webpage",
             "url": "https://www.karmatms.com/tms-therapy-for-depression-near-thousand-palms",
             "name": "TMS Therapy for Depression Near Thousand Palms, CA | Karma TMS",
-            "description": "Find TMS therapy for depression near Thousand Palms, CA. Only 7 minutes to our Rancho Mirage clinic via Ramon Rd. FDA-approved, Medicare accepted. Schedule today.",
+            "description": "Find TMS therapy for depression near Thousand Palms, CA. Only 7 minutes to our Rancho Mirage clinic via Ramon Rd. FDA-cleared, Medicare accepted. Schedule today.",
             "breadcrumb": {
                 "@type": "BreadcrumbList",
                 "itemListElement": [

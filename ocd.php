@@ -26,8 +26,8 @@
         "@type": "MedicalTherapy",
         "name": "Deep TMS for OCD",
         "alternateName": "Deep Transcranial Magnetic Stimulation",
-        "description": "FDA-approved Deep TMS therapy (2018) targets the supplementary motor area and anterior cingulate cortex using specialized H7 coils to reduce obsessions and compulsions in treatment-resistant OCD.",
-        "legalStatus": "FDA Approved since 2018",
+        "description": "FDA-cleared Deep TMS therapy (2018) targets the supplementary motor area and anterior cingulate cortex using specialized H7 coils to reduce obsessions and compulsions in treatment-resistant OCD.",
+        "legalStatus": "FDA-cleared since 2018",
         "recognizingAuthority": {"@type": "MedicalOrganization", "name": "U.S. Food and Drug Administration (FDA)"},
         "study": {"@type": "MedicalStudy", "description": "Clinical trials show 45-55% response rate with approximately 30% average symptom reduction in treatment-resistant OCD."},
         "relevantSpecialty": "Psychiatry"
@@ -122,7 +122,7 @@
                         <span class="block text-sm md:text-base font-semibold mt-4" style="color: rgba(255, 255, 255, 0.95);">in Palm Springs, 29 Palms &amp; Rancho Mirage, CA</span>
                     </h1>
                     <p class="text-xl mb-8" style="color: rgba(255, 255, 255, 0.9);">
-                        FDA-approved treatment that specifically targets the brain circuits involved in
+                        FDA-cleared treatment that specifically targets the brain circuits involved in
                         obsessive-compulsive disorder, offering hope for breaking the cycle of OCD symptoms.
                     </p>
                     <div class="flex flex-row flex-wrap gap-4">
@@ -362,7 +362,7 @@
                     <i data-lucide="award" class="w-10 h-10 text-purple-600 mx-auto mb-3"></i>
                     <h3 class="text-lg font-bold mb-2">Research-Based</h3>
                     <p class="text-gray-700 text-sm">Treatment protocols based on the latest OCD research and
-                        FDA-approved parameters.</p>
+                        FDA-cleared parameters.</p>
                 </div>
             </div>
         </div>
@@ -550,7 +550,7 @@
                     Freedom from OCD is Possible
                 </h3>
                 <p class="text-lg text-gray-700 mb-6">
-                    Don't let OCD control your life. Our FDA-approved deep TMS treatment offers new hope for breaking
+                    Don't let OCD control your life. Our FDA-cleared deep TMS treatment offers new hope for breaking
                     free from the cycle of obsessions and compulsions.
                 </p>
                 <div class="flex flex-row flex-wrap gap-4 justify-center">

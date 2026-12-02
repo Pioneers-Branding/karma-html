@@ -161,7 +161,7 @@
                     "name": "What conditions are treated at a Karma TMS clinic?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Our clinics specialize in FDA-cleared TMS therapy for Major Depressive Disorder (MDD), Treatment-Resistant Depression (TRD), Obsessive-Compulsive Disorder (OCD), Anxious Depression, Post-Traumatic Stress Disorder (PTSD), and Bipolar Depression, as well as customized PrTMS\u00ae protocols."
+                        "text": "Our clinics offer TMS therapy for Major Depressive Disorder (MDD), Treatment-Resistant Depression (TRD), Obsessive-Compulsive Disorder (OCD) and Anxious Depression (all FDA-cleared uses), and off-label for Post-Traumatic Stress Disorder (PTSD) and Bipolar Depression, as well as customized PrTMS\u00ae protocols."
                     }
                 }
             ]
@@ -793,7 +793,7 @@
                         <i data-lucide="chevron-down" class="w-5 h-5 text-purple-600 transition-transform"></i>
                     </button>
                     <div class="faq-answer" style="padding: 0 1.5rem 1.25rem 1.5rem; color: #4b5563; font-size: 1rem; line-height: 1.6; display: block;">
-                        Our clinics specialize in FDA-cleared TMS therapy for Major Depressive Disorder (MDD), Treatment-Resistant Depression (TRD), Obsessive-Compulsive Disorder (OCD), Anxious Depression, Post-Traumatic Stress Disorder (PTSD), and Bipolar Depression, as well as customized PrTMS® protocols.
+                        Our clinics offer TMS therapy for Major Depressive Disorder (MDD), Treatment-Resistant Depression (TRD), Obsessive-Compulsive Disorder (OCD) and Anxious Depression (all FDA-cleared uses), and off-label for Post-Traumatic Stress Disorder (PTSD) and Bipolar Depression, as well as customized PrTMS® protocols.
                     </div>
                 </div>
             </div>

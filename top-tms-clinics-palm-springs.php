@@ -56,7 +56,7 @@
           "@id": "https://www.karmatms.com/#business",
           "name": "Karma TMS PC",
           "alternateName": "Karma TMS",
-          "description": "Palm Springs' top-rated TMS therapy clinic specializing in FDA-cleared Transcranial Magnetic Stimulation for depression, anxiety, OCD, and PTSD.",
+          "description": "Palm Springs' top-rated TMS therapy clinic offering Transcranial Magnetic Stimulation, FDA-cleared for depression and OCD.",
           "url": "https://www.karmatms.com",
           "telephone": "+17607605675",
           "email": "contact@karmatms.com",
@@ -111,7 +111,7 @@
               "name": "What is TMS therapy and is it effective for depression?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "TMS (Transcranial Magnetic Stimulation) therapy uses precisely targeted magnetic pulses to stimulate the left dorsolateral prefrontal cortex — the brain region most associated with depression. It is FDA-approved since 2008, non-invasive, and requires no anesthesia. Clinical studies show approximately 50–85% of treatment-resistant depression patients experience meaningful improvement, with about 50% achieving full remission."
+                "text": "TMS (Transcranial Magnetic Stimulation) therapy uses precisely targeted magnetic pulses to stimulate the left dorsolateral prefrontal cortex — the brain region most associated with depression. It is FDA-cleared since 2008, non-invasive, and requires no anesthesia. Clinical studies show approximately 50–85% of treatment-resistant depression patients experience meaningful improvement, with about 50% achieving full remission."
               }
             },
             {
@@ -426,7 +426,7 @@
                          class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p>
-                        <strong>Transcranial Magnetic Stimulation (TMS) therapy</strong> has grown in popularity as a non-invasive, FDA-approved <a href="/depression" class="text-primary hover:underline">treatment for depression</a> and other mood disorders. In Palm Springs and the surrounding Coachella Valley, several reputable providers offer this innovative brain stimulation therapy designed for individuals who haven’t seen relief from medication or traditional therapy.
+                        <strong>Transcranial Magnetic Stimulation (TMS) therapy</strong> has grown in popularity as a non-invasive, FDA-cleared <a href="/depression" class="text-primary hover:underline">treatment for depression</a> and other mood disorders. In Palm Springs and the surrounding Coachella Valley, several reputable providers offer this innovative brain stimulation therapy designed for individuals who haven’t seen relief from medication or traditional therapy.
                     </p>
                     <p>
                         Whether you’re new to TMS or comparing treatment options, here’s an updated list of the <strong>top <a href="/tms-therapy" class="text-primary hover:underline">TMS therapy</a> clinics near Palm Springs, CA</strong>, what makes them noteworthy, and what to consider before booking a consultation.
@@ -606,7 +606,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    <p>TMS (Transcranial Magnetic Stimulation) therapy uses precisely targeted magnetic pulses to stimulate the left dorsolateral prefrontal cortex — the brain region most associated with depression. It is <strong>FDA-approved since 2008</strong>, non-invasive, and requires no anesthesia. Clinical studies show approximately 50–85% of <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant depression</a> patients experience meaningful improvement, with about 50% achieving full remission.</p>
+                                    <p>TMS (Transcranial Magnetic Stimulation) therapy uses precisely targeted magnetic pulses to stimulate the left dorsolateral prefrontal cortex — the brain region most associated with depression. It is <strong>FDA-cleared since 2008</strong>, non-invasive, and requires no anesthesia. Clinical studies show approximately 50–85% of <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant depression</a> patients experience meaningful improvement, with about 50% achieving full remission.</p>
                                 </div>
                             </div>
                         </div>

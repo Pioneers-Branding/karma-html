@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mental Health Conditions Treated | Karma TMS</title>
     <meta name="description"
-        content="FDA-cleared TMS therapy in Palm Springs targets brain regions driving depression, anxiety, OCD, and PTSD without systemic medication side effects.">
+        content="TMS therapy in Palm Springs for depression and OCD (FDA-cleared uses), plus anxiety and PTSD care, without the systemic side effects of medication.">
     <meta name="keywords"
         content="TMS therapy Palm Springs, depression treatment Coachella Valley, anxiety treatment desert, OCD treatment California, why TMS works, TMS vs medication">
 

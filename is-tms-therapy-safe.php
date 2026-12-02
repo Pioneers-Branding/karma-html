@@ -350,9 +350,9 @@
                     </p>
                 </section>
 
-                <!-- Section: Is TMS Therapy FDA-Approved? -->
+                <!-- Section: Is TMS Therapy FDA-cleared? -->
                 <section id="fda-approved" class="mb-12 scroll-target">
-                    <h2 class="text-3xl font-bold text-primary mb-6">Is TMS Therapy FDA-Approved?</h2>
+                    <h2 class="text-3xl font-bold text-primary mb-6">Is TMS Therapy FDA-cleared?</h2>
                     <p class="mb-6">
                         Yes. TMS therapy has been FDA-cleared for the treatment of <a href="/depression" class="text-primary hover:underline">major depressive disorder</a> and other specific conditions. FDA clearance means the therapy has undergone rigorous evaluation for both safety and effectiveness.
                     </p>

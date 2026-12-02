@@ -133,7 +133,7 @@
                 <div class="fda-badge-box">
                     <div class="fda-badge">
                         <div class="fda-pulse"></div>
-                        <span class="fda-text">FDA-Approved Treatment</span>
+                        <span class="fda-text">FDA-cleared Treatment</span>
                     </div>
                 </div>
 

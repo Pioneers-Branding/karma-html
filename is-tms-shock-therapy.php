@@ -111,7 +111,7 @@
         },
         {
           "@type": "Question",
-          "name": "Is TMS FDA-approved?",
+          "name": "Is TMS FDA-cleared?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. TMS therapy is FDA-cleared for major depressive disorder and has received FDA clearance for OCD and migraine. It has been extensively studied with a strong safety record spanning over two decades."
@@ -587,7 +587,7 @@
 
                         <div class="accordion-item" data-state="closed">
                             <button class="accordion-trigger" onclick="toggleBlogFAQ(this)">
-                                <span>Is TMS FDA-approved?</span>
+                                <span>Is TMS FDA-cleared?</span>
                                 <i data-lucide="chevron-down" class="accordion-icon w-5 h-5"></i>
                             </button>
                             <div class="accordion-content">

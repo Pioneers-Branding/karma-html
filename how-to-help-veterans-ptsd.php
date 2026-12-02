@@ -584,7 +584,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    TMS uses magnetic fields to stimulate nerve cells in the brain to improve symptoms of PTSD. It targets specific areas affecting mood regulation and anxiety. It is FDA-cleared and can be an effective alternative for those who haven't found relief with antidepressants.
+                                    TMS uses magnetic fields to stimulate nerve cells in the brain to improve symptoms of PTSD. It targets specific areas affecting mood regulation and anxiety. TMS is FDA-cleared for depression; for PTSD it is used off-label, often when depression is also present and antidepressants haven't helped.
                                 </div>
                             </div>
                         </div>

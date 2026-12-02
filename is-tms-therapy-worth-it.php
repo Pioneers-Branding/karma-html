@@ -347,7 +347,7 @@
                 <section id="what-is-tms" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">First, What Is TMS Therapy?</h2>
                     <p class="mb-6">
-                        Transcranial Magnetic Stimulation (TMS) is a non-invasive, FDA-approved brain stimulation treatment primarily used for:
+                        Transcranial Magnetic Stimulation (TMS) is a non-invasive, FDA-cleared brain stimulation treatment primarily used for:
                     </p>
                     <ul class="list-disc pl-6 space-y-2 text-gray-700 mb-6">
                         <li><a href="/depression" class="text-primary hover:underline">Major Depressive Disorder (MDD)</a></li>

@@ -631,7 +631,7 @@
                              <ul class="list-disc pl-6 space-y-1 text-gray-700 mt-2">
                                 <li>Non-invasive</li>
                                 <li>Medication-free</li>
-                                <li>FDA-approved for major depressive disorder</li>
+                                <li>FDA-cleared for major depressive disorder</li>
                                 <li>Well-tolerated</li>
                             </ul>
                             <p class="text-gray-700 mt-2">

@@ -23,7 +23,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy in Twentynine Palms, CA | Karma TMS</title>
     <meta name="description"
-        content="TMS therapy in Twentynine Palms, CA near MCAGCC. FDA-cleared care for veterans, depression, anxiety, PTSD &amp; OCD. TRICARE and IEHP accepted.">
+        content="TMS therapy in Twentynine Palms, CA near MCAGCC for veterans and families: depression, OCD, PTSD and anxiety care. TRICARE and IEHP accepted.">
     <meta name="keywords"
         content="TMS therapy 29 Palms, Twentynine Palms CA, depression treatment 29 Palms, anxiety treatment Twentynine Palms, veterans TMS therapy, PTSD treatment Twentynine Palms, OCD treatment Twentynine Palms, MCAGCC mental health, Tricare TMS 29 Palms, karma TMS Twentynine Palms">
 
@@ -179,7 +179,7 @@
                 TMS Therapy in 29 Palms, CA
             </h1>
             <p class="text-xl lg:text-2xl mb-8 max-w-3xl" style="color: rgba(216, 180, 254, 1);">
-                Serving MCAGCC Marines, veterans, and High Desert families with FDA-cleared TMS therapy for PTSD, combat trauma, and treatment-resistant depression
+                Serving MCAGCC Marines, veterans, and High Desert families with TMS therapy for treatment-resistant depression (FDA-cleared), PTSD and combat trauma
             </p>
             <div class="flex flex-row flex-wrap gap-4">
                 <a href="/contact-us" class="bm-hero-btn text-white" style="background-color: #9333ea;">
@@ -201,7 +201,7 @@
                 <div class="text-center mb-12 fade-up">
                     <h2 class="text-3xl lg:text-4xl font-bold mb-6">Evidence-Based PTSD &amp; Depression Treatment in Twentynine Palms</h2>
                     <p class="text-xl text-gray-700 leading-relaxed max-w-4xl mx-auto">
-                        Located directly on <strong>29 Palms Highway</strong>, we proudly serve the Twentynine Palms community — including active-duty service members, veterans, and their families from <strong>MCAGCC (Marine Corps Air Ground Combat Center)</strong>. We specialize in non-invasive, FDA-cleared TMS therapy: a highly effective alternative for trauma-related anxiety (PTSD) and treatment-resistant depression when traditional medications fall short.
+                        Located directly on <strong>29 Palms Highway</strong>, we proudly serve the Twentynine Palms community — including active-duty service members, veterans, and their families from <strong>MCAGCC (Marine Corps Air Ground Combat Center)</strong>. We specialize in non-invasive TMS therapy, FDA-cleared for depression and used off-label for trauma-related anxiety (PTSD), as an alternative for PTSD and treatment-resistant depression when traditional medications fall short.
                     </p>
                 </div>
 
@@ -267,7 +267,7 @@
                         style="border-top: 4px solid #9333ea;">
                         <i data-lucide="check-circle" class="w-8 h-8 text-purple-600 mb-4"></i>
                         <h3 class="text-xl font-bold mb-2">TMS Therapy</h3>
-                        <p class="text-gray-600">FDA-approved treatment for depression and PTSD</p>
+                        <p class="text-gray-600">FDA-cleared for depression; also used for PTSD</p>
                     </div>
 
                     <!-- Service 2 -->

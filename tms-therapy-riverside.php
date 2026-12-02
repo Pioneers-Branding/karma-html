@@ -4,11 +4,11 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy in Riverside, CA | Karma TMS – Rancho Mirage Hub</title>
- <meta name="description" content="FDA-approved TMS therapy for Riverside, CA — Karma TMS Rancho Mirage hub treats depression, anxiety &amp; OCD for Riverside County residents. Board-certified p...">
- <meta name="keywords" content="TMS therapy Riverside, depression treatment Riverside, psychiatrist near Riverside, anxiety treatment Riverside, mental health Riverside CA, TMS Rancho Mirage hub, FDA approved TMS riverside county">
+ <meta name="description" content="FDA-cleared TMS therapy for Riverside, CA — Karma TMS Rancho Mirage hub treats depression, anxiety &amp; OCD for Riverside County residents. Board-certified p...">
+ <meta name="keywords" content="TMS therapy Riverside, depression treatment Riverside, psychiatrist near Riverside, anxiety treatment Riverside, mental health Riverside CA, TMS Rancho Mirage hub, FDA-cleared TMS riverside county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-riverside">
  <meta property="og:title" content="TMS Therapy in Riverside, CA | Karma TMS – Rancho Mirage Hub">
- <meta property="og:description" content="FDA-approved TMS therapy for Riverside, CA — Karma TMS Rancho Mirage hub treats depression, anxiety &amp; OCD for Riverside County residents. Board-certified p...">
+ <meta property="og:description" content="FDA-cleared TMS therapy for Riverside, CA — Karma TMS Rancho Mirage hub treats depression, anxiety &amp; OCD for Riverside County residents. Board-certified p...">
  <meta property="og:type" content="website">
  <meta property="og:url" content="https://www.karmatms.com/tms-therapy-riverside">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
@@ -345,7 +345,7 @@
 <div class="loc-trust-bar">
  <div class="container mx-auto px-4">
   <div class="loc-trust-grid">
-   <div class="loc-trust-item d1"><i data-lucide="check-circle"></i>FDA-Approved Since 2008</div>
+   <div class="loc-trust-item d1"><i data-lucide="check-circle"></i>FDA-cleared Since 2008</div>
    <div class="loc-trust-item d2"><i data-lucide="trending-up"></i>80%+ Patient Success Rate</div>
    <div class="loc-trust-item d3"><i data-lucide="shield-check"></i>All Major Insurance Accepted</div>
    <div class="loc-trust-item d4"><i data-lucide="award"></i>Board-Certified Psychiatrists</div>
@@ -358,7 +358,7 @@
 <div class="loc-stats-bar">
  <div class="loc-stats-grid">
   <div class="reveal d1"><span class="loc-stat-num" data-target="80">0</span><span>%</span><div class="loc-stat-label">Patient Success Rate</div></div>
-  <div class="reveal d2"><span class="loc-stat-num" data-target="2008">1990</span><div class="loc-stat-label">FDA Approved Year</div></div>
+  <div class="reveal d2"><span class="loc-stat-num" data-target="2008">1990</span><div class="loc-stat-label">FDA-cleared Year</div></div>
   <div class="reveal d3"><span class="loc-stat-num" data-target="36">0</span><span>+</span><div class="loc-stat-label">Sessions per Course</div></div>
   <div class="reveal d4"><span class="loc-stat-num" data-target="3">0</span><div class="loc-stat-label">Southern CA Locations</div></div>
  </div>
@@ -371,7 +371,7 @@
   <!-- LEFT: Content -->
   <div class="loc-content reveal-left">
    <h2>TMS Therapy for Riverside Residents</h2>
-   <p>As one of Riverside County's major urban centers, Riverside is home to a large and diverse population navigating the full spectrum of mental health challenges. Urban environments create concentrated demand for advanced, effective treatments beyond standard antidepressants. Karma TMS brings FDA-approved TMS therapy within reach of Riverside residents who have not found adequate relief through conventional medications, at our Rancho Mirage facility just 48 miles away.</p>
+   <p>As one of Riverside County's major urban centers, Riverside is home to a large and diverse population navigating the full spectrum of mental health challenges. Urban environments create concentrated demand for advanced, effective treatments beyond standard antidepressants. Karma TMS brings FDA-cleared TMS therapy within reach of Riverside residents who have not found adequate relief through conventional medications, at our Rancho Mirage facility just 48 miles away.</p>
 
    <h3>When Antidepressants Aren't Enough</h3>
    <p>For many Riverside residents, conventional antidepressants provide only partial relief—or come with side effects that make them difficult to tolerate. Transcranial Magnetic Stimulation (TMS) addresses this gap by working directly at the neurological level, stimulating the specific brain circuits involved in mood regulation using precisely calibrated magnetic pulses. The result: meaningful, lasting improvement in depression and anxiety without the systemic side effects of pharmaceutical treatment.</p>

@@ -395,7 +395,7 @@
                 <section id="what-is-tms" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">What Is TMS Therapy for Anxiety?</h2>
                     <p class="mb-6">
-                        <strong>Transcranial Magnetic Stimulation (TMS)</strong> is a non-invasive treatment that uses magnetic pulses to stimulate specific areas of the brain associated with mood and anxiety regulation. Originally FDA-approved for <a href="/depression" class="text-primary hover:underline">depression</a>, TMS has shown remarkable effectiveness in treating anxiety disorders as well.
+                        <strong>Transcranial Magnetic Stimulation (TMS)</strong> is a non-invasive treatment that uses magnetic pulses to stimulate specific areas of the brain associated with mood and anxiety regulation. Originally FDA-cleared for <a href="/depression" class="text-primary hover:underline">depression</a>, TMS has shown promising results in treating anxiety disorders as well.
                     </p>
 
                     <h3 class="text-2xl font-bold text-gray-900 mb-6 mt-8">How TMS Differs from Traditional Anxiety Treatments</h3>
@@ -633,7 +633,7 @@
                         </div>
                         <div class="p-6 bg-purple-100 rounded-xl shadow-sm hover:shadow-md transition-shadow">
                             <div class="text-4xl font-extrabold text-primary mb-2">55%</div>
-                            <p class="text-purple-900 font-medium">Response rate for anxious depression (FDA-approved)</p>
+                            <p class="text-purple-900 font-medium">Response rate for anxious depression (FDA-cleared)</p>
                         </div>
                         <div class="p-6 bg-purple-100 rounded-xl shadow-sm hover:shadow-md transition-shadow">
                             <div class="text-4xl font-extrabold text-primary mb-2">60-70%</div>
@@ -742,7 +742,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    Yes. While originally FDA-approved for depression, extensive clinical research supports TMS as an effective treatment for anxiety disorders. In 2018, the FDA also cleared TMS for treating Obsessive-Compulsive Disorder (OCD), and it is widely used off-label for Generalized Anxiety Disorder (GAD) with excellent results.
+                                    It can. TMS is FDA-cleared for major depression, for anxiety symptoms that occur with depression (anxious depression), and for OCD. For generalized anxiety disorder on its own it is used off-label, and research results are encouraging. Your psychiatrist can tell you whether it fits your diagnosis.
                                 </div>
                             </div>
                         </div>

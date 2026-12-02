@@ -197,7 +197,7 @@
           "name": "What is the most effective treatment for anxiety disorders?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For many, a combination of psychotherapy (such as CBT) and medication (such as SSRIs) is highly effective. However, for those who do not respond well to medication, innovative treatments like TMS therapy offer an FDA-cleared, drug-free alternative with strong success rates."
+            "text": "For many, a combination of psychotherapy (such as CBT) and medication (such as SSRIs) is highly effective. However, for those who do not respond well to medication, treatments like TMS therapy offer a drug-free option. TMS is FDA-cleared for depression with anxiety symptoms and is used off-label for anxiety disorders."
           }
         },
         {
@@ -390,7 +390,7 @@
                     
                     <h3 class="text-2xl font-bold text-gray-800 mb-4">How TMS Works for Anxiety</h3>
                     <p class="mb-6">
-                        TMS is an FDA-cleared, non-invasive treatment that uses magnetic fields to stimulate nerve cells in the brain. While originally cleared for treatment-resistant depression, TMS has shown profound effectiveness in treating <a href="/does-tms-therapy-work-for-anxiety" class="text-primary hover:underline" style="color: #572670;">anxiety symptoms</a>, particularly when depression and anxiety occur together (anxious depression).
+                        TMS is an FDA-cleared, non-invasive treatment that uses magnetic fields to stimulate nerve cells in the brain. While originally cleared for treatment-resistant depression, TMS has shown encouraging results in treating <a href="/does-tms-therapy-work-for-anxiety" class="text-primary hover:underline" style="color: #572670;">anxiety symptoms</a>, particularly when depression and anxiety occur together (anxious depression).
                     </p>
                     <p class="mb-6">
                         Anxiety is often linked to hyperactivity in the brain's amygdala (the fear center) and dysfunction in the prefrontal cortex. TMS precisely targets these specific brain regions, essentially "re-wiring" and calming the overactive neural pathways responsible for anxiety symptoms.
@@ -472,7 +472,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    For many, a combination of psychotherapy (such as CBT) and medication (such as SSRIs) is highly effective. However, for those who do not respond well to medication, innovative treatments like TMS therapy offer an FDA-cleared, drug-free alternative with strong success rates.
+                                    For many, a combination of psychotherapy (such as CBT) and medication (such as SSRIs) is highly effective. However, for those who do not respond well to medication, treatments like TMS therapy offer a drug-free option. TMS is FDA-cleared for depression with anxiety symptoms and is used off-label for anxiety disorders.
                                 </div>
                             </div>
                         </div>

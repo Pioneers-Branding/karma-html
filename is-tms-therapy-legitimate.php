@@ -12,7 +12,7 @@
     <link rel="canonical" href="https://www.karmatms.com/is-tms-therapy-legitimate">
     <meta property="og:title" content="Is TMS Therapy Legitimate? | Karma TMS Blog">
     <meta property="og:description"
-        content="Explaining the legitimacy of TMS therapy outcomes. Is it FDA approved? What about success rates? Get the facts here.">
+        content="Explaining the legitimacy of TMS therapy outcomes. Is it FDA-cleared? What about success rates? Get the facts here.">
     <meta property="og:image"
         content="/assets/images/img-bbfd41cb5565.png">
     <meta property="og:type" content="article">
@@ -368,7 +368,7 @@
                         In an era of emerging wellness trends and alternative therapies, it is only natural to ask: <strong>"Is TMS therapy legitimate?"</strong> When looking for <a href="/depression" class="text-primary hover:underline">effective treatment options for depression</a>—especially when medications haven't worked—you need assurance that the solution is backed by science, not just hype.
                     </p>
                     <p class="text-xl leading-relaxed text-gray-700">
-                        The answer is unequivocal: <strong>Yes, TMS (Transcranial Magnetic Stimulation) is a legitimate, FDA-approved medical treatment.</strong> It is widely recognized by the medical community, major insurance providers, and global health organizations as a standard-of-care for <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant depression</a>.
+                        The answer is unequivocal: <strong>Yes, TMS (Transcranial Magnetic Stimulation) is a legitimate, FDA-cleared medical treatment.</strong> It is widely recognized by the medical community, major insurance providers, and global health organizations as a standard-of-care for <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant depression</a>.
                     </p>
                 </div>
 
@@ -564,12 +564,12 @@
                         <!-- Q1 -->
                         <div class="accordion-item" data-state="closed">
                             <button class="accordion-trigger" onclick="toggleBlogFAQ(this)">
-                                <span>Is TMS therapy FDA approved?</span>
+                                <span>Is TMS therapy FDA-cleared?</span>
                                 <i data-lucide="chevron-down" class="accordion-icon w-5 h-5"></i>
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    Yes, TMS therapy is FDA-approved. It was deemed safe and effective for the treatment of Major Depressive Disorder (MDD) in 2008. Since then, the FDA has also cleared TMS for treating <a href="/ocd" class="text-primary hover:underline">Obsessive-Compulsive Disorder (OCD)</a>, smoking cessation, and <a href="/anxiety" class="text-primary hover:underline">anxiety</a> symptoms associated with depression.
+                                    Yes, TMS therapy is FDA-cleared. It was deemed safe and effective for the treatment of Major Depressive Disorder (MDD) in 2008. Since then, the FDA has also cleared TMS for treating <a href="/ocd" class="text-primary hover:underline">Obsessive-Compulsive Disorder (OCD)</a>, smoking cessation, and <a href="/anxiety" class="text-primary hover:underline">anxiety</a> symptoms associated with depression.
                                 </div>
                             </div>
                         </div>
@@ -648,7 +648,7 @@
                         Ready to Try a Proven Treatment?
                     </h3>
                     <p class="text-lg mb-8 text-white/90 max-w-2xl mx-auto">
-                        Schedule a free consultation to discuss if FDA-approved TMS therapy is right for you.
+                        Schedule a free consultation to discuss if FDA-cleared TMS therapy is right for you.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
                         <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">

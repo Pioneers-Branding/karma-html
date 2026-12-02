@@ -5,10 +5,10 @@
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy in Salton City, CA | Karma TMS – Palm Springs Hub</title>
  <meta name="description" content="TMS therapy for Salton City, CA — Karma TMS provides FDA-cleared depression and anxiety care near the Salton Sea. Major insurance accepted.">
- <meta name="keywords" content="TMS therapy Salton City, depression treatment Salton City, anxiety treatment Salton Sea, mental health Salton City CA, TMS Imperial County, FDA approved TMS Riverside County">
+ <meta name="keywords" content="TMS therapy Salton City, depression treatment Salton City, anxiety treatment Salton Sea, mental health Salton City CA, TMS Imperial County, FDA-cleared TMS Riverside County">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-salton-city">
  <meta property="og:title" content="TMS Therapy in Salton City, CA | Karma TMS – Palm Springs Hub">
- <meta property="og:description" content="TMS therapy for Salton City, CA — Karma TMS brings FDA-approved depression and anxiety treatment to the Salton Sea area. No referral required.">
+ <meta property="og:description" content="TMS therapy for Salton City, CA — Karma TMS brings FDA-cleared depression and anxiety treatment to the Salton Sea area. No referral required.">
  <meta property="og:type" content="website">
  <meta property="og:url" content="https://www.karmatms.com/tms-therapy-salton-city">
  <meta property="og:image" content="/assets/images/img-40bc88067423.jpg">
@@ -327,7 +327,7 @@
 <div class="loc-trust-bar">
  <div class="container mx-auto px-4">
   <div class="loc-trust-grid">
-   <div class="loc-trust-item d1"><i data-lucide="check-circle"></i>FDA-Approved Since 2008</div>
+   <div class="loc-trust-item d1"><i data-lucide="check-circle"></i>FDA-cleared Since 2008</div>
    <div class="loc-trust-item d2"><i data-lucide="trending-up"></i>80%+ Patient Success Rate</div>
    <div class="loc-trust-item d3"><i data-lucide="shield-check"></i>All Major Insurance Accepted</div>
    <div class="loc-trust-item d4"><i data-lucide="award"></i>Board-Certified Psychiatrists</div>
@@ -339,7 +339,7 @@
 <div class="loc-stats-bar">
  <div class="loc-stats-grid">
   <div class="reveal d1"><span class="loc-stat-num" data-target="80">0</span><span>%</span><div class="loc-stat-label">Patient Success Rate</div></div>
-  <div class="reveal d2"><span class="loc-stat-num" data-target="2008">1990</span><div class="loc-stat-label">FDA Approved Year</div></div>
+  <div class="reveal d2"><span class="loc-stat-num" data-target="2008">1990</span><div class="loc-stat-label">FDA-cleared Year</div></div>
   <div class="reveal d3"><span class="loc-stat-num" data-target="36">0</span><span>+</span><div class="loc-stat-label">Sessions per Course</div></div>
   <div class="reveal d4"><span class="loc-stat-num" data-target="3">0</span><div class="loc-stat-label">Southern CA Locations</div></div>
  </div>
@@ -349,7 +349,7 @@
  <div class="loc-grid container mx-auto">
   <div class="loc-content reveal-left">
    <h2>TMS Therapy for Salton City Residents</h2>
-   <p>The communities around the Salton Sea face unique challenges—geographic isolation from specialized medical care shouldn't be one of them. For Salton City residents struggling with depression, anxiety, or treatment-resistant mental health conditions, access to world-class psychiatric treatment has historically required long drives to San Diego or Palm Springs. Karma TMS changes that by bringing FDA-approved Transcranial Magnetic Stimulation closer to home.</p>
+   <p>The communities around the Salton Sea face unique challenges—geographic isolation from specialized medical care shouldn't be one of them. For Salton City residents struggling with depression, anxiety, or treatment-resistant mental health conditions, access to world-class psychiatric treatment has historically required long drives to San Diego or Palm Springs. Karma TMS changes that by bringing FDA-cleared Transcranial Magnetic Stimulation closer to home.</p>
 
    <h3>When Antidepressants Aren't Enough</h3>
    <p>For many Salton City residents, conventional antidepressants provide only partial relief—or come with side effects that make daily life difficult. TMS addresses this gap by working directly at the neurological level, stimulating specific brain circuits involved in mood regulation using precisely calibrated magnetic pulses. The result: meaningful, lasting improvement in depression and anxiety without the systemic side effects of pharmaceutical treatment.</p>

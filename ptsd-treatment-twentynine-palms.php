@@ -535,7 +535,7 @@
             <h1 class="loc-hero-title">
                 Specialized PTSD & Trauma Recovery in <span class="gradient-text">Twentynine Palms, CA</span>            </h1>
             <p class="loc-hero-sub">
-                Proudly serving Marines, combat veterans, and military families from our 29 Palms Highway clinic. FDA-cleared, non-sedating brain stimulation for PTSD recovery.            </p>
+                Proudly serving Marines, combat veterans, and military families from our 29 Palms Highway clinic. Non-sedating brain stimulation for PTSD care, used off-label (TMS is FDA-cleared for depression).            </p>
             <div class="flex flex-wrap gap-4 items-center">
                 <a href="/contact-us" class="btn-hero-primary">
                     <i data-lucide="calendar-check" style="width: 18px; height: 18px;"></i>
