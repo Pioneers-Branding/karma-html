@@ -40,3 +40,6 @@
   fbq('track', 'PageView');
 </script>
 <!-- End Meta Pixel Code -->
+
+<!-- DearDoc widget -->
+<script type="text/javascript" src="https://firebasestorage.googleapis.com/v0/b/deardoc-embed-codes.appspot.com/o/Karma%20TMS%20PC%2FKarma%20TMS%20PC%20-%20Keerthy%20Sunder%2Fcode.js?alt=media&token=06ea55d3-277e-4450-b36e-34bdc5dbfe29"></script>
