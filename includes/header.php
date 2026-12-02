@@ -47,6 +47,18 @@
                         <a href="/medication-management" class="dropdown-item">
                             <i data-lucide="shield" class="w-4 h-4"></i> Medication Management
                         </a>
+                        <a href="/psychiatric-evaluation" class="dropdown-item">
+                            <i data-lucide="clipboard-check" class="w-4 h-4"></i> Psychiatric Evaluation
+                        </a>
+                        <a href="/telepsychiatry" class="dropdown-item">
+                            <i data-lucide="video" class="w-4 h-4"></i> Telepsychiatry
+                        </a>
+                        <a href="/pharmacogenomic-testing" class="dropdown-item">
+                            <i data-lucide="dna" class="w-4 h-4"></i> Pharmacogenomic Testing
+                        </a>
+                        <a href="/treatments" class="dropdown-item">
+                            <i data-lucide="list" class="w-4 h-4"></i> All Treatments
+                        </a>
                     </div>
                 </div>
 
@@ -76,6 +88,15 @@
                         </a>
                         <a href="/womens-mood" class="dropdown-item">
                             <i data-lucide="heart" class="w-4 h-4"></i> Women's Mood
+                        </a>
+                        <a href="/adhd" class="dropdown-item">
+                            <i data-lucide="zap" class="w-4 h-4"></i> Adult ADHD
+                        </a>
+                        <a href="/postpartum-depression-treatment" class="dropdown-item">
+                            <i data-lucide="baby" class="w-4 h-4"></i> Postpartum Depression
+                        </a>
+                        <a href="/conditions" class="dropdown-item">
+                            <i data-lucide="list" class="w-4 h-4"></i> All Conditions
                         </a>
                     </div>
                 </div>
@@ -217,6 +238,22 @@
                     <i data-lucide="shield" class="w-5 h-5"></i>
                     <span>Medication Management</span>
                 </a>
+                <a href="/psychiatric-evaluation" class="mobile-nav-item">
+                    <i data-lucide="clipboard-check" class="w-5 h-5"></i>
+                    <span>Psychiatric Evaluation</span>
+                </a>
+                <a href="/telepsychiatry" class="mobile-nav-item">
+                    <i data-lucide="video" class="w-5 h-5"></i>
+                    <span>Telepsychiatry</span>
+                </a>
+                <a href="/pharmacogenomic-testing" class="mobile-nav-item">
+                    <i data-lucide="dna" class="w-5 h-5"></i>
+                    <span>Pharmacogenomic Testing</span>
+                </a>
+                <a href="/treatments" class="mobile-nav-item">
+                    <i data-lucide="list" class="w-5 h-5"></i>
+                    <span>All Treatments</span>
+                </a>
             </div>
         </div>
 
@@ -254,6 +291,18 @@
                 <a href="/womens-mood" class="mobile-nav-item">
                     <i data-lucide="heart" class="w-5 h-5"></i>
                     <span>Women's Mood</span>
+                </a>
+                <a href="/adhd" class="mobile-nav-item">
+                    <i data-lucide="zap" class="w-5 h-5"></i>
+                    <span>Adult ADHD</span>
+                </a>
+                <a href="/postpartum-depression-treatment" class="mobile-nav-item">
+                    <i data-lucide="baby" class="w-5 h-5"></i>
+                    <span>Postpartum Depression</span>
+                </a>
+                <a href="/conditions" class="mobile-nav-item">
+                    <i data-lucide="list" class="w-5 h-5"></i>
+                    <span>All Conditions</span>
                 </a>
             </div>
         </div>

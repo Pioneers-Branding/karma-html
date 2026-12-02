@@ -278,6 +278,78 @@
                     </a>
                 </div>
 
+                <!-- Condition 9: Adult ADHD -->
+                <div class="bm-benefit-card p-6 hover:shadow-2xl transition-all duration-300">
+                    <div class="mb-4">
+                        <div class="w-16 h-16 rounded-lg flex items-center justify-center mb-4 transition-transform duration-300 hover:scale-110"
+                            style="background: linear-gradient(to bottom right, #f59e0b, #f97316);">
+                            <i data-lucide="zap" class="w-8 h-8 text-white"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">Adult ADHD</h3>
+                        <p class="text-gray-600 mb-4">
+                            <strong>How we help:</strong> A psychiatric evaluation with rating scales and a full history, then medication management and practical strategies. TMS is not FDA-cleared for ADHD.
+                        </p>
+                    </div>
+                    <a href="/adhd" class="bm-hero-btn w-full text-center"
+                        style="background-color: #572670;">
+                        Learn More
+                    </a>
+                </div>
+
+                <!-- Condition 10: Postpartum Depression -->
+                <div class="bm-benefit-card p-6 hover:shadow-2xl transition-all duration-300">
+                    <div class="mb-4">
+                        <div class="w-16 h-16 rounded-lg flex items-center justify-center mb-4 transition-transform duration-300 hover:scale-110"
+                            style="background: linear-gradient(to bottom right, #ec4899, #a855f7);">
+                            <i data-lucide="baby" class="w-8 h-8 text-white"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">Postpartum Depression</h3>
+                        <p class="text-gray-600 mb-4">
+                            <strong>How we help:</strong> Evaluation, medication options that fit breastfeeding plans, and TMS, which is FDA-cleared for major depression in adults and involves no medicine in the bloodstream.
+                        </p>
+                    </div>
+                    <a href="/postpartum-depression-treatment" class="bm-hero-btn w-full text-center"
+                        style="background-color: #572670;">
+                        Learn More
+                    </a>
+                </div>
+
+                <!-- Condition 11: Perimenopause Depression -->
+                <div class="bm-benefit-card p-6 hover:shadow-2xl transition-all duration-300">
+                    <div class="mb-4">
+                        <div class="w-16 h-16 rounded-lg flex items-center justify-center mb-4 transition-transform duration-300 hover:scale-110"
+                            style="background: linear-gradient(to bottom right, #f43f5e, #fb7185);">
+                            <i data-lucide="thermometer-sun" class="w-8 h-8 text-white"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">Perimenopause Depression</h3>
+                        <p class="text-gray-600 mb-4">
+                            <strong>How we help:</strong> Mood care for the years around menopause, working alongside your OB/GYN or primary doctor. TMS is an option for major depression in midlife.
+                        </p>
+                    </div>
+                    <a href="/perimenopause-depression-treatment" class="bm-hero-btn w-full text-center"
+                        style="background-color: #572670;">
+                        Learn More
+                    </a>
+                </div>
+
+                <!-- Condition 12: Smoking Cessation -->
+                <div class="bm-benefit-card p-6 hover:shadow-2xl transition-all duration-300">
+                    <div class="mb-4">
+                        <div class="w-16 h-16 rounded-lg flex items-center justify-center mb-4 transition-transform duration-300 hover:scale-110"
+                            style="background: linear-gradient(to bottom right, #64748b, #475569);">
+                            <i data-lucide="cigarette-off" class="w-8 h-8 text-white"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">Smoking Cessation</h3>
+                        <p class="text-gray-600 mb-4">
+                            <strong>Why TMS works:</strong> Deep TMS is FDA-cleared as an aid to short-term smoking cessation in adults, used together with standard quit-smoking support.
+                        </p>
+                    </div>
+                    <a href="/tms-for-smoking-cessation" class="bm-hero-btn w-full text-center"
+                        style="background-color: #572670;">
+                        Learn More
+                    </a>
+                </div>
+
             </div>
         </div>
     </section>
