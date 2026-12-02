@@ -635,7 +635,7 @@
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
                                     <a href="/tms-therapy" class="block">Is TMS Therapy Legitimate?</a>
                                 </h3>
-                                <p class="text-gray-600 text-sm mb-4">Explore the FDA approval and scientific backing of TMS therapy.</p>
+                                <p class="text-gray-600 text-sm mb-4">Explore the FDA clearance and scientific backing of TMS therapy.</p>
                                 <a href="/tms-therapy" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                 </a>

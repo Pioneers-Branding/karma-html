@@ -183,7 +183,7 @@
                     FDA-Cleared Indications
                 </h2>
                 <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-                    TMS therapy has been rigorously tested and approved by the FDA for multiple conditions
+                    TMS therapy has been rigorously tested and cleared by the FDA for multiple conditions
                 </p>
             </div>
 

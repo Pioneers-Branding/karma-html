@@ -547,10 +547,10 @@
                             <!-- OCD -->
                             <div class="bg-white border rounded-xl p-6 shadow-sm">
                                 <h4 class="text-lg font-bold text-gray-900 mb-2">Obsessive-Compulsive Disorder (OCD)</h4>
-                                <p class="text-primary font-medium mb-3"><a href="/ocd" class="text-primary hover:underline">OCD</a> is the second condition to receive FDA approval for TMS treatment.</p>
+                                <p class="text-primary font-medium mb-3"><a href="/ocd" class="text-primary hover:underline">OCD</a> is the second condition to receive FDA clearance for TMS treatment.</p>
                                 <ul class="space-y-2 text-gray-700 text-sm">
                                     <li class="flex items-start gap-2"><span class="text-gray-400">•</span> <strong>Response Rate:</strong> 35-45% show significant improvement</li>
-                                    <li class="flex items-start gap-2"><span class="text-gray-400">•</span> <strong>FDA Approval:</strong> Granted in 2018 based on strong clinical evidence</li>
+                                    <li class="flex items-start gap-2"><span class="text-gray-400">•</span> <strong>FDA Clearance:</strong> Granted in 2018 based on strong clinical evidence</li>
                                     <li class="flex items-start gap-2"><span class="text-gray-400">•</span> Reduces both obsessions and compulsive behaviors</li>
                                     <li class="flex items-start gap-2"><span class="text-gray-400">•</span> Effective for treatment-resistant cases</li>
                                 </ul>
@@ -732,7 +732,7 @@
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
                                     <a href="/is-tms-therapy-legitimate" class="block text-gray-900">Is TMS Therapy Legitimate?</a>
                                 </h3>
-                                <p class="text-gray-600 text-sm mb-4">Learn about the science, FDA approval, and legitimacy of TMS.</p>
+                                <p class="text-gray-600 text-sm mb-4">Learn about the science, FDA clearance, and legitimacy of TMS.</p>
                                 <a href="/is-tms-therapy-legitimate" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>

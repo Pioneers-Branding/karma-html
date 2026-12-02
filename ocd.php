@@ -298,13 +298,13 @@
                 </div>
             </div>
 
-            <!-- FDA Approval & Clinical Evidence Box -->
+            <!-- FDA Clearance & Clinical Evidence Box -->
             <div class="rounded-lg p-8" style="background-color: #f9fafb;">
                 <h3 class="text-2xl font-bold text-gray-900 mb-4">
-                    FDA Approval & Clinical Evidence
+                    FDA Clearance & Clinical Evidence
                 </h3>
                 <p class="text-lg text-gray-700 mb-6">
-                    Deep TMS received FDA approval for OCD treatment in 2018, making it one of the most recent and
+                    Deep TMS received FDA clearance for OCD treatment in 2018, making it one of the most recent and
                     exciting advances in OCD therapy. Clinical trials demonstrate significant symptom reduction in
                     patients with treatment-resistant OCD.
                 </p>
@@ -315,7 +315,7 @@
                     </div>
                     <div class="text-center">
                         <div class="text-3xl font-bold text-purple-600 mb-2">2018</div>
-                        <div class="text-sm text-gray-600">FDA Approval</div>
+                        <div class="text-sm text-gray-600">FDA Clearance</div>
                     </div>
                     <div class="text-center">
                         <div class="text-3xl font-bold text-purple-600 mb-2">30%</div>

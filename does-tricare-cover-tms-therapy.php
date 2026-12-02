@@ -288,7 +288,7 @@
         "name": "Does TRICARE cover TMS for OCD?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "While the FDA has approved TMS for OCD, TRICARE coverage for OCD specifically can vary. It is best to check with your specific TRICARE regional contractor for the latest policy updates."
+          "text": "While the FDA has cleared TMS for OCD, TRICARE coverage for OCD specifically can vary. It is best to check with your specific TRICARE regional contractor for the latest policy updates."
         }
       }, {
         "@type": "Question",
