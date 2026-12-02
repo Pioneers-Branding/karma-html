@@ -1702,7 +1702,7 @@
                             <i data-lucide="mail" class="method-icon"></i>
                             <div>
                                 <h4 class="method-label">Email</h4>
-                                <a href="mailto:contact@karmatms.com" class="method-value">contact@karmatms.com</a>
+                                <!--email_off--><a href="mailto:contact@karmatms.com" class="method-value">contact@karmatms.com</a><!--/email_off-->
                             </div>
                         </div>
                     </div>

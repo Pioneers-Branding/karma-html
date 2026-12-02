@@ -303,9 +303,9 @@
                 </div>
 
                 <div class="flex flex-wrap justify-center gap-4 mt-12">
-                    <a href="mailto:careers@karmatms.com" class="btn btn-primary btn-lg">
+                    <!--email_off--><a href="mailto:careers@karmatms.com" class="btn btn-primary btn-lg">
                         <i data-lucide="mail" class="w-5 h-5 mr-2"></i> View Open Positions
-                    </a>
+                    </a><!--/email_off-->
                 </div>
             </div>
         </div>

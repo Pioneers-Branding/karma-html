@@ -72,12 +72,12 @@
                         <i data-lucide="phone" class="h-5 w-5"></i>
                         <span>760-760-5675</span>
                     </a>
-                    <a href="mailto:contact@karmatms.com"
+                    <!--email_off--><a href="mailto:contact@karmatms.com"
                         class="flex items-center gap-2 transition-colors hover:text-[#572670]"
                         style="text-decoration: none;">
                         <i data-lucide="mail" class="h-5 w-5"></i>
                         <span>contact@karmatms.com</span>
-                    </a>
+                    </a><!--/email_off-->
                 </div>
             </div>
         </div>

@@ -635,11 +635,11 @@
                             <i data-lucide="phone" class="w-4 h-4 mr-2"></i>
                             Call: 760-760-5675
                         </a>
-                        <a href="mailto:privacy@karmatms.com" class="bm-outline-btn"
+                        <!--email_off--><a href="mailto:privacy@karmatms.com" class="bm-outline-btn"
                             style="border-color: #572670; color: #572670;">
                             <i data-lucide="mail" class="w-4 h-4 mr-2"></i>
                             privacy@karmatms.com
-                        </a>
+                        </a><!--/email_off-->
 
                     </div>
                 </div>

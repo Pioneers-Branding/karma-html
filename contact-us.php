@@ -173,7 +173,7 @@
                 </a>
 
                 <!-- Email Us -->
-                <a href="mailto:info@karmatms.com"
+                <!--email_off--><a href="mailto:info@karmatms.com"
                     class="p-6 rounded-lg text-white text-center transition-all duration-300 hover:scale-105 hover:shadow-xl hover:-translate-y-1 flex flex-col items-center gap-3 shadow-md col-span-2 md:col-span-1 bg-gradient-engage animate-float"
                     style="text-decoration: none; animation-delay: 0.4s;">
                     <i data-lucide="mail" class="w-8 h-8"></i>
@@ -181,7 +181,7 @@
                         <div class="font-bold text-sm">Email Us</div>
                         <div class="text-xs opacity-90">info@karmatms.com</div>
                     </div>
-                </a>
+                </a><!--/email_off-->
             </div>
         </div>
     </section>
@@ -735,8 +735,8 @@
                             </div>
                             <div>
                                 <h4 class="font-bold text-gray-900 text-lg">Email</h4>
-                                <a href="mailto:contact@karmatms.com"
-                                    class="text-gray-600 hover:text-[#572670] transition-colors">contact@karmatms.com</a>
+                                <!--email_off--><a href="mailto:contact@karmatms.com"
+                                    class="text-gray-600 hover:text-[#572670] transition-colors">contact@karmatms.com</a><!--/email_off-->
                             </div>
                         </div>
 

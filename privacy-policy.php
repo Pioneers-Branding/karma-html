@@ -352,7 +352,7 @@
                             </div>
                             <div>
                                 <h4 class="font-bold text-gray-900 text-sm uppercase tracking-wider mb-1">Support Email</h4>
-                                <a href="mailto:contact@karmatms.com" class="text-gray-700 hover:text-purple-600 font-semibold block break-all">contact@karmatms.com</a>
+                                <!--email_off--><a href="mailto:contact@karmatms.com" class="text-gray-700 hover:text-purple-600 font-semibold block break-all">contact@karmatms.com</a><!--/email_off-->
                                 <span class="text-xs text-gray-400">Response within 24-48 business hours</span>
                             </div>
                         </div>

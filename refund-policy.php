@@ -49,11 +49,11 @@
                     fair to both patients and our practice while ensuring high-quality mental health care.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="mailto:billing@karmatms.com" class="bm-hero-btn"
+                    <!--email_off--><a href="mailto:billing@karmatms.com" class="bm-hero-btn"
                         style="background-color: #572670; text-decoration: none;">
                         <i data-lucide="mail" class="w-5 h-5 mr-2"></i>
                         Contact Billing
-                    </a>
+                    </a><!--/email_off-->
                     <a href="tel:7607605675" class="bm-outline-btn"
                         style="border-color: #572670; color: #572670; text-decoration: none;">
                         <i data-lucide="phone" class="w-5 h-5 mr-2"></i>
@@ -329,11 +329,11 @@
                             <i data-lucide="phone" class="w-4 h-4 mr-2"></i>
                             Call Billing: 760-760-5675
                         </a>
-                        <a href="mailto:billing@karmatms.com" class="bm-outline-btn"
+                        <!--email_off--><a href="mailto:billing@karmatms.com" class="bm-outline-btn"
                             style="border-color: #572670; color: #572670; text-decoration: none;">
                             <i data-lucide="mail" class="w-4 h-4 mr-2"></i>
                             Email: billing@karmatms.com
-                        </a>
+                        </a><!--/email_off-->
                     </div>
                     <p class="text-sm text-gray-500 mt-4">
                         Billing department hours: Monday - Friday, 8:00 AM - 5:00 PM PST

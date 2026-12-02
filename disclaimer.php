@@ -299,12 +299,12 @@
                     </a>
 
                     <!-- Email Card -->
-                    <a href="mailto:contact@karmatms.com" class="inline-block" style="text-decoration: none;">
+                    <!--email_off--><a href="mailto:contact@karmatms.com" class="inline-block" style="text-decoration: none;">
                         <div class="bm-benefit-card p-6 hover:shadow-2xl transition-shadow cursor-pointer">
                             <p class="font-medium text-gray-600 mb-2">Email</p>
                             <p class="text-xl font-bold" style="color: #572670;">contact@karmatms.com</p>
                         </div>
-                    </a>
+                    </a><!--/email_off-->
                 </div>
                 <p class="text-sm text-gray-600 mt-8">
                     Last Updated: January 2025

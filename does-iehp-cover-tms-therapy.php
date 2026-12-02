@@ -764,7 +764,7 @@
                     </div>
 
                     <p class="mb-6">
-                        In addition to IEHP, Karma TMS accepts major commercial health insurances, Medicare, and <a href="tricare/index.html" class="text-primary ">TRICARE</a> for eligible active-duty service members and military veterans. Our compassionate team handles insurance pre-authorization directly so you can focus entirely on recovery and healing.
+                        In addition to IEHP, Karma TMS accepts major commercial health insurances, Medicare, and <a href="/tricare/" class="text-primary ">TRICARE</a> for eligible active-duty service members and military veterans. Our compassionate team handles insurance pre-authorization directly so you can focus entirely on recovery and healing.
                     </p>
                 </section>
 

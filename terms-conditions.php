@@ -138,7 +138,7 @@
                             <strong>Opt-Out:</strong> You may opt out of SMS communications at any time by replying <span class="px-2 py-0.5 bg-white rounded border border-gray-300 font-mono text-red-600 font-bold text-xs">STOP</span> to any text message.
                         </p>
                         <p class="text-sm text-gray-700">
-                            <strong>Help:</strong> Reply <span class="px-2 py-0.5 bg-white rounded border border-gray-300 font-mono text-blue-600 font-bold text-xs">HELP</span> for assistance, or contact us directly at <a href="mailto:contact@karmatms.com" class="text-purple-700 hover:underline">contact@karmatms.com</a>.
+                            <strong>Help:</strong> Reply <span class="px-2 py-0.5 bg-white rounded border border-gray-300 font-mono text-blue-600 font-bold text-xs">HELP</span> for assistance, or contact us directly at <!--email_off--><a href="mailto:contact@karmatms.com" class="text-purple-700 hover:underline">contact@karmatms.com</a><!--/email_off-->.
                         </p>
                     </div>
                 </div>
@@ -259,7 +259,7 @@
                             </div>
                             <div>
                                 <h4 class="font-bold text-gray-900 text-sm uppercase tracking-wider mb-1">Support Email</h4>
-                                <a href="mailto:contact@karmatms.com" class="text-gray-700 hover:text-purple-600 font-semibold block break-all">contact@karmatms.com</a>
+                                <!--email_off--><a href="mailto:contact@karmatms.com" class="text-gray-700 hover:text-purple-600 font-semibold block break-all">contact@karmatms.com</a><!--/email_off-->
                                 <span class="text-xs text-gray-400">Response within 24-48 business hours</span>
                             </div>
                         </div>
