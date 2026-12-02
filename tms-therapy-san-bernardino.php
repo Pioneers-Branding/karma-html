@@ -16,6 +16,7 @@
  <meta name="geo.placename" content="San Bernardino, California">
  <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="/assets/images/img-40bc88067423.webp" fetchpriority="high">
     <?php include 'includes/header-links.php'; ?>
  <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -329,7 +330,7 @@
 
 <!-- Hero -->
 <section class="loc-hero">
- <div class="loc-hero-bg" style="background-image:url('/assets/images/img-40bc88067423.jpg');"></div>
+ <div class="loc-hero-bg" style="background-image:url('/assets/images/img-40bc88067423.webp');"></div>
  <div class="loc-orb loc-orb-1"></div>
  <div class="loc-orb loc-orb-2"></div>
  <div class="container mx-auto loc-hero-inner">

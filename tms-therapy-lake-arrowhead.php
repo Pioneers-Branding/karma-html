@@ -329,7 +329,7 @@
 
 <!-- Hero -->
 <section class="loc-hero">
- <div class="loc-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&amp;q=80');"></div>
+ <div class="loc-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1280&amp;q=60&amp;auto=format');"></div>
  <div class="loc-orb loc-orb-1"></div>
  <div class="loc-orb loc-orb-2"></div>
  <div class="container mx-auto loc-hero-inner">

@@ -16,6 +16,7 @@
  <meta name="geo.placename" content="East Hemet, California">
  <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="/assets/images/img-40bc88067423.webp" fetchpriority="high">
     <?php include 'includes/header-links.php'; ?>
  <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -329,7 +330,7 @@
 
 <!-- Hero -->
 <section class="loc-hero">
- <div class="loc-hero-bg" style="background-image:url('/assets/images/img-40bc88067423.jpg');"></div>
+ <div class="loc-hero-bg" style="background-image:url('/assets/images/img-40bc88067423.webp');"></div>
  <div class="loc-orb loc-orb-1"></div>
  <div class="loc-orb loc-orb-2"></div>
  <div class="container mx-auto loc-hero-inner">
@@ -505,7 +506,7 @@
 <section class="loc-timeline-section">
  <div class="container mx-auto px-4">
   <div class="loc-section-heading">
-   <h2>What to Expect as a East Hemet Patient</h2>
+   <h2>What to Expect as an East Hemet Patient</h2>
    <p>Clear steps from first contact to lasting recovery.</p>
   </div>
   <div class="loc-timeline-grid">

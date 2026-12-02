@@ -329,7 +329,7 @@
 
 <!-- Hero -->
 <section class="loc-hero">
- <div class="loc-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1471879832106-c7ab9e0cee23?w=1600&amp;q=80');"></div>
+ <div class="loc-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1471879832106-c7ab9e0cee23?w=1280&amp;q=60&amp;auto=format');"></div>
  <div class="loc-orb loc-orb-1"></div>
  <div class="loc-orb loc-orb-2"></div>
  <div class="container mx-auto loc-hero-inner">
@@ -505,7 +505,7 @@
 <section class="loc-timeline-section">
  <div class="container mx-auto px-4">
   <div class="loc-section-heading">
-   <h2>What to Expect as a Adelanto Patient</h2>
+   <h2>What to Expect as an Adelanto Patient</h2>
    <p>Clear steps from first contact to lasting recovery.</p>
   </div>
   <div class="loc-timeline-grid">

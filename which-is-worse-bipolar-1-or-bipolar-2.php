@@ -969,7 +969,7 @@
 
     <?php include 'includes/footer.php'; ?>
 
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/lucide@1.86.0/dist/umd/lucide.min.js"></script>
     <script>
         lucide.createIcons();
 

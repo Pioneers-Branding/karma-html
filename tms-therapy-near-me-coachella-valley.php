@@ -493,67 +493,67 @@
                     </thead>
                     <tbody>
                                     <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-palm-springs" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Palm Springs &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/palm-springs" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Palm Springs &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Palm Springs Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">0 miles (Local Hub)</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">Direct Access</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Paseo Dorotea off E. Palm Canyon Dr.</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-cathedral-city" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Cathedral City &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-cathedral-city" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Cathedral City &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Palm Springs Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">4.2 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">7–9 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via E. Palm Canyon Dr. / HWY 111 West</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-desert-hot-springs" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Desert Hot Springs &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-desert-hot-springs" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Desert Hot Springs &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Palm Springs Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">12.8 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">18–22 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via Gene Autry Trail or Palm Dr. South</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-rancho-mirage" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Rancho Mirage &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/rancho-mirage" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Rancho Mirage &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Rancho Mirage Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">0 miles (Local Hub)</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">Direct Access</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Bob Hope Dr. near Eisenhower Medical Corridor</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-palm-desert" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Palm Desert &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-palm-desert" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Palm Desert &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Rancho Mirage Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">3.5 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">6–8 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via Country Club Dr. or HWY 111 West to Bob Hope Dr.</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-indian-wells" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Indian Wells &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-indian-wells" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Indian Wells &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Rancho Mirage Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">6.8 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">10–12 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via HWY 111 West to Bob Hope Dr.</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-la-quinta" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">La Quinta &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-la-quinta" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">La Quinta &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Rancho Mirage Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">11.5 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">16–18 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via Washington St. / I-10 West to Bob Hope Dr.</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-indio" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Indio &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-indio" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Indio &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Rancho Mirage Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">14.2 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">18–20 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via I-10 West (Exit 72 for Bob Hope Dr.)</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-coachella" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Coachella &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-coachella" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Coachella &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Rancho Mirage Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">17.9 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">22–25 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via I-10 West to Bob Hope Dr.</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-thousand-palms" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Thousand Palms &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-thousand-palms" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Thousand Palms &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Rancho Mirage Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">5.1 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">7–9 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via Ramon Rd. to Bob Hope Dr. South</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-twentynine-palms" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Twentynine Palms &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/twentynine-palms" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Twentynine Palms &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Twentynine Palms Hub</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">0 miles (Local Hub)</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">Direct Access</td>
@@ -565,31 +565,31 @@
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">6–8 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Direct down Adobe Rd. to 29 Palms Hwy.</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-joshua-tree" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Joshua Tree &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-joshua-tree" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Joshua Tree &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Twentynine Palms Hub</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">14.8 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">15–18 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via HWY 62 (29 Palms Hwy.) East</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-yucca-valley" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Yucca Valley &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-yucca-valley" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Yucca Valley &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Twentynine Palms Hub</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">21.5 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">22–26 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via HWY 62 East through Joshua Tree</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-morongo-valley" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Morongo Valley &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-morongo-valley" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Morongo Valley &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Twentynine Palms Hub / PS</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">28.2 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">30 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via HWY 62 East to 29 Palms or South to PS</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-landers" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Landers &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-landers" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Landers &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Twentynine Palms Hub</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">23.4 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">26–30 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via Landers Ln. / Reche Rd. to HWY 62 East</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-banning" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Banning</a> / <a href="/tms-therapy-for-depression-near-beaumont" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Beaumont &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-banning" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Banning</a> / <a href="/tms-therapy-beaumont" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Beaumont &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Palm Springs Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">22.0 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">24–28 mins</td>
@@ -810,10 +810,10 @@
                     <h4 class="font-bold text-purple-900 mb-3 uppercase text-xs tracking-wider">Related 'Near Me' Pages</h4>
                     <ul class="space-y-2 text-gray-600">
                         <li><a href="/tms-therapy-near-me" class="hover:text-purple-600">TMS Therapy Near Me (Main)</a></li>
-                        <li><a href="/tms-clinic-near-me" class="hover:text-purple-600">TMS Clinic Near Me</a></li>
+                        <li><a href="/tms-therapy-near-me" class="hover:text-purple-600">TMS Clinic Near Me</a></li>
                         <li><a href="/tms-therapy-near-me-coachella-valley" class="hover:text-purple-600">TMS Near Me - Coachella Valley</a></li>
                         <li><a href="/tms-therapy-near-me-high-desert" class="hover:text-purple-600">TMS Near Me - High Desert</a></li>
-                        <li><a href="/depression-tms-therapy-near-me" class="hover:text-purple-600">Depression TMS Near Me</a></li>
+                        <li><a href="/tms-therapy-near-me" class="hover:text-purple-600">Depression TMS Near Me</a></li>
                     </ul>
                 </div>
                 <div>
@@ -857,22 +857,22 @@
             <div style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid #e5e7eb;">
                 <h4 style="font-size: 0.9rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #4c1d95; margin-bottom: 0.75rem;">Hyperlocal Depression Care by Community</h4>
                 <div style="display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; font-size: 0.85rem;">
-                    <a href="/tms-therapy-for-depression-near-palm-desert" style="color: #6b21a8; text-decoration: none;">&bull; Palm Desert</a>
-                    <a href="/tms-therapy-for-depression-near-cathedral-city" style="color: #6b21a8; text-decoration: none;">&bull; Cathedral City</a>
-                    <a href="/tms-therapy-for-depression-near-la-quinta" style="color: #6b21a8; text-decoration: none;">&bull; La Quinta</a>
-                    <a href="/tms-therapy-for-depression-near-indio" style="color: #6b21a8; text-decoration: none;">&bull; Indio</a>
-                    <a href="/tms-therapy-for-depression-near-desert-hot-springs" style="color: #6b21a8; text-decoration: none;">&bull; Desert Hot Springs</a>
-                    <a href="/tms-therapy-for-depression-near-indian-wells" style="color: #6b21a8; text-decoration: none;">&bull; Indian Wells</a>
-                    <a href="/tms-therapy-for-depression-near-yucca-valley" style="color: #6b21a8; text-decoration: none;">&bull; Yucca Valley</a>
-                    <a href="/tms-therapy-for-depression-near-joshua-tree" style="color: #6b21a8; text-decoration: none;">&bull; Joshua Tree</a>
-                    <a href="/tms-therapy-for-depression-near-twentynine-palms" style="color: #6b21a8; text-decoration: none;">&bull; Twentynine Palms</a>
+                    <a href="/tms-therapy-palm-desert" style="color: #6b21a8; text-decoration: none;">&bull; Palm Desert</a>
+                    <a href="/tms-therapy-cathedral-city" style="color: #6b21a8; text-decoration: none;">&bull; Cathedral City</a>
+                    <a href="/tms-therapy-la-quinta" style="color: #6b21a8; text-decoration: none;">&bull; La Quinta</a>
+                    <a href="/tms-therapy-indio" style="color: #6b21a8; text-decoration: none;">&bull; Indio</a>
+                    <a href="/tms-therapy-desert-hot-springs" style="color: #6b21a8; text-decoration: none;">&bull; Desert Hot Springs</a>
+                    <a href="/tms-therapy-indian-wells" style="color: #6b21a8; text-decoration: none;">&bull; Indian Wells</a>
+                    <a href="/tms-therapy-yucca-valley" style="color: #6b21a8; text-decoration: none;">&bull; Yucca Valley</a>
+                    <a href="/tms-therapy-joshua-tree" style="color: #6b21a8; text-decoration: none;">&bull; Joshua Tree</a>
+                    <a href="/twentynine-palms" style="color: #6b21a8; text-decoration: none;">&bull; Twentynine Palms</a>
                     <a href="/tms-therapy-for-depression-near-mcagcc-29-palms" style="color: #6b21a8; text-decoration: none;">&bull; MCAGCC 29 Palms</a>
-                    <a href="/tms-therapy-for-depression-near-coachella" style="color: #6b21a8; text-decoration: none;">&bull; Coachella</a>
-                    <a href="/tms-therapy-for-depression-near-thousand-palms" style="color: #6b21a8; text-decoration: none;">&bull; Thousand Palms</a>
-                    <a href="/tms-therapy-for-depression-near-morongo-valley" style="color: #6b21a8; text-decoration: none;">&bull; Morongo Valley</a>
-                    <a href="/tms-therapy-for-depression-near-landers" style="color: #6b21a8; text-decoration: none;">&bull; Landers</a>
-                    <a href="/tms-therapy-for-depression-near-banning" style="color: #6b21a8; text-decoration: none;">&bull; Banning</a>
-                    <a href="/tms-therapy-for-depression-near-beaumont" style="color: #6b21a8; text-decoration: none;">&bull; Beaumont</a>
+                    <a href="/tms-therapy-coachella" style="color: #6b21a8; text-decoration: none;">&bull; Coachella</a>
+                    <a href="/tms-therapy-thousand-palms" style="color: #6b21a8; text-decoration: none;">&bull; Thousand Palms</a>
+                    <a href="/tms-therapy-morongo-valley" style="color: #6b21a8; text-decoration: none;">&bull; Morongo Valley</a>
+                    <a href="/tms-therapy-landers" style="color: #6b21a8; text-decoration: none;">&bull; Landers</a>
+                    <a href="/tms-therapy-banning" style="color: #6b21a8; text-decoration: none;">&bull; Banning</a>
+                    <a href="/tms-therapy-beaumont" style="color: #6b21a8; text-decoration: none;">&bull; Beaumont</a>
                 </div>
             </div>
     </div>

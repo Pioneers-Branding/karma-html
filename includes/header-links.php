@@ -7,7 +7,7 @@
 <link rel="icon" href="/assets/images/img-f252510da8d5.webp">
 
 <!-- Lucide Icons -->
-<script src="https://unpkg.com/lucide@latest" defer></script>
+<script src="https://unpkg.com/lucide@1.86.0/dist/umd/lucide.min.js" defer></script>
 
 <!-- Stylesheets -->
 <link rel="stylesheet" href="style9.css">
