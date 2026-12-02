@@ -202,6 +202,9 @@
                     </li>
                     <li><a href="/medication-management"
                             class="footer-nav-link footer-nav-link-secondary">Medication Management</a></li>
+                    <li><a href="/psychiatric-evaluation" class="footer-nav-link footer-nav-link-secondary">Psychiatric Evaluation</a></li>
+                    <li><a href="/telepsychiatry" class="footer-nav-link footer-nav-link-secondary">Telepsychiatry</a></li>
+                    <li><a href="/treatments" class="footer-nav-link footer-nav-link-secondary">All Treatments</a></li>
                 </ul>
             </div>
 
@@ -214,6 +217,9 @@
                     <li><a href="/ocd" class="footer-nav-link">OCD</a></li>
                     <li><a href="/ptsd" class="footer-nav-link">PTSD</a></li>
                     <li><a href="/womens-mood" class="footer-nav-link">Women's Mood</a></li>
+                    <li><a href="/adhd" class="footer-nav-link">Adult ADHD</a></li>
+                    <li><a href="/postpartum-depression-treatment" class="footer-nav-link">Postpartum Depression</a></li>
+                    <li><a href="/conditions" class="footer-nav-link">All Conditions</a></li>
                 </ul>
 
                 <h4 class="footer-nav-subtitle">Resources</h4>
@@ -362,3 +368,9 @@
     })();
     </script>
 </footer>
+
+<a href="tel:760-760-5675" class="kt-call-fab" aria-label="Call Karma TMS at 760-760-5675"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Call 760-760-5675</span></a>
+<style>
+.kt-call-fab{display:none}
+@media (max-width:767px){.kt-call-fab{display:flex;align-items:center;gap:.5rem;position:fixed;left:12px;bottom:16px;z-index:9990;background:#572670;color:#fff;font-weight:700;font-size:.95rem;padding:.75rem 1.1rem;border-radius:9999px;box-shadow:0 6px 18px rgba(0,0,0,.25);text-decoration:none}}
+</style>
