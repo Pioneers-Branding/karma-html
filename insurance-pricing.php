@@ -79,8 +79,8 @@
                     <div class="flex items-center gap-4 mb-4">
                         <!-- Placeholder for logo if needed, or just text title nicely styled -->
                         <div class="w-16 h-8 bg-gray-100 rounded flex items-center justify-center overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=80&h=40&fit=crop"
-                                alt="Aetna" class="w-full h-full object-cover">
+                            <img src="/images/insurances/aetna.webp" width="127" height="68" loading="lazy"
+                                alt="Aetna" class="w-full h-full object-contain">
                         </div>
                         <h3 class="text-xl font-bold text-gray-900">Aetna</h3>
                     </div>
@@ -102,8 +102,8 @@
                     class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100">
                     <div class="flex items-center gap-4 mb-4">
                         <div class="w-16 h-8 bg-gray-100 rounded flex items-center justify-center overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1559526324-593bc073d938?w=80&h=40&fit=crop"
-                                alt="Anthem" class="w-full h-full object-cover">
+                            <img src="/images/insurances/anthem.webp" width="204" height="68" loading="lazy"
+                                alt="Anthem" class="w-full h-full object-contain">
                         </div>
                         <h3 class="text-xl font-bold text-gray-900">Anthem</h3>
                     </div>
@@ -125,8 +125,8 @@
                     class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100">
                     <div class="flex items-center gap-4 mb-4">
                         <div class="w-16 h-8 bg-gray-100 rounded flex items-center justify-center overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=80&h=40&fit=crop"
-                                alt="Cigna" class="w-full h-full object-cover">
+                            <img src="/images/insurances/cigna.webp" width="139" height="78" loading="lazy"
+                                alt="Cigna" class="w-full h-full object-contain">
                         </div>
                         <h3 class="text-xl font-bold text-gray-900">Cigna</h3>
                     </div>
@@ -148,8 +148,8 @@
                     class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100">
                     <div class="flex items-center gap-4 mb-4">
                         <div class="w-16 h-8 bg-gray-100 rounded flex items-center justify-center overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=80&h=40&fit=crop"
-                                alt="Medicare" class="w-full h-full object-cover">
+                            <img src="/images/insurances/medicare.webp" width="167" height="96" loading="lazy"
+                                alt="Medicare" class="w-full h-full object-contain">
                         </div>
                         <h3 class="text-xl font-bold text-gray-900">Medicare</h3>
                     </div>
@@ -170,6 +170,53 @@
     </section>
 
     <!-- Financing Options Section -->
+    <section class="py-16 px-4 bg-white" id="plan-guides">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold text-gray-900 mb-3">TMS Coverage Guides by Insurance Plan</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">Each insurer sets its own rules for TMS: which diagnoses qualify, how many medication trials you need first, and what goes into a prior authorization. Our intake team checks your exact plan for you, and these guides explain what to expect. Not sure where to start? Call <a href="tel:760-760-5675" class="text-primary font-semibold">760-760-5675</a> or read <a href="/is-tms-therapy-covered-by-insurance" class="text-primary hover:underline">is TMS covered by insurance</a>.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-4">
+                <a href="/does-medicare-cover-tms-therapy" class="block bg-white rounded-lg border border-gray-100 p-5 hover:shadow-lg transition-all">
+                    <h3 class="text-lg font-bold text-gray-900 mb-1">Does Medicare cover TMS?</h3>
+                    <p class="text-gray-600 text-sm">Part B coverage, the 20% coinsurance and Medicare Advantage rules.</p>
+                </a>
+                <a href="/does-tricare-cover-tms-therapy" class="block bg-white rounded-lg border border-gray-100 p-5 hover:shadow-lg transition-all">
+                    <h3 class="text-lg font-bold text-gray-900 mb-1">Does TRICARE cover TMS?</h3>
+                    <p class="text-gray-600 text-sm">For active duty, veterans and military families, including referrals.</p>
+                </a>
+                <a href="/does-aetna-cover-tms-therapy" class="block bg-white rounded-lg border border-gray-100 p-5 hover:shadow-lg transition-all">
+                    <h3 class="text-lg font-bold text-gray-900 mb-1">Does Aetna cover TMS?</h3>
+                    <p class="text-gray-600 text-sm">Aetna's medication-trial rules and precertification.</p>
+                </a>
+                <a href="/does-anthem-blue-cross-cover-tms-therapy" class="block bg-white rounded-lg border border-gray-100 p-5 hover:shadow-lg transition-all">
+                    <h3 class="text-lg font-bold text-gray-900 mb-1">Does Anthem Blue Cross cover TMS?</h3>
+                    <p class="text-gray-600 text-sm">What Anthem typically asks for and how prior authorization works.</p>
+                </a>
+                <a href="/does-blue-shield-cover-tms-therapy" class="block bg-white rounded-lg border border-gray-100 p-5 hover:shadow-lg transition-all">
+                    <h3 class="text-lg font-bold text-gray-900 mb-1">Does Blue Shield of California cover TMS?</h3>
+                    <p class="text-gray-600 text-sm">The ways to qualify under Blue Shield's TMS policy.</p>
+                </a>
+                <a href="/does-cigna-cover-tms-therapy" class="block bg-white rounded-lg border border-gray-100 p-5 hover:shadow-lg transition-all">
+                    <h3 class="text-lg font-bold text-gray-900 mb-1">Does Cigna / Evernorth cover TMS?</h3>
+                    <p class="text-gray-600 text-sm">Cigna's criteria for depression and deep TMS for OCD.</p>
+                </a>
+                <a href="/does-unitedhealthcare-cover-tms-therapy" class="block bg-white rounded-lg border border-gray-100 p-5 hover:shadow-lg transition-all">
+                    <h3 class="text-lg font-bold text-gray-900 mb-1">Does UnitedHealthcare / Optum cover TMS?</h3>
+                    <p class="text-gray-600 text-sm">Optum's behavioral health criteria for TMS.</p>
+                </a>
+                <a href="/does-iehp-cover-tms-therapy" class="block bg-white rounded-lg border border-gray-100 p-5 hover:shadow-lg transition-all">
+                    <h3 class="text-lg font-bold text-gray-900 mb-1">Does IEHP cover TMS?</h3>
+                    <p class="text-gray-600 text-sm">For Inland Empire Health Plan members.</p>
+                </a>
+                <a href="/does-medicaid-cover-tms-therapy" class="block bg-white rounded-lg border border-gray-100 p-5 hover:shadow-lg transition-all">
+                    <h3 class="text-lg font-bold text-gray-900 mb-1">Does Medi-Cal / Medicaid cover TMS?</h3>
+                    <p class="text-gray-600 text-sm">How public coverage handles TMS in California.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
     <section class="py-20" style="background: linear-gradient(to right, #572670, #9333ea);">
         <div class="container mx-auto px-4">
             <div class="text-center mb-12">
