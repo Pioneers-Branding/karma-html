@@ -431,6 +431,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Hemet and the San Jacinto Valley</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Hemet sits in the San Jacinto Valley, ringed by mountains, with Diamond Valley Lake nearby. It is home to the Ramona Bowl, where the Ramona outdoor play has been staged each spring for about a century. The city is known for its many retirement and mobile home communities, alongside a growing number of younger families who moved here for more affordable homes.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">For retirees, Medicare is often the first question. Our page on <a href="/does-medicare-cover-tms-therapy" class="text-purple-700 underline">Medicare coverage for TMS</a> explains what is usually needed. We also have a page on <a href="/tms-therapy-for-seniors" class="text-purple-700 underline">TMS therapy for seniors</a>, which covers questions about memory, heart conditions and taking several medications at once. Older adults can still get the full psychiatric workup and a careful plan.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Karma TMS has no office in Hemet. The closest clinic is in <a href="/palm-springs" class="text-purple-700 underline">Palm Springs</a>, about an hour away via CA-79 through Lamb Canyon and then I-10 east. A TMS course means many trips, so some patients arrange rides with family or friends, especially if they prefer not to drive the freeway. Medication follow-ups can often be done by video from home anywhere in California. In summer, morning visits avoid the worst heat on both ends of the trip.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +468,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Typical route from Hemet to our Palm Springs clinic:</strong> CA-79 &rarr; I-10. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Palm Springs clinic:</strong> Take CA-79 north through Lamb Canyon to I-10 in Beaumont, then I-10 east to the CA-111 exit for Palm Springs. Expect about an hour. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

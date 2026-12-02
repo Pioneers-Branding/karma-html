@@ -431,6 +431,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Moreno Valley, an Hour East on CA-60</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Moreno Valley spreads across the east side of the Inland Empire, between Riverside and the hills known as the Badlands. March Air Reserve Base sits on its southwest edge, Lake Perris is just to the south, and CA-60 runs through the middle of town. It is a young, busy city of commuters, warehouse and distribution workers, healthcare staff and military families. Long drives and shift work leave little room for appointments, which is one reason people put off care.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">That military connection matters. Reservists, retirees and families linked to March ARB often use TRICARE, and our page on <a href="/does-tricare-cover-tms-therapy" class="text-purple-700 underline">TRICARE coverage for TMS</a> explains what is usually required. Veterans can also read about our <a href="/veterans" class="text-purple-700 underline">psychiatric care for veterans</a>.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Karma TMS has no office in Moreno Valley. The nearest one is our <a href="/palm-springs" class="text-purple-700 underline">Palm Springs clinic</a>, reached by CA-60 and I-10 in about an hour. Morning traffic heading east is usually lighter than the westbound commute, which helps on treatment days. Because a TMS course means regular clinic visits for weeks, map it against your work schedule before you start. Other visits, such as medication follow-ups, can often happen by video from home.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +468,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Typical route from Moreno Valley to our Palm Springs clinic:</strong> CA-60 &rarr; I-10. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Palm Springs clinic:</strong> Take CA-60 east through the Badlands to I-10 in Beaumont, then I-10 east to the CA-111 exit and into Palm Springs. It is usually about an hour. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

@@ -431,6 +431,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Riverside: Care From Home, TMS in the Desert</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Riverside is the county seat and one of the largest cities in the Inland Empire. Its landmarks are familiar to anyone who grew up here: the Mission Inn downtown, the trail up Mount Rubidoux, the citrus groves that started it all, and UC Riverside on the east side. The city is large and varied, with students, state and county workers, warehouse and logistics crews, and families that have been here for generations.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Karma TMS has no office in Riverside. The closest clinic is in <a href="/palm-springs" class="text-purple-700 underline">Palm Springs</a>, about an hour east on CA-60 and I-10. For many Riverside patients, the practical approach is to do as much as possible remotely. <a href="/telepsychiatry" class="text-purple-700 underline">Telepsychiatry by video</a> covers psychiatric evaluations and medication follow-ups from anywhere in California, so you only need to drive when an in-person service is part of the plan.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">TMS is the main reason to make the trip, since every session takes place in the clinic. Some patients from western Riverside County plan the course around time off or a flexible work schedule. Eastbound traffic on CA-60 is usually lighter in the morning, which helps. Many Riverside residents are covered by Medi-Cal through IEHP; read how <a href="/does-iehp-cover-tms-therapy" class="text-purple-700 underline">IEHP coverage for TMS</a> works before you call.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +468,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Typical route from Riverside to our Palm Springs clinic:</strong> CA-60 &rarr; I-10. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Palm Springs clinic:</strong> Take CA-60 east through Moreno Valley to I-10 in Beaumont, then continue east on I-10 and take CA-111 into Palm Springs. Plan on roughly an hour and 10 minutes, more at rush hour. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

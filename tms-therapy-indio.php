@@ -431,6 +431,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">From the Festival City to Bob Hope Drive</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Most of the world knows Indio for a few weekends each spring, when the Coachella and Stagecoach festivals fill the Empire Polo Club. Locals know the rest of the calendar: the Riverside County Fair and National Date Festival in February, date and citrus groves on the east side, and quiet streets in neighborhoods like Sun City Shadow Hills. It is the largest city in the eastern Coachella Valley, home to farm families, teachers, hotel and hospital staff, and a big retired population.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Karma TMS has no office in Indio. Patients here usually come to our <a href="/rancho-mirage" class="text-purple-700 underline">Rancho Mirage clinic on Bob Hope Drive</a>, a straight run west on I-10. A morning appointment helps from May through September, when afternoon heat makes a parked car an oven. Festival traffic mostly lands on weekends, so weekday visits are rarely affected, though roads near the polo grounds stay busy during festival weeks.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">A good first step is a <a href="/psychiatric-evaluation" class="text-purple-700 underline">full psychiatric evaluation</a>, which looks at your history and current medications before anyone talks about TMS. Retirees can check how <a href="/does-medicare-cover-tms-therapy" class="text-purple-700 underline">Medicare covers TMS therapy</a> before calling. TMS sessions happen in person, but some medication follow-ups can move to video once things are steady, which saves an Indio patient a few trips up the freeway.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +468,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Rancho Mirage clinic:</strong> it is a short drive on local roads. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Rancho Mirage clinic:</strong> Take I-10 west and exit at Bob Hope Drive/Ramon Road, then follow Bob Hope Drive south into Rancho Mirage. CA-111 west through Indian Wells and Palm Desert also works if you prefer surface streets. Plan on about 20–25 minutes from central Indio. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

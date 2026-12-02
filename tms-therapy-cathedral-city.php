@@ -431,6 +431,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Next Door in Cathedral City</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Cathedral City is the city between Palm Springs and Rancho Mirage, and for Karma patients that location is the whole story. Our <a href="/rancho-mirage" class="text-purple-700 underline">Rancho Mirage clinic</a> is only a few miles from Date Palm Drive, close enough that a TMS session can fit before a shift or during a long lunch. Few towns we serve have it this easy.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Cathedral City is a working city. Many residents keep the valley's hotels, restaurants, golf courses and medical offices running, often on early, late or split shifts. It has a large Latino community, a visible LGBTQ community, and plenty of families who moved here for housing that costs less than in the towns on either side. People here tend to put off their own care because work and family come first.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">That is why the short distance helps. A TMS course means many visits over several weeks, and a 10-minute drive makes that realistic for someone who cannot lose half a day each time. Patients on Medi-Cal through IEHP can read how <a href="/does-iehp-cover-tms-therapy" class="text-purple-700 underline">IEHP coverage for TMS</a> works. Others mainly need a steady hand with prescriptions; our <a href="/medication-management" class="text-purple-700 underline">medication management</a> visits cover dose changes, side effects and how a medicine fits with everything else you take. In July and August, morning appointments avoid the hottest part of the day.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +468,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Rancho Mirage clinic:</strong> it is a short drive on local roads. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Rancho Mirage clinic:</strong> From most of Cathedral City, take Dinah Shore Drive or Ramon Road east to Bob Hope Drive, or follow CA-111 east into Rancho Mirage. It is a short drive, usually 10–15 minutes. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

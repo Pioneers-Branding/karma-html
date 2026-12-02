@@ -431,6 +431,16 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Quiet Bermuda Dunes, Close to the Clinic</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Bermuda Dunes is a small, unincorporated community between Palm Desert and Indio, tucked along I-10 near Washington Street. Most people know it for the Bermuda Dunes Country Club, a longtime stop on the old Bob Hope Classic golf tournament, and for its small general aviation airport. It is mostly homes, many of them owned by retirees and by families who like the quiet streets.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Its spot near the Washington Street on-ramp is handy. From most of Bermuda Dunes, our <a href="/rancho-mirage" class="text-purple-700 underline">Rancho Mirage clinic</a> is a short trip west on I-10 to Bob Hope Drive. Morning traffic in that direction is usually light, and an early appointment avoids the summer afternoons when cars get very hot.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Older adults often ask whether TMS is right for them, especially if they take several medications or have heart or memory concerns. Our page on <a href="/tms-therapy-for-seniors" class="text-purple-700 underline">TMS for seniors</a> covers the common questions. Some patients first have <a href="/brain-mapping" class="text-purple-700 underline">qEEG brain mapping</a>, which gives the psychiatrist a view of brain activity before a plan is chosen.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Because TMS means weeks of clinic visits, part-time residents should plan their course for the months they are in the desert. Medication follow-ups can sometimes move to video while you are elsewhere in California.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +469,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Rancho Mirage clinic:</strong> it is a short drive on local roads. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Rancho Mirage clinic:</strong> Get on I-10 west at Washington Street, exit at Bob Hope Drive/Ramon Road, and take Bob Hope Drive south. CA-111 is an alternative if you prefer surface streets. Plan on about 15–20 minutes. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

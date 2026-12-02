@@ -431,6 +431,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Care Within Reach for the City of Coachella</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Here is a fact that surprises visitors: the Coachella festival is not in Coachella. It happens next door in Indio. The city of Coachella sits at the east end of the valley, past Indio, surrounded by date palms, table grapes, citrus and vegetable fields. Agriculture is still the backbone here, and many families are Spanish-speaking, with several generations under one roof and long workdays in the fields or packing houses.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">That kind of work makes it hard to step away for care. Field and warehouse shifts often start before dawn and end by early afternoon, and summer heat in the eastern valley is harsh. A late-morning or early-afternoon appointment at our <a href="/rancho-mirage" class="text-purple-700 underline">Rancho Mirage clinic</a> can fit after a morning shift. The drive is about half an hour west on I-10.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Cost is a real worry for many families. Medi-Cal members on IEHP can learn how <a href="/does-iehp-cover-tms-therapy" class="text-purple-700 underline">IEHP covers TMS therapy</a> and what paperwork is usually needed. Not everyone needs TMS. Some people need a careful look at <a href="/anxiety" class="text-purple-700 underline">anxiety</a> or depression and a medication plan that makes sense. A psychiatric evaluation sorts that out first. Follow-up visits can sometimes happen by video from home, so you are not driving across the valley every time.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +468,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Typical route from Coachella to our Rancho Mirage clinic:</strong> Hwy 111. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Rancho Mirage clinic:</strong> Take I-10 west past Indio and exit at Bob Hope Drive/Ramon Road, then follow Bob Hope Drive south into Rancho Mirage. CA-111 west is slower but avoids the freeway. Allow about 25–30 minutes. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

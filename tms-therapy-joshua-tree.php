@@ -430,6 +430,16 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Twenty Minutes East of Joshua Tree</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">The town of Joshua Tree is small, but its name travels far. Park Boulevard leads south to the national park's west entrance, and visitors fill the vacation rentals and cafes along CA-62 most of the year. Behind that, it is a quiet community of artists, musicians, retirees and longtime desert families on large lots spread across the hills.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Living here has real rewards, along with real distances. Many residents live miles from neighbors and services, and depression in rural areas can go untreated for a long time because getting help takes effort. The good news for Joshua Tree is that our <a href="/twentynine-palms" class="text-purple-700 underline">Twentynine Palms clinic</a> is about 20 minutes east on the same highway that runs through town. No mountain grade, no freeway.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Many patients start by talking with a psychiatrist about <a href="/depression" class="text-purple-700 underline">depression</a> that has not improved with one or two medications. If TMS is recommended, the course is in person over several weeks. Between sessions and after the course, <a href="/telepsychiatry" class="text-purple-700 underline">video visits</a> can cover medication check-ins from home anywhere in California.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Spring weekends bring heavy park traffic on CA-62, but weekday mornings are usually clear. In summer, an early appointment keeps you off the road during the hottest hours.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -458,7 +468,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2035400%20Bob%20Hope%20Dr.%2C%20Suite%20206-B%2C%20Rancho%20Mirage%2C%20CA%2092270" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Typical route from Joshua Tree to our Twentynine Palms clinic:</strong> CA-62. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Twentynine Palms clinic:</strong> Take CA-62 east from Joshua Tree straight into Twentynine Palms. The clinic is on 29 Palms Highway itself, usually about 20 minutes away. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

@@ -431,6 +431,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Victorville and the Victor Valley: Care Mostly by Video</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Victorville is the hub of the Victor Valley in San Bernardino County's high desert. The Mojave River runs along its edge, I-15 cuts through on its way to Las Vegas, and the old George Air Force Base is now the Southern California Logistics Airport. Many residents commute down the Cajon Pass to jobs in the Inland Empire, and many others work in local logistics, retail, schools and healthcare.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Karma TMS has no office in Victorville. Our closest clinic is in <a href="/palm-springs" class="text-purple-700 underline">Palm Springs</a>, about two hours away. Because of that distance, most of a Victorville patient's care should happen through <a href="/telepsychiatry" class="text-purple-700 underline">telepsychiatry</a>. Psychiatric evaluations and medication management can be done by video from anywhere in California, with no drive.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">TMS is the exception. Each session is at the clinic, so a full course is a serious commitment from the Victor Valley, and it is worth talking through the schedule with our team before you start. Snow and wind can close or slow the Cajon Pass in winter, so check conditions before driving. For more about how we serve this region, read our page on <a href="/tms-therapy-near-me-high-desert" class="text-purple-700 underline">TMS for the high desert</a>.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +468,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2035400%20Bob%20Hope%20Dr.%2C%20Suite%20206-B%2C%20Rancho%20Mirage%2C%20CA%2092270" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Typical route from Victorville to our Palm Springs clinic:</strong> I-15 &rarr; I-215 &rarr; I-10. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Palm Springs clinic:</strong> The usual route is I-15 south over the Cajon Pass, then I-215 through San Bernardino to I-10 east and CA-111 into Palm Springs, about two hours. Some drivers instead take CA-18 east to Lucerne Valley, CA-247 south to Yucca Valley and CA-62 down to I-10. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

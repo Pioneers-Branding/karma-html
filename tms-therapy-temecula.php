@@ -431,6 +431,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Temecula: Start by Video, Drive for TMS</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Temecula is known for its wine country along Rancho California Road and for Old Town Temecula, where the main street still has a frontier look. Since the 1990s it has grown into a large suburban city of young families, many with parents commuting to San Diego County, Orange County or Camp Pendleton. Military families are a big part of the community.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Karma TMS has no office in Temecula. The nearest Karma location is our <a href="/palm-springs" class="text-purple-700 underline">Palm Springs clinic</a>, roughly 90 minutes east. That is a long trip to make often, so Temecula patients should start with <a href="/telepsychiatry" class="text-purple-700 underline">telepsychiatry</a>. A psychiatrist can do an evaluation and handle medication management by video from anywhere in California, with no drive at all.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">TMS is different. Every session happens at the clinic, so a full course is a bigger commitment from here. Some patients choose it after medications have not helped enough and plan the course around time off work. Military families and retirees can read about <a href="/does-tricare-cover-tms-therapy" class="text-purple-700 underline">TRICARE coverage for TMS</a> to see what is required first. On treatment days, an early start helps you beat both freeway traffic and the summer heat in the desert.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +468,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Typical route from Temecula to our Palm Springs clinic:</strong> CA-79 &rarr; I-10. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Palm Springs clinic:</strong> Take CA-79 (Winchester Road) north toward Hemet, then through Lamb Canyon to I-10 in Beaumont and east to Palm Springs. Plan on about an hour and a half. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

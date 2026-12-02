@@ -430,6 +430,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Long Roads, Real Help for Landers</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Landers is open country. Homes sit on five-acre parcels and old homestead cabins across the high desert north of Yucca Valley, with long views and few neighbors. The Integratron, a domed wooden structure built in the 1950s, draws visitors for sound baths. Longtime residents still remember the 1992 Landers earthquake, one of the strongest in California in the last century.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">That kind of space is why people choose Landers. It also means services are far away, and isolation can make depression or anxiety harder to notice and harder to treat. The nearest Karma location is our <a href="/twentynine-palms" class="text-purple-700 underline">Twentynine Palms clinic</a>. The drive runs south to CA-62 and east through Joshua Tree, so plan on 40–50 minutes each way, a little more if you start on a dirt road.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Because of that drive, it makes sense to do as much as possible from home. A <a href="/psychiatric-evaluation" class="text-purple-700 underline">psychiatric evaluation</a> can start the process, and many follow-up visits can happen through <a href="/telepsychiatry" class="text-purple-700 underline">telepsychiatry by video</a> anywhere in California. If TMS is recommended, those visits are in person, and we can talk through how to fit the trips into your week. Summer mornings are the easiest time to drive.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -458,7 +467,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2035400%20Bob%20Hope%20Dr.%2C%20Suite%20206-B%2C%20Rancho%20Mirage%2C%20CA%2092270" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Typical route from Landers to our Twentynine Palms clinic:</strong> CA-62. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Twentynine Palms clinic:</strong> Head south on Landers Lane or Old Woman Springs Road (CA-247) to CA-62, then go east through Joshua Tree into Twentynine Palms. From most of Landers it is about 40–50 minutes. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

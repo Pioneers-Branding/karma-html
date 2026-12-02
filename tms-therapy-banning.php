@@ -431,6 +431,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Banning, Down the Pass to Palm Springs</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Banning sits in the San Gorgonio Pass, between Mount San Gorgonio and Mount San Jacinto, two of the tallest peaks in Southern California. The town grew along the railroad and I-10, and the Morongo reservation borders it to the east. Many residents are retirees, including those in the Sun Lakes community, along with longtime families and commuters.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Banning patients have a shorter drive than most of the Inland Empire. Our <a href="/palm-springs" class="text-purple-700 underline">Palm Springs clinic</a> is about half an hour away, east on I-10 through the pass. Wind can be strong near the turbines around Whitewater, so drive carefully on gusty days. Many people find a morning appointment easiest, with lighter traffic going east than west, and you are back home in the cooler pass before the desert afternoon heats up.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Depression in later life is common and often missed. It can look like poor sleep, low energy or losing interest in things, rather than sadness. Our <a href="/depression" class="text-purple-700 underline">depression</a> page explains the signs and the treatment options. Retirees can also read how <a href="/does-medicare-cover-tms-therapy" class="text-purple-700 underline">Medicare covers TMS therapy</a>. A run of in-person TMS sessions is very doable from Banning, and medication follow-ups can often be handled by video.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +468,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Typical route from Banning to our Palm Springs clinic:</strong> I-10. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Palm Springs clinic:</strong> Take I-10 east down through the San Gorgonio Pass, past Cabazon and the wind farms, then exit at CA-111 and follow it into Palm Springs. Plan on about 30–35 minutes. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

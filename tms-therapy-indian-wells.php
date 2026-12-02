@@ -431,6 +431,16 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Indian Wells, a Short Drive West on Highway 111</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Indian Wells is one of the smallest cities in the Coachella Valley and one of the quietest. Gated golf communities line both sides of CA-111, and each March the Indian Wells Tennis Garden hosts one of the biggest tennis tournaments in the world. Most residents are retirees or part-time residents who spend the cooler months here.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">For Indian Wells patients, our <a href="/rancho-mirage" class="text-purple-700 underline">Rancho Mirage clinic</a> is a straight drive west along CA-111. Weekday mornings are usually easy. During the tournament in March, leave extra time, since traffic near the Tennis Garden backs up.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Many people here are on Medicare, and it helps to know how <a href="/does-medicare-cover-tms-therapy" class="text-purple-700 underline">Medicare handles TMS therapy</a> before your first visit. A course of TMS means regular in-person visits over several weeks, so time it for the months you are in the desert, not the weeks before you leave for summer.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Between seasons, <a href="/telepsychiatry" class="text-purple-700 underline">telepsychiatry by video</a> can keep medication follow-ups going, but only while you are in California. If your summer home is in another state, plan your appointments around that. The clinic runs Monday to Friday, 9 to 5, and our staff can help you line up an evaluation for when you are back in town.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +469,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Typical route from Indian Wells to our Rancho Mirage clinic:</strong> Hwy 111. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Rancho Mirage clinic:</strong> Take CA-111 west through Palm Desert to Bob Hope Drive, then turn north into Rancho Mirage. Expect about 15 minutes in normal traffic, longer during the tennis tournament in March. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

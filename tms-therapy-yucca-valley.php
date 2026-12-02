@@ -430,6 +430,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Yucca Valley Patients Stay Up the Hill</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Yucca Valley is the largest town in the Morongo Basin, sitting at about 3,300 feet along CA-62. It is cooler than the low desert, with real winters and the occasional dusting of snow. Pioneertown lies to the northwest, CA-247 heads north toward Landers, and the west entrance to Joshua Tree National Park is a short drive east. Residents include retirees, artists, Marine families from the base in Twentynine Palms, and people who commute down the hill.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">For years, getting psychiatric care from Yucca Valley often meant the steep drive down CA-62 to the Coachella Valley. Our <a href="/twentynine-palms" class="text-purple-700 underline">Twentynine Palms clinic</a> lets you stay in the basin instead. It is a straight drive east on CA-62 through Joshua Tree, with no grade to climb back up after a session.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Military families and retirees can read how <a href="/does-tricare-cover-tms-therapy" class="text-purple-700 underline">TRICARE covers TMS therapy</a>. TMS sessions are in person, but <a href="/telepsychiatry" class="text-purple-700 underline">telepsychiatry visits by video</a> can handle many medication follow-ups from home, which helps on days when wind or a rare winter storm makes the drive unpleasant. In summer, book an early slot and you are home before the afternoon heat.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -458,7 +467,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2035400%20Bob%20Hope%20Dr.%2C%20Suite%20206-B%2C%20Rancho%20Mirage%2C%20CA%2092270" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Typical route from Yucca Valley to our Twentynine Palms clinic:</strong> CA-62. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Twentynine Palms clinic:</strong> Drive east on CA-62 (Twentynine Palms Highway) through Joshua Tree into Twentynine Palms. It is one road the whole way, usually about 25–30 minutes. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

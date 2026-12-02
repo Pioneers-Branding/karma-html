@@ -431,6 +431,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Beaumont Families, East on I-10</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Beaumont sits at the top of the San Gorgonio Pass, where I-10 meets CA-60 and CA-79. It was once known for cherry orchards, and the Cherry Festival each June still celebrates that history. Today it is one of the faster-growing towns in Riverside County, with new neighborhoods full of young families and commuters heading west toward Riverside and beyond, plus retirees next door in Cherry Valley.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">For care, Beaumont has an advantage: most residents commute west, but our <a href="/palm-springs" class="text-purple-700 underline">Palm Springs clinic</a> is east, against the morning traffic. It is about 35–40 minutes down I-10 through the pass. Wind can be strong near the turbines at the bottom, so allow a few spare minutes on gusty days.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">A good place to start is a <a href="/psychiatric-evaluation" class="text-purple-700 underline">psychiatric evaluation</a>. A psychiatrist reviews your symptoms, history and current medications and sets out the options, which may include TMS. For some patients with repetitive, intrusive thoughts, our <a href="/ocd" class="text-purple-700 underline">OCD treatment</a> page explains how TMS can be part of care. If you go ahead with TMS, the sessions are at the clinic; most medication check-ins can happen on a video call instead.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +468,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Typical route from Beaumont to our Palm Springs clinic:</strong> I-10. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Palm Springs clinic:</strong> Take I-10 east through Banning and the San Gorgonio Pass, then exit at CA-111 and follow it into Palm Springs. It is usually about 35–40 minutes. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

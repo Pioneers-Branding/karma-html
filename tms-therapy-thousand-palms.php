@@ -431,6 +431,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Thousand Palms, Just Across I-10</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Thousand Palms is an unincorporated community on the north side of I-10, across the freeway from Rancho Mirage and Palm Desert. It has a little of everything: mobile home parks, newer subdivisions, warehouses and service yards, and Acrisure Arena, home of the Coachella Valley Firebirds hockey team. North of town, the Coachella Valley Preserve protects the Thousand Palms Oasis, a grove of native fan palms that locals hike in the cooler months.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">The location makes care simple. Our <a href="/rancho-mirage" class="text-purple-700 underline">Rancho Mirage clinic</a> is just over the freeway via Ramon Road and Bob Hope Drive. A TMS course needs many in-person visits over several weeks, and a short drive like this one keeps it manageable for people who work nearby or care for family.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Thousand Palms residents are a mix of working families, retirees and people who have moved here for lower rents. Some come to us for depression that has not lifted with medication. Others want help with <a href="/ocd" class="text-purple-700 underline">obsessive-compulsive disorder</a> or long-running anxiety. If you mainly need someone to review your current prescriptions, our <a href="/medication-management" class="text-purple-700 underline">medication management</a> visits cover that. In summer, an early visit means you are home before the worst heat.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +468,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Rancho Mirage clinic:</strong> it is a short drive on local roads. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Rancho Mirage clinic:</strong> Take Ramon Road west across I-10, then turn south on Bob Hope Drive into Rancho Mirage. It is usually a 10–15 minute drive. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

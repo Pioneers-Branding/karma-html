@@ -430,6 +430,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Between the Basin and the Valley: Morongo Valley</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Morongo Valley is the first town you reach climbing CA-62 out of the Coachella Valley. It is a small, rural community of ranch-style lots, tall cottonwoods and dirt side roads. Big Morongo Canyon Preserve, a desert oasis known for its birds, draws hikers and birders from all over Southern California. Many residents are retirees, and plenty commute down the grade to jobs in the valley.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">That commute shapes how care works here. Our <a href="/palm-springs" class="text-purple-700 underline">Palm Springs clinic</a> is the closest Karma location, down CA-62 to I-10 and into Palm Springs. The grade is steep, and wind near the I-10 interchange can be strong, so leave a little early. If you already drive to the valley for work, scheduling TMS sessions around that trip makes a course of several weeks much easier.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Not every visit has to mean the drive. <a href="/telepsychiatry" class="text-purple-700 underline">Telepsychiatry by video</a> works well for medication follow-ups and check-ins from home anywhere in California, while TMS sessions themselves stay in person. Many Morongo Valley patients also find our page on <a href="/tms-therapy-near-me-high-desert" class="text-purple-700 underline">TMS for high desert communities</a> useful, since it covers the Twentynine Palms clinic too.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -458,7 +467,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Typical route from Morongo Valley to our Palm Springs clinic:</strong> CA-62 &rarr; I-10. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Palm Springs clinic:</strong> Take CA-62 south down through the canyon to I-10, then continue into Palm Springs via Indian Canyon Drive or CA-111. Allow about 30–40 minutes. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

@@ -431,6 +431,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Menifee, From Sun City to New Neighborhoods</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Menifee is one of the newer cities in Riverside County. It incorporated in 2008 and includes Sun City, one of the first planned retirement communities in California, built in the 1960s. Around it, newer neighborhoods have filled with young families, so the city now has both longtime retirees and parents commuting along I-215.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Many Sun City residents are on Medicare and ask what treatment would look like at their age. Our page on <a href="/tms-therapy-for-seniors" class="text-purple-700 underline">TMS therapy for seniors</a> answers common questions about memory, heart conditions and other medications. Sometimes the first need is simpler: careful <a href="/medication-management" class="text-purple-700 underline">medication management</a> to sort out what is helping and what is not. That can often be done by video from home anywhere in California.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Karma TMS has no office in Menifee. Our nearest clinic is in <a href="/palm-springs" class="text-purple-700 underline">Palm Springs</a>, roughly an hour and 15 minutes away. A TMS course means regular trips, so it helps to have a driver or a regular ride arranged if you would rather not drive the freeway each time. The clinic is open Monday to Friday, 9 to 5. Morning appointments make for an easier drive and keep you out of the desert afternoon heat in summer.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +468,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Typical route from Menifee to our Palm Springs clinic:</strong> CA-79 &rarr; I-10. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Palm Springs clinic:</strong> Take I-215 north to CA-60 east and on to I-10 in Beaumont, or head east to CA-79 and go north through Lamb Canyon. Either way, continue east on I-10 to CA-111 into Palm Springs. Expect about an hour and 15 minutes. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

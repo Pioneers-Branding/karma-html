@@ -431,6 +431,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Redlands, at the Start of the Pass</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Redlands is known for its tree-lined streets, Victorian homes, old orange groves and the University of Redlands. Esri, the mapping software company, is headquartered here, and summer evenings bring free concerts to the Redlands Bowl. The city sits where I-10 and CA-210 meet, next to Loma Linda, and it draws professors, tech workers, healthcare staff and retirees.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">For a Redlands patient, our <a href="/palm-springs" class="text-purple-700 underline">Palm Springs clinic</a> is about an hour away. It is one freeway the whole way, I-10 east through Yucaipa and the San Gorgonio Pass, then CA-111 into town. Wind through the pass can be strong and can slow high-profile vehicles, so check conditions on gusty days.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Many people who reach us have already tried several antidepressants. Before starting TMS or changing medications, some patients have <a href="/brain-mapping" class="text-purple-700 underline">qEEG brain mapping</a>, which gives the psychiatrist a look at brain activity patterns to inform the plan. Others mainly need careful <a href="/medication-management" class="text-purple-700 underline">medication management</a>, which can often be done by video from home anywhere in California. TMS itself happens at the clinic. Morning appointments help you avoid the afternoon heat in Palm Springs from late spring into fall.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +468,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Typical route from Redlands to our Palm Springs clinic:</strong> I-10. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Palm Springs clinic:</strong> Take I-10 east through Yucaipa, Beaumont and Banning, then exit at CA-111 and follow it into Palm Springs. It is usually about an hour. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

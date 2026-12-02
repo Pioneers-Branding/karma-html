@@ -431,6 +431,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Murrieta Families and a Plan That Fits</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Murrieta is where I-15 and I-215 split, at the north end of the Temecula Valley. The Santa Rosa Plateau Ecological Reserve, with its oak woodlands and spring wildflowers, borders the city to the west. Most of Murrieta is newer neighborhoods full of families, many with long commutes to San Diego County, Orange County or the Inland Empire.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Busy households often wait a long time before anyone gets help, whether it is a parent with depression or a teenager with <a href="/anxiety" class="text-purple-700 underline">anxiety</a> that does not ease. A good place to start is a <a href="/psychiatric-evaluation" class="text-purple-700 underline">psychiatric evaluation</a>, which reviews symptoms, history and current medications and sets out the options. Karma offers evaluations and follow-ups by video anywhere in California, so a Murrieta family can begin without a drive.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Our closest clinic is in <a href="/palm-springs" class="text-purple-700 underline">Palm Springs</a>, about an hour and a half away. Karma has no office in Murrieta. If TMS is recommended, work out the schedule before you start, because the sessions are in person. Some patients use time off work for this. Mornings are usually the easiest time to drive east, and the desert heat in summer is milder before noon.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +468,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Typical route from Murrieta to our Palm Springs clinic:</strong> I-215 &rarr; CA-79 &rarr; I-10. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Palm Springs clinic:</strong> Head north on I-215, or take CA-79 north toward Hemet. Both routes meet I-10 near Beaumont (I-215 via CA-60 east, CA-79 via Lamb Canyon), then continue east to Palm Springs. Plan on about an hour and a half. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

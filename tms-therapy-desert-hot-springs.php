@@ -431,6 +431,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">Over the Freeway from Desert Hot Springs</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">Desert Hot Springs sits on the slope north of I-10, looking across the valley at Mount San Jacinto. The town is named for the hot mineral water under it, and small spa hotels still pump it into their pools. Cabot's Pueblo Museum, a rambling home built by hand from salvaged materials, is the best-known landmark. Housing here costs less than in Palm Springs, so the town has many young families, retirees on fixed incomes and people who work across the freeway.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">That freeway crossing is the trip to our <a href="/palm-springs" class="text-purple-700 underline">Palm Springs clinic</a>. Palm Drive turns into Gene Autry Trail at I-10 and runs straight into Palm Springs. The wind through this part of the pass can be strong, and blowing sand sometimes slows traffic, so give yourself a few spare minutes on gusty days.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Many people in Desert Hot Springs have Medi-Cal through IEHP. If that is you, read how <a href="/does-iehp-cover-tms-therapy" class="text-purple-700 underline">IEHP coverage for TMS</a> works before you call. Every treatment plan at Karma starts with a <a href="/psychiatric-evaluation" class="text-purple-700 underline">psychiatric evaluation</a>, which reviews your symptoms, past treatment and medications. If TMS is a fit, sessions are in person over several weeks. Morning visits in summer avoid both the heat and the afternoon wind.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +468,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Palm Springs clinic:</strong> it is a short drive on local roads. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Palm Springs clinic:</strong> Take Palm Drive south across I-10, where it becomes Gene Autry Trail, and continue into Palm Springs. Plan on about 20–25 minutes depending on where you start in town. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>

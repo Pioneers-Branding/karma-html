@@ -431,6 +431,15 @@
 </section>
 
 <!-- How to Get Here -->
+<section class="loc-local-section" style="padding:3.5rem 1rem;background:#fff">
+ <div style="max-width:860px;margin:0 auto">
+  <h2 style="font-size:1.75rem;font-weight:800;color:#1e1b4b;margin-bottom:1rem">La Quinta Patients and the Drive Up Highway 111</h2>
+  <p style="margin-bottom:1rem;line-height:1.75;color:#374151">La Quinta sits against the Santa Rosa Mountains at the south edge of the Coachella Valley, and the mountains shape daily life here. Shade comes early to the coves in the afternoon, the La Quinta Resort has drawn visitors since the 1920s, and PGA West brings golfers from all over. Old Town La Quinta is where people meet for coffee. The city is a mix of year-round families, retirees, and part-time residents who arrive with the cooler weather.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">That last group matters for psychiatric care. If you split the year between La Quinta and another home, plan a TMS course for the months you are here, since sessions are in person over several weeks. Our <a href="/rancho-mirage" class="text-purple-700 underline">Rancho Mirage clinic</a> is the closest Karma location, and Washington Street to I-10 or a drive along CA-111 both get you there.</p>
+<p style="margin-bottom:1rem;line-height:1.75;color:#374151">Some patients come to us after years on antidepressants that only partly helped. For them, <a href="/brain-mapping" class="text-purple-700 underline">qEEG brain mapping</a> can give the psychiatrist a clearer picture before choosing a treatment approach. Older adults may also want to read about <a href="/tms-therapy-for-seniors" class="text-purple-700 underline">TMS therapy for seniors</a>, since memory, heart health and other medications all affect the plan. The clinic is open weekdays from 9 to 5, so an early slot keeps the rest of the day free for the course, the pool or the grandkids.</p>
+ </div>
+</section>
+
 <section class="loc-dir-section" id="how-to-get-here">
  <div class="loc-dir-inner">
   <div class="loc-section-heading">
@@ -459,7 +468,7 @@
     <a class="loc-dir-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Karma%20TMS%2C%2072724%2029%20Palms%20Hwy.%2C%20Suite%20107-B%2C%20Twentynine%20Palms%2C%20CA%2092277" target="_blank" rel="noopener noreferrer">Get Directions <i data-lucide="arrow-up-right"></i></a>
    </div>
   </div>
-  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Typical route from La Quinta to our Rancho Mirage clinic:</strong> Hwy 111. Use the Get Directions button for turn-by-turn directions from your exact address.</div></div>
+  <div class="loc-dir-route"><i data-lucide="route"></i><div><strong>Getting to our Rancho Mirage clinic:</strong> Head north on Washington Street to I-10, go west and exit at Bob Hope Drive/Ramon Road, then take Bob Hope Drive south. Many La Quinta drivers prefer CA-111 west through Indian Wells and Palm Desert to Bob Hope Drive instead. Either way it is usually about 20–25 minutes. Use the Get Directions button for turn-by-turn directions from your address.</div></div>
   <p class="loc-dir-note">Distances and drive times are estimates for typical conditions without traffic; weather, and construction can add time. A TMS course is usually 20–36 sessions over four to six weeks, so plan for regular trips. Our team is happy to help you schedule around your commute.</p>
  </div>
 </section>
