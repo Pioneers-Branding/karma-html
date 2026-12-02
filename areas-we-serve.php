@@ -141,6 +141,12 @@
                             <a href="/tms-therapy-near-me-high-desert" style="background: white; color: #6b21a8; border: 1px solid #c084fc; padding: 0.6rem 1.25rem; border-radius: 9999px; font-weight: 700; text-decoration: none;">
                                 High Desert Near Me
                             </a>
+                            <a href="/tms-therapy-inland-empire" style="background: white; color: #6b21a8; border: 1px solid #c084fc; padding: 0.6rem 1.25rem; border-radius: 9999px; font-weight: 700; text-decoration: none;">
+                                Inland Empire TMS
+                            </a>
+                            <a href="/tms-therapy-palm-desert" style="background: white; color: #6b21a8; border: 1px solid #c084fc; padding: 0.6rem 1.25rem; border-radius: 9999px; font-weight: 700; text-decoration: none;">
+                                Palm Desert TMS
+                            </a>
                             <a href="/depression-tms-therapy-near-me" style="background: white; color: #6b21a8; border: 1px solid #c084fc; padding: 0.6rem 1.25rem; border-radius: 9999px; font-weight: 700; text-decoration: none;">
                                 Depression TMS Near Me
                             </a>

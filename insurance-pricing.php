@@ -267,6 +267,22 @@
         </div>
     </section>
 
+    <!-- Related guides -->
+    <section class="py-12 px-4 bg-white">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Coverage guides</h2>
+            <ul class="list-disc pl-6 space-y-2 text-gray-700">
+                <li><a href="/does-medicare-cover-tms-therapy" style="color:#572670;text-decoration:underline">Does Medicare cover TMS therapy?</a></li>
+                <li><a href="/does-tricare-cover-tms-therapy" style="color:#572670;text-decoration:underline">Does TRICARE cover TMS therapy?</a></li>
+                <li><a href="/does-iehp-cover-tms-therapy" style="color:#572670;text-decoration:underline">Does IEHP cover TMS therapy?</a></li>
+                <li><a href="/does-medicaid-cover-tms-therapy" style="color:#572670;text-decoration:underline">Does Medicaid (Medi-Cal) cover TMS?</a></li>
+                <li><a href="/is-tms-therapy-covered-by-insurance" style="color:#572670;text-decoration:underline">Is TMS therapy covered by insurance?</a></li>
+                <li><a href="/how-much-does-tms-therapy-cost-in-the-us" style="color:#572670;text-decoration:underline">How much does TMS therapy cost?</a></li>
+            </ul>
+            <p class="mt-6 text-gray-700">Questions? Call <a href="tel:760-760-5675" style="color:#572670;text-decoration:underline">760-760-5675</a> or <a href="/contact-us" style="color:#572670;text-decoration:underline">request a consult</a>.</p>
+        </div>
+    </section>
+
     <!-- FAQ Section -->
     <section class="py-20" style="background: linear-gradient(to bottom right, #f8fafc, #faf5ff);">
         <div class="container mx-auto px-4">

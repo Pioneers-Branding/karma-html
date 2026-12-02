@@ -431,6 +431,22 @@
 
 
 
+    <!-- Related guides -->
+    <section class="py-12 px-4 bg-white">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">TMS therapy guides</h2>
+            <ul class="list-disc pl-6 space-y-2 text-gray-700">
+                <li><a href="/what-to-expect-tms-therapy" style="color:#572670;text-decoration:underline">What to expect during TMS therapy, step by step</a></li>
+                <li><a href="/tms-vs-ect" style="color:#572670;text-decoration:underline">TMS vs. ECT: how the two treatments compare</a></li>
+                <li><a href="/tms-for-anxious-depression" style="color:#572670;text-decoration:underline">TMS for depression with anxiety (anxious depression)</a></li>
+                <li><a href="/tms-therapy-for-seniors" style="color:#572670;text-decoration:underline">TMS therapy for seniors and older adults</a></li>
+                <li><a href="/does-medicare-cover-tms-therapy" style="color:#572670;text-decoration:underline">Does Medicare cover TMS therapy?</a></li>
+                <li><a href="/who-is-a-good-candidate-for-tms-therapy" style="color:#572670;text-decoration:underline">Who is a good candidate for TMS?</a></li>
+            </ul>
+            <p class="mt-6 text-gray-700">Questions? Call <a href="tel:760-760-5675" style="color:#572670;text-decoration:underline">760-760-5675</a> or <a href="/contact-us" style="color:#572670;text-decoration:underline">request a consult</a>.</p>
+        </div>
+    </section>
+
     <!-- CTA Section -->
     <section class="py-16 px-4 bg-cta-gradient">
         <div class="container mx-auto max-w-4xl text-center fade-in-up">

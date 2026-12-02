@@ -686,6 +686,7 @@
                     </div>
                 </section>
 
+                <p class="mt-8 text-gray-700">Weighing the two treatments for yourself? See our side-by-side guide, <a href="/tms-vs-ect" style="color:#572670;text-decoration:underline">TMS vs. ECT: which fits your situation</a>.</p>
             </article>
         </div>
     </div>

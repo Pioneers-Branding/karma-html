@@ -401,6 +401,20 @@
     </section>
 
 
+    <!-- Related guides -->
+    <section class="py-12 px-4 bg-white">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">More on conditions and TMS</h2>
+            <ul class="list-disc pl-6 space-y-2 text-gray-700">
+                <li><a href="/tms-for-anxious-depression" style="color:#572670;text-decoration:underline">TMS for anxious depression (depression with anxiety)</a></li>
+                <li><a href="/tms-therapy-for-seniors" style="color:#572670;text-decoration:underline">Depression in older adults and TMS</a></li>
+                <li><a href="/tms-therapy-for-treatment-resistant-depression" style="color:#572670;text-decoration:underline">TMS for treatment-resistant depression</a></li>
+                <li><a href="/tms-vs-ect" style="color:#572670;text-decoration:underline">TMS vs. ECT for severe depression</a></li>
+            </ul>
+            <p class="mt-6 text-gray-700">Questions? Call <a href="tel:760-760-5675" style="color:#572670;text-decoration:underline">760-760-5675</a> or <a href="/contact-us" style="color:#572670;text-decoration:underline">request a consult</a>.</p>
+        </div>
+    </section>
+
     <!-- CTA Section -->
     <section class="py-20" style="background-color: #f9fafb;">
         <div class="container mx-auto px-4">

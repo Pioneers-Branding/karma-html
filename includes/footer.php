@@ -189,6 +189,7 @@
                     <li><a href="/contact-us" class="footer-nav-link">Contact</a></li>
                     <li><a href="/areas-we-serve" class="footer-nav-link">Areas We Serve</a></li>
                     <li><a href="/tms-therapy-near-me" class="footer-nav-link" style="color: #c084fc; font-weight: 600;">TMS Therapy Near Me</a></li>
+                    <li><a href="/tms-therapy-inland-empire" class="footer-nav-link">Inland Empire TMS</a></li>
                 </ul>
 
                 <h4 class="footer-nav-subtitle">Brain TMS</h4>
@@ -223,6 +224,8 @@
                     <li><a href="/blog" class="footer-nav-link footer-nav-link-secondary">Blog</a></li>
                     <li><a href="/faqs" class="footer-nav-link footer-nav-link-secondary">FAQs</a></li>
                     <li><a href="/tms-quiz" class="footer-nav-link footer-nav-link-secondary">Take Quiz</a></li>
+                    <li><a href="/what-to-expect-tms-therapy" class="footer-nav-link footer-nav-link-secondary">What to Expect</a></li>
+                    <li><a href="/does-medicare-cover-tms-therapy" class="footer-nav-link footer-nav-link-secondary">Medicare &amp; TMS</a></li>
                 </ul>
             </div>
 

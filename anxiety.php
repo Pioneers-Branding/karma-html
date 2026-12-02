@@ -989,7 +989,21 @@
 
 
 
-    <?php include 'includes/footer.php'; ?>
+        <!-- Related guides -->
+    <section class="py-12 px-4 bg-white">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Anxiety and TMS: further reading</h2>
+            <ul class="list-disc pl-6 space-y-2 text-gray-700">
+                <li><a href="/tms-for-anxious-depression" style="color:#572670;text-decoration:underline">TMS for anxious depression, an FDA-cleared use</a></li>
+                <li><a href="/does-tms-therapy-work-for-anxiety" style="color:#572670;text-decoration:underline">Does TMS therapy work for anxiety?</a></li>
+                <li><a href="/when-anxiety-becomes-a-disorder" style="color:#572670;text-decoration:underline">When anxiety becomes a disorder</a></li>
+                <li><a href="/what-are-the-treatments-for-anxiety-disorders" style="color:#572670;text-decoration:underline">Treatments for anxiety disorders</a></li>
+            </ul>
+            <p class="mt-6 text-gray-700">Questions? Call <a href="tel:760-760-5675" style="color:#572670;text-decoration:underline">760-760-5675</a> or <a href="/contact-us" style="color:#572670;text-decoration:underline">request a consult</a>.</p>
+        </div>
+    </section>
+
+<?php include 'includes/footer.php'; ?>
 
     <!-- E-E-A-T: Medically Reviewed By -->
     <section class="py-6 px-4 bg-white border-t border-gray-100">

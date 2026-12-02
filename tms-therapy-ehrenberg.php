@@ -3,17 +3,17 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>TMS Therapy near Ehrenberg, CA | Karma TMS Twentynine Palms</title>
+ <title>TMS Therapy near Ehrenberg, AZ | Karma TMS Twentynine Palms</title>
  <meta name="description" content="Ehrenberg residents can get TMS therapy at Karma TMS in Twentynine Palms: short daily sessions, no sedation, FDA-cleared for depression and OCD. 760-760-5675.">
- <meta name="keywords" content="TMS therapy Ehrenberg, depression treatment Ehrenberg, psychiatrist near Ehrenberg, anxiety treatment Ehrenberg, mental health Ehrenberg CA, TMS Twentynine Palms hub, FDA-cleared TMS san bernardino county">
+ <meta name="keywords" content="TMS therapy Ehrenberg, depression treatment Ehrenberg, psychiatrist near Ehrenberg, anxiety treatment Ehrenberg, mental health Ehrenberg AZ, TMS Twentynine Palms hub, FDA-cleared TMS san bernardino county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-ehrenberg">
- <meta property="og:title" content="TMS Therapy near Ehrenberg, CA | Karma TMS Twentynine Palms">
+ <meta property="og:title" content="TMS Therapy near Ehrenberg, AZ | Karma TMS Twentynine Palms">
  <meta property="og:description" content="Ehrenberg residents can get TMS therapy at Karma TMS in Twentynine Palms: short daily sessions, no sedation, FDA-cleared for depression and OCD. 760-760-5675.">
  <meta property="og:type" content="website">
  <meta property="og:url" content="https://www.karmatms.com/tms-therapy-ehrenberg">
  <meta property="og:image" content="https://www.karmatms.com/assets/images/img-40bc88067423.jpg">
- <meta name="geo.region" content="US-CA">
- <meta name="geo.placename" content="Ehrenberg, California">
+ <meta name="geo.region" content="US-AZ">
+ <meta name="geo.placename" content="Ehrenberg, Arizona">
  <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
@@ -61,7 +61,7 @@
     "Brain Mapping",
     "Medication Management"
    ],
-   "areaServed": "Ehrenberg, San Bernardino County"
+   "areaServed": "Ehrenberg, La Paz County, Arizona"
   },
   {
    "@type": "FAQPage",
@@ -333,7 +333,7 @@
  <div class="loc-orb loc-orb-1"></div>
  <div class="loc-orb loc-orb-2"></div>
  <div class="container mx-auto loc-hero-inner">
-  <span class="loc-badge"><i data-lucide="map-pin" style="width:12px;height:12px"></i>Serving Ehrenberg, San Bernardino County</span>
+  <span class="loc-badge"><i data-lucide="map-pin" style="width:12px;height:12px"></i>Serving Ehrenberg, La Paz County, Arizona</span>
   <h1>TMS Therapy Near <span class="grad">Ehrenberg</span>, CA</h1>
   <p class="loc-hero-sub">Ehrenberg is a small Colorado River border community where rural isolation and limited local services make the journey to our Twentynine Palms hub well worth it. Karma TMS does not have an office in Ehrenberg; patients travel to one of our three clinics in Palm Springs, Rancho Mirage, or Twentynine Palms—no referral required.</p>
   <div class="loc-hero-btns">
@@ -373,7 +373,7 @@
   <!-- LEFT: Content -->
   <div class="loc-content reveal-left">
    <h2>TMS Therapy for Ehrenberg Residents</h2>
-   <p>The wide-open spaces around Ehrenberg offer a rare freedom from urban congestion—but geographic isolation has long meant making difficult choices about which healthcare needs justify the journey. Karma TMS eliminates that dilemma for mental health. Our Twentynine Palms facility serves even the most remote communities in San Bernardino County, bringing FDA-cleared TMS therapy within reach for Ehrenberg residents who are willing to make the 95-mile drive to access treatment that can genuinely change lives.</p>
+   <p>The wide-open spaces around Ehrenberg offer a rare freedom from urban congestion—but geographic isolation has long meant making difficult choices about which healthcare needs justify the journey. Karma TMS eliminates that dilemma for mental health. Our Twentynine Palms facility serves remote desert communities, including along the Colorado River,, bringing FDA-cleared TMS therapy within reach for Ehrenberg residents who are willing to make the 95-mile drive to access treatment that can genuinely change lives.</p>
 
    <h3>When Antidepressants Aren't Enough</h3>
    <p>For many Ehrenberg residents, conventional antidepressants provide only partial relief—or come with side effects that make them difficult to tolerate. Transcranial Magnetic Stimulation (TMS) addresses this gap by working directly at the neurological level, stimulating the specific brain circuits involved in mood regulation using precisely calibrated magnetic pulses. The result: meaningful, lasting improvement in depression and anxiety without the systemic side effects of pharmaceutical treatment.</p>
@@ -393,7 +393,7 @@
    <ul class="loc-cond-list"><li class="loc-cond-item"><i data-lucide="brain" class="loc-cond-icon"></i><span>Major Depressive Disorder</span></li><li class="loc-cond-item"><i data-lucide="repeat" class="loc-cond-icon"></i><span>Obsessive-Compulsive Disorder (OCD)</span></li><li class="loc-cond-item"><i data-lucide="shield-alert" class="loc-cond-icon"></i><span>Post-Traumatic Stress (PTSD)</span></li><li class="loc-cond-item"><i data-lucide="activity" class="loc-cond-icon"></i><span>Generalized Anxiety Disorder</span></li><li class="loc-cond-item"><i data-lucide="shield-off" class="loc-cond-icon"></i><span>Treatment-Resistant Depression</span></li><li class="loc-cond-item"><i data-lucide="clock" class="loc-cond-icon"></i><span>Persistent Depressive Disorder</span></li></ul>
 
    <h3>Insurance &amp; Accessibility for Ehrenberg Residents</h3>
-   <p>Navigating insurance for psychiatric care can feel overwhelming. Karma TMS handles the entire pre-authorization and billing process on your behalf. We accept Medicare, Tricare, Medi-Cal, and virtually all major commercial plans. Our dedicated intake specialists will verify your specific San Bernardino County benefits before your first appointment—at no cost to you—so there are no financial surprises when treatment begins.</p>
+   <p>Navigating insurance for psychiatric care can feel overwhelming. Karma TMS handles the entire pre-authorization and billing process on your behalf. We accept Medicare, Tricare, Medi-Cal, and virtually all major commercial plans. Our dedicated intake specialists will verify your specific benefits before your first appointment—at no cost to you—so there are no financial surprises when treatment begins.</p>
 
    <p>For self-pay patients, we offer a transparent financial consultation and payment options to make treatment accessible regardless of insurance status. Our clinical team in Twentynine Palms is committed to ensuring that the distance from Ehrenberg is never a barrier to world-class psychiatric care.</p>
   </div>
@@ -402,7 +402,7 @@
   <aside class="loc-sidebar reveal">
    <div class="sticky top-24">
     <div class="loc-sidebar-img">
-     <img src="/assets/images/img-59b1cdb9976e.jpg" alt="TMS Therapy Services near Ehrenberg, San Bernardino County" loading="lazy">
+     <img src="/assets/images/img-59b1cdb9976e.jpg" alt="TMS Therapy Services near Ehrenberg, La Paz County, Arizona" loading="lazy">
     </div>
 
     <div class="loc-info-card">
@@ -550,7 +550,7 @@
 <section class="loc-cta-section">
  <div class="loc-cta-inner reveal">
   <h2>Start Your Recovery from <span>Ehrenberg</span></h2>
-  <p>Whether you're in Ehrenberg or anywhere across San Bernardino County, Karma TMS is your partner in lasting mental health recovery. Our nearest clinic, in Rancho Mirage, is about 115 miles (roughly 2 hr 10 min) away and accepting new patients now.</p>
+  <p>Whether you're in Ehrenberg or anywhere along the Colorado River, Karma TMS is your partner in lasting mental health recovery. Our nearest clinic, in Rancho Mirage, is about 115 miles (roughly 2 hr 10 min) away and accepting new patients now.</p>
   <div class="loc-cta-btns">
    <a href="/contact-us" class="btn-cta-main"><i data-lucide="calendar-check" style="width:16px;height:16px"></i>Schedule Free Assessment</a>
    <a href="tel:7607605675" class="btn-cta-phone"><i data-lucide="phone"></i>(760) 760-5675</a>

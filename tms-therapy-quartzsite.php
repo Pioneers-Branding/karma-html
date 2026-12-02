@@ -3,17 +3,17 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>TMS Therapy near Quartzsite, CA | Karma TMS Twentynine Palms</title>
+ <title>TMS Therapy near Quartzsite, AZ | Karma TMS Twentynine Palms</title>
  <meta name="description" content="Quartzsite residents can get TMS therapy at Karma TMS in Twentynine Palms: short daily sessions, no sedation, FDA-cleared for depression and OCD. 760-760-5675.">
- <meta name="keywords" content="TMS therapy Quartzsite, depression treatment Quartzsite, psychiatrist near Quartzsite, anxiety treatment Quartzsite, mental health Quartzsite CA, TMS Twentynine Palms hub, FDA-cleared TMS la paz county, az">
+ <meta name="keywords" content="TMS therapy Quartzsite, depression treatment Quartzsite, psychiatrist near Quartzsite, anxiety treatment Quartzsite, mental health Quartzsite AZ, TMS Twentynine Palms hub, FDA-cleared TMS la paz county, az">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-quartzsite">
- <meta property="og:title" content="TMS Therapy near Quartzsite, CA | Karma TMS Twentynine Palms">
+ <meta property="og:title" content="TMS Therapy near Quartzsite, AZ | Karma TMS Twentynine Palms">
  <meta property="og:description" content="Quartzsite residents can get TMS therapy at Karma TMS in Twentynine Palms: short daily sessions, no sedation, FDA-cleared for depression and OCD. 760-760-5675.">
  <meta property="og:type" content="website">
  <meta property="og:url" content="https://www.karmatms.com/tms-therapy-quartzsite">
  <meta property="og:image" content="https://www.karmatms.com/assets/images/img-40bc88067423.jpg">
- <meta name="geo.region" content="US-CA">
- <meta name="geo.placename" content="Quartzsite, California">
+ <meta name="geo.region" content="US-AZ">
+ <meta name="geo.placename" content="Quartzsite, Arizona">
  <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
     <?php include 'includes/header-links.php'; ?>
