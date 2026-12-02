@@ -427,7 +427,7 @@
       "@type": "Article",
       "headline": "How Much Does Depression Treatment Cost? A Complete 2026 Guide",
       "description": "Learn how much depression treatment costs in 2026, comparing psychotherapy, medications, psychiatric management, and TMS therapy across Palm Springs, 29 Palms, and Rancho Mirage.",
-      "image": "https://karmatms.com/images/blog/how-much-does-depression-treatment-cost-photo.jpg",
+      "image": "https://www.karmatms.com/images/blog/how-much-does-depression-treatment-cost-photo.jpg",
       "author": {
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
@@ -435,7 +435,7 @@
         "affiliation": {
           "@type": "Organization",
           "name": "Karma TMS PC",
-          "url": "https://karmatms.com"
+          "url": "https://www.karmatms.com"
         }
       },
       "publisher": {
@@ -443,14 +443,14 @@
         "name": "Karma TMS PC",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://karmatms.com/assets/images/img-135947b0fa55.png"
+          "url": "https://www.karmatms.com/assets/images/img-135947b0fa55.png"
         }
       },
       "datePublished": "2026-08-27",
       "dateModified": "2026-08-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/how-much-does-depression-treatment-cost.php"
+        "@id": "https://www.karmatms.com/how-much-does-depression-treatment-cost"
       }
     }
     </script>
@@ -529,9 +529,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">How Much Does Depression Treatment Cost</span>
             </nav>
@@ -568,7 +568,7 @@
                     A comprehensive financial breakdown of therapy, psychiatric medications, hospital care, and advanced TMS therapy across Palm Springs, 29 Palms, and Rancho Mirage.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3.5 text-lg shadow-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3.5 text-lg shadow-lg">
                         Verify Your Insurance Coverage
                     </a>
                     <a href="#cost-comparison" class="btn bg-white/20 text-white hover:bg-white/30 font-semibold px-6 py-3.5 text-lg border border-white/40" style="color: #ffffff !important; text-decoration: none !important;">
@@ -605,7 +605,7 @@
                                     <p class="text-xs font-semibold text-purple-900 mb-1">Need a Quick Estimate?</p>
                                     <p class="text-xs text-purple-700">Our billing team checks your exact insurance copays in minutes.</p>
                                 </div>
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center font-bold text-sm py-2.5">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center font-bold text-sm py-2.5">
                                     Free Insurance Verification
                                 </a>
                             </div>
@@ -632,7 +632,7 @@
                     </p>
 
                     <p>
-                        The true cost of depression treatment is not a single static number. It depends heavily on the severity of your symptoms, whether you have health insurance, your deductible, and the specific modality you choose—ranging from traditional psychotherapy and psychiatric pharmaceuticals to modern, FDA-cleared neuromodulation like <a href="tms-therapy.php">Transcranial Magnetic Stimulation (TMS)</a>.
+                        The true cost of depression treatment is not a single static number. It depends heavily on the severity of your symptoms, whether you have health insurance, your deductible, and the specific modality you choose—ranging from traditional psychotherapy and psychiatric pharmaceuticals to modern, FDA-cleared neuromodulation like <a href="/tms-therapy">Transcranial Magnetic Stimulation (TMS)</a>.
                     </p>
 
                     <!-- Stat Cards Callout -->
@@ -652,7 +652,7 @@
                     </div>
 
                     <p>
-                        In this definitive 2026 guide, Dr. Keerthy Sunder and the psychiatric team at <a href="index.php">Karma TMS</a> break down every aspect of depression treatment pricing. We analyze out-of-pocket costs, explore insurance coverage (including Medicare and TRICARE), compare long-term medication costs against TMS therapy, and detail local options for residents in <strong>Palm Springs, Rancho Mirage, and 29 Palms</strong>.
+                        In this definitive 2026 guide, Dr. Keerthy Sunder and the psychiatric team at <a href="/">Karma TMS</a> break down every aspect of depression treatment pricing. We analyze out-of-pocket costs, explore insurance coverage (including Medicare and TRICARE), compare long-term medication costs against TMS therapy, and detail local options for residents in <strong>Palm Springs, Rancho Mirage, and 29 Palms</strong>.
                     </p>
                 </div>
 
@@ -675,7 +675,7 @@
 
                     <h3>B. Psychiatric Evaluation & Medication Management</h3>
                     <p>
-                        <a href="medication-management.php">Medication management</a> involves consultations with a licensed psychiatrist (MD or DO) or psychiatric nurse practitioner (PMHNP) to evaluate, prescribe, and adjust antidepressant medications.
+                        <a href="/medication-management">Medication management</a> involves consultations with a licensed psychiatrist (MD or DO) or psychiatric nurse practitioner (PMHNP) to evaluate, prescribe, and adjust antidepressant medications.
                     </p>
                     <ul>
                         <li><strong>Initial Psychiatric Evaluation:</strong> An initial 60-to-90 minute intake session generally costs between <strong>$300 and $600 out-of-pocket</strong> ($30 to $75 with in-network insurance).</li>
@@ -686,10 +686,10 @@
 
                     <h3>C. Transcranial Magnetic Stimulation (TMS Therapy)</h3>
                     <p>
-                        <a href="tms-therapy.php">Transcranial Magnetic Stimulation (TMS)</a> is an FDA-cleared, non-invasive, non-drug therapy that uses targeted magnetic pulses to stimulate underactive neurons in the brain's dorsolateral prefrontal cortex (the region controlling mood and emotion regulation). It is primarily prescribed for <a href="tms-therapy-for-treatment-resistant-depression.php">treatment-resistant depression</a>.
+                        <a href="/tms-therapy">Transcranial Magnetic Stimulation (TMS)</a> is an FDA-cleared, non-invasive, non-drug therapy that uses targeted magnetic pulses to stimulate underactive neurons in the brain's dorsolateral prefrontal cortex (the region controlling mood and emotion regulation). It is primarily prescribed for <a href="/tms-therapy-for-treatment-resistant-depression">treatment-resistant depression</a>.
                     </p>
                     <ul>
-                        <li><strong>Self-Pay (Out-of-Pocket):</strong> A full standard course of TMS (typically 36 sessions over 6 to 9 weeks) ranges between <strong>$6,000 and $12,000</strong> nationwide ($170 to $300 per session). Advanced protocols such as <a href="prtms.php">Personalized rTMS (PrTMS)</a> incorporate quantitative EEG brain mapping for custom-tailored frequencies.</li>
+                        <li><strong>Self-Pay (Out-of-Pocket):</strong> A full standard course of TMS (typically 36 sessions over 6 to 9 weeks) ranges between <strong>$6,000 and $12,000</strong> nationwide ($170 to $300 per session). Advanced protocols such as <a href="/prtms">Personalized rTMS (PrTMS)</a> incorporate quantitative EEG brain mapping for custom-tailored frequencies.</li>
                         <li><strong>With Health Insurance:</strong> TMS therapy is covered by almost every major commercial insurance plan (Anthem Blue Cross, Aetna, Cigna, Blue Shield of California, UnitedHealthcare), as well as Medicare and TRICARE. For insured patients who meet clinical qualification criteria, the out-of-pocket expense is usually limited to their standard specialist copay (<strong>$15 to $50 per session</strong>) or $0 once their annual maximum out-of-pocket (MOOP) is reached.</li>
                     </ul>
 
@@ -699,7 +699,7 @@
                             Why TMS Has a Definitive Financial Horizon:
                         </h4>
                         <p class="text-sm text-purple-900 leading-relaxed mb-0">
-                            Unlike medications that require continuous monthly purchases indefinitely, standard TMS therapy is an intensive, finite clinical program. Clinical data reveals that over <strong>70% of patients experience significant symptom reduction, and approximately 50% achieve full clinical remission</strong>, eliminating or dramatically reducing ongoing mental healthcare expenses. Learn more about <a href="how-much-does-tms-therapy-cost-in-the-us.php" class="underline font-semibold text-purple-950">TMS therapy costs in the US</a>.
+                            Unlike medications that require continuous monthly purchases indefinitely, standard TMS therapy is an intensive, finite clinical program. Clinical data reveals that over <strong>70% of patients experience significant symptom reduction, and approximately 50% achieve full clinical remission</strong>, eliminating or dramatically reducing ongoing mental healthcare expenses. Learn more about <a href="/how-much-does-tms-therapy-cost-in-the-us" class="underline font-semibold text-purple-950">TMS therapy costs in the US</a>.
                         </p>
                     </div>
 
@@ -733,7 +733,7 @@
                         </p>
                     </div>
                     <div class="flex-shrink-0">
-                        <a href="contact-us.php" class="btn bg-primary text-white hover:opacity-90 font-bold px-6 py-3 text-base shadow-md">
+                        <a href="/contact-us" class="btn bg-primary text-white hover:opacity-90 font-bold px-6 py-3 text-base shadow-md">
                             Check My Benefits Now
                         </a>
                     </div>
@@ -851,7 +851,7 @@
                     </div>
 
                     <p>
-                        Recognizing the <a href="signs-your-depression-needs-professional-treatment.php">signs your depression needs professional treatment</a> early on protects not only your mental and emotional health, but your long-term financial security as well.
+                        Recognizing the <a href="/signs-your-depression-needs-professional-treatment">signs your depression needs professional treatment</a> early on protects not only your mental and emotional health, but your long-term financial security as well.
                     </p>
                 </section>
 
@@ -873,7 +873,7 @@
                     </ol>
 
                     <p>
-                        For in-depth details on how insurers evaluate coverage criteria, visit our guide on <a href="is-tms-therapy-covered-by-insurance.php">is TMS therapy covered by insurance</a>.
+                        For in-depth details on how insurers evaluate coverage criteria, visit our guide on <a href="/is-tms-therapy-covered-by-insurance">is TMS therapy covered by insurance</a>.
                     </p>
 
                     <h3>B. Medicare Depression Coverage in California</h3>
@@ -883,7 +883,7 @@
 
                     <h3>C. TRICARE Coverage for Veterans & Active Military</h3>
                     <p>
-                        Active duty personnel, reservists, retirees, and military families stationed at the Marine Corps Air Ground Combat Center in <strong>Twentynine Palms (29 Palms)</strong> or living across Riverside County have comprehensive mental health benefits under TRICARE. TRICARE covers psychotherapy, medication management, and TMS therapy with minimal or $0 copays for active-duty personnel. Review our dedicated guide to <a href="does-tricare-cover-tms-therapy.php">TRICARE TMS coverage requirements</a>.
+                        Active duty personnel, reservists, retirees, and military families stationed at the Marine Corps Air Ground Combat Center in <strong>Twentynine Palms (29 Palms)</strong> or living across Riverside County have comprehensive mental health benefits under TRICARE. TRICARE covers psychotherapy, medication management, and TMS therapy with minimal or $0 copays for active-duty personnel. Review our dedicated guide to <a href="/does-tricare-cover-tms-therapy">TRICARE TMS coverage requirements</a>.
                     </p>
                 </section>
 
@@ -913,7 +913,7 @@
                             The Economic Advantage of Transcranial Magnetic Stimulation:
                         </h4>
                         <p class="text-sm text-green-900 leading-relaxed mb-0">
-                            Because <a href="why-tms-works-when-antidepressants-dont.php">TMS works directly through neuro-magnetic stimulation rather than bloodstream chemistry</a>, its success rate does not drop following multiple medication failures. By restoring healthy neural oscillations, TMS often helps patients achieve full remission, breaking the expensive cycle of endless prescription switches. You can also explore <a href="how-long-does-tms-take-to-work-for-depression.php">how long TMS takes to work for depression</a> to understand treatment timelines.
+                            Because <a href="/why-tms-works-when-antidepressants-dont">TMS works directly through neuro-magnetic stimulation rather than bloodstream chemistry</a>, its success rate does not drop following multiple medication failures. By restoring healthy neural oscillations, TMS often helps patients achieve full remission, breaking the expensive cycle of endless prescription switches. You can also explore <a href="/how-long-does-tms-take-to-work-for-depression">how long TMS takes to work for depression</a> to understand treatment timelines.
                         </p>
                     </div>
                 </section>
@@ -934,7 +934,7 @@
                             <p class="text-sm text-gray-700 mb-3">
                                 Serving downtown Palm Springs, Cathedral City, and Desert Hot Springs. We offer comprehensive psychiatric consultations, TMS therapy, and depression recovery protocols.
                             </p>
-                            <a href="palm-springs.php" class="text-primary font-semibold text-sm hover:underline inline-flex items-center gap-1">
+                            <a href="/palm-springs" class="text-primary font-semibold text-sm hover:underline inline-flex items-center gap-1">
                                 Palm Springs Location <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
                             </a>
                         </div>
@@ -947,7 +947,7 @@
                             <p class="text-sm text-gray-700 mb-3">
                                 Conveniently located for patients across Rancho Mirage, Palm Desert, Indian Wells, and La Quinta, providing cutting-edge TMS and personalized mental wellness plans.
                             </p>
-                            <a href="rancho-mirage.php" class="text-primary font-semibold text-sm hover:underline inline-flex items-center gap-1">
+                            <a href="/rancho-mirage" class="text-primary font-semibold text-sm hover:underline inline-flex items-center gap-1">
                                 Rancho Mirage Location <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
                             </a>
                         </div>
@@ -960,14 +960,14 @@
                             <p class="text-sm text-gray-700 mb-3">
                                 Proudly serving our military community, veterans, and High Desert residents in Twentynine Palms, Yucca Valley, and Joshua Tree with TRICARE & Medicare-approved TMS care.
                             </p>
-                            <a href="twentynine-palms.php" class="text-primary font-semibold text-sm hover:underline inline-flex items-center gap-1">
+                            <a href="/twentynine-palms" class="text-primary font-semibold text-sm hover:underline inline-flex items-center gap-1">
                                 29 Palms Location <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
                             </a>
                         </div>
                     </div>
 
                     <p>
-                        Whether you are seeking <strong>TMS therapy for depression in Palm Springs</strong>, exploring innovative non-drug options in <strong>Rancho Mirage</strong>, or utilizing TRICARE benefits in <strong>29 Palms</strong>, our billing coordinators work directly with your insurer to minimize your personal out-of-pocket obligations. Learn more on our <a href="insurance-pricing.php">insurance and pricing overview page</a>.
+                        Whether you are seeking <strong>TMS therapy for depression in Palm Springs</strong>, exploring innovative non-drug options in <strong>Rancho Mirage</strong>, or utilizing TRICARE benefits in <strong>29 Palms</strong>, our billing coordinators work directly with your insurer to minimize your personal out-of-pocket obligations. Learn more on our <a href="/insurance-pricing">insurance and pricing overview page</a>.
                     </p>
                 </section>
 
@@ -1081,7 +1081,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    Yes. Under the Americans with Disabilities Act (ADA) and Social Security Administration (SSDI/SSI), severe Major Depressive Disorder that substantially limits daily activities or employment can qualify as a protected disability. Read our comprehensive guide on <a href="is-depression-a-disability.php" class="text-primary hover:underline">is depression a disability</a> for legal rights and accommodation details.
+                                    Yes. Under the Americans with Disabilities Act (ADA) and Social Security Administration (SSDI/SSI), severe Major Depressive Disorder that substantially limits daily activities or employment can qualify as a protected disability. Read our comprehensive guide on <a href="/is-depression-a-disability" class="text-primary hover:underline">is depression a disability</a> for legal rights and accommodation details.
                                 </div>
                             </div>
                         </div>
@@ -1096,10 +1096,10 @@
                         Financial clarity shouldn't stand between you and life-changing mental health care. Reach out today to speak with our billing specialists and schedule your consultation in Palm Springs, Rancho Mirage, or 29 Palms.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-bold px-8 py-3.5 text-lg shadow-lg" style="color: #572670 !important; text-decoration: none !important;">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-bold px-8 py-3.5 text-lg shadow-lg" style="color: #572670 !important; text-decoration: none !important;">
                             Schedule Free Consultation
                         </a>
-                        <a href="insurance-pricing.php" class="btn bg-white/20 text-white hover:bg-white/30 font-semibold px-8 py-3.5 text-lg border border-white/30" style="color: #ffffff !important; text-decoration: none !important;">
+                        <a href="/insurance-pricing" class="btn bg-white/20 text-white hover:bg-white/30 font-semibold px-8 py-3.5 text-lg border border-white/30" style="color: #ffffff !important; text-decoration: none !important;">
                             View Insurance Details
                         </a>
                     </div>
@@ -1114,9 +1114,9 @@
                                 <img src="images/blog/How Much Does TMS Therapy Cost in the US.png" class="related-img" alt="TMS Therapy Cost in US">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
-                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="how-much-does-tms-therapy-cost-in-the-us.php" class="block text-gray-900 hover:text-primary">How Much Does TMS Therapy Cost in the US?</a></h3>
+                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/how-much-does-tms-therapy-cost-in-the-us" class="block text-gray-900 hover:text-primary">How Much Does TMS Therapy Cost in the US?</a></h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">A breakdown of national TMS pricing, insurance guidelines, and long-term remission value.</p>
-                                <a href="how-much-does-tms-therapy-cost-in-the-us.php" class="text-primary font-semibold text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/how-much-does-tms-therapy-cost-in-the-us" class="text-primary font-semibold text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -1125,9 +1125,9 @@
                                 <img src="images/blog/why-tms-works-when-antidepressants-dont-banner.svg" class="related-img" alt="Why TMS Works When Antidepressants Fail">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
-                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="why-tms-works-when-antidepressants-dont.php" class="block text-gray-900 hover:text-primary">Why TMS Works When Antidepressants Don't</a></h3>
+                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/why-tms-works-when-antidepressants-dont" class="block text-gray-900 hover:text-primary">Why TMS Works When Antidepressants Don't</a></h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Understand the neuroscience of treatment-resistant depression and why magnetic stimulation succeeds.</p>
-                                <a href="why-tms-works-when-antidepressants-dont.php" class="text-primary font-semibold text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/why-tms-works-when-antidepressants-dont" class="text-primary font-semibold text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -1136,9 +1136,9 @@
                                 <img src="images/blog/does tricare cover tms therapy--.png" class="related-img" alt="TRICARE TMS Coverage">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
-                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="does-tricare-cover-tms-therapy.php" class="block text-gray-900 hover:text-primary">Does TRICARE Cover TMS Therapy?</a></h3>
+                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/does-tricare-cover-tms-therapy" class="block text-gray-900 hover:text-primary">Does TRICARE Cover TMS Therapy?</a></h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Comprehensive eligibility criteria, pre-authorization, and cost details for military families.</p>
-                                <a href="does-tricare-cover-tms-therapy.php" class="text-primary font-semibold text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/does-tricare-cover-tms-therapy" class="text-primary font-semibold text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                     </div>
@@ -1153,7 +1153,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-center sm:text-left">
                         <h4 class="text-xl md:text-2xl font-bold mb-1" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl font-bold text-gray-900 mb-1"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-1"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-sm">Board-Certified Psychiatrist | Medical Director, Karma TMS</p>
                         <p class="text-gray-600 leading-relaxed text-sm md:text-base">
                             Dr. Keerthy Sunder is an internationally recognized, board-certified psychiatrist with extensive expertise in neuromodulation, Transcranial Magnetic Stimulation (TMS), and integrative mental health care. He leads Karma TMS clinics across Palm Springs, Rancho Mirage, and Twentynine Palms, dedicated to helping patients overcome treatment-resistant mood disorders.

@@ -262,7 +262,7 @@
       "dateModified": "2026-02-02",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/how-to-avoid-stress-during-holidays"
+        "@id": "https://www.karmatms.com/blog/how-to-avoid-stress-during-holidays"
       }
     }
     </script>
@@ -275,9 +275,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">How to Avoid Stress During Holidays</span>
             </nav>
@@ -310,7 +310,7 @@
                     A comprehensive guide to navigating holiday pressure and maintaining your mental wellness.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -335,7 +335,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">FAQ</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -353,10 +353,10 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        <strong>The holiday season should be a time of joy, connection, and celebration.</strong> However, for many people, it becomes a source of significant stress and <a href="anxiety.php" class="text-primary hover:underline">anxiety</a>. Between financial pressures, family obligations, social commitments, and the pressure to create perfect holiday experiences, it's easy to feel overwhelmed.
+                        <strong>The holiday season should be a time of joy, connection, and celebration.</strong> However, for many people, it becomes a source of significant stress and <a href="/anxiety" class="text-primary hover:underline">anxiety</a>. Between financial pressures, family obligations, social commitments, and the pressure to create perfect holiday experiences, it's easy to feel overwhelmed.
                     </p>
                     <p class="mt-4 text-gray-700">
-                        According to the American Psychological Association, <strong>38% of people</strong> report their stress levels increase during the holidays. This heightened stress can lead to anxiety, <a href="depression.php" class="text-primary hover:underline">depression</a>, and physical health problems. Understanding how to manage holiday stress is crucial for maintaining your mental wellness during this busy season.
+                        According to the American Psychological Association, <strong>38% of people</strong> report their stress levels increase during the holidays. This heightened stress can lead to anxiety, <a href="/depression" class="text-primary hover:underline">depression</a>, and physical health problems. Understanding how to manage holiday stress is crucial for maintaining your mental wellness during this busy season.
                     </p>
                     <p class="mt-4 text-gray-700">
                          In this comprehensive guide, we'll explore why the holidays can be so stressful and provide seven practical, evidence-based strategies to help you navigate the season with greater ease and enjoyment.
@@ -512,10 +512,10 @@
                         Remember that the true spirit of the holidays is about connection, gratitude, and joy—not perfection. If you find yourself struggling with persistent stress, anxiety, or depression during the holidays or at any time of year, professional help is available.
                     </p>
                     <p class="mb-6">
-                        At <a href="palm-springs.php" class="text-primary hover:underline">Karma TMS PC</a>, our experienced mental health professionals in <a href="palm-springs.php" class="text-primary hover:underline">Palm Springs</a>, <a href="rancho-mirage.php" class="text-primary hover:underline">Rancho Mirage</a>, and <a href="twentynine-palms.php" class="text-primary hover:underline">Twentynine Palms</a> offer comprehensive mental health services including medication management, therapy, and innovative treatments like <a href="tms-therapy.php" class="text-primary hover:underline">TMS therapy</a> for treatment-resistant depression and anxiety. We're here to support your mental wellness journey year-round.
+                        At <a href="/palm-springs" class="text-primary hover:underline">Karma TMS PC</a>, our experienced mental health professionals in <a href="/palm-springs" class="text-primary hover:underline">Palm Springs</a>, <a href="/rancho-mirage" class="text-primary hover:underline">Rancho Mirage</a>, and <a href="/twentynine-palms" class="text-primary hover:underline">Twentynine Palms</a> offer comprehensive mental health services including medication management, therapy, and innovative treatments like <a href="/tms-therapy" class="text-primary hover:underline">TMS therapy</a> for treatment-resistant depression and anxiety. We're here to support your mental wellness journey year-round.
                     </p>
                     <p class="text-gray-700 italic">
-                        This holiday season, give yourself the gift of peace of mind. <a href="contact-us.php" class="text-primary font-bold hover:underline">Reach out to our team</a> to learn more about how we can help you manage stress and improve your mental health.
+                        This holiday season, give yourself the gift of peace of mind. <a href="/contact-us" class="text-primary font-bold hover:underline">Reach out to our team</a> to learn more about how we can help you manage stress and improve your mental health.
                     </p>
                 </section>
                 <!-- Author Box -->
@@ -529,7 +529,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg ml-2">
                              Board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. Delivering advanced, evidence-based treatments to the Palm Springs community.
                         </p>
@@ -608,7 +608,7 @@
                         You don't have to navigate holiday stress alone. We are here to help.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Contact Us Today
                         </a>
                     </div>
@@ -627,10 +627,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="what-are-the-4-as-of-stress-management.php" class="block text-black" style="color: #000000 !important;">What are the 4 A's of Stress Management?</a>
+                                    <a href="/four-as-stress-management" class="block text-black" style="color: #000000 !important;">What are the 4 A's of Stress Management?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Discover the 4 A's of stress management: Avoid, Alter, Adapt, and Accept. Learn practical strategies to reduce stress.</p>
-                                <a href="what-are-the-4-as-of-stress-management.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/four-as-stress-management" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -640,10 +640,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="mindfulness-practices-for-stress-management.php" class="block text-black" style="color: #000000 !important;">Mindfulness Practices for Stress Management</a>
+                                    <a href="/four-as-stress-management" class="block text-black" style="color: #000000 !important;">Mindfulness Practices for Stress Management</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Discover evidence-based mindfulness practices for stress management and anxiety reduction.</p>
-                                <a href="mindfulness-practices-for-stress-management.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/four-as-stress-management" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -653,10 +653,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="managing-anxiety-triggers-in-everyday-life.php" class="block text-black" style="color: #000000 !important;">Managing Anxiety Triggers in Everyday Life</a>
+                                    <a href="/anxiety" class="block text-black" style="color: #000000 !important;">Managing Anxiety Triggers in Everyday Life</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Learn practical strategies to identify and manage anxiety triggers effectively in your daily routine.</p>
-                                <a href="managing-anxiety-triggers-in-everyday-life.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/anxiety" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 

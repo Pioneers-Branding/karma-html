@@ -312,7 +312,7 @@
       "dateModified": "2026-07-05",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/what-is-tms-therapy-used-for.php"
+        "@id": "https://www.karmatms.com/what-is-tms-therapy-used-for"
       }
     }
     </script>
@@ -367,9 +367,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">What Is TMS Therapy Used For?</span>
             </nav>
@@ -402,7 +402,7 @@
                     A comprehensive guide to the FDA-approved and emerging applications of Transcranial Magnetic Stimulation therapy.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -429,7 +429,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">FAQ</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -449,7 +449,7 @@
                         style="aspect-ratio: 12 / 5; object-fit: cover;">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        <strong>If you're exploring advanced mental health treatments, you've likely heard of TMS therapy.</strong> But what exactly is it used for? At <a href="tms-therapy.php" class="text-primary hover:underline">Karma TMS</a>, we want to help you understand the full scope of this remarkable, non-invasive treatment.
+                        <strong>If you're exploring advanced mental health treatments, you've likely heard of TMS therapy.</strong> But what exactly is it used for? At <a href="/tms-therapy" class="text-primary hover:underline">Karma TMS</a>, we want to help you understand the full scope of this remarkable, non-invasive treatment.
                     </p>
                     <p class="mt-4 text-gray-700">
                         Transcranial Magnetic Stimulation (TMS) is a FDA-cleared therapy that uses focused magnetic pulses to stimulate specific areas of the brain. While it's best known for treating <strong>treatment-resistant depression</strong>, the applications extend far beyond that single diagnosis.
@@ -516,7 +516,7 @@
                         Depression is the most common application for TMS therapy, and the one with the most extensive research backing.
                     </p>
                     <p class="mb-6">
-                        <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">TMS for treatment-resistant depression</a> offers hope for the millions of people who have tried multiple antidepressants without success. Unlike medications that affect the entire body, TMS targets the prefrontal cortex—the brain's mood control center—directly.
+                        <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">TMS for treatment-resistant depression</a> offers hope for the millions of people who have tried multiple antidepressants without success. Unlike medications that affect the entire body, TMS targets the prefrontal cortex—the brain's mood control center—directly.
                     </p>
 
                     <ul class="list-disc pl-6 space-y-6 mb-8 marker:text-primary text-gray-600">
@@ -532,7 +532,7 @@
 
                         <li>
                             <h3 class="font-bold text-xl text-gray-900 mb-2">Durable Results</h3>
-                            <p>Benefits can last 6-12 months or longer. Many patients maintain improvements with occasional maintenance sessions. <a href="is-tms-therapy-permanent.php" class="text-primary hover:underline">Learn about TMS longevity</a>.</p>
+                            <p>Benefits can last 6-12 months or longer. Many patients maintain improvements with occasional maintenance sessions. <a href="/is-tms-therapy-permanent" class="text-primary hover:underline">Learn about TMS longevity</a>.</p>
                         </li>
                     </ul>
 
@@ -571,7 +571,7 @@
                     </ul>
 
                     <p class="mb-6">
-                        If you or a loved one struggles with OCD, <a href="contact-us.php" class="text-primary hover:underline">contact our Palm Springs clinic</a> to learn whether TMS might be right for you.
+                        If you or a loved one struggles with OCD, <a href="/contact-us" class="text-primary hover:underline">contact our Palm Springs clinic</a> to learn whether TMS might be right for you.
                     </p>
                 </section>
 
@@ -644,7 +644,7 @@
                 <section class="mb-12">
                     <h2 class="text-3xl font-bold text-primary mb-6">TMS for Anxiety Disorders</h2>
                     <p class="mb-6">
-                        <a href="does-tms-therapy-work-for-anxiety.php" class="text-primary hover:underline">TMS therapy for anxiety</a> is one of the most researched off-label applications. Generalized Anxiety Disorder (GAD), social anxiety, and panic disorder have all shown responsiveness to TMS treatment.
+                        <a href="/does-tms-therapy-work-for-anxiety" class="text-primary hover:underline">TMS therapy for anxiety</a> is one of the most researched off-label applications. Generalized Anxiety Disorder (GAD), social anxiety, and panic disorder have all shown responsiveness to TMS treatment.
                     </p>
 
                     <ul class="list-disc pl-6 space-y-6 mb-8 marker:text-primary text-gray-600">
@@ -677,8 +677,8 @@
 
                     <div class="bg-purple-50 p-6 rounded-xl border border-purple-100 mb-6">
                         <h4 class="font-bold text-purple-900 mb-3">TMS for Veterans with PTSD</h4>
-                        <p class="text-gray-700 mb-4">Veterans face unique mental health challenges. <a href="tms-anxiety-veterans.php" class="text-primary hover:underline">TMS therapy for veterans</a> offers a promising option for those who haven't found relief through traditional treatments. Our Palm Springs clinic has experience working with veterans to address PTSD and related conditions.</p>
-                        <p class="text-gray-700">We also accept <a href="does-tricare-cover-tms-therapy.php" class="text-primary hover:underline">TRICARE insurance</a> for eligible veterans.</p>
+                        <p class="text-gray-700 mb-4">Veterans face unique mental health challenges. <a href="/tms-anxiety-veterans" class="text-primary hover:underline">TMS therapy for veterans</a> offers a promising option for those who haven't found relief through traditional treatments. Our Palm Springs clinic has experience working with veterans to address PTSD and related conditions.</p>
+                        <p class="text-gray-700">We also accept <a href="/does-tricare-cover-tms-therapy" class="text-primary hover:underline">TRICARE insurance</a> for eligible veterans.</p>
                     </div>
                 </section>
 
@@ -743,7 +743,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. He is passionate about bringing advanced, evidence-based treatments to the Palm Springs community to help patients achieve lasting mental wellness.
@@ -834,7 +834,7 @@
                         Whether you're struggling with depression, OCD, anxiety, or another condition, our Palm Springs team can help you explore whether TMS therapy is an appropriate treatment option.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Free Consultation
                         </a>
                     </div>
@@ -849,10 +849,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 0% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="does-tms-therapy-work-for-anxiety.php" class="block text-black" style="color: black !important;">Does TMS Work for Anxiety?</a>
+                                    <a href="/does-tms-therapy-work-for-anxiety" class="block text-black" style="color: black !important;">Does TMS Work for Anxiety?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Discover how TMS therapy effectively treats anxiety disorders and what success rates look like.</p>
-                                <a href="does-tms-therapy-work-for-anxiety.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/does-tms-therapy-work-for-anxiety" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -863,10 +863,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 50% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="tms-therapy-contraindications.php" class="block text-black" style="color: black !important;">TMS Therapy Contraindications</a>
+                                    <a href="/tms-therapy-contraindications" class="block text-black" style="color: black !important;">TMS Therapy Contraindications</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Learn who is and isn't a good candidate for TMS therapy based on safety criteria.</p>
-                                <a href="tms-therapy-contraindications.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/tms-therapy-contraindications" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -877,10 +877,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 100% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="is-tms-therapy-safe.php" class="block text-black" style="color: black !important;">Is TMS Therapy Safe?</a>
+                                    <a href="/is-tms-therapy-safe" class="block text-black" style="color: black !important;">Is TMS Therapy Safe?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Understand the comprehensive safety profile of TMS and what to expect during treatment.</p>
-                                <a href="is-tms-therapy-safe.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/is-tms-therapy-safe" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

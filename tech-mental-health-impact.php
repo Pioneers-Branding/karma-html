@@ -255,7 +255,7 @@
       "dateModified": "2025-01-22",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/tech-mental-health-impact"
+        "@id": "https://www.karmatms.com/blog/tech-mental-health-impact"
       }
     }
     </script>
@@ -268,9 +268,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Tech and Mental Health</span>
             </nav>
@@ -309,7 +309,7 @@
 
                 <!-- CTA Button -->
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg rounded-md transition-all">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg rounded-md transition-all">
                         Get Mental Health Support
                     </a>
                 </div>
@@ -347,7 +347,7 @@
                                 </button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center mb-6">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center mb-6">
                                     Get Support
                                 </a>
                                 <img src="images/blog/how-successful-sidebar.png" alt="How Successful is TMS?" class="w-full rounded-xl shadow-sm">
@@ -970,7 +970,7 @@
                         If technology use is impacting your mental health, professional support can help. Learn about evidence-based treatments including TMS therapy.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Free Consultation
                         </a>
                     </div>
@@ -986,10 +986,10 @@
                                 alt="Disability for Depression" class="w-full h-48 object-cover object-top">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="can-you-get-disability-for-depression.php" class="block text-gray-900">Can You Get Disability for Depression?</a>
+                                    <a href="/can-you-get-disability-for-depression" class="block text-gray-900">Can You Get Disability for Depression?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Complete guide to disability benefits for depression, covering eligibility and treatment options.</p>
-                                <a href="can-you-get-disability-for-depression.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/can-you-get-disability-for-depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -1001,10 +1001,10 @@
                                 alt="TMS for Anxiety" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="tms-anxiety-veterans.php" class="block text-gray-900">TMS for Anxiety in Veterans</a>
+                                    <a href="/tms-anxiety-veterans" class="block text-gray-900">TMS for Anxiety in Veterans</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Discover how TMS helps veterans manage anxiety beyond medication.</p>
-                                <a href="tms-anxiety-veterans.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/tms-anxiety-veterans" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -1016,10 +1016,10 @@
                                 alt="Understanding PTSD" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="understanding-ptsd-veterans.php" class="block text-gray-900">Understanding PTSD in Veterans</a>
+                                    <a href="/understanding-ptsd-veterans" class="block text-gray-900">Understanding PTSD in Veterans</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Complete guide to PTSD signs, symptoms, and treatment paths including TMS therapy.</p>
-                                <a href="understanding-ptsd-veterans.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/understanding-ptsd-veterans" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

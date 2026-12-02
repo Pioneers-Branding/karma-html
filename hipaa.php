@@ -639,12 +639,12 @@
                 <div class="mt-12 text-center">
                     <h3 class="text-xl font-bold text-gray-900 mb-4">Related Privacy Documents</h3>
                     <div class="flex flex-wrap justify-center gap-4">
-                        <a href="privacy.php" class="bm-outline-btn"
+                        <a href="/privacy-policy" class="bm-outline-btn"
                             style="border-color: #572670; color: #572670; text-decoration: none;">
                             Privacy Policy
                         </a>
 
-                        <a href="contact-us.php" class="bm-outline-btn"
+                        <a href="/contact-us" class="bm-outline-btn"
                             style="border-color: #572670; color: #572670; text-decoration: none;">
                             Contact Us
                         </a>

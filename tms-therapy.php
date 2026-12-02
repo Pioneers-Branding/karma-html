@@ -17,10 +17,10 @@
     {
       "@context": "https://schema.org",
       "@type": "MedicalTherapy",
-      "@id": "https://www.karmatms.com/tms-therapy.php#therapy",
+      "@id": "https://www.karmatms.com/tms-therapy#therapy",
       "name": "TMS Therapy (Transcranial Magnetic Stimulation)",
       "alternateName": "TMS Treatment",
-      "url": "https://www.karmatms.com/tms-therapy.php",
+      "url": "https://www.karmatms.com/tms-therapy",
       "description": "Transcranial Magnetic Stimulation (TMS) is an FDA-cleared, non-invasive brain stimulation therapy using targeted magnetic pulses to treat depression, anxiety, OCD, and PTSD. Sessions last 20-40 minutes with no anesthesia or sedation required.",
       "legalStatus": "FDA Cleared since 2008",
       "relevantSpecialty": "Psychiatry",
@@ -115,7 +115,7 @@
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"},
-        {"@type": "ListItem", "position": 2, "name": "TMS Therapy", "item": "https://www.karmatms.com/tms-therapy.php"}
+        {"@type": "ListItem", "position": 2, "name": "TMS Therapy", "item": "https://www.karmatms.com/tms-therapy"}
       ]
     }
     </script>
@@ -144,12 +144,12 @@
                         other mental health conditions.
                     </p>
                     <div class="flex flex-row gap-4 justify-center flex-wrap">
-                        <a href="contact-us.php"
+                        <a href="/contact-us"
                             class="btn bg-gradient-to-r from-primary-brand to-purple-600 text-white hover:from-purple-700 hover:to-primary-brand px-6 py-3 rounded-md flex items-center justify-center transition-all shadow-lg hover:shadow-xl whitespace-nowrap">
                             Schedule Consultation
                             <i data-lucide="arrow-right" class="ml-2 w-5 h-5"></i>
                         </a>
-                        <a href="tms-quiz.php"
+                        <a href="/tms-quiz"
                             class="btn bg-white border-2 border-primary-brand text-primary-brand hover:bg-primary-brand hover:text-white px-6 py-3 rounded-md flex items-center justify-center transition-all whitespace-nowrap">
                             Take TMS Quiz
                         </a>
@@ -253,7 +253,7 @@
                             Full-service TMS facility serving Palm Springs, Cathedral City, Desert Hot Springs, and the western Coachella Valley.                        </p>
                     </div>
                     <div>
-                        <a href="palm-springs.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/palm-springs" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore Palm Springs TMS Center                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -275,7 +275,7 @@
                             Located on Bob Hope Drive near Eisenhower Health, serving Rancho Mirage, Palm Desert, Indian Wells, and La Quinta.                        </p>
                     </div>
                     <div>
-                        <a href="rancho-mirage.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/rancho-mirage" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore Rancho Mirage TMS Center                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -297,7 +297,7 @@
                             Serving Marine Corps Base MCAGCC, Joshua Tree, Yucca Valley, and High Desert communities. In-network with TRICARE.                        </p>
                     </div>
                     <div>
-                        <a href="twentynine-palms.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/twentynine-palms" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore 29 Palms TMS Center                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -326,11 +326,11 @@
                                             </div>
                 </div>
                 <div class="flex-shrink-0 flex flex-col sm:flex-row gap-3">
-                    <a href="areas-we-serve.php" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold rounded-lg text-xs md:text-sm transition text-center" style="text-decoration: none;">
+                    <a href="/areas-we-serve" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold rounded-lg text-xs md:text-sm transition text-center" style="text-decoration: none;">
                         <i data-lucide="globe" style="width: 14px; height: 14px;"></i>
                         All 116+ Areas We Serve
                     </a>
-                    <a href="contact-us.php" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm text-center" style="text-decoration: none;">
+                    <a href="/contact-us" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm text-center" style="text-decoration: none;">
                         <i data-lucide="phone" style="width: 14px; height: 14px;"></i>
                         Call (760) 760-5675
                     </a>
@@ -413,7 +413,7 @@
             </div>
             
             <div class="text-center mt-12 fade-in-up">
-                <a href="testimonials.php" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
+                <a href="/testimonials" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
                     View All Testimonials
                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </a>
@@ -434,11 +434,11 @@
                 consultation today.
             </p>
             <div class="flex flex-row flex-wrap gap-8 justify-center items-center">
-                <a href="contact-us.php" class="btn btn-white">
+                <a href="/contact-us" class="btn btn-white">
                     Schedule Consultation
                     <i data-lucide="arrow-right" class="ml-2 w-5 h-5"></i>
                 </a>
-                <a href="prtms.php" class="btn btn-ghost-white">
+                <a href="/prtms" class="btn btn-ghost-white">
                     Learn About PrTMS
                 </a>
             </div>

@@ -253,9 +253,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">What Is PrTMS?</span>
             </nav>
@@ -288,7 +288,7 @@
                     Discover Personalized Repetitive Transcranial Magnetic Stimulation (PrTMS)—a precision-based, drug-free solution for depression, anxiety, and more.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white hover:bg-gray-100 font-bold px-8 py-3 text-lg" style="color: #572670 !important;">
+                    <a href="/contact-us" class="btn bg-white hover:bg-gray-100 font-bold px-8 py-3 text-lg" style="color: #572670 !important;">
                         Schedule Consultation
                     </a>
                 </div>
@@ -317,7 +317,7 @@
                             <button class="toc-button text-gray-600 hover:text-[#572670] transition-colors text-left w-full font-medium" onclick="scrollToSection('faq-prtms')">FAQs</button>
                         </nav>
                         <div class="mt-8 pt-4">
-                            <a href="contact-us.php" class="block w-full text-center py-3 rounded-lg bg-[#572670] text-white font-bold hover:bg-[#451d59] transition-colors">
+                            <a href="/contact-us" class="block w-full text-center py-3 rounded-lg bg-[#572670] text-white font-bold hover:bg-[#451d59] transition-colors">
                                 Book Consultation
                             </a>
                         </div>
@@ -334,13 +334,13 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        Mental health care has advanced significantly over the past decade. While traditional treatments like <a href="medication-management.php" class="text-primary hover:underline">medication management</a> and talk therapy remain important, many individuals struggling with <a href="depression.php" class="text-primary hover:underline">depression</a>, <a href="anxiety.php" class="text-primary hover:underline">anxiety</a>, <a href="ptsd.php" class="text-primary hover:underline">PTSD</a>, <a href="ocd.php" class="text-primary hover:underline">OCD</a>, and other mood disorders are seeking more personalized and drug-free solutions.
+                        Mental health care has advanced significantly over the past decade. While traditional treatments like <a href="/medication-management" class="text-primary hover:underline">medication management</a> and talk therapy remain important, many individuals struggling with <a href="/depression" class="text-primary hover:underline">depression</a>, <a href="/anxiety" class="text-primary hover:underline">anxiety</a>, <a href="/ptsd" class="text-primary hover:underline">PTSD</a>, <a href="/ocd" class="text-primary hover:underline">OCD</a>, and other mood disorders are seeking more personalized and drug-free solutions.
                     </p>
                     <p class="mt-4 text-gray-700">
                         One of the most innovative breakthroughs in modern neuroscience is <strong>Personalized Repetitive Transcranial Magnetic Stimulation (PrTMS)</strong>.
                     </p>
                     <p class="text-gray-700">
-                        At <a href="index.php" class="text-primary hover:underline font-bold">Karma TMS</a> in Palm Springs, we specialize in advanced, brain-based therapies like PrTMS to help patients in Palm Springs, <a href="rancho-mirage.php" class="text-primary hover:underline">Rancho Mirage</a>, and 29 Palms experience real, lasting relief.
+                        At <a href="/" class="text-primary hover:underline font-bold">Karma TMS</a> in Palm Springs, we specialize in advanced, brain-based therapies like PrTMS to help patients in Palm Springs, <a href="/rancho-mirage" class="text-primary hover:underline">Rancho Mirage</a>, and 29 Palms experience real, lasting relief.
                     </p>
                     <p class="mb-4 text-gray-900 font-semibold">In this comprehensive guide, you’ll learn:</p>
                     <ul class="list-disc pl-6 space-y-2 text-gray-700">
@@ -359,7 +359,7 @@
                         <strong>PrTMS (Personalized Repetitive Transcranial Magnetic Stimulation)</strong> is a non-invasive, drug-free treatment that uses magnetic pulses to regulate and restore healthy brainwave activity.
                     </p>
                     <p class="mb-6">
-                        Unlike traditional TMS, which typically follows standardized protocols, PrTMS uses advanced <a href="brain-mapping.php" class="text-primary hover:underline">brain mapping technology (EEG-based diagnostics)</a> to tailor each treatment session to the individual’s unique brain activity. This makes it a precision-based mental health treatment, designed specifically for your brain’s current functional state.
+                        Unlike traditional TMS, which typically follows standardized protocols, PrTMS uses advanced <a href="/brain-mapping" class="text-primary hover:underline">brain mapping technology (EEG-based diagnostics)</a> to tailor each treatment session to the individual’s unique brain activity. This makes it a precision-based mental health treatment, designed specifically for your brain’s current functional state.
                     </p>
                     <div class="bg-gray-50 border-l-4 border-primary p-6 rounded-r-xl mb-8">
                         <h3 class="text-xl font-bold text-primary mb-3">In Simple Terms</h3>
@@ -409,7 +409,7 @@
                 <section id="prtms-vs-tms" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">PrTMS vs Traditional TMS: What’s the Difference?</h2>
                     <p class="mb-6">
-                        Many people in Palm Springs and Rancho Mirage are familiar with standard <a href="tms-therapy.php" class="text-primary hover:underline">TMS therapy</a>. While both treatments use magnetic stimulation, there are important differences.
+                        Many people in Palm Springs and Rancho Mirage are familiar with standard <a href="/tms-therapy" class="text-primary hover:underline">TMS therapy</a>. While both treatments use magnetic stimulation, there are important differences.
                     </p>
                     <div class="overflow-x-auto mb-8">
                         <table>
@@ -465,16 +465,16 @@
                         <div>
                             <h3 class="text-xl font-bold text-gray-900 mb-3">Depression & Anxiety</h3>
                             <ul class="list-disc pl-6 space-y-1 text-gray-700">
-                                <li><a href="depression.php" class="text-primary hover:underline">Major Depressive Disorder</a></li>
-                                <li><a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">Treatment-resistant depression</a></li>
-                                <li><a href="anxiety.php" class="text-primary hover:underline">Generalized anxiety</a></li>
-                                <li><a href="anxiety.php" class="text-primary hover:underline">Social anxiety</a> & panic disorder</li>
+                                <li><a href="/depression" class="text-primary hover:underline">Major Depressive Disorder</a></li>
+                                <li><a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">Treatment-resistant depression</a></li>
+                                <li><a href="/anxiety" class="text-primary hover:underline">Generalized anxiety</a></li>
+                                <li><a href="/anxiety" class="text-primary hover:underline">Social anxiety</a> & panic disorder</li>
                             </ul>
                         </div>
                         <div>
                             <h3 class="text-xl font-bold text-gray-900 mb-3">Trauma & Stress</h3>
                             <ul class="list-disc pl-6 space-y-1 text-gray-700">
-                                <li><a href="ptsd.php" class="text-primary hover:underline">PTSD</a></li>
+                                <li><a href="/ptsd" class="text-primary hover:underline">PTSD</a></li>
                                 <li>Trauma-related symptoms</li>
                                 <li>Hypervigilance</li>
                                 <li>Emotional reactivity</li>
@@ -483,15 +483,15 @@
                         <div>
                             <h3 class="text-xl font-bold text-gray-900 mb-3">Cognitive & Behavioral</h3>
                             <ul class="list-disc pl-6 space-y-1 text-gray-700">
-                                <li><a href="ocd.php" class="text-primary hover:underline">OCD (Obsessive-Compulsive Disorder)</a></li>
-                                <li><a href="how-does-adhd-treatment-work.php" class="text-primary hover:underline">ADHD</a> (Focus issues & impulsivity)</li>
+                                <li><a href="/ocd" class="text-primary hover:underline">OCD (Obsessive-Compulsive Disorder)</a></li>
+                                <li><a href="/how-does-adhd-treatment-work" class="text-primary hover:underline">ADHD</a> (Focus issues & impulsivity)</li>
                                 <li>Brain fog & cognitive fatigue</li>
                             </ul>
                         </div>
                          <div>
                             <h3 class="text-xl font-bold text-gray-900 mb-3">Other Conditions</h3>
                             <ul class="list-disc pl-6 space-y-1 text-gray-700">
-                                <li><a href="bipolar.php" class="text-primary hover:underline">Bipolar Depression</a> (in select cases)</li>
+                                <li><a href="/bipolar" class="text-primary hover:underline">Bipolar Depression</a> (in select cases)</li>
                                 <li>Sleep disorders associated with mood</li>
                             </ul>
                         </div>
@@ -546,10 +546,10 @@
                 <section id="safety" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Is PrTMS Safe?</h2>
                     <p class="mb-6">
-                        Yes. PrTMS is FDA-cleared technology and has been widely studied for <a href="is-tms-therapy-safe.php" class="text-primary hover:underline">safety</a> and effectiveness. It does not involve systemic medication, sedation, memory loss, or cognitive impairment.
+                        Yes. PrTMS is FDA-cleared technology and has been widely studied for <a href="/is-tms-therapy-safe" class="text-primary hover:underline">safety</a> and effectiveness. It does not involve systemic medication, sedation, memory loss, or cognitive impairment.
                     </p>
                     <p class="mb-6">
-                        At Karma TMS, safety protocols are carefully followed, and treatment is overseen by experienced mental health professionals including <a href="about.php" class="text-primary hover:underline">Dr. Keerthy Sunder</a>.
+                        At Karma TMS, safety protocols are carefully followed, and treatment is overseen by experienced mental health professionals including <a href="/about" class="text-primary hover:underline">Dr. Keerthy Sunder</a>.
                     </p>
                 </section>
 
@@ -574,10 +574,10 @@
                  <!-- Section: Candidates and Results -->
                 <section class="mb-12 scroll-target">
                     <h3 class="text-2xl font-bold text-gray-900 mb-4">Who Is a Good Candidate?</h3>
-                    <p class="mb-4">You may be a <a href="who-is-a-good-candidate-for-tms-therapy.php" class="text-primary hover:underline">candidate</a> if medications haven't worked, you experience side effects, you prefer drug-free options, or you want a personalized approach.</p>
+                    <p class="mb-4">You may be a <a href="/who-is-a-good-candidate-for-tms-therapy" class="text-primary hover:underline">candidate</a> if medications haven't worked, you experience side effects, you prefer drug-free options, or you want a personalized approach.</p>
                     
                     <h3 class="text-2xl font-bold text-gray-900 mb-4 mt-8">How Long Do Results Last?</h3>
-                    <p class="mb-4">Because PrTMS supports <a href="why-does-tms-require-multiple-sessions.php" class="text-primary hover:underline">neuroplasticity</a>, it helps the brain form healthier patterns rather than temporarily masking symptoms. Many patients experience sustained improvement, though some may benefit from maintenance sessions.</p>
+                    <p class="mb-4">Because PrTMS supports <a href="/why-tms-requires-multiple-sessions" class="text-primary hover:underline">neuroplasticity</a>, it helps the brain form healthier patterns rather than temporarily masking symptoms. Many patients experience sustained improvement, though some may benefit from maintenance sessions.</p>
                 </section>
 
                 <!-- FAQ Section -->
@@ -635,7 +635,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    Coverage depends on your <a href="is-tms-therapy-covered-by-insurance.php" class="text-primary hover:underline">insurance</a> provider and diagnosis. Our team at Karma TMS can help verify your benefits and discuss payment options.
+                                    Coverage depends on your <a href="/is-tms-therapy-covered-by-insurance" class="text-primary hover:underline">insurance</a> provider and diagnosis. Our team at Karma TMS can help verify your benefits and discuss payment options.
                                 </div>
                             </div>
                         </div>
@@ -685,7 +685,7 @@
                         Contact Karma TMS today to schedule your consultation and discover whether personalized PrTMS treatment is right for you.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white hover:bg-gray-100 font-semibold px-8 py-3" style="color: #572670 !important;">
+                        <a href="/contact-us" class="btn bg-white hover:bg-gray-100 font-semibold px-8 py-3" style="color: #572670 !important;">
                             Schedule Consultation
                         </a>
                     </div>
@@ -703,12 +703,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="is-tms-therapy-permanent.php" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Permanent?</a>
+                                    <a href="/is-tms-therapy-permanent" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Permanent?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Discover the long-term effectiveness of TMS and what to expect.
                                 </p>
-                                <a href="is-tms-therapy-permanent.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/is-tms-therapy-permanent" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -719,12 +719,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="is-tms-therapy-covered-by-insurance.php" class="block text-black" style="color: #000000 !important;">Insurance Coverage for TMS</a>
+                                    <a href="/is-tms-therapy-covered-by-insurance" class="block text-black" style="color: #000000 !important;">Insurance Coverage for TMS</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Learn about insurance eligibility, costs, and approvals.
                                 </p>
-                                <a href="is-tms-therapy-covered-by-insurance.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/is-tms-therapy-covered-by-insurance" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -735,12 +735,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="why-does-tms-require-multiple-sessions.php" class="block text-black" style="color: #000000 !important;">Why TMS Requires Multiple Sessions</a>
+                                    <a href="/why-tms-requires-multiple-sessions" class="block text-black" style="color: #000000 !important;">Why TMS Requires Multiple Sessions</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Understand the protocol and why neuroplasticity takes time.
                                 </p>
-                                <a href="why-does-tms-require-multiple-sessions.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                     </div>

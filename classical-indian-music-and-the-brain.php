@@ -214,10 +214,10 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
       "@graph": [
         {
           "@type": "BlogPosting",
-          "@id": "https://www.karmatms.com/classical-indian-music-and-the-brain.php#article",
+          "@id": "https://www.karmatms.com/classical-indian-music-and-the-brain#article",
           "isPartOf": {
             "@type": "WebPage",
-            "@id": "https://www.karmatms.com/classical-indian-music-and-the-brain.php"
+            "@id": "https://www.karmatms.com/classical-indian-music-and-the-brain"
           },
           "headline": "Classical Indian Music and the Brain: Exploring the Neuroscience of Music, Relaxation and Brain Health",
           "description": "Karma TMS and the Sunder Foundation explore what happens inside the human brain when centuries-old Indian musical traditions meet modern neuroscience and EEG brain mapping.",
@@ -259,11 +259,11 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
             { "@type": "MedicalDevice", "name": "EEG Brain Mapping" },
             { "@type": "MedicalTherapy", "name": "TMS Therapy" }
           ],
-          "mainEntityOfPage": "https://www.karmatms.com/classical-indian-music-and-the-brain.php"
+          "mainEntityOfPage": "https://www.karmatms.com/classical-indian-music-and-the-brain"
         },
         {
           "@type": "FAQPage",
-          "@id": "https://www.karmatms.com/classical-indian-music-and-the-brain.php#faq",
+          "@id": "https://www.karmatms.com/classical-indian-music-and-the-brain#faq",
           "mainEntity": [
             {
               "@type": "Question",
@@ -293,7 +293,7 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
         },
         {
           "@type": "BreadcrumbList",
-          "@id": "https://www.karmatms.com/classical-indian-music-and-the-brain.php#breadcrumb",
+          "@id": "https://www.karmatms.com/classical-indian-music-and-the-brain#breadcrumb",
           "itemListElement": [
             {
               "@type": "ListItem",
@@ -305,13 +305,13 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
               "@type": "ListItem",
               "position": 2,
               "name": "Blog",
-              "item": "https://www.karmatms.com/blog.php"
+              "item": "https://www.karmatms.com/blog"
             },
             {
               "@type": "ListItem",
               "position": 3,
               "name": "Classical Indian Music and the Brain",
-              "item": "https://www.karmatms.com/classical-indian-music-and-the-brain.php"
+              "item": "https://www.karmatms.com/classical-indian-music-and-the-brain"
             }
           ]
         }
@@ -327,9 +327,9 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-600 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-600 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-600 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-600 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium truncate">Classical Indian Music & the Brain</span>
             </nav>
@@ -398,7 +398,7 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
                         <div class="mt-8 pt-6 border-t border-gray-200 text-center">
                             <h4 class="text-sm font-bold text-gray-900 mb-2">Curious About Your Brain Waves?</h4>
                             <p class="text-xs text-gray-600 mb-4">Discover how qEEG brain mapping can evaluate your cognitive function and relaxation states.</p>
-                            <a href="brain-mapping.php" class="inline-block w-full py-2.5 px-4 bg-primary text-white text-xs font-semibold rounded-lg hover:bg-purple-900 transition-colors">
+                            <a href="/brain-mapping" class="inline-block w-full py-2.5 px-4 bg-primary text-white text-xs font-semibold rounded-lg hover:bg-purple-900 transition-colors">
                                 Explore Brain Mapping
                             </a>
                         </div>
@@ -736,7 +736,7 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
                             The work being explored by organizations such as <strong class="text-gray-900">Karma TMS</strong> and the <strong class="text-gray-900">Sunder Foundation</strong> reflects a growing movement toward integrated, multidisciplinary brain health.
                         </p>
                         <p>
-                            At Karma TMS, clinical care centers on advanced neuromodulation therapies — including <a href="tms-therapy.php">FDA-cleared TMS therapy</a> and <a href="prtms.php">Personalized PRTMS®</a> — to treat conditions like depression, anxiety, OCD, and PTSD. Events like this cultural collaboration highlight how clinical neuroscience can also intersect with lifestyle habits, art, and community.
+                            At Karma TMS, clinical care centers on advanced neuromodulation therapies — including <a href="/tms-therapy">FDA-cleared TMS therapy</a> and <a href="/prtms">Personalized PRTMS®</a> — to treat conditions like depression, anxiety, OCD, and PTSD. Events like this cultural collaboration highlight how clinical neuroscience can also intersect with lifestyle habits, art, and community.
                         </p>
                         <p>
                             The question isn't simply whether music can “heal” the brain. The more compelling question is: <em>How does the brain respond to music, and what can those responses teach us about human wellbeing?</em>
@@ -835,7 +835,7 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
                         </div>
                         <div class="flex-1 min-w-0 text-left">
                             <h4 class="text-xl md:text-2xl font-bold mb-1" style="color: #572670;">About the Author</h4>
-                            <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors underline">Dr. Keerthy Sunder</a></h3>
+                            <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors underline">Dr. Keerthy Sunder</a></h3>
                             <p class="text-gray-500 font-medium mb-3 text-base">Board-Certified Psychiatrist | KarmaTMS</p>
                             <p class="text-gray-600 leading-relaxed text-base">
                                 Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. He is passionate about bringing advanced, evidence-based treatments to the Palm Springs community to help patients achieve lasting mental wellness.
@@ -850,10 +850,10 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
                             Interested in learning more about your brain function or searching for non-invasive treatment options for depression and anxiety? Schedule a consultation with the specialists at Karma TMS.
                         </p>
                         <div class="flex flex-wrap items-center justify-center gap-6">
-                            <a href="contact-us.php" class="text-purple-700 hover:text-purple-900 font-bold text-base md:text-lg underline transition-colors">
+                            <a href="/contact-us" class="text-purple-700 hover:text-purple-900 font-bold text-base md:text-lg underline transition-colors">
                                 Schedule Consultation
                             </a>
-                            <a href="brain-mapping.php" class="px-6 py-3 bg-white text-purple-700 hover:text-purple-900 font-semibold text-base md:text-lg rounded-xl border border-purple-400 hover:border-purple-600 shadow-sm transition-all">
+                            <a href="/brain-mapping" class="px-6 py-3 bg-white text-purple-700 hover:text-purple-900 font-semibold text-base md:text-lg rounded-xl border border-purple-400 hover:border-purple-600 shadow-sm transition-all">
                                 Learn About Brain Mapping
                             </a>
                         </div>

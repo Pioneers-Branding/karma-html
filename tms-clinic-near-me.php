@@ -27,8 +27,8 @@
     "@graph": [
         {
             "@type": "WebPage",
-            "@id": "https://www.karmatms.com/tms-clinic-near-me.php#webpage",
-            "url": "https://www.karmatms.com/tms-clinic-near-me.php",
+            "@id": "https://www.karmatms.com/tms-clinic-near-me#webpage",
+            "url": "https://www.karmatms.com/tms-clinic-near-me",
             "name": "TMS Clinic Near Me | Physician-Led Outpatient Centers | Karma TMS",
             "description": "Searching for an accredited TMS clinic near you? Karma TMS provides physician-led, FDA-cleared Transcranial Magnetic Stimulation in modern outpatient centers across Riverside and San Bernardino counties.",
             "breadcrumb": {
@@ -44,13 +44,13 @@
                         "@type": "ListItem",
                         "position": 2,
                         "name": "TMS Therapy",
-                        "item": "https://www.karmatms.com/tms-therapy.php"
+                        "item": "https://www.karmatms.com/tms-therapy"
                     },
                     {
                         "@type": "ListItem",
                         "position": 3,
                         "name": "TMS Therapy Near Me",
-                        "item": "https://www.karmatms.com/tms-clinic-near-me.php"
+                        "item": "https://www.karmatms.com/tms-clinic-near-me"
                     }
                 ]
             }
@@ -277,7 +277,7 @@
                     Experience clinical-grade neuromodulation in a serene, outpatient medical setting. Guided by Board-Certified Psychiatrist Dr. Keerthy Sunder, MD, with personalized 19-channel brain mapping.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                    <a href="contact-us.php" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 text-white bg-purple-600 hover:bg-purple-700 font-bold px-8 py-4 rounded-full shadow-lg transition transform hover:-translate-y-0.5">
+                    <a href="/contact-us" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 text-white bg-purple-600 hover:bg-purple-700 font-bold px-8 py-4 rounded-full shadow-lg transition transform hover:-translate-y-0.5">
                         <i data-lucide="calendar" class="w-5 h-5"></i>
                         <span>Schedule Free Consultation</span>
                     </a>
@@ -369,7 +369,7 @@
                         <a href="https://maps.app.goo.gl/hJP949mZGLuHLn7Y9" target="_blank" rel="noopener" class="w-full text-center py-2.5 px-4 rounded-lg bg-purple-600 text-white hover:bg-purple-700 font-semibold text-sm transition flex items-center justify-center gap-1.5 shadow-sm" style="color: #ffffff !important; text-decoration: none;">
                             <i data-lucide="external-link" class="w-4 h-4"></i> Get Google Maps Directions
                         </a>
-                        <a href="palm-springs.php" class="w-full text-center py-2 px-4 text-xs font-semibold text-gray-500 hover:text-purple-600 transition">
+                        <a href="/palm-springs" class="w-full text-center py-2 px-4 text-xs font-semibold text-gray-500 hover:text-purple-600 transition">
                             View Palm Springs Clinic Details &rarr;
                         </a>
                     </div>
@@ -410,7 +410,7 @@
                         <a href="https://maps.app.goo.gl/5r8eH3F8h1v3uJmH6" target="_blank" rel="noopener" class="w-full text-center py-2.5 px-4 rounded-lg bg-purple-600 text-white hover:bg-purple-700 font-semibold text-sm transition flex items-center justify-center gap-1.5 shadow-sm" style="color: #ffffff !important; text-decoration: none;">
                             <i data-lucide="external-link" class="w-4 h-4"></i> Get Google Maps Directions
                         </a>
-                        <a href="rancho-mirage.php" class="w-full text-center py-2 px-4 text-xs font-semibold text-gray-500 hover:text-purple-600 transition">
+                        <a href="/rancho-mirage" class="w-full text-center py-2 px-4 text-xs font-semibold text-gray-500 hover:text-purple-600 transition">
                             View Rancho Mirage Clinic Details &rarr;
                         </a>
                     </div>
@@ -451,7 +451,7 @@
                         <a href="https://maps.app.goo.gl/tWc9o6z6R4m8YkG19" target="_blank" rel="noopener" class="w-full text-center py-2.5 px-4 rounded-lg bg-purple-600 text-white hover:bg-purple-700 font-semibold text-sm transition flex items-center justify-center gap-1.5 shadow-sm" style="color: #ffffff !important; text-decoration: none;">
                             <i data-lucide="external-link" class="w-4 h-4"></i> Get Google Maps Directions
                         </a>
-                        <a href="twentynine-palms.php" class="w-full text-center py-2 px-4 text-xs font-semibold text-gray-500 hover:text-purple-600 transition">
+                        <a href="/twentynine-palms" class="w-full text-center py-2 px-4 text-xs font-semibold text-gray-500 hover:text-purple-600 transition">
                             View 29 Palms Clinic Details &rarr;
                         </a>
                     </div>
@@ -492,103 +492,103 @@
                     </thead>
                     <tbody>
                                     <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="tms-therapy-for-depression-near-palm-springs.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Palm Springs &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-palm-springs" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Palm Springs &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Palm Springs Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">0 miles (Local Hub)</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">Direct Access</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Paseo Dorotea off E. Palm Canyon Dr.</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="tms-therapy-for-depression-near-cathedral-city.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Cathedral City &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-cathedral-city" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Cathedral City &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Palm Springs Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">4.2 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">7–9 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via E. Palm Canyon Dr. / HWY 111 West</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="tms-therapy-for-depression-near-desert-hot-springs.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Desert Hot Springs &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-desert-hot-springs" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Desert Hot Springs &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Palm Springs Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">12.8 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">18–22 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via Gene Autry Trail or Palm Dr. South</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="tms-therapy-for-depression-near-rancho-mirage.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Rancho Mirage &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-rancho-mirage" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Rancho Mirage &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Rancho Mirage Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">0 miles (Local Hub)</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">Direct Access</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Bob Hope Dr. near Eisenhower Medical Corridor</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="tms-therapy-for-depression-near-palm-desert.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Palm Desert &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-palm-desert" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Palm Desert &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Rancho Mirage Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">3.5 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">6–8 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via Country Club Dr. or HWY 111 West to Bob Hope Dr.</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="tms-therapy-for-depression-near-indian-wells.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Indian Wells &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-indian-wells" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Indian Wells &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Rancho Mirage Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">6.8 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">10–12 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via HWY 111 West to Bob Hope Dr.</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="tms-therapy-for-depression-near-la-quinta.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">La Quinta &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-la-quinta" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">La Quinta &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Rancho Mirage Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">11.5 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">16–18 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via Washington St. / I-10 West to Bob Hope Dr.</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="tms-therapy-for-depression-near-indio.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Indio &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-indio" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Indio &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Rancho Mirage Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">14.2 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">18–20 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via I-10 West (Exit 72 for Bob Hope Dr.)</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="tms-therapy-for-depression-near-coachella.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Coachella &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-coachella" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Coachella &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Rancho Mirage Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">17.9 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">22–25 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via I-10 West to Bob Hope Dr.</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="tms-therapy-for-depression-near-thousand-palms.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Thousand Palms &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-thousand-palms" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Thousand Palms &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Rancho Mirage Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">5.1 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">7–9 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via Ramon Rd. to Bob Hope Dr. South</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="tms-therapy-for-depression-near-twentynine-palms.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Twentynine Palms &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-twentynine-palms" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Twentynine Palms &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Twentynine Palms Hub</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">0 miles (Local Hub)</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">Direct Access</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">72724 29 Palms Hwy. (HWY 62)</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="tms-therapy-for-depression-near-mcagcc-29-palms.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">MCAGCC Marine Corps Base &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-mcagcc-29-palms" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">MCAGCC Marine Corps Base &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Twentynine Palms Hub</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">4.5 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">6–8 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Direct down Adobe Rd. to 29 Palms Hwy.</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="tms-therapy-for-depression-near-joshua-tree.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Joshua Tree &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-joshua-tree" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Joshua Tree &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Twentynine Palms Hub</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">14.8 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">15–18 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via HWY 62 (29 Palms Hwy.) East</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="tms-therapy-for-depression-near-yucca-valley.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Yucca Valley &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-yucca-valley" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Yucca Valley &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Twentynine Palms Hub</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">21.5 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">22–26 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via HWY 62 East through Joshua Tree</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="tms-therapy-for-depression-near-morongo-valley.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Morongo Valley &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-morongo-valley" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Morongo Valley &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Twentynine Palms Hub / PS</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">28.2 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">30 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via HWY 62 East to 29 Palms or South to PS</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="tms-therapy-for-depression-near-landers.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Landers &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-landers" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Landers &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Twentynine Palms Hub</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">23.4 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">26–30 mins</td>
                 <td style="padding: 0.85rem 1rem; color: #6b7280; font-size: 0.85rem;">Via Landers Ln. / Reche Rd. to HWY 62 East</td>
             </tr>            <tr style="border-bottom: 1px solid #f3f4f6;">
-                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="tms-therapy-for-depression-near-banning.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Banning</a> / <a href="tms-therapy-for-depression-near-beaumont.php" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Beaumont &rarr;</a></td>
+                <td style="padding: 0.85rem 1rem; font-weight: 700; color: #1f2937;"><a href="/tms-therapy-for-depression-near-banning" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Banning</a> / <a href="/tms-therapy-for-depression-near-beaumont" class="text-purple-900 hover:text-purple-600 font-bold hover:underline">Beaumont &rarr;</a></td>
                 <td style="padding: 0.85rem 1rem; color: #6b21a8; font-weight: 600;"><i data-lucide="map-pin" class="w-4 h-4 inline mr-1 text-purple-600"></i>Palm Springs Center</td>
                 <td style="padding: 0.85rem 1rem; color: #4b5563;">22.0 miles</td>
                 <td style="padding: 0.85rem 1rem; color: #10b981; font-weight: 600;">24–28 mins</td>
@@ -726,7 +726,7 @@
             <div class="bg-white p-6 rounded-xl border border-purple-200 shadow-sm max-w-xl mx-auto">
                 <h3 class="text-lg font-bold text-gray-900 mb-2">Check Your Insurance Coverage in 2 Minutes</h3>
                 <p class="text-sm text-gray-500 mb-4">Submit your plan details for a complimentary benefit check with zero obligation.</p>
-                <a href="insurance-pricing.php" class="inline-flex items-center gap-2 bg-purple-600 hover:bg-purple-700 text-white font-bold px-6 py-3 rounded-full text-sm transition">
+                <a href="/insurance-pricing" class="inline-flex items-center gap-2 bg-purple-600 hover:bg-purple-700 text-white font-bold px-6 py-3 rounded-full text-sm transition">
                     <i data-lucide="shield-check" class="w-4 h-4"></i> Check My Insurance Online
                 </a>
             </div>
@@ -745,7 +745,7 @@
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">
                         Dr. Keerthy Sunder is a board-certified psychiatrist with dual credentialing in psychiatry and addiction medicine. A distinguished fellow with extensive training from the Royal College of Psychiatrists (UK) and the University of Pittsburgh, Dr. Sunder personally oversees patient protocols, motor threshold mapping, and personalized treatment plans across all Karma TMS facilities.
                     </p>
-                    <a href="about.php" class="text-purple-700 hover:text-purple-900 font-bold text-sm inline-flex items-center gap-1">
+                    <a href="/about" class="text-purple-700 hover:text-purple-900 font-bold text-sm inline-flex items-center gap-1">
                         Read Dr. Sunder's Full Medical Bio <i data-lucide="arrow-right" class="w-4 h-4"></i>
                     </a>
                 </div>
@@ -808,42 +808,42 @@
                 <div>
                     <h4 class="font-bold text-purple-900 mb-3 uppercase text-xs tracking-wider">Related 'Near Me' Pages</h4>
                     <ul class="space-y-2 text-gray-600">
-                        <li><a href="tms-therapy-near-me.php" class="hover:text-purple-600">TMS Therapy Near Me (Main)</a></li>
-                        <li><a href="tms-clinic-near-me.php" class="hover:text-purple-600">TMS Clinic Near Me</a></li>
-                        <li><a href="tms-therapy-near-me-coachella-valley.php" class="hover:text-purple-600">TMS Near Me - Coachella Valley</a></li>
-                        <li><a href="tms-therapy-near-me-high-desert.php" class="hover:text-purple-600">TMS Near Me - High Desert</a></li>
-                        <li><a href="depression-tms-therapy-near-me.php" class="hover:text-purple-600">Depression TMS Near Me</a></li>
+                        <li><a href="/tms-therapy-near-me" class="hover:text-purple-600">TMS Therapy Near Me (Main)</a></li>
+                        <li><a href="/tms-clinic-near-me" class="hover:text-purple-600">TMS Clinic Near Me</a></li>
+                        <li><a href="/tms-therapy-near-me-coachella-valley" class="hover:text-purple-600">TMS Near Me - Coachella Valley</a></li>
+                        <li><a href="/tms-therapy-near-me-high-desert" class="hover:text-purple-600">TMS Near Me - High Desert</a></li>
+                        <li><a href="/depression-tms-therapy-near-me" class="hover:text-purple-600">Depression TMS Near Me</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 class="font-bold text-purple-900 mb-3 uppercase text-xs tracking-wider">Condition Hubs</h4>
                     <ul class="space-y-2 text-gray-600">
-                        <li><a href="depression.php" class="hover:text-purple-600">Depression Treatment</a></li>
-                        <li><a href="anxiety.php" class="hover:text-purple-600">Anxiety & Panic Care</a></li>
-                        <li><a href="ocd.php" class="hover:text-purple-600">OCD Neuromodulation</a></li>
-                        <li><a href="ptsd.php" class="hover:text-purple-600">PTSD Trauma Relief</a></li>
-                        <li><a href="bipolar.php" class="hover:text-purple-600">Bipolar Depression</a></li>
-                        <li><a href="addiction.php" class="hover:text-purple-600">Addiction Recovery</a></li>
+                        <li><a href="/depression" class="hover:text-purple-600">Depression Treatment</a></li>
+                        <li><a href="/anxiety" class="hover:text-purple-600">Anxiety & Panic Care</a></li>
+                        <li><a href="/ocd" class="hover:text-purple-600">OCD Neuromodulation</a></li>
+                        <li><a href="/ptsd" class="hover:text-purple-600">PTSD Trauma Relief</a></li>
+                        <li><a href="/bipolar" class="hover:text-purple-600">Bipolar Depression</a></li>
+                        <li><a href="/addiction" class="hover:text-purple-600">Addiction Recovery</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 class="font-bold text-purple-900 mb-3 uppercase text-xs tracking-wider">City Clinical Centers</h4>
                     <ul class="space-y-2 text-gray-600">
-                        <li><a href="palm-springs.php" class="hover:text-purple-600">Palm Springs Center</a></li>
-                        <li><a href="rancho-mirage.php" class="hover:text-purple-600">Rancho Mirage Center</a></li>
-                        <li><a href="twentynine-palms.php" class="hover:text-purple-600">Twentynine Palms Hub</a></li>
-                        <li><a href="areas-we-serve.php" class="hover:text-purple-600">All Areas & Cities We Serve</a></li>
-                        <li><a href="top-tms-clinics-palm-springs.php" class="hover:text-purple-600">Top TMS Clinics Guide</a></li>
+                        <li><a href="/palm-springs" class="hover:text-purple-600">Palm Springs Center</a></li>
+                        <li><a href="/rancho-mirage" class="hover:text-purple-600">Rancho Mirage Center</a></li>
+                        <li><a href="/twentynine-palms" class="hover:text-purple-600">Twentynine Palms Hub</a></li>
+                        <li><a href="/areas-we-serve" class="hover:text-purple-600">All Areas & Cities We Serve</a></li>
+                        <li><a href="/top-tms-clinics-palm-springs" class="hover:text-purple-600">Top TMS Clinics Guide</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 class="font-bold text-purple-900 mb-3 uppercase text-xs tracking-wider">Specialized Modalities</h4>
                     <ul class="space-y-2 text-gray-600">
-                        <li><a href="prtms.php" class="hover:text-purple-600">Personalized PrTMS®</a></li>
-                        <li><a href="brain-mapping.php" class="hover:text-purple-600">qEEG Brain Mapping</a></li>
-                        <li><a href="medication-management.php" class="hover:text-purple-600">Medication Management</a></li>
-                        <li><a href="tms-quiz.php" class="hover:text-purple-600">Online TMS Candidate Quiz</a></li>
-                        <li><a href="contact-us.php" class="hover:text-purple-600">Request Same-Week Intake</a></li>
+                        <li><a href="/prtms" class="hover:text-purple-600">Personalized PrTMS®</a></li>
+                        <li><a href="/brain-mapping" class="hover:text-purple-600">qEEG Brain Mapping</a></li>
+                        <li><a href="/medication-management" class="hover:text-purple-600">Medication Management</a></li>
+                        <li><a href="/tms-quiz" class="hover:text-purple-600">Online TMS Candidate Quiz</a></li>
+                        <li><a href="/contact-us" class="hover:text-purple-600">Request Same-Week Intake</a></li>
                     </ul>
                 </div>
             </div>
@@ -856,22 +856,22 @@
             <div style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid #e5e7eb;">
                 <h4 style="font-size: 0.9rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #4c1d95; margin-bottom: 0.75rem;">Hyperlocal Depression Care by Community</h4>
                 <div style="display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; font-size: 0.85rem;">
-                    <a href="tms-therapy-for-depression-near-palm-desert.php" style="color: #6b21a8; text-decoration: none;">&bull; Palm Desert</a>
-                    <a href="tms-therapy-for-depression-near-cathedral-city.php" style="color: #6b21a8; text-decoration: none;">&bull; Cathedral City</a>
-                    <a href="tms-therapy-for-depression-near-la-quinta.php" style="color: #6b21a8; text-decoration: none;">&bull; La Quinta</a>
-                    <a href="tms-therapy-for-depression-near-indio.php" style="color: #6b21a8; text-decoration: none;">&bull; Indio</a>
-                    <a href="tms-therapy-for-depression-near-desert-hot-springs.php" style="color: #6b21a8; text-decoration: none;">&bull; Desert Hot Springs</a>
-                    <a href="tms-therapy-for-depression-near-indian-wells.php" style="color: #6b21a8; text-decoration: none;">&bull; Indian Wells</a>
-                    <a href="tms-therapy-for-depression-near-yucca-valley.php" style="color: #6b21a8; text-decoration: none;">&bull; Yucca Valley</a>
-                    <a href="tms-therapy-for-depression-near-joshua-tree.php" style="color: #6b21a8; text-decoration: none;">&bull; Joshua Tree</a>
-                    <a href="tms-therapy-for-depression-near-twentynine-palms.php" style="color: #6b21a8; text-decoration: none;">&bull; Twentynine Palms</a>
-                    <a href="tms-therapy-for-depression-near-mcagcc-29-palms.php" style="color: #6b21a8; text-decoration: none;">&bull; MCAGCC 29 Palms</a>
-                    <a href="tms-therapy-for-depression-near-coachella.php" style="color: #6b21a8; text-decoration: none;">&bull; Coachella</a>
-                    <a href="tms-therapy-for-depression-near-thousand-palms.php" style="color: #6b21a8; text-decoration: none;">&bull; Thousand Palms</a>
-                    <a href="tms-therapy-for-depression-near-morongo-valley.php" style="color: #6b21a8; text-decoration: none;">&bull; Morongo Valley</a>
-                    <a href="tms-therapy-for-depression-near-landers.php" style="color: #6b21a8; text-decoration: none;">&bull; Landers</a>
-                    <a href="tms-therapy-for-depression-near-banning.php" style="color: #6b21a8; text-decoration: none;">&bull; Banning</a>
-                    <a href="tms-therapy-for-depression-near-beaumont.php" style="color: #6b21a8; text-decoration: none;">&bull; Beaumont</a>
+                    <a href="/tms-therapy-for-depression-near-palm-desert" style="color: #6b21a8; text-decoration: none;">&bull; Palm Desert</a>
+                    <a href="/tms-therapy-for-depression-near-cathedral-city" style="color: #6b21a8; text-decoration: none;">&bull; Cathedral City</a>
+                    <a href="/tms-therapy-for-depression-near-la-quinta" style="color: #6b21a8; text-decoration: none;">&bull; La Quinta</a>
+                    <a href="/tms-therapy-for-depression-near-indio" style="color: #6b21a8; text-decoration: none;">&bull; Indio</a>
+                    <a href="/tms-therapy-for-depression-near-desert-hot-springs" style="color: #6b21a8; text-decoration: none;">&bull; Desert Hot Springs</a>
+                    <a href="/tms-therapy-for-depression-near-indian-wells" style="color: #6b21a8; text-decoration: none;">&bull; Indian Wells</a>
+                    <a href="/tms-therapy-for-depression-near-yucca-valley" style="color: #6b21a8; text-decoration: none;">&bull; Yucca Valley</a>
+                    <a href="/tms-therapy-for-depression-near-joshua-tree" style="color: #6b21a8; text-decoration: none;">&bull; Joshua Tree</a>
+                    <a href="/tms-therapy-for-depression-near-twentynine-palms" style="color: #6b21a8; text-decoration: none;">&bull; Twentynine Palms</a>
+                    <a href="/tms-therapy-for-depression-near-mcagcc-29-palms" style="color: #6b21a8; text-decoration: none;">&bull; MCAGCC 29 Palms</a>
+                    <a href="/tms-therapy-for-depression-near-coachella" style="color: #6b21a8; text-decoration: none;">&bull; Coachella</a>
+                    <a href="/tms-therapy-for-depression-near-thousand-palms" style="color: #6b21a8; text-decoration: none;">&bull; Thousand Palms</a>
+                    <a href="/tms-therapy-for-depression-near-morongo-valley" style="color: #6b21a8; text-decoration: none;">&bull; Morongo Valley</a>
+                    <a href="/tms-therapy-for-depression-near-landers" style="color: #6b21a8; text-decoration: none;">&bull; Landers</a>
+                    <a href="/tms-therapy-for-depression-near-banning" style="color: #6b21a8; text-decoration: none;">&bull; Banning</a>
+                    <a href="/tms-therapy-for-depression-near-beaumont" style="color: #6b21a8; text-decoration: none;">&bull; Beaumont</a>
                 </div>
             </div>
     </div>
@@ -886,7 +886,7 @@
                 Our clinical coordinators are available to verify your insurance benefits, answer questions, and schedule your consultation at the closest Karma TMS center.
             </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="contact-us.php" class="inline-flex items-center justify-center gap-2 bg-purple-500 hover:bg-purple-600 text-white font-bold px-8 py-4 rounded-full shadow-lg transition">
+                <a href="/contact-us" class="inline-flex items-center justify-center gap-2 bg-purple-500 hover:bg-purple-600 text-white font-bold px-8 py-4 rounded-full shadow-lg transition">
                     <i data-lucide="calendar" class="w-5 h-5"></i>
                     <span>Book Your Free Consultation</span>
                 </a>

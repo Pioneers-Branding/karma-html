@@ -301,7 +301,7 @@
       "dateModified": "2026-06-12",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/tms-therapy-pros-and-cons.php"
+        "@id": "https://www.karmatms.com/tms-therapy-pros-and-cons"
       }
     }
     </script>
@@ -314,9 +314,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">TMS Therapy Pros & Cons</span>
             </nav>
@@ -349,7 +349,7 @@
                     Making an informed decision about Transcranial Magnetic Stimulation. We break down the benefits, side effects, costs, and timeline.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -376,7 +376,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">FAQ</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -396,10 +396,10 @@
                         style="aspect-ratio: 12 / 5; object-fit: cover;">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        <strong>When you're struggling with clinical depression or chronic anxiety, finding the right treatment path can feel exhausting.</strong> If first-line interventions like medications and talk therapy haven't yielded the results you need, you might be considering <a href="tms-therapy.php" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a>. 
+                        <strong>When you're struggling with clinical depression or chronic anxiety, finding the right treatment path can feel exhausting.</strong> If first-line interventions like medications and talk therapy haven't yielded the results you need, you might be considering <a href="/tms-therapy" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a>. 
                     </p>
                     <p class="mt-4 text-gray-700">
-                        TMS is a non-invasive, FDA-cleared therapy that uses magnetic pulses to stimulate mood-regulating areas of the brain. To help you determine if this advanced therapy fits your lifestyle and recovery goals, this guide provides a transparent, evidence-based review of the **pros and cons of TMS therapy**. We will look at its clinical effectiveness, logisitcal aspects, comparisons to traditional alternatives, and details on how we personalize it at <a href="palm-springs.php" class="text-primary hover:underline">Karma TMS</a>.
+                        TMS is a non-invasive, FDA-cleared therapy that uses magnetic pulses to stimulate mood-regulating areas of the brain. To help you determine if this advanced therapy fits your lifestyle and recovery goals, this guide provides a transparent, evidence-based review of the **pros and cons of TMS therapy**. We will look at its clinical effectiveness, logisitcal aspects, comparisons to traditional alternatives, and details on how we personalize it at <a href="/palm-springs" class="text-primary hover:underline">Karma TMS</a>.
                     </p>
                 </div>
 
@@ -415,7 +415,7 @@
                             <div class="flex-shrink-0 w-10 h-10 rounded-full bg-green-500 text-white flex items-center justify-center font-bold text-lg shadow-sm">✓</div>
                             <div>
                                 <h3 class="font-bold text-xl text-gray-900 mb-2">High Success and Remission Rates</h3>
-                                <p class="text-gray-600">According to clinical studies, about <strong>50% to 70%</strong> of patients with treatment-resistant depression experience significant relief, and up to <strong>45%</strong> achieve complete remission. These statistics are documented on our <a href="how-successful-is-tms-treatment.php" class="text-primary hover:underline">TMS success rates page</a>, showing that it succeeds where medication fails.</p>
+                                <p class="text-gray-600">According to clinical studies, about <strong>50% to 70%</strong> of patients with treatment-resistant depression experience significant relief, and up to <strong>45%</strong> achieve complete remission. These statistics are documented on our <a href="/how-successful-is-tms-treatment" class="text-primary hover:underline">TMS success rates page</a>, showing that it succeeds where medication fails.</p>
                             </div>
                         </div>
 
@@ -431,7 +431,7 @@
                             <div class="flex-shrink-0 w-10 h-10 rounded-full bg-green-500 text-white flex items-center justify-center font-bold text-lg shadow-sm">✓</div>
                             <div>
                                 <h3 class="font-bold text-xl text-gray-900 mb-2">Promotes Long-Term Brain Healing</h3>
-                                <p class="text-gray-600">By utilizing magnetic pulses to stimulate brain tissue, TMS promotes <a href="https://en.wikipedia.org/wiki/Neuroplasticity" target="_blank" rel="nofollow noopener noreferrer" class="text-primary hover:underline">neuroplasticity</a>—the brain's natural ability to grow new neural pathways and rewire itself for healthy emotional processing. Many patients enjoy durable results that can be sustained long-term, which we discuss in <a href="is-tms-therapy-permanent.php" class="text-primary hover:underline">Is TMS Therapy Permanent?</a>.</p>
+                                <p class="text-gray-600">By utilizing magnetic pulses to stimulate brain tissue, TMS promotes <a href="https://en.wikipedia.org/wiki/Neuroplasticity" target="_blank" rel="nofollow noopener noreferrer" class="text-primary hover:underline">neuroplasticity</a>—the brain's natural ability to grow new neural pathways and rewire itself for healthy emotional processing. Many patients enjoy durable results that can be sustained long-term, which we discuss in <a href="/is-tms-therapy-permanent" class="text-primary hover:underline">Is TMS Therapy Permanent?</a>.</p>
                             </div>
                         </div>
 
@@ -447,7 +447,7 @@
                             <div class="flex-shrink-0 w-10 h-10 rounded-full bg-green-500 text-white flex items-center justify-center font-bold text-lg shadow-sm">✓</div>
                             <div>
                                 <h3 class="font-bold text-xl text-gray-900 mb-2">Works Alongside Other Treatments</h3>
-                                <p class="text-gray-600">TMS can be combined with psychotherapy or ongoing medication. If you are currently undergoing <a href="medication-management.php" class="text-primary hover:underline">medication management</a>, TMS can act as a catalyst to help lower your pharmaceutical doses under psychiatric supervision.</p>
+                                <p class="text-gray-600">TMS can be combined with psychotherapy or ongoing medication. If you are currently undergoing <a href="/medication-management" class="text-primary hover:underline">medication management</a>, TMS can act as a catalyst to help lower your pharmaceutical doses under psychiatric supervision.</p>
                             </div>
                         </div>
 
@@ -455,7 +455,7 @@
                             <div class="flex-shrink-0 w-10 h-10 rounded-full bg-green-500 text-white flex items-center justify-center font-bold text-lg shadow-sm">✓</div>
                             <div>
                                 <h3 class="font-bold text-xl text-gray-900 mb-2">Widely Covered by Insurance</h3>
-                                <p class="text-gray-600">Most major commercial health insurance carriers, Medicare, and TRICARE provide coverage for TMS therapy when eligibility requirements are met. You can review how to seek approval on our <a href="is-tms-therapy-covered-by-insurance.php" class="text-primary hover:underline">TMS Insurance Coverage</a> page.</p>
+                                <p class="text-gray-600">Most major commercial health insurance carriers, Medicare, and TRICARE provide coverage for TMS therapy when eligibility requirements are met. You can review how to seek approval on our <a href="/is-tms-therapy-covered-by-insurance" class="text-primary hover:underline">TMS Insurance Coverage</a> page.</p>
                             </div>
                         </div>
                     </div>
@@ -473,7 +473,7 @@
                             <div class="flex-shrink-0 w-10 h-10 rounded-full bg-red-500 text-white flex items-center justify-center font-bold text-lg shadow-sm">✗</div>
                             <div>
                                 <h3 class="font-bold text-xl text-gray-900 mb-2">Significant Time Commitment</h3>
-                                <p class="text-gray-600">A typical TMS treatment course requires daily sessions (5 days a week) for 6 to 8 weeks. Commuting to a clinic every weekday represents a major scheduling challenge. Understanding this requirement is crucial, and we discuss the science behind why it is necessary in <a href="why-tms-requires-multiple-sessions.php" class="text-primary hover:underline">Why TMS Requires Multiple Sessions</a>.</p>
+                                <p class="text-gray-600">A typical TMS treatment course requires daily sessions (5 days a week) for 6 to 8 weeks. Commuting to a clinic every weekday represents a major scheduling challenge. Understanding this requirement is crucial, and we discuss the science behind why it is necessary in <a href="/why-tms-requires-multiple-sessions" class="text-primary hover:underline">Why TMS Requires Multiple Sessions</a>.</p>
                             </div>
                         </div>
 
@@ -481,7 +481,7 @@
                             <div class="flex-shrink-0 w-10 h-10 rounded-full bg-red-500 text-white flex items-center justify-center font-bold text-lg shadow-sm">✗</div>
                             <div>
                                 <h3 class="font-bold text-xl text-gray-900 mb-2">Mild Local Discomfort</h3>
-                                <p class="text-gray-600">During the session, the coil produces a rapid tapping sensation on the scalp. Some patients experience mild scalp irritation or a transient headache in the first week as they adjust. For more on managing side effects, see <a href="is-tms-therapy-safe.php" class="text-primary hover:underline">Is TMS Safe?</a>.</p>
+                                <p class="text-gray-600">During the session, the coil produces a rapid tapping sensation on the scalp. Some patients experience mild scalp irritation or a transient headache in the first week as they adjust. For more on managing side effects, see <a href="/is-tms-therapy-safe" class="text-primary hover:underline">Is TMS Safe?</a>.</p>
                             </div>
                         </div>
 
@@ -489,7 +489,7 @@
                             <div class="flex-shrink-0 w-10 h-10 rounded-full bg-red-500 text-white flex items-center justify-center font-bold text-lg shadow-sm">✗</div>
                             <div>
                                 <h3 class="font-bold text-xl text-gray-900 mb-2">Insurance Approval Criteria & Self-Pay Costs</h3>
-                                <p class="text-gray-600">Getting insurance approval requires proving that you have tried and failed multiple antidepressant medications (often 2 to 4) and talk therapy. For self-pay patients, the cost can be high. We outline the financial landscape in our guide, <a href="how-much-does-tms-therapy-cost-in-the-us.php" class="text-primary hover:underline">How Much Does TMS Cost?</a> and on our <a href="insurance-pricing.php" class="text-primary hover:underline">Insurance & Pricing</a> page.</p>
+                                <p class="text-gray-600">Getting insurance approval requires proving that you have tried and failed multiple antidepressant medications (often 2 to 4) and talk therapy. For self-pay patients, the cost can be high. We outline the financial landscape in our guide, <a href="/how-much-does-tms-therapy-cost-in-the-us" class="text-primary hover:underline">How Much Does TMS Cost?</a> and on our <a href="/insurance-pricing" class="text-primary hover:underline">Insurance & Pricing</a> page.</p>
                             </div>
                         </div>
 
@@ -497,7 +497,7 @@
                             <div class="flex-shrink-0 w-10 h-10 rounded-full bg-red-500 text-white flex items-center justify-center font-bold text-lg shadow-sm">✗</div>
                             <div>
                                 <h3 class="font-bold text-xl text-gray-900 mb-2">Exclusion of Metal Implants</h3>
-                                <p class="text-gray-600">Because it uses strong magnets, anyone with ferromagnetic metal implants in or near their head cannot receive TMS. Be sure to check the full list of safety criteria on our <a href="tms-therapy-contraindications.php" class="text-primary hover:underline">TMS Therapy Contraindications</a> page.</p>
+                                <p class="text-gray-600">Because it uses strong magnets, anyone with ferromagnetic metal implants in or near their head cannot receive TMS. Be sure to check the full list of safety criteria on our <a href="/tms-therapy-contraindications" class="text-primary hover:underline">TMS Therapy Contraindications</a> page.</p>
                             </div>
                         </div>
                     </div>
@@ -550,7 +550,7 @@
                     </div>
 
                     <p class="mb-6">
-                        If you've struggled to find an antidepressant that works for you, you're not alone. Our detailed review, <a href="why-tms-works-when-antidepressants-dont.php" class="text-primary hover:underline">Why TMS Works When Antidepressants Don't</a>, explains the neurology behind why electrical and magnetic stimulation succeeds where chemicals fail.
+                        If you've struggled to find an antidepressant that works for you, you're not alone. Our detailed review, <a href="/why-tms-works-when-antidepressants-dont" class="text-primary hover:underline">Why TMS Works When Antidepressants Don't</a>, explains the neurology behind why electrical and magnetic stimulation succeeds where chemicals fail.
                     </p>
                 </section>
 
@@ -561,7 +561,7 @@
                         Many patients are hesitant about brain stimulation therapy because they confuse TMS with **Electroconvulsive Therapy (ECT)**, commonly known as "shock therapy."
                     </p>
                     <p class="mb-6">
-                        In our article, <a href="is-tms-shock-therapy.php" class="text-primary hover:underline">Is TMS Shock Therapy?</a>, we clear up this confusion. While both are brain stimulation techniques, they are fundamentally different:
+                        In our article, <a href="/is-tms-shock-therapy" class="text-primary hover:underline">Is TMS Shock Therapy?</a>, we clear up this confusion. While both are brain stimulation techniques, they are fundamentally different:
                     </p>
                     <ul class="list-disc pl-6 space-y-2 mb-6">
                         <li><strong>Anesthesia:</strong> ECT requires general anesthesia and muscle relaxants. TMS does not require any anesthesia, and you remain awake throughout.</li>
@@ -584,15 +584,15 @@
                             <li>You have tried multiple medications without getting adequate relief.</li>
                             <li>You struggle with medication side effects and want a drug-free approach.</li>
                             <li>You can accommodate a 20-30 minute clinic visit daily for several weeks.</li>
-                            <li>You have health insurance that will cover the procedure (we work with commercial plans, Medicare, and TRICARE; see <a href="does-tricare-cover-tms-therapy.php" class="text-primary hover:underline">TRICARE Cover for TMS</a> and <a href="does-medicaid-cover-tms-therapy.php" class="text-primary hover:underline">Medicaid Cover for TMS</a>).</li>
+                            <li>You have health insurance that will cover the procedure (we work with commercial plans, Medicare, and TRICARE; see <a href="/does-tricare-cover-tms-therapy" class="text-primary hover:underline">TRICARE Cover for TMS</a> and <a href="/does-medicaid-cover-tms-therapy" class="text-primary hover:underline">Medicaid Cover for TMS</a>).</li>
                         </ul>
                     </div>
 
                     <p class="mb-6">
-                        For those looking for a highly customized treatment experience, we also offer <a href="prtms.php" class="text-primary hover:underline">personalized TMS (prTMS)</a>, which uses weekly EEG scans to map your natural brainwave frequency and adjust the stimulation coordinates. You can read more about how it works on our <a href="what-is-prtms.php" class="text-primary hover:underline">What is prTMS?</a> guide.
+                        For those looking for a highly customized treatment experience, we also offer <a href="/prtms" class="text-primary hover:underline">personalized TMS (prTMS)</a>, which uses weekly EEG scans to map your natural brainwave frequency and adjust the stimulation coordinates. You can read more about how it works on our <a href="/what-is-prtms" class="text-primary hover:underline">What is prTMS?</a> guide.
                     </p>
                     <p class="mb-6">
-                        Before initiating treatment, it is important to review details on <a href="is-tms-therapy-worth-it.php" class="text-primary hover:underline">is TMS therapy worth it</a> to make sure it aligns with your expectations.
+                        Before initiating treatment, it is important to review details on <a href="/is-tms-therapy-worth-it" class="text-primary hover:underline">is TMS therapy worth it</a> to make sure it aligns with your expectations.
                     </p>
                 </section>
 
@@ -607,7 +607,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. He is passionate about bringing advanced, evidence-based treatments to the Palm Springs community to help patients achieve lasting mental wellness.
@@ -669,7 +669,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    Most patients begin to notice changes in their mood or energy levels between the second and fourth week of treatment. You can read a week-by-week progression breakdown in our article, <a href="how-long-does-tms-take-to-work-for-depression.php" class="text-primary hover:underline">How Long Does TMS Take to Work?</a>.
+                                    Most patients begin to notice changes in their mood or energy levels between the second and fourth week of treatment. You can read a week-by-week progression breakdown in our article, <a href="/how-long-does-tms-take-to-work-for-depression" class="text-primary hover:underline">How Long Does TMS Take to Work?</a>.
                                 </div>
                             </div>
                         </div>
@@ -685,7 +685,7 @@
                         Ready to weigh the pros and cons for your specific situation? Contact our Palm Springs team for a comprehensive consultation.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Request Consultation
                         </a>
                     </div>
@@ -700,10 +700,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 0% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="is-tms-therapy-worth-it.php" class="block text-black" style="color: black !important;">Is TMS Therapy Worth It?</a>
+                                    <a href="/is-tms-therapy-worth-it" class="block text-black" style="color: black !important;">Is TMS Therapy Worth It?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Read a transparent, evidence-based assessment of the real worth, success rates, and costs of TMS.</p>
-                                <a href="is-tms-therapy-worth-it.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/is-tms-therapy-worth-it" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -714,10 +714,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 50% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="is-tms-therapy-covered-by-insurance.php" class="block text-black" style="color: black !important;">Is TMS Covered by Insurance?</a>
+                                    <a href="/is-tms-therapy-covered-by-insurance" class="block text-black" style="color: black !important;">Is TMS Covered by Insurance?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Learn about insurance approval criteria, commercial carriers, and coverage guidelines.</p>
-                                <a href="is-tms-therapy-covered-by-insurance.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/is-tms-therapy-covered-by-insurance" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -728,10 +728,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 100% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="tms-therapy-contraindications.php" class="block text-black" style="color: black !important;">TMS Therapy Contraindications</a>
+                                    <a href="/tms-therapy-contraindications" class="block text-black" style="color: black !important;">TMS Therapy Contraindications</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">A complete safety screening list of absolute and relative contraindications for TMS.</p>
-                                <a href="tms-therapy-contraindications.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/tms-therapy-contraindications" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

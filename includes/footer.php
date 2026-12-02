@@ -157,7 +157,7 @@
                         <i data-lucide="printer" class="footer-contact-icon"></i>
                         <div>
                             <div class="footer-contact-label">Fax</div>
-                            <a href="tel:760-406-5060" class="footer-contact-value">760-406-5060</a>
+                            <span class="footer-contact-value">760-406-5060</span>
                         </div>
                     </div>
 
@@ -183,23 +183,23 @@
             <div>
                 <h3 class="footer-nav-title">Quick Links</h3>
                 <ul class="footer-nav-list">
-                    <li><a href="index.php" class="footer-nav-link">Home</a></li>
-                    <li><a href="about.php" class="footer-nav-link">About</a></li>
-                    <li><a href="team.php" class="footer-nav-link">Our Team</a></li>
-                    <li><a href="contact-us.php" class="footer-nav-link">Contact</a></li>
-                    <li><a href="areas-we-serve.php" class="footer-nav-link">Areas We Serve</a></li>
-                    <li><a href="tms-therapy-near-me.php" class="footer-nav-link" style="color: #c084fc; font-weight: 600;">TMS Therapy Near Me</a></li>
+                    <li><a href="/" class="footer-nav-link">Home</a></li>
+                    <li><a href="/about" class="footer-nav-link">About</a></li>
+                    <li><a href="/team" class="footer-nav-link">Our Team</a></li>
+                    <li><a href="/contact-us" class="footer-nav-link">Contact</a></li>
+                    <li><a href="/areas-we-serve" class="footer-nav-link">Areas We Serve</a></li>
+                    <li><a href="/tms-therapy-near-me" class="footer-nav-link" style="color: #c084fc; font-weight: 600;">TMS Therapy Near Me</a></li>
                 </ul>
 
                 <h4 class="footer-nav-subtitle">Brain TMS</h4>
                 <ul class="footer-nav-list">
-                    <li><a href="tms-therapy.php" class="footer-nav-link footer-nav-link-secondary">TMS Therapy</a>
+                    <li><a href="/tms-therapy" class="footer-nav-link footer-nav-link-secondary">TMS Therapy</a>
                     </li>
-                    <li><a href="prtms.php" class="footer-nav-link footer-nav-link-secondary">PrTMS</a></li>
-                    <li><a href="brain-mapping.php" class="footer-nav-link footer-nav-link-secondary">Brain
+                    <li><a href="/prtms" class="footer-nav-link footer-nav-link-secondary">PrTMS</a></li>
+                    <li><a href="/brain-mapping" class="footer-nav-link footer-nav-link-secondary">Brain
                             Mapping</a>
                     </li>
-                    <li><a href="medication-management.php"
+                    <li><a href="/medication-management"
                             class="footer-nav-link footer-nav-link-secondary">Medication Management</a></li>
                 </ul>
             </div>
@@ -208,21 +208,21 @@
             <div>
                 <h3 class="footer-nav-title">Conditions We Treat</h3>
                 <ul class="footer-nav-list">
-                    <li><a href="depression.php" class="footer-nav-link">Depression</a></li>
-                    <li><a href="anxiety.php" class="footer-nav-link">Anxiety</a></li>
-                    <li><a href="ocd.php" class="footer-nav-link">OCD</a></li>
-                    <li><a href="ptsd.php" class="footer-nav-link">PTSD</a></li>
-                    <li><a href="womens-mood.php" class="footer-nav-link">Women's Mood</a></li>
+                    <li><a href="/depression" class="footer-nav-link">Depression</a></li>
+                    <li><a href="/anxiety" class="footer-nav-link">Anxiety</a></li>
+                    <li><a href="/ocd" class="footer-nav-link">OCD</a></li>
+                    <li><a href="/ptsd" class="footer-nav-link">PTSD</a></li>
+                    <li><a href="/womens-mood" class="footer-nav-link">Women's Mood</a></li>
                 </ul>
 
                 <h4 class="footer-nav-subtitle">Resources</h4>
                 <ul class="footer-nav-list">
-                    <li><a href="testimonials.php" class="footer-nav-link footer-nav-link-secondary">Testimonials</a>
+                    <li><a href="/testimonials" class="footer-nav-link footer-nav-link-secondary">Testimonials</a>
                     </li>
-                    <li><a href="research.php" class="footer-nav-link footer-nav-link-secondary">Research</a></li>
-                    <li><a href="blog.php" class="footer-nav-link footer-nav-link-secondary">Blog</a></li>
-                    <li><a href="faqs.php" class="footer-nav-link footer-nav-link-secondary">FAQs</a></li>
-                    <li><a href="tms-quiz.php" class="footer-nav-link footer-nav-link-secondary">Take Quiz</a></li>
+                    <li><a href="/research" class="footer-nav-link footer-nav-link-secondary">Research</a></li>
+                    <li><a href="/blog" class="footer-nav-link footer-nav-link-secondary">Blog</a></li>
+                    <li><a href="/faqs" class="footer-nav-link footer-nav-link-secondary">FAQs</a></li>
+                    <li><a href="/tms-quiz" class="footer-nav-link footer-nav-link-secondary">Take Quiz</a></li>
                 </ul>
             </div>
 
@@ -230,8 +230,8 @@
             <div>
                 <h3 class="footer-nav-title">Patient Care</h3>
                 <ul class="footer-nav-list">
-                    <li><a href="affiliations.php" class="footer-nav-link">Affiliations</a></li>
-                    <li><a href="insurance-pricing.php" class="footer-nav-link">Insurance & Pricing</a></li>
+                    <li><a href="/affiliations" class="footer-nav-link">Affiliations</a></li>
+                    <li><a href="/insurance-pricing" class="footer-nav-link">Insurance & Pricing</a></li>
                 </ul>
 
                 <h4 class="footer-nav-subtitle">Sister Practice</h4>
@@ -242,12 +242,12 @@
 
                 <h4 class="footer-nav-subtitle" style="margin-top: 16px;">Legal & Privacy</h4>
                 <ul class="footer-nav-list">
-                    <li><a href="hipaa.php" class="footer-nav-link footer-nav-link-secondary">HIPAA Notice</a></li>
-                    <li><a href="terms-conditions.php" class="footer-nav-link footer-nav-link-secondary">Terms & Conditions</a></li>
-                    <li><a href="privacy-policy.php" class="footer-nav-link footer-nav-link-secondary">Privacy Policy</a></li>
-                    <li><a href="/privacy-policy.php#your-privacy-choices" class="footer-nav-link footer-nav-link-secondary kt-consent-open">Do Not Sell or Share My Personal Information</a></li>
-                    <li><a href="disclaimer.php" class="footer-nav-link footer-nav-link-secondary">Medical Disclaimer</a></li>
-                    <li><a href="refund-policy.php" class="footer-nav-link footer-nav-link-secondary">Refund Policy</a></li>
+                    <li><a href="/hipaa" class="footer-nav-link footer-nav-link-secondary">HIPAA Notice</a></li>
+                    <li><a href="/terms-conditions" class="footer-nav-link footer-nav-link-secondary">Terms & Conditions</a></li>
+                    <li><a href="/privacy-policy" class="footer-nav-link footer-nav-link-secondary">Privacy Policy</a></li>
+                    <li><a href="/privacy-policy#your-privacy-choices" class="footer-nav-link footer-nav-link-secondary kt-consent-open">Do Not Sell or Share My Personal Information</a></li>
+                    <li><a href="/disclaimer" class="footer-nav-link footer-nav-link-secondary">Medical Disclaimer</a></li>
+                    <li><a href="/refund-policy" class="footer-nav-link footer-nav-link-secondary">Refund Policy</a></li>
                 </ul>
             </div>
         </div>
@@ -317,7 +317,7 @@
                 </div>
                 <div class="footer-bottom-right">
                     <span class="certified-text">Board-Certified Psychiatrists</span>
-                    <a href="conditions.php" class="sitemap-link">
+                    <a href="/conditions" class="sitemap-link">
                         All Conditions <i data-lucide="external-link" class="h-3 w-3"></i>
                     </a>
                 </div>

@@ -11,7 +11,7 @@
 
 <!-- Stylesheets -->
 <link rel="stylesheet" href="style9.css">
-<script src="main27.js" defer></script>
+<script src="/main27.js?v=20261203" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-11034311341"></script>
 <script>

@@ -253,9 +253,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Early Signs of Schizophrenia</span>
             </nav>
@@ -288,7 +288,7 @@
                     Understanding the early warning signs, the prodromal phase, and how early intervention can change the trajectory of mental health.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white hover:bg-gray-100 font-bold px-8 py-3 text-lg" style="color: #572670 !important;">
+                    <a href="/contact-us" class="btn bg-white hover:bg-gray-100 font-bold px-8 py-3 text-lg" style="color: #572670 !important;">
                         Schedule Consultation
                     </a>
                 </div>
@@ -317,7 +317,7 @@
                             <button class="toc-button text-gray-600 hover:text-[#572670] transition-colors text-left w-full font-medium" onclick="scrollToSection('faq-schizophrenia')">FAQs</button>
                         </nav>
                         <div class="mt-8 pt-4">
-                            <a href="contact-us.php" class="block w-full text-center py-3 rounded-lg bg-[#572670] text-white font-bold hover:bg-[#451d59] transition-colors">
+                            <a href="/contact-us" class="block w-full text-center py-3 rounded-lg bg-[#572670] text-white font-bold hover:bg-[#451d59] transition-colors">
                                 Book Consultation
                             </a>
                         </div>
@@ -340,7 +340,7 @@
                         Understanding the first signs of schizophrenia can make a life-changing difference. Early recognition leads to earlier support, better outcomes, and reduced long-term disruption.
                     </p>
                     <p class="text-gray-700">
-                        At <a href="index.php" class="text-primary hover:underline font-bold">Karma TMS</a>, we work with individuals and families across <a href="palm-springs.php" class="text-primary hover:underline">Palm Springs</a>, <a href="twentynine-palms.php" class="text-primary hover:underline">29 Palms</a>, and <a href="rancho-mirage.php" class="text-primary hover:underline">Rancho Mirage, CA</a>, who are navigating complex mental health conditions. 
+                        At <a href="/" class="text-primary hover:underline font-bold">Karma TMS</a>, we work with individuals and families across <a href="/palm-springs" class="text-primary hover:underline">Palm Springs</a>, <a href="/twentynine-palms" class="text-primary hover:underline">29 Palms</a>, and <a href="/rancho-mirage" class="text-primary hover:underline">Rancho Mirage, CA</a>, who are navigating complex mental health conditions. 
                     </p>
                     <p class="mb-4 text-gray-900 font-semibold">This guide will walk you through:</p>
                     <ul class="list-disc pl-6 space-y-2 text-gray-700">
@@ -380,8 +380,8 @@
                     </p>
                     <p class="mb-4">During this time, symptoms can look like:</p>
                     <ul class="list-disc pl-6 space-y-2 text-gray-700 mb-6">
-                        <li><a href="depression.php" class="text-primary hover:underline">Depression</a></li>
-                        <li><a href="anxiety.php" class="text-primary hover:underline">Anxiety</a></li>
+                        <li><a href="/depression" class="text-primary hover:underline">Depression</a></li>
+                        <li><a href="/anxiety" class="text-primary hover:underline">Anxiety</a></li>
                         <li>Social withdrawal</li>
                         <li>Academic or work decline</li>
                         <li>Personality changes</li>
@@ -623,7 +623,7 @@
                         <div>
                             <h3 class="text-xl font-bold text-gray-900 mb-2">4. TMS Therapy (Adjunct Option)</h3>
                             <p class="text-gray-700 mb-2">
-                                While <a href="tms-therapy.php" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a> is most widely known for depression treatment, emerging research suggests it may help with certain schizophrenia symptoms, particularly negative symptoms and treatment-resistant depression that often coexists.
+                                While <a href="/tms-therapy" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a> is most widely known for depression treatment, emerging research suggests it may help with certain schizophrenia symptoms, particularly negative symptoms and treatment-resistant depression that often coexists.
                             </p>
                             <p class="text-gray-700">
                                 At Karma TMS, serving Palm Springs, 29 Palms, and Rancho Mirage, we focus on evidence-based, non-invasive brain stimulation therapies that support complex mental health conditions. TMS is:
@@ -812,7 +812,7 @@
                         If you’re ready to learn more about treatment options or schedule a consultation, reach out to Karma TMS today.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white hover:bg-gray-100 font-semibold px-8 py-3" style="color: #572670 !important;">
+                        <a href="/contact-us" class="btn bg-white hover:bg-gray-100 font-semibold px-8 py-3" style="color: #572670 !important;">
                             Contact Karma TMS
                         </a>
                     </div>
@@ -830,12 +830,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="can-you-get-disability-for-depression.php" class="block text-black" style="color: #000000 !important;">Can You Get Disability for Depression?</a>
+                                    <a href="/can-you-get-disability-for-depression" class="block text-black" style="color: #000000 !important;">Can You Get Disability for Depression?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Understand the criteria and process for disability benefits.
                                 </p>
-                                <a href="can-you-get-disability-for-depression.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/can-you-get-disability-for-depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -846,12 +846,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="does-tms-therapy-work-for-anxiety.php" class="block text-black" style="color: #000000 !important;">Does TMS Therapy Work for Anxiety?</a>
+                                    <a href="/does-tms-therapy-work-for-anxiety" class="block text-black" style="color: #000000 !important;">Does TMS Therapy Work for Anxiety?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Explore how TMS can help alleviate anxiety symptoms.
                                 </p>
-                                <a href="does-tms-therapy-work-for-anxiety.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/does-tms-therapy-work-for-anxiety" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -862,12 +862,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="is-tms-therapy-permanent.php" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Permanent?</a>
+                                    <a href="/is-tms-therapy-permanent" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Permanent?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Learn about the longevity of TMS treatment results.
                                 </p>
-                                <a href="is-tms-therapy-permanent.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/is-tms-therapy-permanent" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                     </div>

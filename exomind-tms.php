@@ -59,7 +59,7 @@
                 Experience a refreshing approach to mental and emotional health. Advanced, drug-free ExoTMS&trade; technology designed to support mental wellbeing and revitalize your intellectual health in a calming environment.
             </p>
             <div class="flex flex-col sm:flex-row justify-center gap-4">
-                <a href="contact-us.php" class="px-6 py-3 rounded-md bg-white text-brand-900 font-semibold hover:bg-gray-50 transition shadow-sm flex items-center justify-center gap-2">
+                <a href="/contact-us" class="px-6 py-3 rounded-md bg-white text-brand-900 font-semibold hover:bg-gray-50 transition shadow-sm flex items-center justify-center gap-2">
                     Book a Consultation
                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </a>
@@ -162,7 +162,7 @@
                         </li>
                     </ul>
                     
-                    <a href="contact-us.php" class="inline-flex items-center gap-2 px-6 py-3 bg-brand-600 text-white rounded-md font-semibold hover:bg-brand-900 transition shadow-sm">
+                    <a href="/contact-us" class="inline-flex items-center gap-2 px-6 py-3 bg-brand-600 text-white rounded-md font-semibold hover:bg-brand-900 transition shadow-sm">
                         Start Rebalancing
                         <i data-lucide="arrow-right" class="w-4 h-4"></i>
                     </a>
@@ -258,7 +258,7 @@
                         </div>
                         
                         <div>
-                            <a href="rancho-mirage.php" class="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 text-gray-700 rounded-md font-semibold hover:bg-gray-50 transition">
+                            <a href="/rancho-mirage" class="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 text-gray-700 rounded-md font-semibold hover:bg-gray-50 transition">
                                 Get Directions <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
                             </a>
                         </div>
@@ -287,7 +287,7 @@
             <div class="text-center mt-12 bg-gray-50 rounded-xl p-8 border border-gray-100">
                 <h3 class="text-xl font-bold text-gray-900 mb-2">Still have questions?</h3>
                 <p class="text-gray-600 text-sm mb-6">Our dedicated team is ready to provide personalized answers.</p>
-                <a href="contact-us.php" class="inline-flex items-center gap-2 px-6 py-2 bg-brand-600 text-white rounded-md font-semibold hover:bg-brand-900 transition">
+                <a href="/contact-us" class="inline-flex items-center gap-2 px-6 py-2 bg-brand-600 text-white rounded-md font-semibold hover:bg-brand-900 transition">
                     Ask Our Team <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </a>
             </div>
@@ -367,7 +367,7 @@
             </div>
             
             <div class="text-center mt-12 fade-in-up">
-                <a href="testimonials.php" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
+                <a href="/testimonials" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
                     View All Testimonials
                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </a>
@@ -385,10 +385,10 @@
                 Unlock the full potential of your cognitive fitness with a scientifically proven approach to mental wellness.
             </p>
             <div class="flex flex-col sm:flex-row justify-center gap-4">
-                <a href="contact-us.php" class="px-8 py-3 rounded-md bg-white text-brand-900 font-bold hover:bg-gray-100 transition shadow-sm">
+                <a href="/contact-us" class="px-8 py-3 rounded-md bg-white text-brand-900 font-bold hover:bg-gray-100 transition shadow-sm">
                     Get in Touch
                 </a>
-                <a href="tms-therapy.php" class="px-8 py-3 rounded-md bg-transparent border border-white/30 text-white font-bold hover:bg-white/10 transition">
+                <a href="/tms-therapy" class="px-8 py-3 rounded-md bg-transparent border border-white/30 text-white font-bold hover:bg-white/10 transition">
                     Explore ExoMind
                 </a>
             </div>
@@ -405,7 +405,7 @@
             },
             {
                 question: 'Is Exomind TMS covered by insurance?',
-                answer: 'Yes! TMS therapy is FDA-cleared and covered by most major insurance plans, including Medicare, for the treatment of Major Depressive Disorder (MDD). Our team will verify your benefits to maximize coverage.<br><br><a href="insurance-pricing.php" class="text-brand-600 font-medium hover:underline">View Insurance Information &rarr;</a>'
+                answer: 'Yes! TMS therapy is FDA-cleared and covered by most major insurance plans, including Medicare, for the treatment of Major Depressive Disorder (MDD). Our team will verify your benefits to maximize coverage.<br><br><a href="/insurance-pricing" class="text-brand-600 font-medium hover:underline">View Insurance Information &rarr;</a>'
             },
             {
                 question: 'How long does treatment take?',
@@ -413,7 +413,7 @@
             },
             {
                 question: 'What conditions does Exomind treat?',
-                answer: 'Exomind TMS is FDA-cleared for Major Depressive Disorder and has shown promising results for treatment-resistant depression, brain fog, burnout, anxiety, and cognitive optimization.<br><br><a href="conditions.php" class="text-brand-600 font-medium hover:underline">View All Conditions &rarr;</a>'
+                answer: 'Exomind TMS is FDA-cleared for Major Depressive Disorder and has shown promising results for treatment-resistant depression, brain fog, burnout, anxiety, and cognitive optimization.<br><br><a href="/conditions" class="text-brand-600 font-medium hover:underline">View All Conditions &rarr;</a>'
             },
             {
                 question: 'How does it work technically?',

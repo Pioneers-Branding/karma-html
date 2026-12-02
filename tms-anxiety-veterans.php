@@ -262,7 +262,7 @@
       "dateModified": "2024-05-15",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/tms-anxiety-veterans"
+        "@id": "https://www.karmatms.com/blog/tms-anxiety-veterans"
       }
     }
     </script>
@@ -275,9 +275,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 40px;"> 
         <div class="container mx-auto px-4 py-4">
             <nav class="flex items-center text-sm text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">TMS for Anxiety in Veterans</span>
             </nav>
@@ -310,7 +310,7 @@
                     Exploring safe, non-invasive, and effective alternatives for veterans who haven't found relief with traditional anxiety medications.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Get Support
                     </a>
                 </div>
@@ -360,7 +360,7 @@
                                 </button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center font-bold">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center font-bold">
                                     Schedule Consultation
                                 </a>
                             </div>
@@ -377,10 +377,10 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-lg leading-relaxed text-gray-700 mb-6">
-                        Anxiety disorders affect millions of veterans and can manifest as standalone conditions, separate from <a href="ptsd.php" class="text-primary hover:underline">Post-Traumatic Stress Disorder (PTSD)</a>. While veteran mental health is often associated exclusively with combat-related PTSD, anxiety can arise independently due to the high-stress nature of military service, the difficult transition back to civilian life, and ongoing readjustment challenges.
+                        Anxiety disorders affect millions of veterans and can manifest as standalone conditions, separate from <a href="/ptsd" class="text-primary hover:underline">Post-Traumatic Stress Disorder (PTSD)</a>. While veteran mental health is often associated exclusively with combat-related PTSD, anxiety can arise independently due to the high-stress nature of military service, the difficult transition back to civilian life, and ongoing readjustment challenges.
                     </p>
                     <p class="text-lg leading-relaxed text-gray-700">
-                        For veterans who have not found relief through conventional treatments like SSRIs or talk therapy, <a href="tms-therapy.php" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a> presents a promising alternative. By directly regulating the brain's anxiety centers without the systemic side effects often associated with medication, TMS offers a new path to peace of mind.
+                        For veterans who have not found relief through conventional treatments like SSRIs or talk therapy, <a href="/tms-therapy" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a> presents a promising alternative. By directly regulating the brain's anxiety centers without the systemic side effects often associated with medication, TMS offers a new path to peace of mind.
                     </p>
                 </div>
 
@@ -395,28 +395,28 @@
                             <li class="flex items-start gap-3">
                                 <i data-lucide="check-circle-2" class="w-6 h-6 text-primary flex-shrink-0 mt-1"></i>
                                 <div>
-                                    <a href="anxiety.php" class="text-gray-900 block mb-1 font-bold hover:text-primary transition-colors">Generalized Anxiety Disorder (GAD)</a>
+                                    <a href="/anxiety" class="text-gray-900 block mb-1 font-bold hover:text-primary transition-colors">Generalized Anxiety Disorder (GAD)</a>
                                     <span class="text-gray-700">Characterized by persistent and excessive worry about various aspects of life, including health, finances, work, and family, often interfering with sleep and concentration.</span>
                                 </div>
                             </li>
                             <li class="flex items-start gap-3">
                                 <i data-lucide="check-circle-2" class="w-6 h-6 text-primary flex-shrink-0 mt-1"></i>
                                 <div>
-                                    <a href="anxiety.php" class="text-gray-900 block mb-1 font-bold hover:text-primary transition-colors">Panic Disorder</a>
+                                    <a href="/anxiety" class="text-gray-900 block mb-1 font-bold hover:text-primary transition-colors">Panic Disorder</a>
                                     <span class="text-gray-700">Involves recurrent, unexpected panic attacks accompanied by intense physical symptoms (racing heart, sweating) and a debilitating fear of future attacks.</span>
                                 </div>
                             </li>
                             <li class="flex items-start gap-3">
                                 <i data-lucide="check-circle-2" class="w-6 h-6 text-primary flex-shrink-0 mt-1"></i>
                                 <div>
-                                    <a href="anxiety.php" class="text-gray-900 block mb-1 font-bold hover:text-primary transition-colors">Social Anxiety Disorder</a>
+                                    <a href="/anxiety" class="text-gray-900 block mb-1 font-bold hover:text-primary transition-colors">Social Anxiety Disorder</a>
                                     <span class="text-gray-700">Marked by an intense fear of social situations or judgment, which is particularly common during the complex adjustment from military culture to civilian society.</span>
                                 </div>
                             </li>
                             <li class="flex items-start gap-3">
                                 <i data-lucide="check-circle-2" class="w-6 h-6 text-primary flex-shrink-0 mt-1"></i>
                                 <div>
-                                    <a href="anxiety.php" class="text-gray-900 block mb-1 font-bold hover:text-primary transition-colors">Specific Phobias</a>
+                                    <a href="/anxiety" class="text-gray-900 block mb-1 font-bold hover:text-primary transition-colors">Specific Phobias</a>
                                     <span class="text-gray-700">Intense fear of particular objects or situations (e.g., crowds, loud noises), which may have developed or worsened during service.</span>
                                 </div>
                             </li>
@@ -845,10 +845,10 @@
                         We Are Here to Help
                     </h3>
                     <p class="text-lg mb-8 text-white/90 max-w-2xl mx-auto">
-                        If you or a loved one needs professional mental health support, including advanced treatments like TMS therapy, <a href="contact-us.php" class="text-white hover:underline font-bold">contact Karma TMS</a> today.
+                        If you or a loved one needs professional mental health support, including advanced treatments like TMS therapy, <a href="/contact-us" class="text-white hover:underline font-bold">contact Karma TMS</a> today.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Consultation
                         </a>
                     </div>
@@ -864,10 +864,10 @@
                                 alt="Tech And Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="tech-mental-health-impact.php" class="block text-black" style="color: black !important;">Tech And Mental Health</a>
+                                    <a href="/tech-mental-health-impact" class="block text-black" style="color: black !important;">Tech And Mental Health</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Understanding the impact of technology on mental wellbeing.</p>
-                                <a href="tech-mental-health-impact.php" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
+                                <a href="/tech-mental-health-impact" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-3 h-3 ml-1"></i>
                                 </a>
                             </div>
@@ -879,10 +879,10 @@
                                 alt="Social Media and Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="social-media-mental-wellbeing.php" class="block text-black" style="color: black !important;">Social Media & Wellbeing</a>
+                                    <a href="/social-media-mental-wellbeing" class="block text-black" style="color: black !important;">Social Media & Wellbeing</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">How social habits impact your mental health.</p>
-                                <a href="social-media-mental-wellbeing.php" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
+                                <a href="/social-media-mental-wellbeing" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-3 h-3 ml-1"></i>
                                 </a>
                             </div>
@@ -894,10 +894,10 @@
                                 alt="Managing Anxiety Triggers" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="managing-anxiety-triggers.php" class="block text-black" style="color: black !important;">Managing Anxiety Triggers</a>
+                                    <a href="/anxiety" class="block text-black" style="color: black !important;">Managing Anxiety Triggers</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Practical strategies for daily anxiety management.</p>
-                                <a href="managing-anxiety-triggers.php" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
+                                <a href="/anxiety" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-3 h-3 ml-1"></i>
                                 </a>
                             </div>

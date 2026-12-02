@@ -97,7 +97,7 @@
                     <a href="tel:760-760-5675" class="btn-cta-primary">
                         <i data-lucide="phone" class="btn-icon"></i> Call Now: 760-760-5675
                     </a>
-                    <a href="contact-us.php" class="btn-cta-outline-refined">
+                    <a href="/contact-us" class="btn-cta-outline-refined">
                         <i data-lucide="building-2" class="btn-icon"></i> Book Consultation
                     </a>
                 </div>

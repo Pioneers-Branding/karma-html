@@ -25,7 +25,7 @@
       "@type": "BlogPosting",
       "headline": "Does PTSD Cause Memory Loss? What to Know",
       "description": "Learn how PTSD may affect memory and explore treatment options with Karma TMS in Palm Springs, Rancho Mirage, and 29 Palms, CA.",
-      "image": "https://karmatms.com/images/blog/does-ptsd-cause-memory-loss-thumb.jpg",
+      "image": "https://www.karmatms.com/images/blog/does-ptsd-cause-memory-loss-thumb.jpg",
       "author": {
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
@@ -40,14 +40,14 @@
         "name": "Karma TMS",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://karmatms.com/assets/images/img-135947b0fa55.png"
+          "url": "https://www.karmatms.com/assets/images/img-135947b0fa55.png"
         }
       },
       "datePublished": "2026-10-19",
       "dateModified": "2026-10-19",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/does-ptsd-cause-memory-loss.php"
+        "@id": "https://www.karmatms.com/does-ptsd-cause-memory-loss"
       }
     }
     </script>
@@ -224,9 +224,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Does PTSD Cause Memory Loss?</span>
             </nav>
@@ -259,7 +259,7 @@
                     Understand the neurobiological link between trauma and memory impairment, why short-term memory suffers, and how advanced neuromodulation restores cognitive clarity.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -290,7 +290,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">Frequently Asked Questions</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -312,10 +312,10 @@
                         When people experience psychological trauma, they frequently ask: <strong>does PTSD cause memory loss?</strong> If you or someone you care about has survived combat, severe accidents, physical assault, prolonged emotional abuse, or medical trauma, you may have noticed troubling cognitive changes. You might forget where you placed your car keys, lose track of conversations mid-sentence, struggle to recall crucial work deadlines, or realize that large blocks of time around the traumatic event are completely missing from your conscious recall.
                     </p>
                     <p class="text-gray-700">
-                        These cognitive disruptions are not personal failings, signs of early-onset dementia, or a lack of effort. In psychiatric medicine, we know that <a href="ptsd.php" class="text-primary hover:underline">post-traumatic stress disorder (PTSD)</a> is a profound neurobiological condition that physically changes the architecture of your brain. The neurochemical floodwaters of traumatic stress fundamentally alter the circuits that encode, store, and retrieve memories.
+                        These cognitive disruptions are not personal failings, signs of early-onset dementia, or a lack of effort. In psychiatric medicine, we know that <a href="/ptsd" class="text-primary hover:underline">post-traumatic stress disorder (PTSD)</a> is a profound neurobiological condition that physically changes the architecture of your brain. The neurochemical floodwaters of traumatic stress fundamentally alter the circuits that encode, store, and retrieve memories.
                     </p>
                     <p class="text-gray-700">
-                        According to medical consensus outlined by major health organizations and documented on <a href="https://en.wikipedia.org/wiki/Post-traumatic_stress_disorder" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline font-medium">Wikipedia's Post-traumatic stress disorder clinical overview</a>, cognitive dysfunctions—specifically memory lapses, attention deficits, and memory fragmentation—are primary diagnostic and physiological indicators of the disorder. In this physician-guided guide, <a href="about.php" class="text-primary hover:underline">Dr. Keerthy Sunder</a> and the clinical neuropsychiatric team at <a href="index.php" class="text-primary hover:underline">Karma TMS</a> break down why trauma causes memory loss, how chronic stress hormones reshape the hippocampus, and how innovative therapies like <a href="tms-therapy.php" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a> help patients in Palm Springs, Rancho Mirage, and Twentynine Palms reclaim cognitive function.
+                        According to medical consensus outlined by major health organizations and documented on <a href="https://en.wikipedia.org/wiki/Post-traumatic_stress_disorder" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline font-medium">Wikipedia's Post-traumatic stress disorder clinical overview</a>, cognitive dysfunctions—specifically memory lapses, attention deficits, and memory fragmentation—are primary diagnostic and physiological indicators of the disorder. In this physician-guided guide, <a href="/about" class="text-primary hover:underline">Dr. Keerthy Sunder</a> and the clinical neuropsychiatric team at <a href="/" class="text-primary hover:underline">Karma TMS</a> break down why trauma causes memory loss, how chronic stress hormones reshape the hippocampus, and how innovative therapies like <a href="/tms-therapy" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a> help patients in Palm Springs, Rancho Mirage, and Twentynine Palms reclaim cognitive function.
                     </p>
                 </div>
 
@@ -394,7 +394,7 @@
                     </div>
 
                     <p class="mb-6">
-                        When this crucial triad falls out of synchrony, the brain stops processing reality cohesively. In our clinical work with veterans, first responders, and trauma survivors at our <a href="ptsd-treatment-palm-springs.php" class="text-primary hover:underline">Palm Springs PTSD clinic</a>, quantitative EEG (qEEG) <a href="brain-mapping.php" class="text-primary hover:underline">brain mapping</a> frequently shows these exact dysregulated connectivity patterns across prefrontal and limbic networks.
+                        When this crucial triad falls out of synchrony, the brain stops processing reality cohesively. In our clinical work with veterans, first responders, and trauma survivors at our <a href="/ptsd-treatment-palm-springs" class="text-primary hover:underline">Palm Springs PTSD clinic</a>, quantitative EEG (qEEG) <a href="/brain-mapping" class="text-primary hover:underline">brain mapping</a> frequently shows these exact dysregulated connectivity patterns across prefrontal and limbic networks.
                     </p>
                 </section>
 
@@ -446,7 +446,7 @@
                     </div>
 
                     <p class="mb-6">
-                        If you have been experiencing these symptoms alongside anxiety, hypervigilance, or depression, it is crucial to understand that your brain is actively compensating for trauma. For an in-depth look at how veterans manage these intersecting symptoms, explore our article on <a href="understanding-ptsd-veterans.php" class="text-primary hover:underline">understanding PTSD in military veterans</a> and our specialized <a href="tms-anxiety-veterans.php" class="text-primary hover:underline">veteran anxiety and PTSD treatment resources</a>.
+                        If you have been experiencing these symptoms alongside anxiety, hypervigilance, or depression, it is crucial to understand that your brain is actively compensating for trauma. For an in-depth look at how veterans manage these intersecting symptoms, explore our article on <a href="/understanding-ptsd-veterans" class="text-primary hover:underline">understanding PTSD in military veterans</a> and our specialized <a href="/tms-anxiety-veterans" class="text-primary hover:underline">veteran anxiety and PTSD treatment resources</a>.
                     </p>
                 </section>
 
@@ -486,7 +486,7 @@
                             </p>
                         </div>
                         <div class="flex-shrink-0">
-                            <a href="contact-us.php" class="btn font-bold px-6 py-3 shadow-md transition-all inline-block" style="background-color: #ffffff !important; color: #572670 !important; border-radius: 0.5rem; text-decoration: none;">
+                            <a href="/contact-us" class="btn font-bold px-6 py-3 shadow-md transition-all inline-block" style="background-color: #ffffff !important; color: #572670 !important; border-radius: 0.5rem; text-decoration: none;">
                                 Schedule Confidential Assessment
                             </a>
                         </div>
@@ -517,7 +517,7 @@
                         </li>
                     </ul>
                     <p class="mb-6">
-                        When PTSD co-occurs with clinical depression or generalized anxiety, these neurochemical strains multiply. To learn more about how mood disorders interface with brain chemistry, see our analysis on <a href="depression.php" class="text-primary hover:underline">depression treatment pathways</a> and <a href="anxiety.php" class="text-primary hover:underline">comprehensive anxiety care</a>.
+                        When PTSD co-occurs with clinical depression or generalized anxiety, these neurochemical strains multiply. To learn more about how mood disorders interface with brain chemistry, see our analysis on <a href="/depression" class="text-primary hover:underline">depression treatment pathways</a> and <a href="/anxiety" class="text-primary hover:underline">comprehensive anxiety care</a>.
                     </p>
                 </section>
 
@@ -571,7 +571,7 @@
 
                     <h3 class="text-2xl font-bold text-gray-900 mb-4">1. Transcranial Magnetic Stimulation (TMS) &amp; PrTMS</h3>
                     <p class="mb-4">
-                        For individuals whose symptoms have not responded adequately to standard medications, <a href="tms-therapy.php" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a> offers a breakthrough non-invasive solution. TMS uses highly focused, MRI-strength magnetic pulses to stimulate neurons in specific regions of the cerebral cortex—most notably the dorsolateral prefrontal cortex (dlPFC).
+                        For individuals whose symptoms have not responded adequately to standard medications, <a href="/tms-therapy" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a> offers a breakthrough non-invasive solution. TMS uses highly focused, MRI-strength magnetic pulses to stimulate neurons in specific regions of the cerebral cortex—most notably the dorsolateral prefrontal cortex (dlPFC).
                     </p>
                     <p class="mb-4">
                         How does TMS specifically improve memory in trauma patients?
@@ -584,10 +584,10 @@
                             <strong>Enhancing Neuroplasticity:</strong> Repetitive magnetic stimulation triggers long-term potentiation (LTP), encouraging synaptogenesis, strengthening synaptic connections, and boosting BDNF levels.
                         </li>
                         <li>
-                            <strong>Improving Brain Wave Coherence:</strong> At Karma TMS, we also utilize <a href="prtms.php" class="text-primary hover:underline">Personalized repetitive TMS (PrTMS)</a>, which uses individualized qEEG brain maps to deliver customized frequencies tailored to each patient’s unique brain wave profile.
+                            <strong>Improving Brain Wave Coherence:</strong> At Karma TMS, we also utilize <a href="/prtms" class="text-primary hover:underline">Personalized repetitive TMS (PrTMS)</a>, which uses individualized qEEG brain maps to deliver customized frequencies tailored to each patient’s unique brain wave profile.
                         </li>
                         <li>
-                            <strong>Non-Invasive with Zero Cognitive Side Effects:</strong> Unlike Electroconvulsive Therapy (ECT), which induces seizures and carries significant risks of memory amnesia, TMS is completely non-invasive, requires no sedation, and actually improves memory and cognitive clarity. Learn more about the pristine safety record of this treatment in our comprehensive analysis of <a href="how-safe-is-tms-for-depression-treatment.php" class="text-primary hover:underline">how safe TMS is for mood and trauma disorders</a>.
+                            <strong>Non-Invasive with Zero Cognitive Side Effects:</strong> Unlike Electroconvulsive Therapy (ECT), which induces seizures and carries significant risks of memory amnesia, TMS is completely non-invasive, requires no sedation, and actually improves memory and cognitive clarity. Learn more about the pristine safety record of this treatment in our comprehensive analysis of <a href="/how-safe-is-tms-for-depression-treatment" class="text-primary hover:underline">how safe TMS is for mood and trauma disorders</a>.
                         </li>
                     </ul>
 
@@ -609,7 +609,7 @@
 
                     <h3 class="text-2xl font-bold text-gray-900 mb-4">3. Integrative Lifestyle Neuroprotection</h3>
                     <p class="mb-6">
-                        Physical brain healing is amplified by daily neuroprotective habits. Prioritizing consistent 7–9 hour sleep schedules, adopting an anti-inflammatory Mediterranean-style nutrition plan rich in omega-3 fatty acids, engaging in daily aerobic exercise to stimulate hippocampal neurogenesis, and practicing mindfulness meditation all provide the foundational biochemistry needed for memory recovery. To discover how brain stimulation interacts with lifestyle neurobiology, read our guide on <a href="your-brain-on-tms.php" class="text-primary hover:underline">what happens to your brain during TMS therapy</a>.
+                        Physical brain healing is amplified by daily neuroprotective habits. Prioritizing consistent 7–9 hour sleep schedules, adopting an anti-inflammatory Mediterranean-style nutrition plan rich in omega-3 fatty acids, engaging in daily aerobic exercise to stimulate hippocampal neurogenesis, and practicing mindfulness meditation all provide the foundational biochemistry needed for memory recovery. To discover how brain stimulation interacts with lifestyle neurobiology, read our guide on <a href="/your-brain-on-tms" class="text-primary hover:underline">what happens to your brain during TMS therapy</a>.
                     </p>
                 </section>
 
@@ -620,7 +620,7 @@
                         Living with PTSD-related memory loss can make work, family responsibilities, and everyday life feel overwhelming. However, compassionate, world-class psychiatric care is available close to home.
                     </p>
                     <p class="mb-6">
-                        Under the leadership of <a href="about.php" class="text-primary hover:underline">Dr. Keerthy Sunder</a>, an internationally recognized psychiatrist and neuromodulation expert, <a href="index.php" class="text-primary hover:underline">Karma TMS</a> provides comprehensive psychiatric evaluations, qEEG brain mapping, medication management, and advanced PrTMS therapy across three state-of-the-art Southern California clinics:
+                        Under the leadership of <a href="/about" class="text-primary hover:underline">Dr. Keerthy Sunder</a>, an internationally recognized psychiatrist and neuromodulation expert, <a href="/" class="text-primary hover:underline">Karma TMS</a> provides comprehensive psychiatric evaluations, qEEG brain mapping, medication management, and advanced PrTMS therapy across three state-of-the-art Southern California clinics:
                     </p>
 
                     <div class="grid md:grid-cols-3 gap-6 mb-8">
@@ -629,7 +629,7 @@
                                 <h3 class="text-lg font-bold text-primary mb-2">Personalized Neuromodulation Center</h3>
                                 <p class="text-sm text-gray-600 mb-4">Serving Palm Springs, Cathedral City, Desert Hot Springs, and surrounding communities with private, patient-centered neuromodulation.</p>
                             </div>
-                            <a href="ptsd-treatment-palm-springs.php" class="text-primary font-semibold text-sm hover:underline flex items-center gap-1">
+                            <a href="/ptsd-treatment-palm-springs" class="text-primary font-semibold text-sm hover:underline flex items-center gap-1">
                                 Palm Springs PTSD Care <i data-lucide="arrow-right" class="w-4 h-4"></i>
                             </a>
                         </div>
@@ -638,7 +638,7 @@
                                 <h3 class="text-lg font-bold text-primary mb-2">Advanced Psychiatric &amp; Cognitive Evaluations</h3>
                                 <p class="text-sm text-gray-600 mb-4">Conveniently located for residents of Rancho Mirage, Palm Desert, Indian Wells, and La Quinta seeking cutting-edge mental health solutions.</p>
                             </div>
-                            <a href="ptsd-treatment-rancho-mirage.php" class="text-primary font-semibold text-sm hover:underline flex items-center gap-1">
+                            <a href="/ptsd-treatment-rancho-mirage" class="text-primary font-semibold text-sm hover:underline flex items-center gap-1">
                                 Rancho Mirage PTSD Care <i data-lucide="arrow-right" class="w-4 h-4"></i>
                             </a>
                         </div>
@@ -647,7 +647,7 @@
                                 <h3 class="text-lg font-bold text-primary mb-2">Specialized Veteran &amp; First Responder Support</h3>
                                 <p class="text-sm text-gray-600 mb-4">Dedicated trauma and veteran mental health support serving MCAGCC 29 Palms, Yucca Valley, Joshua Tree, and Morongo Basin.</p>
                             </div>
-                            <a href="ptsd-treatment-twentynine-palms.php" class="text-primary font-semibold text-sm hover:underline flex items-center gap-1">
+                            <a href="/ptsd-treatment-twentynine-palms" class="text-primary font-semibold text-sm hover:underline flex items-center gap-1">
                                 29 Palms PTSD Care <i data-lucide="arrow-right" class="w-4 h-4"></i>
                             </a>
                         </div>
@@ -686,7 +686,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | Karma TMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist, neuromodulation specialist, and medical director of Karma TMS. With decades of clinical experience in integrative psychiatry, trauma recovery, and repetitive Transcranial Magnetic Stimulation (rTMS), Dr. Sunder is dedicated to helping patients overcome trauma-induced cognitive fog, PTSD, and treatment-resistant mood disorders throughout Palm Springs, Rancho Mirage, and the High Desert.
@@ -799,7 +799,7 @@
                         You do not have to live in the fog of traumatic stress. Dr. Keerthy Sunder and the specialized team at Karma TMS provide personalized, evidence-based care in Palm Springs, Rancho Mirage, and 29 Palms.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn font-semibold px-8 py-3 inline-block" style="background-color: #ffffff !important; color: #572670 !important; border-radius: 0.5rem; text-decoration: none;">
+                        <a href="/contact-us" class="btn font-semibold px-8 py-3 inline-block" style="background-color: #ffffff !important; color: #572670 !important; border-radius: 0.5rem; text-decoration: none;">
                             Schedule Free Consultation
                         </a>
                         <a href="tel:7605484838" class="btn bg-white/10 hover:bg-white/20 text-white font-semibold px-8 py-3 inline-flex items-center justify-center gap-2" style="border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 0.5rem; text-decoration: none;">
@@ -819,10 +819,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="understanding-ptsd-veterans.php" class="block text-black hover:text-primary transition-colors">Understanding PTSD in Veterans</a>
+                                    <a href="/understanding-ptsd-veterans" class="block text-black hover:text-primary transition-colors">Understanding PTSD in Veterans</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Explore the complexities of PTSD in military veterans, its impact on the brain, and how innovative therapies bring lasting relief.</p>
-                                <a href="understanding-ptsd-veterans.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/understanding-ptsd-veterans" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -832,10 +832,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="how-to-help-veterans-ptsd.php" class="block text-black hover:text-primary transition-colors">How to Help Veterans with PTSD</a>
+                                    <a href="/how-to-help-veterans-ptsd" class="block text-black hover:text-primary transition-colors">How to Help Veterans with PTSD</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Discover practical, trauma-informed strategies to support loved ones coping with PTSD, intrusive triggers, and emotional exhaustion.</p>
-                                <a href="how-to-help-veterans-ptsd.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/how-to-help-veterans-ptsd" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -845,10 +845,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="tms-anxiety-veterans.php" class="block text-black hover:text-primary transition-colors">TMS for Anxiety &amp; PTSD in Veterans</a>
+                                    <a href="/tms-anxiety-veterans" class="block text-black hover:text-primary transition-colors">TMS for Anxiety &amp; PTSD in Veterans</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Learn how advanced non-invasive neuromodulation calms amygdala hyperarousal and restores brain regulation in veterans and trauma survivors.</p>
-                                <a href="tms-anxiety-veterans.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/tms-anxiety-veterans" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 

@@ -40,11 +40,11 @@
                     medical publications for our innovative approach to mental health treatment.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="research.php" class="bm-hero-btn" style="background-color: #572670;">
+                    <a href="/research" class="bm-hero-btn" style="background-color: #572670;">
                         <i data-lucide="book-open" class="w-5 h-5 mr-2"></i>
                         View Publications
                     </a>
-                    <a href="contact-us.php" class="bm-outline-btn" style="border-color: #572670; color: #572670;">
+                    <a href="/contact-us" class="bm-outline-btn" style="border-color: #572670; color: #572670;">
                         <i data-lucide="building-2" class="w-5 h-5 mr-2"></i>
                         Research Partnerships
                     </a>
@@ -113,7 +113,7 @@
                                 </li>
                             </ul>
                         </div>
-                        <a href="about-us.php" class="bm-outline-btn w-full"
+                        <a href="/about" class="bm-outline-btn w-full"
                             style="border-color: #572670; color: #572670;">
                             <i data-lucide="external-link" class="w-4 h-4 mr-2"></i>
                             Learn More
@@ -163,7 +163,7 @@
                                 </li>
                             </ul>
                         </div>
-                        <a href="about-us.php" class="bm-outline-btn w-full"
+                        <a href="/about" class="bm-outline-btn w-full"
                             style="border-color: #572670; color: #572670;">
                             <i data-lucide="external-link" class="w-4 h-4 mr-2"></i>
                             Learn More
@@ -213,7 +213,7 @@
                                 </li>
                             </ul>
                         </div>
-                        <a href="about-us.php" class="bm-outline-btn w-full"
+                        <a href="/about" class="bm-outline-btn w-full"
                             style="border-color: #572670; color: #572670;">
                             <i data-lucide="external-link" class="w-4 h-4 mr-2"></i>
                             Learn More
@@ -263,7 +263,7 @@
                                 </li>
                             </ul>
                         </div>
-                        <a href="about-us.php" class="bm-outline-btn w-full"
+                        <a href="/about" class="bm-outline-btn w-full"
                             style="border-color: #572670; color: #572670;">
                             <i data-lucide="external-link" class="w-4 h-4 mr-2"></i>
                             Learn More
@@ -313,7 +313,7 @@
                                 </li>
                             </ul>
                         </div>
-                        <a href="about-us.php" class="bm-outline-btn w-full"
+                        <a href="/about" class="bm-outline-btn w-full"
                             style="border-color: #572670; color: #572670;">
                             <i data-lucide="external-link" class="w-4 h-4 mr-2"></i>
                             Learn More
@@ -363,7 +363,7 @@
                                 </li>
                             </ul>
                         </div>
-                        <a href="about-us.php" class="bm-outline-btn w-full"
+                        <a href="/about" class="bm-outline-btn w-full"
                             style="border-color: #572670; color: #572670;">
                             <i data-lucide="external-link" class="w-4 h-4 mr-2"></i>
                             Learn More
@@ -684,7 +684,7 @@
                 and collaborations that advance mental health treatment.
             </p>
             <div class="flex flex-row flex-wrap gap-4 justify-center">
-                <a href="contact-us.php" class="bm-outline-btn text-white border-white hover:bg-white/10">
+                <a href="/contact-us" class="bm-outline-btn text-white border-white hover:bg-white/10">
                     <i data-lucide="book-open" class="w-5 h-5 mr-2"></i>
                     Contact Us
                 </a>

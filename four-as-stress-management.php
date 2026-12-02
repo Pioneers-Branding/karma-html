@@ -195,7 +195,7 @@
       "dateModified": "2025-08-15",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/four-as-stress-management"
+        "@id": "https://www.karmatms.com/blog/four-as-stress-management"
       }
     }
     </script>
@@ -208,9 +208,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 135px;"> 
         <div class="container mx-auto px-4 py-4">
             <nav class="flex items-center text-sm text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">The Four A's of Stress Management</span>
             </nav>
@@ -243,7 +243,7 @@
                     A practical framework to regain control, lower cortisol, and improve your mental wellbeing: Avoid, Alter, Adapt, Accept.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Get Help Today
                     </a>
                 </div>
@@ -284,7 +284,7 @@
                                 </button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -452,7 +452,7 @@
                 <section id="conclusion" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Why It Matters at Karma TMS</h2>
                     <p class="text-gray-700 leading-relaxed mb-6">
-                        At <strong><a href="index.php" class="text-primary hover:underline">Karma TMS</a></strong>, we understand that chronic stress can exacerbate symptoms of depression and anxiety. By incorporating the Four A's into your daily routine, you can lower your cortisol levels, improve your mood, and enhance the effectiveness of treatments like <strong><a href="tms-therapy.php" class="text-primary font-bold hover:underline">TMS Therapy in Palm Springs, CA</a></strong>.
+                        At <strong><a href="/" class="text-primary hover:underline">Karma TMS</a></strong>, we understand that chronic stress can exacerbate symptoms of depression and anxiety. By incorporating the Four A's into your daily routine, you can lower your cortisol levels, improve your mood, and enhance the effectiveness of treatments like <strong><a href="/tms-therapy" class="text-primary font-bold hover:underline">TMS Therapy in Palm Springs, CA</a></strong>.
                     </p>
                     <p class="text-gray-700 leading-relaxed">
                         If stress has become unmanageable and is impacting your mental health, it may be time to seek professional support. Our team is here to help you navigate these challenges and regain balance in your life.
@@ -487,7 +487,7 @@
                         Don't let varied stressors control your life. Schedule a consultation to discuss how our treatments can help you manage stress and anxiety effectively.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Consultation
                         </a>
                     </div>
@@ -518,10 +518,10 @@
                                 alt="Social Media and Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
-                                    <a href="social-media-mental-wellbeing.php" class="block">Social Media & Mental Wellbeing</a>
+                                    <a href="/social-media-mental-wellbeing" class="block">Social Media & Mental Wellbeing</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Understand the impact of social media habits on your mental health.</p>
-                                <a href="social-media-mental-wellbeing.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline">
+                                <a href="/social-media-mental-wellbeing" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                 </a>
                             </div>
@@ -533,10 +533,10 @@
                                 alt="Why TMS Requires Multiple Sessions" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
-                                    <a href="why-tms-requires-multiple-sessions.php" class="block">Why TMS Requires Multiple Sessions</a>
+                                    <a href="/why-tms-requires-multiple-sessions" class="block">Why TMS Requires Multiple Sessions</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Understand the science of neuroplasticity and why a full course of treatment is key.</p>
-                                <a href="why-tms-requires-multiple-sessions.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline">
+                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                 </a>
                             </div>
@@ -558,7 +558,7 @@
                 </div>
                 <div>
                     <p class="text-xs font-semibold uppercase tracking-wide text-gray-500">Content Accuracy</p>
-                    <p class="text-sm font-medium" style="color: #572670;">Medically Reviewed by <a href="team.php" class="underline hover:text-purple-800">Dr. Keerthy Sunder</a> — Board-Certified Psychiatrist, Karma TMS PC</p>
+                    <p class="text-sm font-medium" style="color: #572670;">Medically Reviewed by <a href="/team" class="underline hover:text-purple-800">Dr. Keerthy Sunder</a> — Board-Certified Psychiatrist, Karma TMS PC</p>
                 </div>
             </div>
         </div>

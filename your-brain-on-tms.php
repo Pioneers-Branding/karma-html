@@ -14,7 +14,7 @@
     <meta property="og:description"
         content="A board-certified psychiatrist explains exactly what happens in your brain during a 20-minute TMS session — from the magnetic pulse to synaptic change.">
     <meta property="og:image"
-        content="https://karmatms.com/images/blog/your-brain-on-tms-banner.png">
+        content="https://www.karmatms.com/images/blog/your-brain-on-tms-banner.png">
     <meta property="og:type" content="article">
 
     <?php include 'includes/header-links.php'; ?>
@@ -239,7 +239,7 @@
       "@type": "Article",
       "headline": "Your Brain on TMS: What Actually Happens During Those 20 Minutes",
       "description": "A board-certified psychiatrist explains exactly what happens in your brain during a 20-minute TMS session — from the magnetic pulse to synaptic change.",
-      "image": "https://karmatms.com/images/blog/your-brain-on-tms-banner.png",
+      "image": "https://www.karmatms.com/images/blog/your-brain-on-tms-banner.png",
       "author": {
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
@@ -261,7 +261,7 @@
       "dateModified": "2026-04-17",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/your-brain-on-tms/"
+        "@id": "https://www.karmatms.com/your-brain-on-tms/"
       }
     }
     </script>
@@ -306,8 +306,8 @@
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.karmatms.com/blog.php"},
-        {"@type": "ListItem", "position": 3, "name": "Your Brain on TMS: What Actually Happens During Those 20 Minutes", "item": "https://www.karmatms.com/your-brain-on-tms.php"}
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.karmatms.com/blog"},
+        {"@type": "ListItem", "position": 3, "name": "Your Brain on TMS: What Actually Happens During Those 20 Minutes", "item": "https://www.karmatms.com/your-brain-on-tms"}
       ]
     }
     </script>
@@ -315,9 +315,9 @@
     {
       "@context": "https://schema.org",
       "@type": "MedicalWebPage",
-      "@id": "https://www.karmatms.com/your-brain-on-tms.php#medicalwebpage",
+      "@id": "https://www.karmatms.com/your-brain-on-tms#medicalwebpage",
       "name": "Your Brain on TMS: What Actually Happens During Those 20 Minutes",
-      "url": "https://www.karmatms.com/your-brain-on-tms.php",
+      "url": "https://www.karmatms.com/your-brain-on-tms",
       "description": "A board-certified psychiatrist explains exactly what happens in your brain during a 20-minute TMS session — from the magnetic pulse to synaptic change.",
       "inLanguage": "en-US",
       "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patients"},
@@ -326,7 +326,7 @@
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
         "jobTitle": "Board-Certified Psychiatrist",
-        "url": "https://www.karmatms.com/team.php"
+        "url": "https://www.karmatms.com/team"
       },
       "publisher": {
         "@type": "MedicalOrganization",
@@ -348,9 +348,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Your Brain on TMS</span>
             </nav>
@@ -382,7 +382,7 @@
                     The coil sits against your scalp. The clicking starts. Twenty minutes later, you walk out and drive yourself to work. But inside your brain, something far more precise just happened.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Book Your Consultation
                     </a>
                 </div>
@@ -412,7 +412,7 @@
                                 <button class="toc-button" onclick="scrollToSection('conclusion')">Conclusion</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -431,10 +431,10 @@
                          style="max-height: 480px; object-fit: cover;">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        For most patients walking into their first <a href="tms-therapy.php" class="text-primary hover:underline"><strong>TMS therapy</strong></a> session, the experience feels almost anticlimactic. A coil sits against your scalp, you hear a rhythmic clicking, and twenty minutes later you walk out and drive yourself home. But behind that quiet exterior, something extraordinary is happening at the cellular level — and it explains <a href="why-tms-works-when-antidepressants-dont.php" class="text-primary hover:underline">why TMS succeeds where decades of antidepressant medication often fail</a>.
+                        For most patients walking into their first <a href="/tms-therapy" class="text-primary hover:underline"><strong>TMS therapy</strong></a> session, the experience feels almost anticlimactic. A coil sits against your scalp, you hear a rhythmic clicking, and twenty minutes later you walk out and drive yourself home. But behind that quiet exterior, something extraordinary is happening at the cellular level — and it explains <a href="/why-tms-works-when-antidepressants-dont" class="text-primary hover:underline">why TMS succeeds where decades of antidepressant medication often fail</a>.
                     </p>
                     <p class="mt-4 text-gray-700">
-                        This guide walks you through exactly what happens inside your brain during those twenty minutes — the magnetic pulse, the neural firing, the long-term rewiring — in plain English, with no jargon and no sales pitch. By the end you will understand why TMS is fundamentally different from any pill you have ever swallowed. If you are wondering whether TMS is right for you, our <a href="tms-quiz.php" class="text-primary hover:underline">2-minute candidacy quiz</a> can help.
+                        This guide walks you through exactly what happens inside your brain during those twenty minutes — the magnetic pulse, the neural firing, the long-term rewiring — in plain English, with no jargon and no sales pitch. By the end you will understand why TMS is fundamentally different from any pill you have ever swallowed. If you are wondering whether TMS is right for you, our <a href="/tms-quiz" class="text-primary hover:underline">2-minute candidacy quiz</a> can help.
                     </p>
                 </div>
 
@@ -445,7 +445,7 @@
                         Before your first session, your Karma TMS clinician takes careful measurements of your head to pinpoint your <strong>motor threshold</strong> — the minimum stimulation intensity that produces a visible twitch in your hand. That number tells the technician your brain's individual excitability level.
                     </p>
                     <p class="mb-6">
-                        The TMS coil — a figure-eight-shaped electromagnetic device — is then positioned over your <a href="brain-mapping.php" class="text-primary hover:underline">left dorsolateral prefrontal cortex (DLPFC)</a>. That positioning is precise to the millimeter. The coil never touches your brain. It does not need to. The magnetic field passes through your scalp and skull as easily as light passes through glass, focusing energy in a targeted cortical zone roughly 2–3 cm beneath the surface.
+                        The TMS coil — a figure-eight-shaped electromagnetic device — is then positioned over your <a href="/brain-mapping" class="text-primary hover:underline">left dorsolateral prefrontal cortex (DLPFC)</a>. That positioning is precise to the millimeter. The coil never touches your brain. It does not need to. The magnetic field passes through your scalp and skull as easily as light passes through glass, focusing energy in a targeted cortical zone roughly 2–3 cm beneath the surface.
                     </p>
                     <div class="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-r-xl">
                         <p class="text-blue-900 font-medium">
@@ -461,7 +461,7 @@
                         Each individual TMS pulse lasts less than a millisecond — shorter than the blink of an eye. The coil generates a brief, powerful magnetic field (roughly 1.5–2 Tesla, comparable to an MRI) that changes so rapidly it induces a tiny electrical current in the neurons beneath it. That current is enough to depolarize the cell membrane and trigger an action potential: the neuron fires.
                     </p>
                     <p class="mb-6">
-                        In standard repetitive TMS for <a href="depression.php" class="text-primary hover:underline">depression</a>, pulses are delivered in rapid trains — typically 10 pulses per second for 4 seconds, followed by a short pause, repeated for the full 20-minute session. By the time the session ends, roughly <strong>3,000 magnetic pulses</strong> have been delivered to that one cortical region. The same approach is also FDA-approved for <a href="ocd.php" class="text-primary hover:underline">OCD</a> and is being studied for <a href="anxiety.php" class="text-primary hover:underline">anxiety disorders</a> and <a href="ptsd.php" class="text-primary hover:underline">PTSD</a>.
+                        In standard repetitive TMS for <a href="/depression" class="text-primary hover:underline">depression</a>, pulses are delivered in rapid trains — typically 10 pulses per second for 4 seconds, followed by a short pause, repeated for the full 20-minute session. By the time the session ends, roughly <strong>3,000 magnetic pulses</strong> have been delivered to that one cortical region. The same approach is also FDA-approved for <a href="/ocd" class="text-primary hover:underline">OCD</a> and is being studied for <a href="/anxiety" class="text-primary hover:underline">anxiety disorders</a> and <a href="/ptsd" class="text-primary hover:underline">PTSD</a>.
                     </p>
                     <h3 class="text-2xl font-bold text-gray-900 mb-4">By the Numbers — A Single Session</h3>
                     <ul class="list-disc pl-5 mb-6">
@@ -480,10 +480,10 @@
                         A single session of TMS produces temporary changes in cortical excitability. The real transformation happens across the full treatment course through a process called <strong>long-term potentiation (LTP)</strong> — the same mechanism responsible for all learning and memory formation in the brain.
                     </p>
                     <p class="mb-6">
-                        When the DLPFC is stimulated repeatedly at the right frequency, the synaptic connections between its neurons — and between the DLPFC and deeper mood-regulating structures like the amygdala, hippocampus, and anterior cingulate cortex — become stronger and more efficient. The brain literally rewires itself. Circuits that were chronically underactive in <a href="depression.php" class="text-primary hover:underline">depression</a> begin to fire more readily. Over time, that new activity pattern becomes the brain's new default.
+                        When the DLPFC is stimulated repeatedly at the right frequency, the synaptic connections between its neurons — and between the DLPFC and deeper mood-regulating structures like the amygdala, hippocampus, and anterior cingulate cortex — become stronger and more efficient. The brain literally rewires itself. Circuits that were chronically underactive in <a href="/depression" class="text-primary hover:underline">depression</a> begin to fire more readily. Over time, that new activity pattern becomes the brain's new default.
                     </p>
                     <p>
-                        This is why TMS works better across a full course rather than as a one-off treatment, and why <a href="is-tms-therapy-permanent.php" class="text-primary hover:underline">the effects can last months to years after the final session</a> — the brain has been structurally changed, not just temporarily medicated. For most patients, <a href="how-long-does-tms-take-to-work-for-depression.php" class="text-primary hover:underline">noticeable improvement begins within a few weeks</a> of consistent treatment.
+                        This is why TMS works better across a full course rather than as a one-off treatment, and why <a href="/is-tms-therapy-permanent" class="text-primary hover:underline">the effects can last months to years after the final session</a> — the brain has been structurally changed, not just temporarily medicated. For most patients, <a href="/how-long-does-tms-take-to-work-for-depression" class="text-primary hover:underline">noticeable improvement begins within a few weeks</a> of consistent treatment.
                     </p>
                 </section>
 
@@ -491,7 +491,7 @@
                 <section id="target" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Why the Left DLPFC? The Science Behind the Target</h2>
                     <p class="mb-6">
-                        The left dorsolateral prefrontal cortex is the brain's emotional regulator. It governs executive function, working memory, and — critically — the top-down suppression of the amygdala's fear and threat responses. In patients with <a href="depression.php" class="text-primary hover:underline">major depressive disorder</a>, neuroimaging studies consistently show reduced metabolic activity in the left DLPFC. The brain's "dimmer switch" for emotional distress is stuck in the low position.
+                        The left dorsolateral prefrontal cortex is the brain's emotional regulator. It governs executive function, working memory, and — critically — the top-down suppression of the amygdala's fear and threat responses. In patients with <a href="/depression" class="text-primary hover:underline">major depressive disorder</a>, neuroimaging studies consistently show reduced metabolic activity in the left DLPFC. The brain's "dimmer switch" for emotional distress is stuck in the low position.
                     </p>
                     <p class="mb-6">
                         High-frequency rTMS (10 Hz) applied to the left DLPFC is excitatory — it turns the dimmer up. Low-frequency TMS (1 Hz) applied to the right DLPFC is inhibitory — it quiets an overactive mirror region on the other side. Both approaches restore the balance that healthy mood regulation requires.
@@ -540,13 +540,13 @@
                 <section id="prtms" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">PrTMS: When Your Brain Gets Its Own Map</h2>
                     <p class="mb-6">
-                        Standard TMS targets the same anatomical landmark in every patient. <a href="prtms.php" class="text-primary hover:underline">PrTMS — Personalized Repetitive TMS</a>, the protocol offered at Karma TMS — goes further. Before treatment begins, a quantitative EEG (qEEG) records your brain's electrical activity across 19 electrode sites simultaneously, generating a full map of your individual cortical activity patterns.
+                        Standard TMS targets the same anatomical landmark in every patient. <a href="/prtms" class="text-primary hover:underline">PrTMS — Personalized Repetitive TMS</a>, the protocol offered at Karma TMS — goes further. Before treatment begins, a quantitative EEG (qEEG) records your brain's electrical activity across 19 electrode sites simultaneously, generating a full map of your individual cortical activity patterns.
                     </p>
                     <p class="mb-6">
                         A patented algorithm then analyzes which frequencies are dysregulated in your specific brain, identifies the optimal stimulation site and pulse frequency for your neural profile, and recalibrates the treatment plan weekly as your brain responds.
                     </p>
                     <p>
-                        For patients across <a href="areas-we-serve.php" class="text-primary hover:underline">Palm Springs, Rancho Mirage, Twentynine Palms, and the surrounding desert region</a>, Karma TMS is one of the few clinics in Southern California offering this level of neurological precision. Our <a href="team.php" class="text-primary hover:underline">board-certified psychiatry team</a> oversees every PrTMS protocol from initial qEEG mapping to final tapering session.
+                        For patients across <a href="/areas-we-serve" class="text-primary hover:underline">Palm Springs, Rancho Mirage, Twentynine Palms, and the surrounding desert region</a>, Karma TMS is one of the few clinics in Southern California offering this level of neurological precision. Our <a href="/team" class="text-primary hover:underline">board-certified psychiatry team</a> oversees every PrTMS protocol from initial qEEG mapping to final tapering session.
                     </p>
                 </section>
 
@@ -641,7 +641,7 @@
                         TMS is not a black box and it is not magic. It is a precise, FDA-cleared neurological intervention that directly activates the brain circuit at the heart of depression. Over a full course of treatment, your brain physically rewires itself — and that change can outlast medication by months or years.
                     </p>
                     <p class="mb-6">
-                        At <a href="about.php" class="text-primary hover:underline">Karma TMS</a>, our board-certified psychiatrists handle the full process — from <a href="insurance-pricing.php" class="text-primary hover:underline">insurance verification</a> to <a href="brain-mapping.php" class="text-primary hover:underline">brain mapping</a> to the final tapering session. If you are ready to find out whether TMS is right for you, we are here to help. Learn more about <a href="is-tms-therapy-safe.php" class="text-primary hover:underline">TMS safety</a> or read about the <a href="how-successful-is-tms-treatment.php" class="text-primary hover:underline">documented success rates</a>.
+                        At <a href="/about" class="text-primary hover:underline">Karma TMS</a>, our board-certified psychiatrists handle the full process — from <a href="/insurance-pricing" class="text-primary hover:underline">insurance verification</a> to <a href="/brain-mapping" class="text-primary hover:underline">brain mapping</a> to the final tapering session. If you are ready to find out whether TMS is right for you, we are here to help. Learn more about <a href="/is-tms-therapy-safe" class="text-primary hover:underline">TMS safety</a> or read about the <a href="/how-successful-is-tms-treatment" class="text-primary hover:underline">documented success rates</a>.
                     </p>
                 </section>
 
@@ -654,7 +654,7 @@
                         Schedule a free consultation with our board-certified psychiatrists in Palm Springs, Rancho Mirage, or Twentynine Palms.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Free Consultation
                         </a>
                     </div>
@@ -670,10 +670,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="why-tms-works-when-antidepressants-dont.php" class="block text-black">Why TMS Works When Antidepressants Don't</a>
+                                    <a href="/why-tms-works-when-antidepressants-dont" class="block text-black">Why TMS Works When Antidepressants Don't</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4 flex-grow">A psychiatrist explains why TMS succeeds where medication often fails.</p>
-                                <a href="why-tms-works-when-antidepressants-dont.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
+                                <a href="/why-tms-works-when-antidepressants-dont" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                 </a>
                             </div>
@@ -684,10 +684,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="what-is-prtms.php" class="block text-black">What Is PrTMS?</a>
+                                    <a href="/what-is-prtms" class="block text-black">What Is PrTMS?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4 flex-grow">Personalized brain mapping that goes beyond standard TMS.</p>
-                                <a href="what-is-prtms.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
+                                <a href="/what-is-prtms" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                 </a>
                             </div>
@@ -698,10 +698,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="is-tms-therapy-safe.php" class="block text-black">Is TMS Therapy Safe?</a>
+                                    <a href="/is-tms-therapy-safe" class="block text-black">Is TMS Therapy Safe?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4 flex-grow">FDA-cleared safety profile and what every patient should know.</p>
-                                <a href="is-tms-therapy-safe.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
+                                <a href="/is-tms-therapy-safe" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                 </a>
                             </div>
@@ -720,7 +720,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. He is dedicated to helping patients in Southern California find lasting relief from depression, anxiety, and treatment-resistant mental health conditions.

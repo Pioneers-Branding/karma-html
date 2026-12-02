@@ -219,9 +219,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">The Impact of Screen Time on Mental Health</span>
             </nav>
@@ -254,7 +254,7 @@
                     How daily screen habits shape sleep, attention, anxiety, and mood — and evidence-based strategies to reclaim digital balance.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Consultation
                     </a>
                 </div>
@@ -281,7 +281,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faqs')">FAQs</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -335,7 +335,7 @@
                         <li><strong>Displacement of Protective Habits:</strong> Hours spent on screens often replace physical exercise, outdoor sunlight, and face-to-face connection — three pillars of mood stability.</li>
                     </ul>
                     <p class="mb-6">
-                        If persistent sadness, low motivation, or worry continues even after adjusting your habits, exploring evidence-based care for <a href="depression.php" class="text-primary hover:underline font-medium">depression</a> or <a href="anxiety.php" class="text-primary hover:underline font-medium">anxiety disorders</a> can provide meaningful relief.
+                        If persistent sadness, low motivation, or worry continues even after adjusting your habits, exploring evidence-based care for <a href="/depression" class="text-primary hover:underline font-medium">depression</a> or <a href="/anxiety" class="text-primary hover:underline font-medium">anxiety disorders</a> can provide meaningful relief.
                     </p>
                 </section>
 
@@ -385,7 +385,7 @@
                 <section id="when-to-seek-help" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">When Professional Mental Health Support Helps</h2>
                     <p class="mb-6">
-                        Sometimes heavy screen use is a coping response to underlying depression, chronic stress, trauma, or ADHD rather than the sole root cause. If mood symptoms persist for more than two weeks or interfere with work, sleep, or relationships, a psychiatric evaluation can clarify what is happening and open the door to targeted treatment — from therapy and <a href="medication-management.php" class="text-primary hover:underline font-medium">medication management</a> to non-invasive <a href="tms-therapy.php" class="text-primary hover:underline font-medium">TMS therapy</a>.
+                        Sometimes heavy screen use is a coping response to underlying depression, chronic stress, trauma, or ADHD rather than the sole root cause. If mood symptoms persist for more than two weeks or interfere with work, sleep, or relationships, a psychiatric evaluation can clarify what is happening and open the door to targeted treatment — from therapy and <a href="/medication-management" class="text-primary hover:underline font-medium">medication management</a> to non-invasive <a href="/tms-therapy" class="text-primary hover:underline font-medium">TMS therapy</a>.
                     </p>
                 </section>
 
@@ -438,7 +438,7 @@
                         Schedule a consultation with our psychiatric team at Karma TMS in Palm Springs, Rancho Mirage, or Twentynine Palms.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Consultation
                         </a>
                     </div>
@@ -453,10 +453,10 @@
                                 alt="Tech and Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="tech-mental-health-impact.php" class="block text-gray-900">Tech and Mental Health Impact</a>
+                                    <a href="/tech-mental-health-impact" class="block text-gray-900">Tech and Mental Health Impact</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Explore how modern technology affects mood, connection, and digital wellbeing.</p>
-                                <a href="tech-mental-health-impact.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/tech-mental-health-impact" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -467,10 +467,10 @@
                                 alt="Social Media and Mental Wellbeing" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="social-media-mental-wellbeing.php" class="block text-gray-900">Social Media &amp; Mental Wellbeing</a>
+                                    <a href="/social-media-mental-wellbeing" class="block text-gray-900">Social Media &amp; Mental Wellbeing</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Discover practical strategies for healthier social media habits.</p>
-                                <a href="social-media-mental-wellbeing.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/social-media-mental-wellbeing" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -481,10 +481,10 @@
                                 alt="How Successful is TMS Treatment?" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="how-successful-is-tms-treatment.php" class="block text-gray-900">How Successful Is TMS Treatment?</a>
+                                    <a href="/how-successful-is-tms-treatment" class="block text-gray-900">How Successful Is TMS Treatment?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Review clinical response and remission rates for TMS therapy.</p>
-                                <a href="how-successful-is-tms-treatment.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/how-successful-is-tms-treatment" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

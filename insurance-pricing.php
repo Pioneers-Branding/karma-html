@@ -40,7 +40,7 @@
                     insurance plans and offer flexible payment options to make TMS therapy affordable for everyone.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="bm-hero-btn"
+                    <a href="/contact-us" class="bm-hero-btn"
                         style="background-color: #572670; text-decoration: none;">
                         <i data-lucide="shield" class="w-5 h-5 mr-2"></i>
                         Verify Insurance
@@ -248,7 +248,7 @@
             </div>
 
             <div class="text-center mt-12">
-                <a href="contact-us.php"
+                <a href="/contact-us"
                     class="inline-flex items-center justify-center px-8 py-3 text-lg font-medium bg-white text-purple-900 rounded-md hover:bg-gray-100 transition-colors"
                     style="text-decoration: none;">
                     <i data-lucide="calculator" class="mr-2 h-5 w-5"></i>

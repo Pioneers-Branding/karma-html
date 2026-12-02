@@ -36,9 +36,9 @@
     {
       "@context": "https://schema.org",
       "@type": ["MedicalBusiness", "LocalBusiness"],
-      "@id": "https://www.karmatms.com/rancho-mirage.php#location",
+      "@id": "https://www.karmatms.com/rancho-mirage#location",
       "name": "Karma TMS PC - Rancho Mirage",
-      "url": "https://www.karmatms.com/rancho-mirage.php",
+      "url": "https://www.karmatms.com/rancho-mirage",
       "image": "https://i.ibb.co/svRMccr4/rancho-mirage-rancho-mirage-ca-primaryphoto.webp",
       "description": "Premier TMS therapy center in Rancho Mirage, CA. Advanced FDA-approved depression treatment, anxiety therapy, and psychiatric care. Luxury mental health services in the Coachella Valley.",
       "telephone": "+17607605675",
@@ -143,7 +143,7 @@
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Rancho Mirage TMS", "item": "https://www.karmatms.com/rancho-mirage.php"}
+        {"@type": "ListItem", "position": 2, "name": "Rancho Mirage TMS", "item": "https://www.karmatms.com/rancho-mirage"}
       ]
     }
     </script>
@@ -175,10 +175,10 @@
                 conditions
             </p>
             <div class="flex flex-row flex-wrap gap-4">
-                <a href="contact-us.php" class="bm-hero-btn text-white" style="background-color: #9333ea;">
+                <a href="/contact-us" class="bm-hero-btn text-white" style="background-color: #9333ea;">
                     Schedule Consultation
                 </a>
-                <a href="tms-quiz.php"
+                <a href="/tms-quiz"
                     class="bm-outline-btn text-white border-white hover:bg-white hover:text-purple-600"
                     style="background-color: #1a1a1a;">
                     Take TMS Quiz
@@ -202,15 +202,15 @@
                     <div>
                         <h3 class="text-2xl font-bold mb-4">Exceptional Care in a Luxury Setting</h3>
                         <p class="text-lg text-gray-700 mb-4">
-                            Our Rancho Mirage location combines cutting-edge <a href="tms-therapy.php"
+                            Our Rancho Mirage location combines cutting-edge <a href="/tms-therapy"
                                 class="text-purple-600" style="text-decoration: none;">TMS therapy technology</a> with
                             personalized, concierge-level care. We understand that mental health treatment requires
                             privacy, comfort, and expertise.
                         </p>
                         <p class="text-lg text-gray-700 mb-6">
-                            Whether you're dealing with <a href="depression.php" class="text-purple-600"
+                            Whether you're dealing with <a href="/depression" class="text-purple-600"
                                 style="text-decoration: none;">treatment-resistant depression</a>, <a
-                                href="anxiety.php" class="text-purple-600" style="text-decoration: none;">anxiety
+                                href="/anxiety" class="text-purple-600" style="text-decoration: none;">anxiety
                                 disorders</a>, or other mental health challenges, our experienced team provides
                             compassionate, evidence-based care in a luxurious, discrete environment.
                         </p>
@@ -402,11 +402,11 @@
                         Find out whether Apollo TMS therapy is right for you
                     </p>
                     <div class="flex flex-row flex-wrap gap-4 justify-center">
-                        <a href="contact-us.php" class="bm-hero-btn font-bold text-lg shadow-xl"
+                        <a href="/contact-us" class="bm-hero-btn font-bold text-lg shadow-xl"
                             style="background-color: #a855f7; color: white;">
                             Schedule Your TMS Consultation
                         </a>
-                        <a href="tms-therapy.php"
+                        <a href="/tms-therapy"
                             class="bm-outline-btn text-white border-white hover:bg-white hover:text-purple-600"
                             style="background-color: #1a1a1a;">
                             Learn More About TMS Therapy
@@ -490,7 +490,7 @@
             </div>
             
             <div class="text-center mt-12 fade-in-up">
-                <a href="testimonials.php" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
+                <a href="/testimonials" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
                     View All Testimonials
                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </a>
@@ -556,10 +556,10 @@
                     </div>
                 </div>
                 <div class="text-center mt-10 space-y-4">
-                    <a href="tms-therapy.php" class="bm-hero-btn mr-4" style="background-color: #9333ea;">
+                    <a href="/tms-therapy" class="bm-hero-btn mr-4" style="background-color: #9333ea;">
                         Learn About TMS
                     </a>
-                    <a href="team.php" class="bm-outline-btn">
+                    <a href="/team" class="bm-outline-btn">
                         Meet Our Doctors
                     </a>
                 </div>
@@ -638,7 +638,7 @@
                         <div>
                             <h3 class="text-xl font-bold mb-2">Leading Experts</h3>
                             <p class="text-gray-700">
-                                <a href="team.php" class="text-purple-600"
+                                <a href="/team" class="text-purple-600"
                                     style="text-decoration: none;">Board-certified
                                     psychiatrists</a> with extensive experience in TMS therapy and treatment-resistant
                                 conditions.
@@ -676,7 +676,7 @@
                         <div>
                             <h3 class="text-xl font-bold mb-2">Comprehensive Care</h3>
                             <p class="text-gray-700">
-                                Integrated approach combining TMS, <a href="medication-management.php"
+                                Integrated approach combining TMS, <a href="/medication-management"
                                     class="text-purple-600" style="text-decoration: none;">medication management</a>,
                                 and therapeutic support.
                             </p>
@@ -800,7 +800,7 @@
                             <div>
                                 <p class="text-xs font-semibold uppercase tracking-wide" style="color: #6b7280;">Content Accuracy</p>
                                 <p class="text-sm font-medium" style="color: #4c1d95;">
-                                    Medically Reviewed by <a href="team.php" class="underline" style="color: #4c1d95;">Dr. Keerthy Sunder</a> - Board-Certified Psychiatrist, Karma TMS PC
+                                    Medically Reviewed by <a href="/team" class="underline" style="color: #4c1d95;">Dr. Keerthy Sunder</a> - Board-Certified Psychiatrist, Karma TMS PC
                                 </p>
                             </div>
                         </div>
@@ -969,7 +969,7 @@
                 </div>
 
                 <div class="text-center mt-8">
-                    <a href="faqs.php" class="bm-outline-btn">View All FAQs</a>
+                    <a href="/faqs" class="bm-outline-btn">View All FAQs</a>
                 </div>
             </div>
         </div>
@@ -1086,7 +1086,7 @@
             </div>
             
             <div class="text-center mt-12 fade-in-up">
-                <a href="testimonials.php" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
+                <a href="/testimonials" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
                     View All Testimonials
                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </a>
@@ -1105,10 +1105,10 @@
                 consultation at KarmaTMS Rancho Mirage today.
             </p>
             <div class="flex flex-row flex-wrap gap-4 justify-center">
-                <a href="contact-us.php" class="bm-hero-btn text-white" style="background-color: #9333ea;">
+                <a href="/contact-us" class="bm-hero-btn text-white" style="background-color: #9333ea;">
                     Contact Us Today
                 </a>
-                <a href="tms-quiz.php"
+                <a href="/tms-quiz"
                     class="bm-outline-btn text-white border-white hover:bg-white hover:text-purple-600"
                     style="background-color: #1a1a1a;">
                     Take TMS Quiz

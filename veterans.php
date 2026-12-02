@@ -41,7 +41,7 @@
                     depression, and service-related mental health challenges.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php"
+                    <a href="/contact-us"
                         class="inline-flex items-center justify-center rounded-md text-sm font-medium h-11 px-8 py-2 bg-white text-[#572670] hover:bg-gray-100 transition-colors"
                         style="text-decoration: none;">
                         Schedule Consultation
@@ -298,12 +298,12 @@
                                     access treatment.
                                 </p>
                                 <div class="flex flex-wrap gap-3">
-                                    <a href="twentynine-palms.php"
+                                    <a href="/twentynine-palms"
                                         class="inline-flex items-center justify-center rounded-md text-sm font-medium h-10 px-4 py-2 border border-slate-200 bg-white hover:bg-slate-100 transition-colors"
                                         style="text-decoration: none;">
                                         29 Palms Location
                                     </a>
-                                    <a href="palm-springs.php"
+                                    <a href="/palm-springs"
                                         class="inline-flex items-center justify-center rounded-md text-sm font-medium h-10 px-4 py-2 border border-slate-200 bg-white hover:bg-slate-100 transition-colors"
                                         style="text-decoration: none;">
                                         Palm Springs Locations
@@ -398,7 +398,7 @@
             </div>
             
             <div class="text-center mt-12 fade-in-up">
-                <a href="testimonials.php" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
+                <a href="/testimonials" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
                     View All Testimonials
                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </a>
@@ -418,7 +418,7 @@
                 care you deserve. Contact us today for a confidential consultation.
             </p>
             <div class="flex flex-wrap gap-4 justify-center">
-                <a href="contact-us.php"
+                <a href="/contact-us"
                     class="inline-flex items-center justify-center rounded-md text-sm font-medium h-11 px-8 py-2 bg-white text-[#572670] hover:bg-gray-100 transition-colors"
                     style="text-decoration: none;">
                     Schedule Consultation
@@ -428,7 +428,7 @@
                     style="text-decoration: none;">
                     Call: 760-760-5675
                 </a>
-                <a href="tms-quiz.php"
+                <a href="/tms-quiz"
                     class="inline-flex items-center justify-center rounded-md text-sm font-medium h-11 px-8 py-2 bg-white text-[#572670] hover:bg-gray-100 transition-colors"
                     style="text-decoration: none;">
                     Take TMS Quiz
@@ -443,7 +443,7 @@
                     <div class="text-left">
                         <p class="text-xs font-semibold uppercase tracking-wide" style="color: rgba(255,255,255,0.7);">Content Accuracy</p>
                         <p class="text-sm font-medium" style="color: #e9d5ff;">
-                            Medically Reviewed by <a href="team.php" class="underline" style="color: #e9d5ff;">Dr. Keerthy Sunder</a> — Board-Certified Psychiatrist, Karma TMS PC
+                            Medically Reviewed by <a href="/team" class="underline" style="color: #e9d5ff;">Dr. Keerthy Sunder</a> — Board-Certified Psychiatrist, Karma TMS PC
                         </p>
                     </div>
                 </div>

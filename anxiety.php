@@ -97,7 +97,7 @@
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Anxiety Treatment", "item": "https://www.karmatms.com/anxiety.php"}
+        {"@type": "ListItem", "position": 2, "name": "Anxiety Treatment", "item": "https://www.karmatms.com/anxiety"}
       ]
     }
     </script>
@@ -125,11 +125,11 @@
                         offering lasting relief from persistent worry and fear.
                     </p>
                     <div class="flex flex-row flex-wrap gap-4">
-                        <a href="contact-us.php" class="bm-hero-btn text-white" style="background-color: #9333ea;">
+                        <a href="/contact-us" class="bm-hero-btn text-white" style="background-color: #9333ea;">
                             <i data-lucide="calendar" class="w-5 h-5 mr-2"></i>
                             Schedule Consultation
                         </a>
-                        <a href="tms-quiz.php"
+                        <a href="/tms-quiz"
                             class="bm-outline-btn text-white border-white hover:bg-white hover:text-purple-600"
                             style="background-color: #1a1a1a;">
                             Take Assessment
@@ -323,7 +323,7 @@
                     Our specialized anxiety assessment evaluates your symptoms and treatment history to determine if TMS
                     therapy could provide the relief you've been seeking.
                 </p>
-                <a href="tms-quiz.php" class="bm-hero-btn" style="background-color: #9333ea;">
+                <a href="/tms-quiz" class="bm-hero-btn" style="background-color: #9333ea;">
                     <i data-lucide="arrow-right" class="w-5 h-5 mr-2"></i>
                     Take the Anxiety Assessment
                 </a>
@@ -626,11 +626,11 @@
                     peace of mind with our specialized anxiety treatment protocols.
                 </p>
                 <div class="flex flex-row flex-wrap gap-4 justify-center">
-                    <a href="contact-us.php" class="bm-hero-btn" style="background-color: #9333ea;">
+                    <a href="/contact-us" class="bm-hero-btn" style="background-color: #9333ea;">
                         <i data-lucide="calendar" class="w-5 h-5 mr-2"></i>
                         Schedule Your Consultation
                     </a>
-                    <a href="tms-quiz.php" class="bm-outline-btn">
+                    <a href="/tms-quiz" class="bm-outline-btn">
                         <i data-lucide="arrow-right" class="w-5 h-5 mr-2"></i>
                         Take the Assessment
                     </a>
@@ -644,7 +644,7 @@
                         <div class="text-left">
                             <p class="text-xs font-semibold uppercase tracking-wide" style="color: #6b7280;">Content Accuracy</p>
                             <p class="text-sm font-medium" style="color: #4c1d95;">
-                                Medically Reviewed by <a href="team.php" class="underline" style="color: #4c1d95;">Dr. Keerthy Sunder</a> - Board-Certified Psychiatrist, Karma TMS PC
+                                Medically Reviewed by <a href="/team" class="underline" style="color: #4c1d95;">Dr. Keerthy Sunder</a> - Board-Certified Psychiatrist, Karma TMS PC
                             </p>
                         </div>
                     </div>
@@ -737,25 +737,25 @@
         <div class="max-w-6xl mx-auto px-4">
             <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">Related Karma Mental Health Services</h2>
             <div class="grid md:grid-cols-4 gap-6">
-                <a href="depression.php"
+                <a href="/depression"
                     class="p-6 rounded-xl shadow-md hover:shadow-xl transition-all transform hover:-translate-y-1"
                     style="background: linear-gradient(to bottom right, #faf5ff, #f3e8ff); text-decoration: none;">
                     <h3 class="font-bold text-purple-600 mb-2 text-lg">Depression Treatment</h3>
                     <p class="text-sm text-gray-600">TMS therapy for major depression</p>
                 </a>
-                <a href="ptsd.php"
+                <a href="/ptsd"
                     class="p-6 rounded-xl shadow-md hover:shadow-xl transition-all transform hover:-translate-y-1"
                     style="background: linear-gradient(to bottom right, #faf5ff, #f3e8ff); text-decoration: none;">
                     <h3 class="font-bold text-purple-600 mb-2 text-lg">PTSD Treatment</h3>
                     <p class="text-sm text-gray-600">Specialized care for trauma</p>
                 </a>
-                <a href="twentynine-palms.php"
+                <a href="/twentynine-palms"
                     class="p-6 rounded-xl shadow-md hover:shadow-xl transition-all transform hover:-translate-y-1"
                     style="background: linear-gradient(to bottom right, #faf5ff, #f3e8ff); text-decoration: none;">
                     <h3 class="font-bold text-purple-600 mb-2 text-lg">Twentynine Palms</h3>
                     <p class="text-sm text-gray-600">Serving military families</p>
                 </a>
-                <a href="veterans.php"
+                <a href="/veterans"
                     class="p-6 rounded-xl shadow-md hover:shadow-xl transition-all transform hover:-translate-y-1"
                     style="background: linear-gradient(to bottom right, #faf5ff, #f3e8ff); text-decoration: none;">
                     <h3 class="font-bold text-purple-600 mb-2 text-lg">Veterans Services</h3>
@@ -797,7 +797,7 @@
                             Targeting right-prefrontal anxiety circuits for patients in Palm Springs, Cathedral City, and Desert Hot Springs.                        </p>
                     </div>
                     <div>
-                        <a href="anxiety-treatment-palm-springs.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/anxiety-treatment-palm-springs" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore Palm Springs Anxiety Care                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -819,7 +819,7 @@
                             Calming chronic autonomic hyperarousal on Bob Hope Drive near Eisenhower Health. Serving central Coachella Valley.                        </p>
                     </div>
                     <div>
-                        <a href="anxiety-treatment-rancho-mirage.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/anxiety-treatment-rancho-mirage" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore Rancho Mirage Anxiety Care                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -841,7 +841,7 @@
                             Serving military service members, veterans, and High Desert families on Highway 62. TRICARE accepted.                        </p>
                     </div>
                     <div>
-                        <a href="anxiety-treatment-twentynine-palms.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/anxiety-treatment-twentynine-palms" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore 29 Palms Anxiety Care                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -857,7 +857,7 @@
                         <p class="text-xs text-gray-600 mb-3">Just 8 minutes away on Bob Hope Drive. Non-sedating neuromodulation for social anxiety and panic.</p>
                     </div>
                     <div>
-                        <a href="anxiety-treatment-palm-desert.php" class="text-xs font-bold text-purple-700 hover:text-purple-900 inline-flex items-center gap-1 hover:underline">
+                        <a href="/anxiety-treatment-palm-desert" class="text-xs font-bold text-purple-700 hover:text-purple-900 inline-flex items-center gap-1 hover:underline">
                             View Palm Desert Care &rsaquo;
                         </a>
                     </div>
@@ -883,11 +883,11 @@
                                             </div>
                 </div>
                 <div class="flex-shrink-0 flex flex-col sm:flex-row gap-3">
-                    <a href="areas-we-serve.php" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold rounded-lg text-xs md:text-sm transition text-center" style="text-decoration: none;">
+                    <a href="/areas-we-serve" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold rounded-lg text-xs md:text-sm transition text-center" style="text-decoration: none;">
                         <i data-lucide="globe" style="width: 14px; height: 14px;"></i>
                         All 116+ Areas We Serve
                     </a>
-                    <a href="contact-us.php" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm text-center" style="text-decoration: none;">
+                    <a href="/contact-us" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm text-center" style="text-decoration: none;">
                         <i data-lucide="phone" style="width: 14px; height: 14px;"></i>
                         Call (760) 760-5675
                     </a>
@@ -970,7 +970,7 @@
             </div>
             
             <div class="text-center mt-12 fade-in-up">
-                <a href="testimonials.php" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
+                <a href="/testimonials" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
                     View All Testimonials
                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </a>
@@ -991,7 +991,7 @@
                 </div>
                 <div>
                     <p class="text-xs font-semibold uppercase tracking-wide text-gray-500">Content Accuracy</p>
-                    <p class="text-sm font-medium" style="color: #572670;">Medically Reviewed by <a href="team.php" class="underline hover:text-purple-800">Dr. Keerthy Sunder</a> - Board-Certified Psychiatrist, Karma TMS PC</p>
+                    <p class="text-sm font-medium" style="color: #572670;">Medically Reviewed by <a href="/team" class="underline hover:text-purple-800">Dr. Keerthy Sunder</a> - Board-Certified Psychiatrist, Karma TMS PC</p>
                 </div>
             </div>
         </div>

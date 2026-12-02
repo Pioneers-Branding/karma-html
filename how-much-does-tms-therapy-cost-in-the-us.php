@@ -25,7 +25,7 @@
       "@type": "Article",
       "headline": "How Much Does TMS Therapy Cost in the US?",
       "description": "Learn about the factors that influence the cost of TMS therapy in the US, including insurance coverage, treatment protocols, and why it's a valuable investment in your mental health.",
-      "image": "https://karmatms.com/images/blog/How%20Much%20Does%20TMS%20Therapy%20Cost%20in%20the%20US.png",
+      "image": "https://www.karmatms.com/images/blog/How%20Much%20Does%20TMS%20Therapy%20Cost%20in%20the%20US.png",
       "author": {
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
@@ -47,7 +47,7 @@
       "dateModified": "2026-03-20",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/how-much-does-tms-therapy-cost-in-the-us.php"
+        "@id": "https://www.karmatms.com/how-much-does-tms-therapy-cost-in-the-us"
       }
     }
     </script>
@@ -153,9 +153,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">TMS Therapy Cost</span>
             </nav>
@@ -188,7 +188,7 @@
                     A comprehensive guide to understanding insurance coverage, treatment variables, and the long-term value of TMS.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Check Insurance Coverage
                     </a>
                 </div>
@@ -214,7 +214,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">FAQs</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Insurance Verification
                                 </a>
                             </div>
@@ -232,7 +232,7 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        When traditional medications and therapy fail to provide relief from depression, patients often turn to <a href="tms-therapy.php" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a>. However, one of the first questions that arises is: <strong>What is the cost of TMS therapy in the US?</strong>
+                        When traditional medications and therapy fail to provide relief from depression, patients often turn to <a href="/tms-therapy" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a>. However, one of the first questions that arises is: <strong>What is the cost of TMS therapy in the US?</strong>
                     </p>
                     <p class="text-gray-700">
                         Understanding the financial landscape of mental health treatment is crucial for making informed decisions. While the cost can vary based on several factors, the good news is that TMS has become increasingly accessible over the last decade. In this guide, we will break down the variables that influence the price, the role of insurance, and why many consider it a worthwhile investment in long-term wellness.
@@ -245,7 +245,7 @@
                         The most significant factor in determining your out-of-pocket expense is your insurance coverage. According to the <a href="https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation" target="_blank" rel="nofollow noopener noreferrer" class="text-primary hover:underline">Wikipedia entry on TMS</a>, this non-invasive technology has gained widespread acceptance in the clinical community.
                     </p>
                     <p class="mb-6">
-                        Today, most major insurance carriers—including Medicare, Tricare, and commercial providers like Aetna, Blue Cross Blue Shield, and UnitedHealthcare—offer coverage for <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">treatment-resistant depression</a>.
+                        Today, most major insurance carriers—including Medicare, Tricare, and commercial providers like Aetna, Blue Cross Blue Shield, and UnitedHealthcare—offer coverage for <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant depression</a>.
                     </p>
                     <div class="bg-blue-50 border-l-4 border-blue-200 p-6 rounded-r-xl mb-6">
                         <h3 class="font-bold text-blue-900 mb-2">Common Insurance Requirements:</h3>
@@ -272,10 +272,10 @@
                         Beyond insurance, several other variables can impact the overall financial requirement for your treatment course:
                     </p>
                     <ul class="list-disc pl-6 space-y-4 text-gray-700 mb-8 font-bold">
-                        <li>Protocol Type: Standard rTMS vs. Personalized protocols like <a href="prtms.php" class="text-primary hover:underline">PrTMS</a>.</li>
+                        <li>Protocol Type: Standard rTMS vs. Personalized protocols like <a href="/prtms" class="text-primary hover:underline">PrTMS</a>.</li>
                         <li>Geographic Location: Operational costs for clinics in metropolitan areas may differ from rural settings.</li>
                         <li>Treatment Length: A standard course typically involves 36 sessions, but some patients may require maintenance therapy.</li>
-                        <li>Clinic Expertise: Centers with board-certified psychiatrists and advanced <a href="brain-mapping.php" class="text-primary hover:underline">brain mapping</a> technology may have different pricing structures.</li>
+                        <li>Clinic Expertise: Centers with board-certified psychiatrists and advanced <a href="/brain-mapping" class="text-primary hover:underline">brain mapping</a> technology may have different pricing structures.</li>
                     </ul>
 
                     <h3 class="text-2xl font-bold text-gray-900 mb-4">Standard TMS vs. PrTMS (Personalized TMS)</h3>
@@ -292,7 +292,7 @@
                 <section id="value" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">The True Value of Remission</h2>
                     <p class="mb-6">
-                        When weighing the cost, it's helpful to consider the "cost of inaction." Chronic <a href="depression.php" class="text-primary hover:underline">depression</a> often leads to lost wages, decreased productivity, and high ongoing costs for medications and therapy that aren't working. 
+                        When weighing the cost, it's helpful to consider the "cost of inaction." Chronic <a href="/depression" class="text-primary hover:underline">depression</a> often leads to lost wages, decreased productivity, and high ongoing costs for medications and therapy that aren't working. 
                     </p>
                     <p class="mb-6">
                         TMS offers something medications rarely do: the potential for full remission. By stimulating the brain's natural ability to rewire itself—a process known as neuroplasticity—TMS provides a path to feeling like yourself again, which many patients find to be an invaluable investment in their quality of life.
@@ -398,7 +398,7 @@
                         Don't let financial uncertainty stand in the way of recovery. Contact us today for a free insurance verification and consultation.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Free Insurance Check
                         </a>
                     </div>
@@ -415,10 +415,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="is-tms-therapy-permanent.php" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Permanent?</a>
+                                    <a href="/is-tms-therapy-permanent" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Permanent?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Explore the long-term effectiveness of TMS and what to expect after completing treatment.</p>
-                                <a href="is-tms-therapy-permanent.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/is-tms-therapy-permanent" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -428,10 +428,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="tms-therapy-for-treatment-resistant-depression.php" class="block text-black" style="color: #000000 !important;">TMS for Treatment-Resistant Depression</a>
+                                    <a href="/tms-therapy-for-treatment-resistant-depression" class="block text-black" style="color: #000000 !important;">TMS for Treatment-Resistant Depression</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">A comprehensive guide to TMS therapy as an effective treatment when antidepressants fall short.</p>
-                                <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -441,10 +441,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="how-successful-is-tms-treatment.php" class="block text-black" style="color: #000000 !important;">How Successful Is TMS Treatment?</a>
+                                    <a href="/how-successful-is-tms-treatment" class="block text-black" style="color: #000000 !important;">How Successful Is TMS Treatment?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Discover TMS success rates based on clinical research and real patient outcomes.</p>
-                                <a href="how-successful-is-tms-treatment.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/how-successful-is-tms-treatment" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -462,7 +462,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg ml-2">
                              Board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. Delivering advanced, evidence-based treatments to the Palm Springs community.
                         </p>

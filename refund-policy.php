@@ -335,17 +335,17 @@
                 <div class="mt-12 text-center">
                     <h3 class="text-xl font-bold text-gray-900 mb-4">Related Policies</h3>
                     <div class="flex flex-wrap justify-center gap-4">
-                        <a href="insurance-pricing.php" class="bm-outline-btn"
+                        <a href="/insurance-pricing" class="bm-outline-btn"
                             style="border-color: #572670; color: #572670; text-decoration: none;">
                             Insurance & Pricing
                         </a>
 
-                        <a href="privacy-policy.php" class="bm-outline-btn"
+                        <a href="/privacy-policy" class="bm-outline-btn"
                             style="border-color: #572670; color: #572670; text-decoration: none;">
                             Privacy Policy
                         </a>
 
-                        <a href="terms-conditions.php" class="bm-outline-btn"
+                        <a href="/terms-conditions" class="bm-outline-btn"
                             style="border-color: #572670; color: #572670; text-decoration: none;">
                             Terms & Conditions
                         </a>

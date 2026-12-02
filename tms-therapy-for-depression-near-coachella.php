@@ -23,8 +23,8 @@
     "@graph": [
         {
             "@type": "WebPage",
-            "@id": "https://www.karmatms.com/tms-therapy-for-depression-near-coachella.php#webpage",
-            "url": "https://www.karmatms.com/tms-therapy-for-depression-near-coachella.php",
+            "@id": "https://www.karmatms.com/tms-therapy-for-depression-near-coachella#webpage",
+            "url": "https://www.karmatms.com/tms-therapy-for-depression-near-coachella",
             "name": "TMS Therapy for Depression Near Coachella, CA | Karma TMS",
             "description": "TMS therapy for depression near Coachella, CA. Non-invasive, FDA-cleared treatment for Major Depressive Disorder 22 mins away at Karma TMS Rancho Mirage. Call today.",
             "breadcrumb": {
@@ -40,19 +40,19 @@
                         "@type": "ListItem",
                         "position": 2,
                         "name": "Depression Treatment",
-                        "item": "https://www.karmatms.com/depression.php"
+                        "item": "https://www.karmatms.com/depression"
                     },
                     {
                         "@type": "ListItem",
                         "position": 3,
                         "name": "TMS Near Me",
-                        "item": "https://www.karmatms.com/tms-therapy-near-me.php"
+                        "item": "https://www.karmatms.com/tms-therapy-near-me"
                     },
                     {
                         "@type": "ListItem",
                         "position": 4,
                         "name": "Coachella",
-                        "item": "https://www.karmatms.com/tms-therapy-for-depression-near-coachella.php"
+                        "item": "https://www.karmatms.com/tms-therapy-for-depression-near-coachella"
                     }
                 ]
             }
@@ -142,7 +142,7 @@
             </p>
 
             <div class="flex flex-col sm:flex-row gap-4">
-                <a href="contact-us.php" class="inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-600 text-gray-900 font-extrabold px-8 py-3.5 rounded-full shadow-lg transition">
+                <a href="/contact-us" class="inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-600 text-gray-900 font-extrabold px-8 py-3.5 rounded-full shadow-lg transition">
                     <i data-lucide="calendar" class="w-4 h-4"></i> Free Coachella Consultation
                 </a>
                 <a href="tel:7609044530" class="hero-phone-link inline-flex items-center justify-center gap-2 font-bold px-6 py-4" style="color: #ffffff !important; text-decoration: none; font-weight: 700;">
@@ -250,7 +250,7 @@
                 Our clinical intake coordinators are ready to verify your insurance benefits and schedule your evaluation with Dr. Keerthy Sunder, MD.
             </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="contact-us.php" class="inline-flex items-center justify-center gap-2 bg-purple-500 hover:bg-purple-600 text-white font-bold px-8 py-4 rounded-full shadow-lg transition">
+                <a href="/contact-us" class="inline-flex items-center justify-center gap-2 bg-purple-500 hover:bg-purple-600 text-white font-bold px-8 py-4 rounded-full shadow-lg transition">
                     <i data-lucide="calendar" class="w-5 h-5"></i>
                     <span>Schedule Free Consultation</span>
                 </a>
@@ -267,23 +267,23 @@
         <div class="container mx-auto px-4 max-w-5xl">
             <div class="font-bold text-gray-900 uppercase tracking-wider mb-3">Hyperlocal TMS for Depression Directory</div>
             <div class="flex flex-wrap gap-2 text-purple-700">
-                <a href="tms-therapy-near-me.php" class="hover:underline font-bold">TMS Near Me (Master)</a> •
-                <a href="tms-therapy-for-depression-near-palm-desert.php" class="hover:underline">Palm Desert</a> •
-                <a href="tms-therapy-for-depression-near-cathedral-city.php" class="hover:underline">Cathedral City</a> •
-                <a href="tms-therapy-for-depression-near-la-quinta.php" class="hover:underline">La Quinta</a> •
-                <a href="tms-therapy-for-depression-near-indio.php" class="hover:underline">Indio</a> •
-                <a href="tms-therapy-for-depression-near-desert-hot-springs.php" class="hover:underline">Desert Hot Springs</a> •
-                <a href="tms-therapy-for-depression-near-yucca-valley.php" class="hover:underline">Yucca Valley</a> •
-                <a href="tms-therapy-for-depression-near-joshua-tree.php" class="hover:underline">Joshua Tree</a> •
-                <a href="tms-therapy-for-depression-near-mcagcc-29-palms.php" class="hover:underline">MCAGCC 29 Palms</a> •
-                <a href="tms-therapy-for-depression-near-indian-wells.php" class="hover:underline">Indian Wells</a> •
-                <a href="tms-therapy-for-depression-near-coachella.php" class="hover:underline">Coachella</a> •
-                <a href="tms-therapy-for-depression-near-thousand-palms.php" class="hover:underline">Thousand Palms</a> •
-                <a href="tms-therapy-for-depression-near-morongo-valley.php" class="hover:underline">Morongo Valley</a> •
-                <a href="tms-therapy-for-depression-near-landers.php" class="hover:underline">Landers</a> •
-                <a href="tms-therapy-for-depression-near-banning.php" class="hover:underline">Banning</a> •
-                <a href="tms-therapy-for-depression-near-beaumont.php" class="hover:underline">Beaumont</a> •
-                <a href="areas-we-serve.php" class="hover:underline font-bold">All Areas We Serve</a>
+                <a href="/tms-therapy-near-me" class="hover:underline font-bold">TMS Near Me (Master)</a> •
+                <a href="/tms-therapy-for-depression-near-palm-desert" class="hover:underline">Palm Desert</a> •
+                <a href="/tms-therapy-for-depression-near-cathedral-city" class="hover:underline">Cathedral City</a> •
+                <a href="/tms-therapy-for-depression-near-la-quinta" class="hover:underline">La Quinta</a> •
+                <a href="/tms-therapy-for-depression-near-indio" class="hover:underline">Indio</a> •
+                <a href="/tms-therapy-for-depression-near-desert-hot-springs" class="hover:underline">Desert Hot Springs</a> •
+                <a href="/tms-therapy-for-depression-near-yucca-valley" class="hover:underline">Yucca Valley</a> •
+                <a href="/tms-therapy-for-depression-near-joshua-tree" class="hover:underline">Joshua Tree</a> •
+                <a href="/tms-therapy-for-depression-near-mcagcc-29-palms" class="hover:underline">MCAGCC 29 Palms</a> •
+                <a href="/tms-therapy-for-depression-near-indian-wells" class="hover:underline">Indian Wells</a> •
+                <a href="/tms-therapy-for-depression-near-coachella" class="hover:underline">Coachella</a> •
+                <a href="/tms-therapy-for-depression-near-thousand-palms" class="hover:underline">Thousand Palms</a> •
+                <a href="/tms-therapy-for-depression-near-morongo-valley" class="hover:underline">Morongo Valley</a> •
+                <a href="/tms-therapy-for-depression-near-landers" class="hover:underline">Landers</a> •
+                <a href="/tms-therapy-for-depression-near-banning" class="hover:underline">Banning</a> •
+                <a href="/tms-therapy-for-depression-near-beaumont" class="hover:underline">Beaumont</a> •
+                <a href="/areas-we-serve" class="hover:underline font-bold">All Areas We Serve</a>
             </div>
         </div>
     </section>

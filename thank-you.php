@@ -47,7 +47,7 @@
 
             <!-- Home Button -->
             <div>
-                <a href="index.php" class="bm-hero-btn inline-block"
+                <a href="/" class="bm-hero-btn inline-block"
                     style="background-color: #572670; text-decoration: none;">
                     Return to Home
                 </a>

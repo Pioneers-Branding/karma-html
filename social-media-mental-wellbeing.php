@@ -259,7 +259,7 @@
       "dateModified": "2024-08-16",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/social-media-mental-wellbeing"
+        "@id": "https://www.karmatms.com/blog/social-media-mental-wellbeing"
       }
     }
     </script>
@@ -314,9 +314,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 40px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-sm text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Social Media & Mental Wellbeing</span>
             </nav>
@@ -349,7 +349,7 @@
                     Understanding the connection between social media use and mental health in the digital age
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Get Support
                     </a>
                 </div>
@@ -387,7 +387,7 @@
                                 </button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Get Support
                                 </a>
                             </div>
@@ -709,7 +709,7 @@
                         If social media or other factors are affecting your mental wellbeing, we're here to help. Contact us to learn about treatment options.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Reach Out Today
                         </a>
                     </div>
@@ -725,10 +725,10 @@
                                 alt="The Impact of Screen Time on Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
-                                    <a href="screen-time-mental-health.php" class="block">The Impact of Screen Time on Mental Health</a>
+                                    <a href="/screen-time-mental-health" class="block">The Impact of Screen Time on Mental Health</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Understand how excessive screen time affects mental wellness and strategies to find balance.</p>
-                                <a href="screen-time-mental-health.php" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
+                                <a href="/screen-time-mental-health" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-3 h-3 ml-1"></i>
                                 </a>
                             </div>
@@ -740,10 +740,10 @@
                                 alt="Tech And Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
-                                    <a href="tech-mental-health-impact.php" class="block">Tech And Mental Health: The Impact Of Technology</a>
+                                    <a href="/tech-mental-health-impact" class="block">Tech And Mental Health: The Impact Of Technology</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Explore both positive and negative effects of technology on mental health.</p>
-                                <a href="tech-mental-health-impact.php" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
+                                <a href="/tech-mental-health-impact" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-3 h-3 ml-1"></i>
                                 </a>
                             </div>
@@ -755,10 +755,10 @@
                                 alt="Managing Anxiety Triggers" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
-                                    <a href="managing-anxiety-triggers.php" class="block">Managing Anxiety Triggers in Everyday Life</a>
+                                    <a href="/anxiety" class="block">Managing Anxiety Triggers in Everyday Life</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Learn practical strategies to identify and manage anxiety triggers effectively.</p>
-                                <a href="managing-anxiety-triggers.php" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
+                                <a href="/anxiety" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-3 h-3 ml-1"></i>
                                 </a>
                             </div>

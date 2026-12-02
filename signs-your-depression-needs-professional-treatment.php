@@ -44,7 +44,7 @@
       "dateModified": "2026-03-07",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/signs-your-depression-needs-professional-treatment.php"
+        "@id": "https://www.karmatms.com/signs-your-depression-needs-professional-treatment"
       }
     }
     </script>
@@ -166,9 +166,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Signs Your Depression Needs Professional Treatment</span>
             </nav>
@@ -201,7 +201,7 @@
                     Recognize the difference between a bad patch and a condition that requires clinical care — and learn what your options are.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Get Professional Help Today
                     </a>
                 </div>
@@ -230,7 +230,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">FAQs</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Free Consult
                                 </a>
                             </div>
@@ -249,13 +249,13 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        We all have difficult days. Life's inevitable losses, disappointments, and stressors naturally produce feelings of sadness, fatigue, and low motivation. But there is a critical difference between these normal emotional fluctuations and <a href="depression.php" class="text-primary hover:underline">clinical depression</a> — a serious medical condition that demands professional attention.
+                        We all have difficult days. Life's inevitable losses, disappointments, and stressors naturally produce feelings of sadness, fatigue, and low motivation. But there is a critical difference between these normal emotional fluctuations and <a href="/depression" class="text-primary hover:underline">clinical depression</a> — a serious medical condition that demands professional attention.
                     </p>
                     <p class="text-gray-700">
                         The challenge is that depression is often insidious. It creeps in gradually, warping your perspective so thoroughly that the very illness making you feel hopeless can convince you that reaching out for help is pointless. According to the <a href="https://www.nami.org/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">National Alliance on Mental Illness (NAMI)</a>, only about <strong>60–65% of people</strong> with major depression ever seek treatment — leaving tens of millions suffering unnecessarily.
                     </p>
                     <p class="text-gray-700">
-                        This blog is designed to help you recognize the signs that your depression has moved beyond what self-care alone can address, and to empower you with the knowledge that effective, modern treatments — including <a href="tms-therapy.php" class="text-primary hover:underline">TMS therapy</a> — are available.
+                        This blog is designed to help you recognize the signs that your depression has moved beyond what self-care alone can address, and to empower you with the knowledge that effective, modern treatments — including <a href="/tms-therapy" class="text-primary hover:underline">TMS therapy</a> — are available.
                     </p>
 
                     <!-- Crisis Box -->
@@ -363,7 +363,7 @@
                         <div class="warning-number">6</div>
                         <div>
                             <h3 class="font-bold text-gray-900 mb-1">You Are Using Substances to Cope</h3>
-                            <p class="text-gray-600">Turning to alcohol, cannabis, or other substances to numb emotional pain or "feel normal" is a major warning sign. Substance use and depression frequently co-occur, and each worsens the other. Professional treatment addresses both simultaneously. Learn about <a href="addiction.php" class="text-primary hover:underline">dual-diagnosis care</a>.</p>
+                            <p class="text-gray-600">Turning to alcohol, cannabis, or other substances to numb emotional pain or "feel normal" is a major warning sign. Substance use and depression frequently co-occur, and each worsens the other. Professional treatment addresses both simultaneously. Learn about <a href="/addiction" class="text-primary hover:underline">dual-diagnosis care</a>.</p>
                         </div>
                     </div>
 
@@ -379,7 +379,7 @@
                         <div class="warning-number">8</div>
                         <div>
                             <h3 class="font-bold text-gray-900 mb-1">Antidepressants or Therapy Alone Aren't Working</h3>
-                            <p class="text-gray-600">If you've tried one or more antidepressants without achieving adequate symptom relief — or if side effects have made them intolerable — you may be dealing with <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">treatment-resistant depression (TRD)</a>. Up to 30% of people with MDD don't respond adequately to standard treatments. Advanced options like TMS exist specifically for this population.</p>
+                            <p class="text-gray-600">If you've tried one or more antidepressants without achieving adequate symptom relief — or if side effects have made them intolerable — you may be dealing with <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant depression (TRD)</a>. Up to 30% of people with MDD don't respond adequately to standard treatments. Advanced options like TMS exist specifically for this population.</p>
                         </div>
                     </div>
 
@@ -407,7 +407,7 @@
                         Certain groups face higher rates of depression and, simultaneously, greater barriers to seeking care. If you belong to any of these populations, proactive awareness is especially important:
                     </p>
                     <ul class="list-disc pl-6 space-y-3 text-gray-700 mb-6">
-                        <li><strong>Veterans and active military:</strong> Combat exposure, moral injury, and traumatic brain injury create unique depression pathways. <a href="how-to-help-veterans-ptsd.php" class="text-primary hover:underline">Learn about TMS for veterans.</a></li>
+                        <li><strong>Veterans and active military:</strong> Combat exposure, moral injury, and traumatic brain injury create unique depression pathways. <a href="/how-to-help-veterans-ptsd" class="text-primary hover:underline">Learn about TMS for veterans.</a></li>
                         <li><strong>Women with perinatal or postpartum depression:</strong> Hormonal shifts during and after pregnancy can trigger severe, persistent depression that is frequently underdiagnosed.</li>
                         <li><strong>Older adults:</strong> Depression in seniors is often misattributed to "normal aging" and goes untreated, despite being associated with faster cognitive decline.</li>
                         <li><strong>Individuals with chronic illness:</strong> Living with conditions like diabetes, heart disease, or chronic pain substantially elevates depression risk and must be treated concurrently.</li>
@@ -434,11 +434,11 @@
                         </div>
                         <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
                             <h3 class="font-bold text-gray-900 mb-2">"I'm worried about medication side effects."</h3>
-                            <p class="text-gray-600 text-sm">Medication is not the only treatment option. Modern approaches like <a href="tms-therapy.php" class="text-primary hover:underline">TMS therapy</a> offer effective, medication-free pathways to recovery.</p>
+                            <p class="text-gray-600 text-sm">Medication is not the only treatment option. Modern approaches like <a href="/tms-therapy" class="text-primary hover:underline">TMS therapy</a> offer effective, medication-free pathways to recovery.</p>
                         </div>
                         <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
                             <h3 class="font-bold text-gray-900 mb-2">"I can't afford it."</h3>
-                            <p class="text-gray-600 text-sm">Many insurance plans, including <a href="does-medicaid-cover-tms-therapy.php" class="text-primary hover:underline">Medicaid</a>, now cover TMS and other mental health treatments. Our team can help verify your benefits.</p>
+                            <p class="text-gray-600 text-sm">Many insurance plans, including <a href="/does-medicaid-cover-tms-therapy" class="text-primary hover:underline">Medicaid</a>, now cover TMS and other mental health treatments. Our team can help verify your benefits.</p>
                         </div>
                     </div>
                 </section>
@@ -464,7 +464,7 @@
                                 <i data-lucide="pill" class="w-5 h-5 text-blue-700"></i>
                                 Medication Management
                             </h3>
-                            <p class="text-gray-700">Antidepressants (SSRIs, SNRIs, atypical antidepressants) remain first-line medical treatment for MDD. Expert <a href="medication-management.php" class="text-primary hover:underline">medication management</a> through a psychiatrist ensures the right drug, dose, and combination for your unique neurobiology.</p>
+                            <p class="text-gray-700">Antidepressants (SSRIs, SNRIs, atypical antidepressants) remain first-line medical treatment for MDD. Expert <a href="/medication-management" class="text-primary hover:underline">medication management</a> through a psychiatrist ensures the right drug, dose, and combination for your unique neurobiology.</p>
                         </div>
 
                         <div class="bg-purple-50 p-6 rounded-xl border border-purple-100">
@@ -472,7 +472,7 @@
                                 <i data-lucide="zap" class="w-5 h-5 text-primary"></i>
                                 TMS Therapy
                             </h3>
-                            <p class="text-gray-700">For patients who haven't responded adequately to medication, <a href="tms-therapy.php" class="text-primary hover:underline">TMS (Transcranial Magnetic Stimulation)</a> offers a non-invasive, FDA-cleared option that directly stimulates the brain's mood centers without systemic side effects. Learn more about <a href="how-long-does-tms-take-to-work-for-depression.php" class="text-primary hover:underline">how long TMS takes to work</a>.</p>
+                            <p class="text-gray-700">For patients who haven't responded adequately to medication, <a href="/tms-therapy" class="text-primary hover:underline">TMS (Transcranial Magnetic Stimulation)</a> offers a non-invasive, FDA-cleared option that directly stimulates the brain's mood centers without systemic side effects. Learn more about <a href="/how-long-does-tms-take-to-work-for-depression" class="text-primary hover:underline">how long TMS takes to work</a>.</p>
                         </div>
 
                         <div class="bg-amber-50 p-6 rounded-xl border border-amber-200">
@@ -480,7 +480,7 @@
                                 <i data-lucide="brain" class="w-5 h-5 text-amber-700"></i>
                                 PrTMS (Personalized TMS)
                             </h3>
-                            <p class="text-gray-700">At Karma TMS, we also offer <a href="what-is-prtms.php" class="text-primary hover:underline">PrTMS</a> — an advanced form of TMS guided by EEG brain mapping that personalizes treatment parameters to your unique brain activity patterns for maximized effectiveness.</p>
+                            <p class="text-gray-700">At Karma TMS, we also offer <a href="/what-is-prtms" class="text-primary hover:underline">PrTMS</a> — an advanced form of TMS guided by EEG brain mapping that personalizes treatment parameters to your unique brain activity patterns for maximized effectiveness.</p>
                         </div>
                     </div>
                 </section>
@@ -495,11 +495,11 @@
                         <li>You have tried at least one antidepressant for an adequate duration without sufficient improvement</li>
                         <li>Antidepressant side effects are intolerable for you</li>
                         <li>You prefer a medication-free treatment approach</li>
-                        <li>You want to <a href="who-is-a-good-candidate-for-tms-therapy.php" class="text-primary hover:underline">understand if you are a good candidate for TMS</a></li>
-                        <li>Your insurance, including <a href="is-tms-therapy-covered-by-insurance.php" class="text-primary hover:underline">Medicare or private insurance</a>, covers TMS</li>
+                        <li>You want to <a href="/who-is-a-good-candidate-for-tms-therapy" class="text-primary hover:underline">understand if you are a good candidate for TMS</a></li>
+                        <li>Your insurance, including <a href="/is-tms-therapy-covered-by-insurance" class="text-primary hover:underline">Medicare or private insurance</a>, covers TMS</li>
                     </ul>
                     <p class="mb-6">
-                        At our clinics in <a href="palm-springs.php" class="text-primary hover:underline">Palm Springs</a> and <a href="rancho-mirage.php" class="text-primary hover:underline">Rancho Mirage</a>, our team conducts a comprehensive clinical evaluation to determine whether TMS, PrTMS, or another treatment modality is the best fit for your specific situation. Your first consultation is always free.
+                        At our clinics in <a href="/palm-springs" class="text-primary hover:underline">Palm Springs</a> and <a href="/rancho-mirage" class="text-primary hover:underline">Rancho Mirage</a>, our team conducts a comprehensive clinical evaluation to determine whether TMS, PrTMS, or another treatment modality is the best fit for your specific situation. Your first consultation is always free.
                     </p>
                 </section>
 
@@ -576,7 +576,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    Most patients begin noticing improvement by weeks 2–4 of treatment. A full TMS course spans 4–6 weeks of daily sessions. Read our detailed guide on <a href="how-long-does-tms-take-to-work-for-depression.php" class="text-primary hover:underline">how long TMS takes to work for depression</a>.
+                                    Most patients begin noticing improvement by weeks 2–4 of treatment. A full TMS course spans 4–6 weeks of daily sessions. Read our detailed guide on <a href="/how-long-does-tms-take-to-work-for-depression" class="text-primary hover:underline">how long TMS takes to work for depression</a>.
                                 </div>
                             </div>
                         </div>
@@ -591,7 +591,7 @@
                         If you recognize yourself in these signs, taking the first step toward professional help is the most important thing you can do today. Our compassionate team is ready to listen.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Free Consultation
                         </a>
                     </div>
@@ -606,9 +606,9 @@
                                 <img src="/assets/images/img-a63632252039.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="TMS for Treatment Resistant Depression">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
-                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="tms-therapy-for-treatment-resistant-depression.php" class="block text-black" style="color:#000 !important;">TMS for Treatment-Resistant Depression</a></h3>
+                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/tms-therapy-for-treatment-resistant-depression" class="block text-black" style="color:#000 !important;">TMS for Treatment-Resistant Depression</a></h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">When antidepressants aren't enough, TMS offers evidence-backed hope.</p>
-                                <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
@@ -616,9 +616,9 @@
                                 <img src="/assets/images/img-e38b35992ce9.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is Depression a Disability">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
-                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="is-depression-a-disability.php" class="block text-black" style="color:#000 !important;">Is Depression a Disability?</a></h3>
+                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/is-depression-a-disability" class="block text-black" style="color:#000 !important;">Is Depression a Disability?</a></h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Understanding legal rights, treatment options, and support resources for depression.</p>
-                                <a href="is-depression-a-disability.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/is-depression-a-disability" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
@@ -626,9 +626,9 @@
                                 <img src="/assets/images/img-295dc00c0c2f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="TMS Timeline">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
-                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="how-long-does-tms-take-to-work-for-depression.php" class="block text-black" style="color:#000 !important;">How Long Does TMS Take to Work?</a></h3>
+                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/how-long-does-tms-take-to-work-for-depression" class="block text-black" style="color:#000 !important;">How Long Does TMS Take to Work?</a></h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">A week-by-week guide to what to expect during TMS treatment.</p>
-                                <a href="how-long-does-tms-take-to-work-for-depression.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/how-long-does-tms-take-to-work-for-depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                     </div>
@@ -643,7 +643,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. He is passionate about bringing advanced, evidence-based treatments to the Palm Springs community to help patients achieve lasting mental wellness.

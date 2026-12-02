@@ -274,7 +274,7 @@
       "dateModified": "2026-02-03",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/how-does-adhd-treatment-work"
+        "@id": "https://www.karmatms.com/blog/how-does-adhd-treatment-work"
       }
     }
     </script>
@@ -287,9 +287,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">How Does ADHD Treatment Work?</span>
             </nav>
@@ -322,7 +322,7 @@
                     A comprehensive guide exploring various treatment approaches, from medication management to behavioral therapies and lifestyle modifications.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -353,7 +353,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">FAQ</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -659,7 +659,7 @@
                         While medication often provides the foundation for symptom management by addressing neurochemical imbalances, behavioral therapies and lifestyle changes ensure lasting improvements in daily functioning. The combination of these approaches yields the best outcomes for most individuals with ADHD.
                     </p>
                     <p class="mb-6">
-                        At <a href="index.php" class="text-primary hover:underline font-medium">Karma TMS</a>, our experienced team of psychiatrists and mental health professionals provides comprehensive ADHD evaluations and treatment plans tailored to your specific needs. Whether you're seeking treatment for yourself or a loved one in the <a href="palm-springs.php" class="text-primary hover:underline">Palm Springs</a>, <a href="rancho-mirage.php" class="text-primary hover:underline">Rancho Mirage</a>, or <a href="twentynine-palms.php" class="text-primary hover:underline">Twentynine Palms</a> areas, we're here to help.
+                        At <a href="/" class="text-primary hover:underline font-medium">Karma TMS</a>, our experienced team of psychiatrists and mental health professionals provides comprehensive ADHD evaluations and treatment plans tailored to your specific needs. Whether you're seeking treatment for yourself or a loved one in the <a href="/palm-springs" class="text-primary hover:underline">Palm Springs</a>, <a href="/rancho-mirage" class="text-primary hover:underline">Rancho Mirage</a>, or <a href="/twentynine-palms" class="text-primary hover:underline">Twentynine Palms</a> areas, we're here to help.
                     </p>
                 </section>
 
@@ -674,7 +674,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. He is passionate about bringing advanced, evidence-based treatments to the Palm Springs community to help patients achieve lasting mental wellness.
@@ -793,7 +793,7 @@
                         Discover how our personalized ADHD treatment plans can help you or your loved ones thrive.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Contact Us Today
                         </a>
                     </div>

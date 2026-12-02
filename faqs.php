@@ -147,8 +147,8 @@
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      "@id": "https://www.karmatms.com/faqs.php",
-      "url": "https://www.karmatms.com/faqs.php",
+      "@id": "https://www.karmatms.com/faqs",
+      "url": "https://www.karmatms.com/faqs",
       "name": "Frequently Asked Questions | KarmaTMS FAQ",
       "description": "Get answers to common questions about TMS therapy, treatment process, insurance coverage, and eligibility. Expert answers from KarmaTMS.",
       "isPartOf": {"@id": "https://www.karmatms.com/#website"},
@@ -157,7 +157,7 @@
         "@type": "BreadcrumbList",
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"},
-          {"@type": "ListItem", "position": 2, "name": "FAQ", "item": "https://www.karmatms.com/faqs.php"}
+          {"@type": "ListItem", "position": 2, "name": "FAQ", "item": "https://www.karmatms.com/faqs"}
         ]
       }
     }

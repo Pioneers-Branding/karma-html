@@ -269,7 +269,7 @@
       "dateModified": "2026-06-06",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/tms-therapy-contraindications.php"
+        "@id": "https://www.karmatms.com/tms-therapy-contraindications"
       }
     }
     </script>
@@ -282,9 +282,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">TMS Therapy Contraindications</span>
             </nav>
@@ -317,7 +317,7 @@
                     A comprehensive safety guide explaining absolute and relative contraindications for Transcranial Magnetic Stimulation.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -345,7 +345,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">FAQ</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -365,10 +365,10 @@
                         style="aspect-ratio: 12 / 5; object-fit: cover;">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        <strong>Transcranial Magnetic Stimulation (TMS) has emerged as a groundbreaking, FDA-cleared treatment for individuals struggling with severe conditions.</strong> Whether you are seeking relief from <a href="depression.php" class="text-primary hover:underline">Major Depressive Disorder (MDD)</a>, chronic <a href="anxiety.php" class="text-primary hover:underline">anxiety disorders</a>, or <a href="ocd.php" class="text-primary hover:underline">Obsessive-Compulsive Disorder (OCD)</a>, finding a treatment that actually works is paramount. Because it is non-invasive and drug-free, <a href="is-tms-therapy-safe.php" class="text-primary hover:underline">TMS is exceptionally safe</a> for the vast majority of patients. It completely bypasses the systemic issues associated with standard pharmacological routes.
+                        <strong>Transcranial Magnetic Stimulation (TMS) has emerged as a groundbreaking, FDA-cleared treatment for individuals struggling with severe conditions.</strong> Whether you are seeking relief from <a href="/depression" class="text-primary hover:underline">Major Depressive Disorder (MDD)</a>, chronic <a href="/anxiety" class="text-primary hover:underline">anxiety disorders</a>, or <a href="/ocd" class="text-primary hover:underline">Obsessive-Compulsive Disorder (OCD)</a>, finding a treatment that actually works is paramount. Because it is non-invasive and drug-free, <a href="/is-tms-therapy-safe" class="text-primary hover:underline">TMS is exceptionally safe</a> for the vast majority of patients. It completely bypasses the systemic issues associated with standard pharmacological routes.
                     </p>
                     <p class="mt-4 text-gray-700">
-                        However, like any medical procedure, it is not suitable for everyone. To guarantee patient safety, medical professionals evaluate candidates against specific criteria called **contraindications**. In this guide, we will break down who should avoid TMS, the difference between absolute and relative contraindications, how it relates to other treatments like <a href="what-is-prtms.php" class="text-primary hover:underline">personalized Repetitive TMS (prTMS)</a>, and what safety checks you can expect at our clinic.
+                        However, like any medical procedure, it is not suitable for everyone. To guarantee patient safety, medical professionals evaluate candidates against specific criteria called **contraindications**. In this guide, we will break down who should avoid TMS, the difference between absolute and relative contraindications, how it relates to other treatments like <a href="/what-is-prtms" class="text-primary hover:underline">personalized Repetitive TMS (prTMS)</a>, and what safety checks you can expect at our clinic.
                     </p>
                 </div>
 
@@ -379,7 +379,7 @@
                         In medical terms, a **contraindication** is a specific situation, condition, or factor that serves as a reason to withhold a medical treatment due to the harm that it would cause the patient. It represents a strict safety boundary designed to prevent adverse events.
                     </p>
                     <p class="mb-6">
-                        When evaluating patients for TMS at <a href="palm-springs.php" class="text-primary hover:underline">Karma TMS Palm Springs</a> or <a href="rancho-mirage.php" class="text-primary hover:underline">Rancho Mirage</a>, our medical team categorizes contraindications to decide if a patient is a <a href="who-is-a-good-candidate-for-tms-therapy.php" class="text-primary hover:underline">good candidate for TMS therapy</a>.
+                        When evaluating patients for TMS at <a href="/palm-springs" class="text-primary hover:underline">Karma TMS Palm Springs</a> or <a href="/rancho-mirage" class="text-primary hover:underline">Rancho Mirage</a>, our medical team categorizes contraindications to decide if a patient is a <a href="/who-is-a-good-candidate-for-tms-therapy" class="text-primary hover:underline">good candidate for TMS therapy</a>.
                     </p>
 
                     <p class="mb-6">
@@ -435,7 +435,7 @@
                             </li>
                             <li class="flex items-start gap-2">
                                 <i data-lucide="circle-dot" class="w-4 h-4 text-primary mt-1.5 flex-shrink-0"></i>
-                                <span><strong>Metallic fragments or shrapnel:</strong> Ferromagnetic metal fragments in the eyes, face, or skull could shift during stimulation. This is highly relevant for veterans who may have historic metal fragment exposure (see <a href="tms-anxiety-veterans.php" class="text-primary hover:underline">TMS for Veterans</a>).</span>
+                                <span><strong>Metallic fragments or shrapnel:</strong> Ferromagnetic metal fragments in the eyes, face, or skull could shift during stimulation. This is highly relevant for veterans who may have historic metal fragment exposure (see <a href="/tms-anxiety-veterans" class="text-primary hover:underline">TMS for Veterans</a>).</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <i data-lucide="circle-dot" class="w-4 h-4 text-primary mt-1.5 flex-shrink-0"></i>
@@ -467,7 +467,7 @@
                             </li>
                             <li class="flex items-start gap-2">
                                 <i data-lucide="circle-dot" class="w-4 h-4 text-primary mt-1.5 flex-shrink-0"></i>
-                                <span><strong>Seizure-Threshold Lowering Medications:</strong> Certain medications, including high doses of stimulants, tricyclic antidepressants, or sudden withdrawal from alcohol or benzodiazepines, lower the seizure threshold. Undergoing active <a href="medication-management.php" class="text-primary hover:underline">medication management</a> is essential to monitor these interactions.</span>
+                                <span><strong>Seizure-Threshold Lowering Medications:</strong> Certain medications, including high doses of stimulants, tricyclic antidepressants, or sudden withdrawal from alcohol or benzodiazepines, lower the seizure threshold. Undergoing active <a href="/medication-management" class="text-primary hover:underline">medication management</a> is essential to monitor these interactions.</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <i data-lucide="circle-dot" class="w-4 h-4 text-primary mt-1.5 flex-shrink-0"></i>
@@ -511,7 +511,7 @@
                         It is common for patients to confuse **contraindications** (reasons why you should not receive a treatment at all) with **side effects** (mild, temporary reactions to a treatment). 
                     </p>
                     <p class="mb-6">
-                        While a contraindication prevents you from undergoing TMS, side effects are merely things you might experience during or after a session. As discussed in our article, <a href="is-tms-therapy-safe.php" class="text-primary hover:underline">Is TMS Therapy Safe?</a>, typical side effects are mild and transient, including:
+                        While a contraindication prevents you from undergoing TMS, side effects are merely things you might experience during or after a session. As discussed in our article, <a href="/is-tms-therapy-safe" class="text-primary hover:underline">Is TMS Therapy Safe?</a>, typical side effects are mild and transient, including:
                     </p>
                     <ul class="list-disc pl-6 space-y-2 mb-6">
                         <li>A light tapping sensation on the scalp during treatment.</li>
@@ -549,7 +549,7 @@
                                 </h3>
                             </div>
                             <div class="p-6 bg-white">
-                                <p class="text-gray-700">Our medical director, <a href="about.php" class="text-primary hover:underline">Dr. Keerthy Sunder</a>, will review your mental health history, medication list, and overall neurological health to confirm whether you are a candidate. We also verify insurance coverage to help navigate payment (see <a href="is-tms-therapy-covered-by-insurance.php" class="text-primary hover:underline">TMS Insurance Coverage</a>).</p>
+                                <p class="text-gray-700">Our medical director, <a href="/about" class="text-primary hover:underline">Dr. Keerthy Sunder</a>, will review your mental health history, medication list, and overall neurological health to confirm whether you are a candidate. We also verify insurance coverage to help navigate payment (see <a href="/is-tms-therapy-covered-by-insurance" class="text-primary hover:underline">TMS Insurance Coverage</a>).</p>
                             </div>
                         </div>
 
@@ -560,13 +560,13 @@
                                 </h3>
                             </div>
                             <div class="p-6 bg-white">
-                                <p class="text-gray-700">If cleared, we proceed with brain mapping to determine your precise treatment coordinates and motor threshold. For patients choosing <a href="prtms.php" class="text-primary hover:underline">personalized TMS (prTMS)</a>, we perform regular qEEG maps to fine-tune the magnetic frequency matching your natural brainwaves.</p>
+                                <p class="text-gray-700">If cleared, we proceed with brain mapping to determine your precise treatment coordinates and motor threshold. For patients choosing <a href="/prtms" class="text-primary hover:underline">personalized TMS (prTMS)</a>, we perform regular qEEG maps to fine-tune the magnetic frequency matching your natural brainwaves.</p>
                             </div>
                         </div>
                     </div>
 
                     <p class="mb-6">
-                        Because a full TMS course requires daily attendance for several weeks, understanding the schedule is critical. You can read more about why this frequency is required in our article, <a href="why-tms-requires-multiple-sessions.php" class="text-primary hover:underline">Why TMS Requires Multiple Sessions</a>.
+                        Because a full TMS course requires daily attendance for several weeks, understanding the schedule is critical. You can read more about why this frequency is required in our article, <a href="/why-tms-requires-multiple-sessions" class="text-primary hover:underline">Why TMS Requires Multiple Sessions</a>.
                     </p>
                 </section>
 
@@ -600,7 +600,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. He is passionate about bringing advanced, evidence-based treatments to the Palm Springs community to help patients achieve lasting mental wellness.
@@ -678,7 +678,7 @@
                         Speak with our medical specialists to verify your eligibility and find the safest path to mental wellness.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Your Screening
                         </a>
                     </div>
@@ -693,10 +693,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 0% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="is-tms-therapy-safe.php" class="block text-black" style="color: black !important;">Is TMS Therapy Safe?</a>
+                                    <a href="/is-tms-therapy-safe" class="block text-black" style="color: black !important;">Is TMS Therapy Safe?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Explore the safety profile, common side effects, and clinical safety record of Transcranial Magnetic Stimulation.</p>
-                                <a href="is-tms-therapy-safe.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/is-tms-therapy-safe" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -707,10 +707,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 50% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="who-is-a-good-candidate-for-tms-therapy.php" class="block text-black" style="color: black !important;">Who Is a Good Candidate?</a>
+                                    <a href="/who-is-a-good-candidate-for-tms-therapy" class="block text-black" style="color: black !important;">Who Is a Good Candidate?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Learn who is best suited for TMS, including diagnostic guidelines, success predictors, and criteria.</p>
-                                <a href="who-is-a-good-candidate-for-tms-therapy.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/who-is-a-good-candidate-for-tms-therapy" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -721,10 +721,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 100% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="tms-therapy-pros-and-cons.php" class="block text-black" style="color: black !important;">TMS Therapy Pros & Cons</a>
+                                    <a href="/tms-therapy-pros-and-cons" class="block text-black" style="color: black !important;">TMS Therapy Pros & Cons</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">A balanced look at the key benefits, side effects, costs, and timeline of TMS therapy.</p>
-                                <a href="tms-therapy-pros-and-cons.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/tms-therapy-pros-and-cons" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

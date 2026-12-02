@@ -14,7 +14,7 @@
     <meta property="og:description"
         content="A board-certified psychiatrist explains the neurological reason TMS succeeds where multiple antidepressants have failed.">
     <meta property="og:image"
-        content="https://karmatms.com/images/blog/why-tms-works-when-antidepressants-dont-banner.png">
+        content="https://www.karmatms.com/images/blog/why-tms-works-when-antidepressants-dont-banner.png">
     <meta property="og:type" content="article">
 
     <?php include 'includes/header-links.php'; ?>
@@ -217,7 +217,7 @@
       "@type": "Article",
       "headline": "The Reason TMS Works When 4 Antidepressants Didn't — A Psychiatrist Explains",
       "description": "A board-certified psychiatrist explains the neurological reason TMS succeeds where multiple antidepressants have failed.",
-      "image": "https://karmatms.com/images/blog/why-tms-works-when-antidepressants-dont-banner.png",
+      "image": "https://www.karmatms.com/images/blog/why-tms-works-when-antidepressants-dont-banner.png",
       "author": {
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
@@ -239,7 +239,7 @@
       "dateModified": "2026-04-20",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/why-tms-works-when-antidepressants-dont/"
+        "@id": "https://www.karmatms.com/why-tms-works-when-antidepressants-dont/"
       }
     }
     </script>
@@ -284,8 +284,8 @@
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.karmatms.com/blog.php"},
-        {"@type": "ListItem", "position": 3, "name": "The Reason TMS Works When 4 Antidepressants Didn't", "item": "https://www.karmatms.com/why-tms-works-when-antidepressants-dont.php"}
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.karmatms.com/blog"},
+        {"@type": "ListItem", "position": 3, "name": "The Reason TMS Works When 4 Antidepressants Didn't", "item": "https://www.karmatms.com/why-tms-works-when-antidepressants-dont"}
       ]
     }
     </script>
@@ -293,9 +293,9 @@
     {
       "@context": "https://schema.org",
       "@type": "MedicalWebPage",
-      "@id": "https://www.karmatms.com/why-tms-works-when-antidepressants-dont.php#medicalwebpage",
+      "@id": "https://www.karmatms.com/why-tms-works-when-antidepressants-dont#medicalwebpage",
       "name": "The Reason TMS Works When 4 Antidepressants Didn't — A Psychiatrist Explains",
-      "url": "https://www.karmatms.com/why-tms-works-when-antidepressants-dont.php",
+      "url": "https://www.karmatms.com/why-tms-works-when-antidepressants-dont",
       "description": "A board-certified psychiatrist explains the neurological reason TMS succeeds where multiple antidepressants have failed.",
       "inLanguage": "en-US",
       "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patients"},
@@ -307,7 +307,7 @@
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
         "jobTitle": "Board-Certified Psychiatrist",
-        "url": "https://www.karmatms.com/team.php"
+        "url": "https://www.karmatms.com/team"
       },
       "publisher": {
         "@type": "MedicalOrganization",
@@ -329,9 +329,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Why TMS Works When Antidepressants Don't</span>
             </nav>
@@ -363,7 +363,7 @@
                     If antidepressants haven't worked for you, you are not broken — your brain just needs a different approach. A psychiatrist explains why.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Free Consultation
                     </a>
                 </div>
@@ -393,7 +393,7 @@
                                 <button class="toc-button" onclick="scrollToSection('conclusion')">Conclusion</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -412,10 +412,10 @@
                          style="max-height: 480px; object-fit: cover;">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        You tried the first antidepressant. Then a second. Maybe a third and a fourth. Each time, hope — then disappointment. If this sounds familiar, you may have been told you have <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline"><strong>treatment-resistant depression</strong></a>. The label is technically accurate, but it is also misleading. You are not resistant because of something wrong with you. You are resistant because medication was never the right tool for your specific brain.
+                        You tried the first antidepressant. Then a second. Maybe a third and a fourth. Each time, hope — then disappointment. If this sounds familiar, you may have been told you have <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline"><strong>treatment-resistant depression</strong></a>. The label is technically accurate, but it is also misleading. You are not resistant because of something wrong with you. You are resistant because medication was never the right tool for your specific brain.
                     </p>
                     <p class="mt-4 text-gray-700">
-                        This guide — written by a <a href="team.php" class="text-primary hover:underline">board-certified psychiatrist</a> — explains the neurological reason <a href="tms-therapy.php" class="text-primary hover:underline">TMS therapy</a> succeeds where multiple antidepressants have failed. By the end you will understand why these are fundamentally different interventions, and why the failure of medication does not predict the failure of TMS. Curious if you might be a good candidate? <a href="tms-quiz.php" class="text-primary hover:underline">Take our 2-minute TMS quiz</a> to find out.
+                        This guide — written by a <a href="/team" class="text-primary hover:underline">board-certified psychiatrist</a> — explains the neurological reason <a href="/tms-therapy" class="text-primary hover:underline">TMS therapy</a> succeeds where multiple antidepressants have failed. By the end you will understand why these are fundamentally different interventions, and why the failure of medication does not predict the failure of TMS. Curious if you might be a good candidate? <a href="/tms-quiz" class="text-primary hover:underline">Take our 2-minute TMS quiz</a> to find out.
                     </p>
                 </div>
 
@@ -426,7 +426,7 @@
                         Antidepressants are not bad medications. For the right patient — first-episode depression, mild-to-moderate severity, no prior treatment failures — SSRIs and SNRIs remain effective first-line treatments. The problem arises when they are used as the only tool for a problem they were not fully designed to solve.
                     </p>
                     <p class="mb-6">
-                        The serotonin-deficiency model of <a href="depression.php" class="text-primary hover:underline">depression</a> — the idea that low serotonin causes depression and raising it fixes it — was always an oversimplification. Decades of research have made it clear that depression is a disorder of <strong>neural circuit function</strong>, not simply a chemical imbalance. Antidepressants can modulate the neurochemical environment, but they cannot directly repair dysfunctional prefrontal circuitry. <a href="signs-your-depression-needs-professional-treatment.php" class="text-primary hover:underline">When your depression has reached this point</a>, medication hits a ceiling.
+                        The serotonin-deficiency model of <a href="/depression" class="text-primary hover:underline">depression</a> — the idea that low serotonin causes depression and raising it fixes it — was always an oversimplification. Decades of research have made it clear that depression is a disorder of <strong>neural circuit function</strong>, not simply a chemical imbalance. Antidepressants can modulate the neurochemical environment, but they cannot directly repair dysfunctional prefrontal circuitry. <a href="/signs-your-depression-needs-professional-treatment" class="text-primary hover:underline">When your depression has reached this point</a>, medication hits a ceiling.
                     </p>
                     <div class="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-r-xl">
                         <p class="text-blue-900 font-medium">
@@ -467,7 +467,7 @@
                         Over a full course of treatment, repeated stimulation triggers <strong>long-term potentiation (LTP)</strong> — the same mechanism by which the brain forms new memories and learns new skills. Synaptic connections in the DLPFC and between the prefrontal cortex and the limbic system grow stronger and more efficient. The circuit that was structurally underperforming is physically retrained to function better.
                     </p>
                     <p>
-                        This is not chemistry. This is neuroplasticity. The brain is being directly re-educated at the cellular and circuit level — something no pill can accomplish. To understand exactly what happens during a session, read <a href="your-brain-on-tms.php" class="text-primary hover:underline">our deep dive into your brain on TMS</a>.
+                        This is not chemistry. This is neuroplasticity. The brain is being directly re-educated at the cellular and circuit level — something no pill can accomplish. To understand exactly what happens during a session, read <a href="/your-brain-on-tms" class="text-primary hover:underline">our deep dive into your brain on TMS</a>.
                     </p>
                 </section>
 
@@ -475,7 +475,7 @@
                 <section id="circuit" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">The Circuit Problem That Medication Can't Solve</h2>
                     <p class="mb-6">
-                        The left DLPFC governs the brain's capacity for top-down emotional regulation — its ability to modulate the amygdala's threat responses, sustain motivation, and maintain cognitive flexibility. In <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">treatment-resistant depression</a>, this circuit is not just chemically imbalanced; it is functionally impaired in ways that persist regardless of neurotransmitter levels. The same circuit dysfunction underlies many cases of <a href="anxiety.php" class="text-primary hover:underline">chronic anxiety</a> and explains why simple medication adjustments often fail.
+                        The left DLPFC governs the brain's capacity for top-down emotional regulation — its ability to modulate the amygdala's threat responses, sustain motivation, and maintain cognitive flexibility. In <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant depression</a>, this circuit is not just chemically imbalanced; it is functionally impaired in ways that persist regardless of neurotransmitter levels. The same circuit dysfunction underlies many cases of <a href="/anxiety" class="text-primary hover:underline">chronic anxiety</a> and explains why simple medication adjustments often fail.
                     </p>
                     <p class="mb-6">
                         Think of it this way: antidepressants are like adjusting the fuel mixture in an engine. TMS is like rebuilding the engine block. One addresses the running conditions; the other addresses the structural component that has been compromised. When the structural component is the problem, adjusting the fuel mixture has limits.
@@ -520,7 +520,7 @@
                 <section id="qualify" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Who Qualifies for TMS After Failed Antidepressants?</h2>
                     <p class="mb-6">
-                        <a href="is-tms-therapy-covered-by-insurance.php" class="text-primary hover:underline">Insurance coverage for TMS</a> — including Medicare, <a href="does-tricare-cover-tms-therapy.php" class="text-primary hover:underline">Tricare</a>, Medi-Cal, and major commercial plans — typically requires documentation of two to four adequate antidepressant trials (correct dose, sufficient duration of at least 4–6 weeks) without meaningful clinical response. See our <a href="insurance-pricing.php" class="text-primary hover:underline">full insurance and pricing breakdown</a> for plan-specific details.
+                        <a href="/is-tms-therapy-covered-by-insurance" class="text-primary hover:underline">Insurance coverage for TMS</a> — including Medicare, <a href="/does-tricare-cover-tms-therapy" class="text-primary hover:underline">Tricare</a>, Medi-Cal, and major commercial plans — typically requires documentation of two to four adequate antidepressant trials (correct dose, sufficient duration of at least 4–6 weeks) without meaningful clinical response. See our <a href="/insurance-pricing" class="text-primary hover:underline">full insurance and pricing breakdown</a> for plan-specific details.
                     </p>
                     <p class="mb-4">The clinical picture that most strongly predicts benefit from TMS includes:</p>
                     <div class="space-y-6">
@@ -567,7 +567,7 @@
                 <section id="combined" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Can You Use TMS Alongside Your Current Medication?</h2>
                     <p class="mb-6">
-                        Yes — and in many cases, combining TMS with <a href="medication-management.php" class="text-primary hover:underline">medication management</a> produces better outcomes than either approach alone. This is one of the key advantages <a href="about.php" class="text-primary hover:underline">Karma TMS</a> offers: our board-certified psychiatrists do not just deliver TMS, they provide comprehensive medication oversight throughout your treatment course. Patients can also explore <a href="what-is-prtms.php" class="text-primary hover:underline">PrTMS — a personalized version of TMS guided by qEEG brain mapping</a>.
+                        Yes — and in many cases, combining TMS with <a href="/medication-management" class="text-primary hover:underline">medication management</a> produces better outcomes than either approach alone. This is one of the key advantages <a href="/about" class="text-primary hover:underline">Karma TMS</a> offers: our board-certified psychiatrists do not just deliver TMS, they provide comprehensive medication oversight throughout your treatment course. Patients can also explore <a href="/what-is-prtms" class="text-primary hover:underline">PrTMS — a personalized version of TMS guided by qEEG brain mapping</a>.
                     </p>
                     <ul class="list-disc pl-5 mb-6">
                         <li><strong>TMS + current SSRI/SNRI:</strong> Many patients continue their medication during TMS. The neuroplastic changes from TMS can restore the brain's sensitivity to medication that had previously lost effectiveness.</li>
@@ -636,7 +636,7 @@
                         The failure of multiple antidepressants does not mean the failure of TMS. They are fundamentally different interventions targeting different aspects of the same disorder. If medication has not worked for you, there is a clear neurological reason — and there is a treatment that addresses that reason directly.
                     </p>
                     <p class="mb-6">
-                        At Karma TMS, our board-certified psychiatrists serve <a href="areas-we-serve.php" class="text-primary hover:underline">Palm Springs, Rancho Mirage, Twentynine Palms, and the entire Southern California desert region</a>. We handle the full insurance pre-authorization process at no cost to you before your first appointment. Want to <a href="contact-us.php" class="text-primary hover:underline">verify your benefits</a> or <a href="brain-mapping.php" class="text-primary hover:underline">learn about our brain-mapping protocol</a>? We are here to help.
+                        At Karma TMS, our board-certified psychiatrists serve <a href="/areas-we-serve" class="text-primary hover:underline">Palm Springs, Rancho Mirage, Twentynine Palms, and the entire Southern California desert region</a>. We handle the full insurance pre-authorization process at no cost to you before your first appointment. Want to <a href="/contact-us" class="text-primary hover:underline">verify your benefits</a> or <a href="/brain-mapping" class="text-primary hover:underline">learn about our brain-mapping protocol</a>? We are here to help.
                     </p>
                 </section>
 
@@ -649,7 +649,7 @@
                         Schedule a free consultation with our board-certified psychiatrists and find out if TMS is right for your specific brain.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Free Consultation
                         </a>
                     </div>
@@ -665,10 +665,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="your-brain-on-tms.php" class="block text-black">Your Brain on TMS</a>
+                                    <a href="/your-brain-on-tms" class="block text-black">Your Brain on TMS</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4 flex-grow">What actually happens during those 20 minutes — explained in plain English.</p>
-                                <a href="your-brain-on-tms.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
+                                <a href="/your-brain-on-tms" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                 </a>
                             </div>
@@ -679,10 +679,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="tms-therapy-for-treatment-resistant-depression.php" class="block text-black">TMS for Treatment-Resistant Depression</a>
+                                    <a href="/tms-therapy-for-treatment-resistant-depression" class="block text-black">TMS for Treatment-Resistant Depression</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4 flex-grow">A complete guide to TMS as a solution for medication-resistant depression.</p>
-                                <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
+                                <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                 </a>
                             </div>
@@ -693,10 +693,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="is-tms-therapy-covered-by-insurance.php" class="block text-black">Is TMS Covered by Insurance?</a>
+                                    <a href="/is-tms-therapy-covered-by-insurance" class="block text-black">Is TMS Covered by Insurance?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4 flex-grow">Coverage details, eligibility requirements, and what insurance pays for TMS.</p>
-                                <a href="is-tms-therapy-covered-by-insurance.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
+                                <a href="/is-tms-therapy-covered-by-insurance" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                 </a>
                             </div>
@@ -715,7 +715,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. He is dedicated to helping patients in Southern California find lasting relief from depression, anxiety, and treatment-resistant mental health conditions.

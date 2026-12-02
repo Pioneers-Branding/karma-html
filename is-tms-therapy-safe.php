@@ -237,9 +237,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Is TMS Therapy Safe?</span>
             </nav>
@@ -272,7 +272,7 @@
                     Understand the safety profile, potential side effects, and benefits of Transcranial Magnetic Stimulation.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Consultation
                     </a>
                 </div>
@@ -302,7 +302,7 @@
                                 <button class="toc-button" onclick="scrollToSection('final-thoughts')">Final Thoughts</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Free Consult
                                 </a>
                             </div>
@@ -320,10 +320,10 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        When exploring treatment options for <a href="depression.php" class="text-primary hover:underline">depression</a> and other mental health conditions, safety is often the first and most important concern. <a href="tms-therapy.php" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a> has gained attention as a non-invasive, medication-free treatment—but many people still ask the same question: <strong>Is TMS therapy safe?</strong>
+                        When exploring treatment options for <a href="/depression" class="text-primary hover:underline">depression</a> and other mental health conditions, safety is often the first and most important concern. <a href="/tms-therapy" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a> has gained attention as a non-invasive, medication-free treatment—but many people still ask the same question: <strong>Is TMS therapy safe?</strong>
                     </p>
                     <p class="mt-4 text-gray-700">
-                        This blog explains how TMS works, what research says about its safety, possible side effects, and what patients in <a href="palm-springs.php" class="text-primary hover:underline">Palm Springs</a>, 29 Palms, and <a href="rancho-mirage.php" class="text-primary hover:underline">Rancho Mirage</a> should know before beginning treatment.
+                        This blog explains how TMS works, what research says about its safety, possible side effects, and what patients in <a href="/palm-springs" class="text-primary hover:underline">Palm Springs</a>, 29 Palms, and <a href="/rancho-mirage" class="text-primary hover:underline">Rancho Mirage</a> should know before beginning treatment.
                     </p>
                     <p class="text-gray-700">
                         <strong>Transcranial Magnetic Stimulation (TMS)</strong> is a non-invasive mental health treatment that uses magnetic pulses to stimulate specific areas of the brain involved in mood regulation. Unlike medications, TMS:
@@ -346,7 +346,7 @@
                         TMS works by delivering focused magnetic pulses through a coil placed gently on the scalp. These pulses stimulate targeted neurons in the brain, helping to improve communication within mood-related neural circuits.
                     </p>
                     <p class="mb-6">
-                        Over a series of sessions, this stimulation supports <a href="brain-mapping.php" class="text-primary hover:underline">neuroplasticity</a>, allowing the brain to form healthier patterns of activity associated with improved mood and emotional regulation.
+                        Over a series of sessions, this stimulation supports <a href="/brain-mapping" class="text-primary hover:underline">neuroplasticity</a>, allowing the brain to form healthier patterns of activity associated with improved mood and emotional regulation.
                     </p>
                 </section>
 
@@ -354,7 +354,7 @@
                 <section id="fda-approved" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Is TMS Therapy FDA-Approved?</h2>
                     <p class="mb-6">
-                        Yes. TMS therapy has been FDA-cleared for the treatment of <a href="depression.php" class="text-primary hover:underline">major depressive disorder</a> and other specific conditions. FDA clearance means the therapy has undergone rigorous evaluation for both safety and effectiveness.
+                        Yes. TMS therapy has been FDA-cleared for the treatment of <a href="/depression" class="text-primary hover:underline">major depressive disorder</a> and other specific conditions. FDA clearance means the therapy has undergone rigorous evaluation for both safety and effectiveness.
                     </p>
                     <p class="mb-6">
                         Since its approval, TMS has been widely studied and used in clinical settings across the United States.
@@ -435,7 +435,7 @@
                         <li>Does not require daily dosing</li>
                     </ul>
                     <p class="mb-6">
-                        This makes TMS an appealing option for those who want an alternative or complementary treatment approach, often discussed during <a href="medication-management.php" class="text-primary hover:underline">medication management</a> consultations.
+                        This makes TMS an appealing option for those who want an alternative or complementary treatment approach, often discussed during <a href="/medication-management" class="text-primary hover:underline">medication management</a> consultations.
                     </p>
                 </section>
                 
@@ -534,7 +534,7 @@
                 <section id="local-context" class="mb-12 scroll-target">
                      <h2 class="text-3xl font-bold text-primary mb-6">TMS Therapy in Palm Springs, 29 Palms & Rancho Mirage</h2>
                      <p class="mb-6">
-                        Access to safe, evidence-based mental health treatment is essential for communities across the Coachella Valley. Patients in <a href="palm-springs.php" class="text-primary hover:underline">Palm Springs</a>, 29 Palms, and <a href="rancho-mirage.php" class="text-primary hover:underline">Rancho Mirage</a> can explore TMS therapy as a modern, non-invasive option under professional care.
+                        Access to safe, evidence-based mental health treatment is essential for communities across the Coachella Valley. Patients in <a href="/palm-springs" class="text-primary hover:underline">Palm Springs</a>, 29 Palms, and <a href="/rancho-mirage" class="text-primary hover:underline">Rancho Mirage</a> can explore TMS therapy as a modern, non-invasive option under professional care.
                      </p>
                 </section>
 
@@ -546,7 +546,7 @@
                         TMS therapy is widely recognized as a safe, effective, and well-tolerated treatment for individuals seeking alternatives to medication. With FDA clearance, strong clinical research, and minimal side effects, TMS offers hope to those navigating persistent mental health challenges.
                     </p>
                     <p class="mb-4">
-                        At <a href="index.php" class="text-primary hover:underline font-bold">Karma TMS</a>, patient safety, comfort, and personalized care are central to every treatment plan.
+                        At <a href="/" class="text-primary hover:underline font-bold">Karma TMS</a>, patient safety, comfort, and personalized care are central to every treatment plan.
                     </p>
                 </section>
 
@@ -559,7 +559,7 @@
                         If you’re considering TMS therapy and want to learn whether it’s right for you, schedule a consultation with a qualified mental health professional serving Palm Springs, 29 Palms, and Rancho Mirage.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Consultation
                         </a>
                     </div>
@@ -577,12 +577,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="four-as-stress-management.php" class="block text-black" style="color: #000000 !important;">The Four A's of Stress Management</a>
+                                    <a href="/four-as-stress-management" class="block text-black" style="color: #000000 !important;">The Four A's of Stress Management</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Master stress management with the Four A's: Avoid, Alter, Adapt, and Accept.
                                 </p>
-                                <a href="four-as-stress-management.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/four-as-stress-management" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -593,12 +593,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="social-media-mental-wellbeing.php" class="block text-black" style="color: #000000 !important;">Social Media & Mental Wellbeing</a>
+                                    <a href="/social-media-mental-wellbeing" class="block text-black" style="color: #000000 !important;">Social Media & Mental Wellbeing</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Understand the impact of social media habits on your mental health.
                                 </p>
-                                <a href="social-media-mental-wellbeing.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/social-media-mental-wellbeing" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -609,12 +609,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="why-does-tms-require-multiple-sessions.php" class="block text-black" style="color: #000000 !important;">Why TMS Requires Multiple Sessions</a>
+                                    <a href="/why-tms-requires-multiple-sessions" class="block text-black" style="color: #000000 !important;">Why TMS Requires Multiple Sessions</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Understand the science of neuroplasticity and why a full course of treatment is key.
                                 </p>
-                                <a href="why-does-tms-require-multiple-sessions.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                     </div>

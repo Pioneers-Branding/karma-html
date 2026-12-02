@@ -246,10 +246,10 @@
       "@graph": [
         {
           "@type": "Article",
-          "@id": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2.php#article",
+          "@id": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2#article",
           "isPartOf": {
             "@type": "WebPage",
-            "@id": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2.php"
+            "@id": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2"
           },
           "headline": "Which Is Worse: Bipolar 1 or Bipolar 2? A Clinical Comparison",
           "description": "Examine whether Bipolar 1 or Bipolar 2 carries greater severity. Understand acute mania versus chronic depression, hospitalization rates, suicide risks, and modern psychiatric treatments.",
@@ -275,7 +275,7 @@
               "url": "https://www.karmatms.com/assets/images/img-135947b0fa55.png"
             }
           },
-          "mainEntityOfPage": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2.php",
+          "mainEntityOfPage": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2",
           "about": [
             {
               "@type": "MedicalCondition",
@@ -293,7 +293,7 @@
         },
         {
           "@type": "FAQPage",
-          "@id": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2.php#faq",
+          "@id": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2#faq",
           "mainEntity": [
             {
               "@type": "Question",
@@ -355,7 +355,7 @@
         },
         {
           "@type": "BreadcrumbList",
-          "@id": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2.php#breadcrumb",
+          "@id": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2#breadcrumb",
           "itemListElement": [
             {
               "@type": "ListItem",
@@ -367,13 +367,13 @@
               "@type": "ListItem",
               "position": 2,
               "name": "Blog",
-              "item": "https://www.karmatms.com/blog.php"
+              "item": "https://www.karmatms.com/blog"
             },
             {
               "@type": "ListItem",
               "position": 3,
               "name": "Which Is Worse: Bipolar 1 or Bipolar 2?",
-              "item": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2.php"
+              "item": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2"
             }
           ]
         }
@@ -389,9 +389,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Which Is Worse: Bipolar 1 or Bipolar 2?</span>
             </nav>
@@ -424,7 +424,7 @@
                     Comparing acute manic emergencies against the relentless, chronic burden of bipolar depression to evaluate real-world functional impairment.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -455,7 +455,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">Frequently Asked Questions</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -477,7 +477,7 @@
                     <div class="bg-purple-50 border-l-4 border-purple-500 p-6 mb-8 rounded-r-xl shadow-sm">
                         <h2 class="text-xl font-bold text-primary mb-2 mt-0">Quick Clinical Answer: Which Is Worse, Bipolar 1 or Bipolar 2?</h2>
                         <p class="text-gray-800 mb-0 leading-relaxed">
-                            Clinically speaking, <strong>neither disorder is universally "worse" than the other</strong>—they present distinct types of suffering and impairment. <strong>Bipolar 1</strong> creates catastrophic, acute emergencies during severe mania involving psychosis, total loss of judgment, and involuntary hospitalization. In contrast, <strong>Bipolar 2</strong> inflicts a heavier chronic burden, with patients spending up to 40–50% of their adult lives trapped in debilitating <a href="depression.php" class="text-primary hover:underline font-semibold">depressive episodes</a> with equal or higher rates of suicide attempts. Deciding which is worse depends on whether you measure <em>acute crisis intensity</em> (Bipolar 1) or <em>cumulative lifelong disability</em> (Bipolar 2).
+                            Clinically speaking, <strong>neither disorder is universally "worse" than the other</strong>—they present distinct types of suffering and impairment. <strong>Bipolar 1</strong> creates catastrophic, acute emergencies during severe mania involving psychosis, total loss of judgment, and involuntary hospitalization. In contrast, <strong>Bipolar 2</strong> inflicts a heavier chronic burden, with patients spending up to 40–50% of their adult lives trapped in debilitating <a href="/depression" class="text-primary hover:underline font-semibold">depressive episodes</a> with equal or higher rates of suicide attempts. Deciding which is worse depends on whether you measure <em>acute crisis intensity</em> (Bipolar 1) or <em>cumulative lifelong disability</em> (Bipolar 2).
                         </p>
                     </div>
 
@@ -493,7 +493,7 @@
                 <section id="what-is-bipolar" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">What Is Bipolar Disorder? Understanding the Affective Spectrum</h2>
                     <p>
-                        <strong><a href="bipolar.php" class="text-primary hover:underline font-semibold">Bipolar disorder</a></strong> (historically termed <em>manic-depressive illness</em>) is a biological, chronic neuropsychiatric condition characterized by intense, cyclical fluctuations in mood, energy, sleep requirements, and cognitive function. Rather than everyday emotional ups and downs, bipolar disorder is driven by neurochemical dysregulation and altered connectivity between the brain's prefrontal executive networks and deeper limbic emotional circuits (especially the amygdala).
+                        <strong><a href="/bipolar" class="text-primary hover:underline font-semibold">Bipolar disorder</a></strong> (historically termed <em>manic-depressive illness</em>) is a biological, chronic neuropsychiatric condition characterized by intense, cyclical fluctuations in mood, energy, sleep requirements, and cognitive function. Rather than everyday emotional ups and downs, bipolar disorder is driven by neurochemical dysregulation and altered connectivity between the brain's prefrontal executive networks and deeper limbic emotional circuits (especially the amygdala).
                     </p>
                     <p>
                         The condition manifests across distinct affective poles:
@@ -576,7 +576,7 @@
                                 <tr>
                                     <td><strong>First-Line Interventions</strong></td>
                                     <td>Lithium, mood stabilizers, atypical antipsychotics</td>
-                                    <td>Mood stabilizers, therapy, neuromodulation like <a href="bipolar.php" class="text-primary hover:underline font-semibold">TMS therapy</a></td>
+                                    <td>Mood stabilizers, therapy, neuromodulation like <a href="/bipolar" class="text-primary hover:underline font-semibold">TMS therapy</a></td>
                                 </tr>
                             </tbody>
                         </table>
@@ -589,7 +589,7 @@
                     <p class="text-blue-800 mb-4">
                         Whether you are battling unpredictable highs or crushing depressive lows, accurate diagnostic clarification and personalized psychiatric interventions make lifelong stability achievable.
                     </p>
-                    <a href="contact-us.php" class="btn bg-primary text-white hover:opacity-90 font-medium px-6 py-2.5 text-sm inline-flex items-center gap-2">
+                    <a href="/contact-us" class="btn bg-primary text-white hover:opacity-90 font-medium px-6 py-2.5 text-sm inline-flex items-center gap-2">
                         <span>Book a Diagnostic Assessment</span>
                         <i data-lucide="arrow-right" class="w-4 h-4"></i>
                     </a>
@@ -621,7 +621,7 @@
                         </li>
                         <li class="flex items-start gap-3">
                             <div class="mt-1.5 w-2 h-2 rounded-full bg-primary flex-shrink-0"></div>
-                            <span><strong>Dysphoric Mania:</strong> Manic energy fuses with rage, severe <a href="anxiety.php" class="text-primary hover:underline font-semibold">anxiety</a>, and panic, escalating acute self-harm risk.</span>
+                            <span><strong>Dysphoric Mania:</strong> Manic energy fuses with rage, severe <a href="/anxiety" class="text-primary hover:underline font-semibold">anxiety</a>, and panic, escalating acute self-harm risk.</span>
                         </li>
                     </ul>
 
@@ -649,7 +649,7 @@
                     <ul>
                         <li><strong>Deeper and Longer:</strong> Depressive episodes routinely persist for months, defined by anhedonia, cognitive slowing, and debilitating fatigue.</li>
                         <li><strong>Atypical Features:</strong> Hypersomnia (sleeping 12+ hours daily) and leaden physical paralysis.</li>
-                        <li><strong>Pervasively Disabling:</strong> Chronic recurrence severely impairs career continuity, leading many to seek <a href="can-you-get-disability-for-depression.php" class="text-primary hover:underline font-semibold">disability support</a>.</li>
+                        <li><strong>Pervasively Disabling:</strong> Chronic recurrence severely impairs career continuity, leading many to seek <a href="/can-you-get-disability-for-depression" class="text-primary hover:underline font-semibold">disability support</a>.</li>
                     </ul>
                 </section>
 
@@ -691,7 +691,7 @@
                     <div class="bg-amber-50 border-l-4 border-amber-200 p-6 my-6 rounded-r-xl">
                         <h4 class="text-lg font-bold text-amber-900 mb-2">The Danger of Antidepressant Monotherapy</h4>
                         <p class="text-amber-900 mb-0">
-                            Because Bipolar 2 patients seek help only when depressed, providers frequently misdiagnose them with unipolar depression and prescribe standard antidepressants alone. Without mood stabilizers, antidepressants can trigger rapid cycling, mixed states, and refractory depression. Evaluation by an experienced <a href="medication-management.php" class="text-amber-900 underline font-semibold">psychiatric specialist</a> is essential.
+                            Because Bipolar 2 patients seek help only when depressed, providers frequently misdiagnose them with unipolar depression and prescribe standard antidepressants alone. Without mood stabilizers, antidepressants can trigger rapid cycling, mixed states, and refractory depression. Evaluation by an experienced <a href="/medication-management" class="text-amber-900 underline font-semibold">psychiatric specialist</a> is essential.
                         </p>
                     </div>
                 </section>
@@ -714,10 +714,10 @@
 
                     <h3 class="text-2xl font-bold text-gray-900 mb-4">2. Non-Invasive Neuromodulation: TMS Therapy for Bipolar Depression</h3>
                     <p>
-                        Treating bipolar depression with traditional pharmaceuticals carries a documented risk of manic switching. To overcome this limitation, advanced centers use <strong><a href="tms-therapy.php" class="text-primary hover:underline font-semibold">Transcranial Magnetic Stimulation (TMS)</a></strong>.
+                        Treating bipolar depression with traditional pharmaceuticals carries a documented risk of manic switching. To overcome this limitation, advanced centers use <strong><a href="/tms-therapy" class="text-primary hover:underline font-semibold">Transcranial Magnetic Stimulation (TMS)</a></strong>.
                     </p>
                     <p>
-                        TMS is an FDA-cleared, non-systemic therapy using targeted magnetic pulses to stimulate underactive neural circuits in the prefrontal cortex. Key benefits for <a href="bipolar.php" class="text-primary hover:underline font-semibold">bipolar depression</a> include:
+                        TMS is an FDA-cleared, non-systemic therapy using targeted magnetic pulses to stimulate underactive neural circuits in the prefrontal cortex. Key benefits for <a href="/bipolar" class="text-primary hover:underline font-semibold">bipolar depression</a> include:
                     </p>
                     <ul class="space-y-2 pl-0 list-none">
                         <li class="flex items-start gap-3">
@@ -730,7 +730,7 @@
                         </li>
                         <li class="flex items-start gap-3">
                             <i data-lucide="check-circle" class="w-5 h-5 text-purple-700 flex-shrink-0 mt-1"></i>
-                            <span><strong>Targeted Support for Treatment Resistance:</strong> TMS activates neuroplasticity in patients unresponsive to multiple medications. Read more on <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline font-semibold">TMS for treatment-resistant conditions</a>.</span>
+                            <span><strong>Targeted Support for Treatment Resistance:</strong> TMS activates neuroplasticity in patients unresponsive to multiple medications. Read more on <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline font-semibold">TMS for treatment-resistant conditions</a>.</span>
                         </li>
                     </ul>
 
@@ -753,10 +753,10 @@
                         <strong>Bipolar 2</strong> is the chronic drought: its protracted depressive episodes silently drain years of potential, damage careers, and present equal suicide risks.
                     </p>
                     <p>
-                        Neither illness is mild, and neither should be faced without clinical support. With specialized psychiatric oversight, targeted mood stabilizers, and advanced options like <a href="tms-therapy.php" class="text-primary hover:underline font-semibold">TMS therapy</a>, individuals with either diagnosis can attain long-term stability and reclaim fulfilling lives.
+                        Neither illness is mild, and neither should be faced without clinical support. With specialized psychiatric oversight, targeted mood stabilizers, and advanced options like <a href="/tms-therapy" class="text-primary hover:underline font-semibold">TMS therapy</a>, individuals with either diagnosis can attain long-term stability and reclaim fulfilling lives.
                     </p>
                     <p>
-                        If you or a loved one in <a href="palm-springs.php" class="text-primary hover:underline font-semibold">Palm Springs</a>, <a href="rancho-mirage.php" class="text-primary hover:underline font-semibold">Rancho Mirage</a>, or <a href="twentynine-palms.php" class="text-primary hover:underline font-semibold">Twentynine Palms</a> needs expert guidance, Karma TMS is here to assist your recovery.
+                        If you or a loved one in <a href="/palm-springs" class="text-primary hover:underline font-semibold">Palm Springs</a>, <a href="/rancho-mirage" class="text-primary hover:underline font-semibold">Rancho Mirage</a>, or <a href="/twentynine-palms" class="text-primary hover:underline font-semibold">Twentynine Palms</a> needs expert guidance, Karma TMS is here to assist your recovery.
                     </p>
                 </section>
 
@@ -767,7 +767,7 @@
                         Navigating a bipolar disorder diagnosis can feel overwhelming, especially when trying to understand where your symptoms fit along the spectrum. Remember that labels like "Bipolar 1" and "Bipolar 2" exist to guide clinical precision and protect your long-term health—not to rank suffering or minimize the very real challenges you face each day.
                     </p>
                     <p>
-                        Whether your greatest battle is preventing the catastrophic disruption of manic episodes or overcoming the quiet, prolonged exhaustion of treatment-resistant depression, recovery is not just possible—it is expected with the right care. By combining comprehensive psychiatric evaluation, tailored mood stabilization, neuroplasticity-focused treatments like <a href="tms-therapy.php" class="text-primary hover:underline font-semibold">TMS therapy</a>, and consistent lifestyle rhythms, you can break the cycle of mood extremes and build a stable, fulfilling future.
+                        Whether your greatest battle is preventing the catastrophic disruption of manic episodes or overcoming the quiet, prolonged exhaustion of treatment-resistant depression, recovery is not just possible—it is expected with the right care. By combining comprehensive psychiatric evaluation, tailored mood stabilization, neuroplasticity-focused treatments like <a href="/tms-therapy" class="text-primary hover:underline font-semibold">TMS therapy</a>, and consistent lifestyle rhythms, you can break the cycle of mood extremes and build a stable, fulfilling future.
                     </p>
                 </section>
 
@@ -782,7 +782,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. He is passionate about bringing advanced, evidence-based treatments to the Palm Springs community to help patients achieve lasting mental wellness.
@@ -883,7 +883,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    Yes. Both Bipolar 1 and Bipolar 2 qualify as disabling conditions under Section 12.04 of the Social Security Administration's Blue Book if you document marked functional limitations in workplace tasks, social interactions, or stress tolerance. Learn more in our guide on <a href="is-depression-a-disability.php" class="text-primary hover:underline">mental health disability benefits</a>.
+                                    Yes. Both Bipolar 1 and Bipolar 2 qualify as disabling conditions under Section 12.04 of the Social Security Administration's Blue Book if you document marked functional limitations in workplace tasks, social interactions, or stress tolerance. Learn more in our guide on <a href="/is-depression-a-disability" class="text-primary hover:underline">mental health disability benefits</a>.
                                 </div>
                             </div>
                         </div>
@@ -899,10 +899,10 @@
                         Whether dealing with Bipolar 1 or Bipolar 2, you do not have to endure debilitating mood swings alone. Discover how personalized psychiatric care and advanced TMS therapy can help you regain control.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3.5 text-base shadow-md">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3.5 text-base shadow-md">
                             Schedule Your Free Consultation
                         </a>
-                        <a href="tms-quiz.php" class="btn border-2 border-white text-white hover:bg-white hover:text-[#572670] font-semibold px-8 py-3.5 text-base">
+                        <a href="/tms-quiz" class="btn border-2 border-white text-white hover:bg-white hover:text-[#572670] font-semibold px-8 py-3.5 text-base">
                             Take 2-Minute Assessment
                         </a>
                     </div>
@@ -919,10 +919,10 @@
                                 alt="TMS Therapy for Bipolar Depression" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-base mb-2 text-gray-900 transition-colors">
-                                    <a href="bipolar.php" class="block text-black" style="color: black !important;">TMS Therapy for Bipolar Depression</a>
+                                    <a href="/bipolar" class="block text-black" style="color: black !important;">TMS Therapy for Bipolar Depression</a>
                                 </h3>
                                 <p class="text-gray-600 text-xs mb-4">Discover specialized protocols for treating bipolar depressive episodes without medication side effects.</p>
-                                <a href="bipolar.php" class="text-primary font-medium text-xs inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/bipolar" class="text-primary font-medium text-xs inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Learn More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -934,10 +934,10 @@
                                 alt="Can You Get Disability for Depression" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-base mb-2 text-gray-900 transition-colors">
-                                    <a href="can-you-get-disability-for-depression.php" class="block text-black" style="color: black !important;">Can You Get Disability for Depression?</a>
+                                    <a href="/can-you-get-disability-for-depression" class="block text-black" style="color: black !important;">Can You Get Disability for Depression?</a>
                                 </h3>
                                 <p class="text-gray-600 text-xs mb-4">Understand rights, SSDI/SSI eligibility criteria, and treatment documentation for mood disorders.</p>
-                                <a href="can-you-get-disability-for-depression.php" class="text-primary font-medium text-xs inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/can-you-get-disability-for-depression" class="text-primary font-medium text-xs inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read Guide <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -949,10 +949,10 @@
                                 alt="TMS for Treatment Resistant Depression" class="w-full h-48 object-cover" loading="lazy">
                             <div class="p-6">
                                 <h3 class="font-bold text-base mb-2 text-gray-900 transition-colors">
-                                    <a href="tms-therapy-for-treatment-resistant-depression.php" class="block text-black" style="color: black !important;">Treatment-Resistant Depression Guide</a>
+                                    <a href="/tms-therapy-for-treatment-resistant-depression" class="block text-black" style="color: black !important;">Treatment-Resistant Depression Guide</a>
                                 </h3>
                                 <p class="text-gray-600 text-xs mb-4">Explore advanced options when psychiatric medications fail to relieve severe depressive symptoms.</p>
-                                <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary font-medium text-xs inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary font-medium text-xs inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read Guide <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

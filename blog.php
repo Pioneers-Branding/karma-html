@@ -17,8 +17,8 @@
     {
       "@context": "https://schema.org",
       "@type": ["Blog", "CollectionPage"],
-      "@id": "https://www.karmatms.com/blog.php",
-      "url": "https://www.karmatms.com/blog.php",
+      "@id": "https://www.karmatms.com/blog",
+      "url": "https://www.karmatms.com/blog",
       "name": "Mental Health Insights - Karma TMS Blog",
       "description": "Stay informed with the latest research, treatments, and expert insights in mental health care from our team of specialists at Karma TMS.",
       "inLanguage": "en-US",
@@ -48,7 +48,7 @@
         "@type": "BreadcrumbList",
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"},
-          {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.karmatms.com/blog.php"}
+          {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.karmatms.com/blog"}
         ]
       }
     }

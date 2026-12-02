@@ -35,7 +35,7 @@
                     approach.
                 </p>
                 <div class="flex flex-row flex-wrap gap-4 justify-center">
-                    <a href="contact-us.php" class="bm-hero-btn"
+                    <a href="/contact-us" class="bm-hero-btn"
                         style="background: linear-gradient(to right, #572670, #9333ea);">
                         <i data-lucide="phone" class="w-5 h-5 mr-2"></i>
                         Schedule Consultation
@@ -226,12 +226,12 @@
                 </div>
 
                 <div class="flex flex-row flex-wrap gap-4 justify-center mt-8">
-                    <a href="contact-us.php" class="bm-hero-btn"
+                    <a href="/contact-us" class="bm-hero-btn"
                         style="background: linear-gradient(to right, #572670, #9333ea);">
                         <i data-lucide="phone" class="w-4 h-4 mr-2"></i>
                         Discuss Tapering Options
                     </a>
-                    <a href="tms-therapy.php" class="bm-outline-btn">
+                    <a href="/tms-therapy" class="bm-outline-btn">
                         Explore Alternative Treatments
                         <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
                     </a>
@@ -316,12 +316,12 @@
                     </div>
 
                     <div class="flex flex-row flex-wrap gap-4 justify-center">
-                        <a href="contact-us.php" class="bm-hero-btn"
+                        <a href="/contact-us" class="bm-hero-btn"
                             style="background: linear-gradient(to right, #572670, #9333ea);">
                             <i data-lucide="phone" class="w-4 h-4 mr-2"></i>
                             Schedule Medication Review
                         </a>
-                        <a href="tms-therapy.php" class="bm-outline-btn">
+                        <a href="/tms-therapy" class="bm-outline-btn">
                             Explore TMS Alternative
                             <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
                         </a>
@@ -363,7 +363,7 @@
                             Comprehensive psychiatric evaluations, prescription optimization, and safe medication tapering in Palm Springs.                        </p>
                     </div>
                     <div>
-                        <a href="medication-management-palm-springs.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/medication-management-palm-springs" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore Palm Springs Medication Care                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -385,7 +385,7 @@
                             Senior, executive, and specialized psychopharmacology on Bob Hope Drive near Eisenhower Health.                        </p>
                     </div>
                     <div>
-                        <a href="medication-management-rancho-mirage.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/medication-management-rancho-mirage" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore Rancho Mirage Medication Care                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -407,7 +407,7 @@
                             Board-certified psychiatric prescribing for military families, veterans, and High Desert residents. TRICARE accepted.                        </p>
                     </div>
                     <div>
-                        <a href="medication-management-twentynine-palms.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/medication-management-twentynine-palms" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore 29 Palms Medication Care                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -434,11 +434,11 @@
                                             </div>
                 </div>
                 <div class="flex-shrink-0 flex flex-col sm:flex-row gap-3">
-                    <a href="areas-we-serve.php" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold rounded-lg text-xs md:text-sm transition text-center" style="text-decoration: none;">
+                    <a href="/areas-we-serve" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold rounded-lg text-xs md:text-sm transition text-center" style="text-decoration: none;">
                         <i data-lucide="globe" style="width: 14px; height: 14px;"></i>
                         All 116+ Areas We Serve
                     </a>
-                    <a href="contact-us.php" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm text-center" style="text-decoration: none;">
+                    <a href="/contact-us" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm text-center" style="text-decoration: none;">
                         <i data-lucide="phone" style="width: 14px; height: 14px;"></i>
                         Call (760) 760-5675
                     </a>
@@ -521,7 +521,7 @@
             </div>
             
             <div class="text-center mt-12 fade-in-up">
-                <a href="testimonials.php" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
+                <a href="/testimonials" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
                     View All Testimonials
                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </a>

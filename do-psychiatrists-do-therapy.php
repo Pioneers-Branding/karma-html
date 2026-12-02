@@ -28,7 +28,7 @@
           "@type": "Article",
           "headline": "Do Psychiatrists Do Therapy? Understanding Their Role",
           "description": "Do psychiatrists do therapy? Learn about the role of a psychiatrist, whether they offer talk therapy, and how they differ from psychologists and therapists.",
-          "image": "https://karmatms.com/images/blog/do-psychiatrists-do-therapy-photo.webp",
+          "image": "https://www.karmatms.com/images/blog/do-psychiatrists-do-therapy-photo.webp",
           "author": {
             "@type": "Person",
             "name": "Dr. Keerthy Sunder"
@@ -38,14 +38,14 @@
             "name": "Karma TMS",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://karmatms.com/images/logo.png"
+              "url": "https://www.karmatms.com/images/logo.png"
             }
           },
           "datePublished": "2026-05-11",
           "dateModified": "2026-05-11",
           "mainEntityOfPage": {
             "@type": "WebPage",
-            "@id": "https://karmatms.com/do-psychiatrists-do-therapy.php"
+            "@id": "https://www.karmatms.com/do-psychiatrists-do-therapy"
           }
         },
         {
@@ -304,8 +304,8 @@
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.karmatms.com/blog.php"},
-        {"@type": "ListItem", "position": 3, "name": "Do Psychiatrists Do Therapy? Understanding Their Role", "item": "https://www.karmatms.com/do-psychiatrists-do-therapy.php"}
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.karmatms.com/blog"},
+        {"@type": "ListItem", "position": 3, "name": "Do Psychiatrists Do Therapy? Understanding Their Role", "item": "https://www.karmatms.com/do-psychiatrists-do-therapy"}
       ]
     }
     </script>
@@ -313,9 +313,9 @@
     {
       "@context": "https://schema.org",
       "@type": "MedicalWebPage",
-      "@id": "https://www.karmatms.com/do-psychiatrists-do-therapy.php#medicalwebpage",
+      "@id": "https://www.karmatms.com/do-psychiatrists-do-therapy#medicalwebpage",
       "name": "Do Psychiatrists Do Therapy? Understanding Their Role",
-      "url": "https://www.karmatms.com/do-psychiatrists-do-therapy.php",
+      "url": "https://www.karmatms.com/do-psychiatrists-do-therapy",
       "description": "Do psychiatrists do therapy? Learn about the role of a psychiatrist, whether they offer talk therapy, and how they differ from psychologists and therapists in California.",
       "inLanguage": "en-US",
       "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patients"},
@@ -328,7 +328,7 @@
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
         "jobTitle": "Board-Certified Psychiatrist",
-        "url": "https://www.karmatms.com/team.php"
+        "url": "https://www.karmatms.com/team"
       },
       "publisher": {
         "@type": "MedicalOrganization",
@@ -370,9 +370,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Do Psychiatrists Do Therapy?</span>
             </nav>
@@ -405,7 +405,7 @@
                     Learn about the role of a psychiatrist, whether they offer talk therapy, and how they differ from psychologists and therapists.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Consultation
                     </a>
                 </div>
@@ -436,7 +436,7 @@
                                 <button class="toc-button" onclick="scrollToSection('final-thoughts')">Final Thoughts</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Free Consult
                                 </a>
                             </div>
@@ -459,7 +459,7 @@
                         When seeking mental health support, navigating the different types of professionals can be confusing. You might wonder: should I see a therapist, a psychologist, or a psychiatrist? A common question that arises is: <strong>Do psychiatrists do therapy?</strong>
                     </p>
                     <p class="mt-4 text-gray-700">
-                        The short answer is yes, some do. However, in modern psychiatric practice, the roles have become more specialized. While all psychiatrists are trained in psychotherapy, many primarily focus on <a href="medication-management.php" class="text-primary hover:underline font-semibold">medication management</a> and medical interventions. Let's explore the role of a psychiatrist, why this shift has occurred, what kinds of therapy they are qualified to perform, and how to find the right mental health care team for your unique needs.
+                        The short answer is yes, some do. However, in modern psychiatric practice, the roles have become more specialized. While all psychiatrists are trained in psychotherapy, many primarily focus on <a href="/medication-management" class="text-primary hover:underline font-semibold">medication management</a> and medical interventions. Let's explore the role of a psychiatrist, why this shift has occurred, what kinds of therapy they are qualified to perform, and how to find the right mental health care team for your unique needs.
                     </p>
                 </div>
 
@@ -467,13 +467,13 @@
                 <section id="what-is-a-psychiatrist" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">What Exactly is a Psychiatrist?</h2>
                     <p class="mb-6">
-                        A psychiatrist is a medical doctor (MD or DO) who specializes in diagnosing and treating mental health disorders, including mood disorders, thought disorders, and <a href="addiction.php" class="text-primary hover:underline">addiction</a>. Because they are physicians who have attended medical school and completed a psychiatric residency, they possess a deep understanding of the biological factors that influence mental health. Their capabilities include:
+                        A psychiatrist is a medical doctor (MD or DO) who specializes in diagnosing and treating mental health disorders, including mood disorders, thought disorders, and <a href="/addiction" class="text-primary hover:underline">addiction</a>. Because they are physicians who have attended medical school and completed a psychiatric residency, they possess a deep understanding of the biological factors that influence mental health. Their capabilities include:
                     </p>
                     <ul class="list-disc pl-6 space-y-2 text-gray-700">
                         <li><strong>Medical Assessment:</strong> Ordering and interpreting medical and laboratory tests to rule out physical conditions (like thyroid disease) that mimic psychological symptoms.</li>
                         <li><strong>Prescribing Medication:</strong> They hold the authority to prescribe medications such as antidepressants, mood stabilizers, and antipsychotics.</li>
-                        <li><strong>Complex Diagnoses:</strong> They are experts in diagnosing complex mental illnesses like <a href="bipolar.php" class="text-primary hover:underline">bipolar disorder</a>, schizophrenia, and severe <a href="depression.php" class="text-primary hover:underline">major depressive disorder</a>.</li>
-                        <li><strong>Advanced Treatments:</strong> Recommending and overseeing neuromodulation treatments such as <a href="tms-therapy.php" class="text-primary hover:underline font-semibold">TMS (Transcranial Magnetic Stimulation)</a> or ECT.</li>
+                        <li><strong>Complex Diagnoses:</strong> They are experts in diagnosing complex mental illnesses like <a href="/bipolar" class="text-primary hover:underline">bipolar disorder</a>, schizophrenia, and severe <a href="/depression" class="text-primary hover:underline">major depressive disorder</a>.</li>
+                        <li><strong>Advanced Treatments:</strong> Recommending and overseeing neuromodulation treatments such as <a href="/tms-therapy" class="text-primary hover:underline font-semibold">TMS (Transcranial Magnetic Stimulation)</a> or ECT.</li>
                     </ul>
                 </section>
 
@@ -498,11 +498,11 @@
                         If you do find a psychiatrist who provides talk therapy, or if you are considering the types of therapy they might integrate into short medication management sessions, it is helpful to know their training background. Most psychiatrists are trained in the following evidence-based modalities:
                     </p>
                     <ul class="list-disc pl-6 space-y-2 text-gray-700">
-                        <li><strong>Cognitive Behavioral Therapy (CBT):</strong> A highly structured approach aimed at identifying and changing negative thought patterns and behaviors. It is widely used for treating <a href="anxiety.php" class="text-primary hover:underline">anxiety</a> and depression.</li>
+                        <li><strong>Cognitive Behavioral Therapy (CBT):</strong> A highly structured approach aimed at identifying and changing negative thought patterns and behaviors. It is widely used for treating <a href="/anxiety" class="text-primary hover:underline">anxiety</a> and depression.</li>
                         <li><strong>Psychodynamic Therapy:</strong> Focuses on exploring unresolved conflicts from the past and understanding how unconscious thoughts influence current behavior.</li>
                         <li><strong>Supportive Psychotherapy:</strong> A more conversational approach designed to help patients manage daily stressors, build self-esteem, and improve coping mechanisms, especially beneficial for those dealing with chronic conditions.</li>
-                        <li><strong>Dialectical Behavior Therapy (DBT):</strong> Often utilized for emotional dysregulation, borderline personality disorder, and <a href="womens-mood.php" class="text-primary hover:underline">women's mood issues</a>, focusing on mindfulness, distress tolerance, and interpersonal effectiveness.</li>
-                        <li><strong>Exposure Therapy:</strong> Crucial for the treatment of <a href="ptsd.php" class="text-primary hover:underline font-semibold">PTSD</a> and <a href="ocd.php" class="text-primary hover:underline">OCD</a>, helping patients gradually face feared situations in a safe environment.</li>
+                        <li><strong>Dialectical Behavior Therapy (DBT):</strong> Often utilized for emotional dysregulation, borderline personality disorder, and <a href="/womens-mood" class="text-primary hover:underline">women's mood issues</a>, focusing on mindfulness, distress tolerance, and interpersonal effectiveness.</li>
+                        <li><strong>Exposure Therapy:</strong> Crucial for the treatment of <a href="/ptsd" class="text-primary hover:underline font-semibold">PTSD</a> and <a href="/ocd" class="text-primary hover:underline">OCD</a>, helping patients gradually face feared situations in a safe environment.</li>
                     </ul>
                 </section>
 
@@ -549,7 +549,7 @@
                         <li>Seeing a <strong>Psychologist, Licensed Clinical Social Worker (LCSW), or Licensed Professional Counselor (LPC)</strong> weekly or bi-weekly for dedicated psychotherapy.</li>
                     </ul>
                     <p class="mb-6">
-                        In many integrated clinics, the psychiatrist and therapist will communicate regularly to ensure the patient's care is cohesive. For patients with treatment-resistant conditions, this team might also recommend advanced neuro-interventions like <a href="prtms.php" class="text-primary hover:underline">PrTMS</a>, which works to gently resynchronize brainwaves when medications and traditional therapy are not enough.
+                        In many integrated clinics, the psychiatrist and therapist will communicate regularly to ensure the patient's care is cohesive. For patients with treatment-resistant conditions, this team might also recommend advanced neuro-interventions like <a href="/prtms" class="text-primary hover:underline">PrTMS</a>, which works to gently resynchronize brainwaves when medications and traditional therapy are not enough.
                     </p>
                 </section>
 
@@ -570,7 +570,7 @@
                 <section id="regional-access" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Finding Psychiatric Care in Southern California</h2>
                     <p class="mb-6">
-                        Accessing specialized psychiatric care can sometimes be difficult depending on your location. At Karma TMS, we aim to bridge this gap by providing advanced psychiatric evaluations, medication management, and innovative therapies to patients across the Coachella Valley and beyond. Whether you are located in <a href="palm-springs.php" class="text-primary hover:underline font-semibold">Palm Springs</a>, seeking care in <a href="rancho-mirage.php" class="text-primary hover:underline">Rancho Mirage</a>, or reside near the military bases in <a href="twentynine-palms.php" class="text-primary hover:underline">Twentynine Palms</a>, getting the right combination of medical and therapeutic support is essential for lasting mental wellness.
+                        Accessing specialized psychiatric care can sometimes be difficult depending on your location. At Karma TMS, we aim to bridge this gap by providing advanced psychiatric evaluations, medication management, and innovative therapies to patients across the Coachella Valley and beyond. Whether you are located in <a href="/palm-springs" class="text-primary hover:underline font-semibold">Palm Springs</a>, seeking care in <a href="/rancho-mirage" class="text-primary hover:underline">Rancho Mirage</a>, or reside near the military bases in <a href="/twentynine-palms" class="text-primary hover:underline">Twentynine Palms</a>, getting the right combination of medical and therapeutic support is essential for lasting mental wellness.
                     </p>
                 </section>
 
@@ -655,7 +655,7 @@
                         Whether you are exploring medication options, looking for a second opinion, or considering advanced treatments like TMS therapy, our expert psychiatric team is here to help you find the right path forward.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule a Consultation
                         </a>
                     </div>
@@ -673,12 +673,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="depression-vs-burnout.php" class="block text-black" style="color: #000000 !important;">Depression vs Burnout: How to Tell the Difference</a>
+                                    <a href="/depression-vs-burnout" class="block text-black" style="color: #000000 !important;">Depression vs Burnout: How to Tell the Difference</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Depression and burnout share overlapping symptoms but require very different treatments.
                                 </p>
-                                <a href="depression-vs-burnout.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/depression-vs-burnout" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -689,12 +689,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="signs-your-depression-needs-professional-treatment.php" class="block text-black" style="color: #000000 !important;">Signs Your Depression Needs Professional Treatment</a>
+                                    <a href="/signs-your-depression-needs-professional-treatment" class="block text-black" style="color: #000000 !important;">Signs Your Depression Needs Professional Treatment</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Learn the 10 warning signs that your depression has crossed into a medical condition requiring expert care.
                                 </p>
-                                <a href="signs-your-depression-needs-professional-treatment.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/signs-your-depression-needs-professional-treatment" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -705,12 +705,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="why-tms-works-when-antidepressants-dont.php" class="block text-black" style="color: #000000 !important;">The Reason TMS Works When 4 Antidepressants Didn't</a>
+                                    <a href="/why-tms-works-when-antidepressants-dont" class="block text-black" style="color: #000000 !important;">The Reason TMS Works When 4 Antidepressants Didn't</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     A board-certified psychiatrist explains exactly why TMS succeeds where medication fails.
                                 </p>
-                                <a href="why-tms-works-when-antidepressants-dont.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/why-tms-works-when-antidepressants-dont" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                     </div>

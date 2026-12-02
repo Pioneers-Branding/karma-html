@@ -181,7 +181,7 @@
       "dateModified": "2026-08-14",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/what-are-the-treatments-for-anxiety-disorders.php"
+        "@id": "https://www.karmatms.com/what-are-the-treatments-for-anxiety-disorders"
       }
     }
     </script>
@@ -236,9 +236,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Treatments for Anxiety Disorders</span>
             </nav>
@@ -271,7 +271,7 @@
                     From proven psychotherapies and medications to innovative drug-free solutions like TMS, discover the comprehensive guide to overcoming anxiety.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg" style="color: #572670; border-radius: 999px;">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg" style="color: #572670; border-radius: 999px;">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -298,7 +298,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">FAQ</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center" style="background-color: #572670; border-radius: 999px; text-align: center; display: block; padding: 10px;">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center" style="background-color: #572670; border-radius: 999px; text-align: center; display: block; padding: 10px;">
                                     Book Consultation
                                 </a>
                             </div>
@@ -321,7 +321,7 @@
                         <strong>Anxiety is more than just feeling stressed or worried.</strong> When anxiety begins to interfere with your daily life, relationships, and overall well-being, it crosses the line from a normal human emotion into an anxiety disorder. The good news? Anxiety disorders are highly treatable.
                     </p>
                     <p class="mt-4 text-gray-700">
-                        At <a href="about.php" class="text-primary hover:underline" style="color: #572670;">Karma TMS</a>, we see patients every day who have felt trapped by their anxiety. From traditional cognitive behavioral therapy (CBT) and medications to cutting-edge neurological treatments like <a href="tms-therapy.php" class="text-primary hover:underline" style="color: #572670;">TMS therapy</a>, the landscape of anxiety treatment has never been more promising. In this comprehensive guide, we'll explore every primary avenue of treatment available to help you reclaim your peace of mind.
+                        At <a href="/about" class="text-primary hover:underline" style="color: #572670;">Karma TMS</a>, we see patients every day who have felt trapped by their anxiety. From traditional cognitive behavioral therapy (CBT) and medications to cutting-edge neurological treatments like <a href="/tms-therapy" class="text-primary hover:underline" style="color: #572670;">TMS therapy</a>, the landscape of anxiety treatment has never been more promising. In this comprehensive guide, we'll explore every primary avenue of treatment available to help you reclaim your peace of mind.
                     </p>
                 </div>
 
@@ -390,7 +390,7 @@
                     
                     <h3 class="text-2xl font-bold text-gray-800 mb-4">How TMS Works for Anxiety</h3>
                     <p class="mb-6">
-                        TMS is an FDA-cleared, non-invasive treatment that uses magnetic fields to stimulate nerve cells in the brain. While originally cleared for treatment-resistant depression, TMS has shown profound effectiveness in treating <a href="does-tms-therapy-work-for-anxiety.php" class="text-primary hover:underline" style="color: #572670;">anxiety symptoms</a>, particularly when depression and anxiety occur together (anxious depression).
+                        TMS is an FDA-cleared, non-invasive treatment that uses magnetic fields to stimulate nerve cells in the brain. While originally cleared for treatment-resistant depression, TMS has shown profound effectiveness in treating <a href="/does-tms-therapy-work-for-anxiety" class="text-primary hover:underline" style="color: #572670;">anxiety symptoms</a>, particularly when depression and anxiety occur together (anxious depression).
                     </p>
                     <p class="mb-6">
                         Anxiety is often linked to hyperactivity in the brain's amygdala (the fear center) and dysfunction in the prefrontal cortex. TMS precisely targets these specific brain regions, essentially "re-wiring" and calming the overactive neural pathways responsible for anxiety symptoms.
@@ -409,7 +409,7 @@
 
                     <h3 class="text-2xl font-bold text-gray-800 mb-4 mt-8">Personalized TMS (PrTMS)</h3>
                     <p class="mb-6">
-                        At Karma TMS, we also utilize advanced <a href="what-is-prtms.php" class="text-primary hover:underline" style="color: #572670;">Personalized TMS (PrTMS)</a>. By using quantitative EEG (qEEG) brain mapping, we can see exactly where a patient's brainwave activity is dysregulated and customize the magnetic pulse protocol to their unique brain signature, leading to highly targeted and effective anxiety relief.
+                        At Karma TMS, we also utilize advanced <a href="/what-is-prtms" class="text-primary hover:underline" style="color: #572670;">Personalized TMS (PrTMS)</a>. By using quantitative EEG (qEEG) brain mapping, we can see exactly where a patient's brainwave activity is dysregulated and customize the magnetic pulse protocol to their unique brain signature, leading to highly targeted and effective anxiety relief.
                     </p>
                 </section>
 
@@ -450,7 +450,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors" style="color: #111827;">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors" style="color: #111827;">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. With years of experience treating complex anxiety and depression, he is dedicated to bringing advanced, drug-free treatments to the Palm Springs community.
@@ -524,7 +524,7 @@
                         Don't let anxiety dictate your life. Our expert team at Karma TMS in Palm Springs is ready to help you explore your treatment options, including cutting-edge TMS therapy.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3" style="color: #572670; background-color: white; border-radius: 999px; padding: 12px 32px; font-weight: 600;">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3" style="color: #572670; background-color: white; border-radius: 999px; padding: 12px 32px; font-weight: 600;">
                             Schedule Free Consultation
                         </a>
                     </div>
@@ -538,10 +538,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 0% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="does-tms-therapy-work-for-anxiety.php" class="block text-black" style="color: black !important;">Does TMS Therapy Work for Anxiety?</a>
+                                    <a href="/does-tms-therapy-work-for-anxiety" class="block text-black" style="color: black !important;">Does TMS Therapy Work for Anxiety?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Discover how TMS therapy effectively treats anxiety disorders and learn about success rates.</p>
-                                <a href="does-tms-therapy-work-for-anxiety.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap" style="color: #572670;">
+                                <a href="/does-tms-therapy-work-for-anxiety" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap" style="color: #572670;">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -551,10 +551,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 50% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="when-anxiety-becomes-a-disorder.php" class="block text-black" style="color: black !important;">When Anxiety Becomes a Disorder</a>
+                                    <a href="/when-anxiety-becomes-a-disorder" class="block text-black" style="color: black !important;">When Anxiety Becomes a Disorder</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Learn the warning signs and when everyday anxiety crosses the line into a clinical disorder.</p>
-                                <a href="when-anxiety-becomes-a-disorder.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap" style="color: #572670;">
+                                <a href="/when-anxiety-becomes-a-disorder" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap" style="color: #572670;">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -564,10 +564,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 100% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="what-is-prtms.php" class="block text-black" style="color: black !important;">What Is PrTMS?</a>
+                                    <a href="/what-is-prtms" class="block text-black" style="color: black !important;">What Is PrTMS?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Discover Personalized Repetitive Transcranial Magnetic Stimulation and how it works.</p>
-                                <a href="what-is-prtms.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap" style="color: #572670;">
+                                <a href="/what-is-prtms" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap" style="color: #572670;">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

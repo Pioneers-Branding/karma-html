@@ -120,7 +120,7 @@
           "@type": "ListItem",
           "position": 2,
           "name": "Depression Treatment",
-          "item": "https://www.karmatms.com/depression.php"
+          "item": "https://www.karmatms.com/depression"
         }
       ]
     }
@@ -149,11 +149,11 @@
                         depression.
                     </p>
                     <div class="flex flex-row flex-wrap gap-4">
-                        <a href="contact-us.php" class="bm-hero-btn text-white" style="background-color: #9333ea;">
+                        <a href="/contact-us" class="bm-hero-btn text-white" style="background-color: #9333ea;">
                             <i data-lucide="calendar" class="w-5 h-5 mr-2"></i>
                             Schedule Consultation
                         </a>
-                        <a href="tms-quiz.php"
+                        <a href="/tms-quiz"
                             class="bm-outline-btn text-white border-white hover:bg-white hover:text-purple-600"
                             style="background-color: #1a1a1a;">
                             Take Assessment
@@ -337,7 +337,7 @@
                     Take our comprehensive assessment to determine if you're a candidate for TMS therapy. This
                     confidential evaluation takes just 5 minutes and can be the first step toward recovery.
                 </p>
-                <a href="tms-quiz.php" class="bm-hero-btn" style="background-color: #9333ea;">
+                <a href="/tms-quiz" class="bm-hero-btn" style="background-color: #9333ea;">
                     <i data-lucide="arrow-right" class="w-5 h-5 mr-2"></i>
                     Take the TMS Assessment
                 </a>
@@ -642,11 +642,11 @@
                     team is here to support you every step of the way.
                 </p>
                 <div class="flex flex-row flex-wrap gap-4 justify-center">
-                    <a href="contact-us.php" class="bm-hero-btn" style="background-color: #9333ea;">
+                    <a href="/contact-us" class="bm-hero-btn" style="background-color: #9333ea;">
                         <i data-lucide="calendar" class="w-5 h-5 mr-2"></i>
                         Schedule Your Consultation
                     </a>
-                    <a href="tms-quiz.php" class="bm-outline-btn">
+                    <a href="/tms-quiz" class="bm-outline-btn">
                         <i data-lucide="arrow-right" class="w-5 h-5 mr-2"></i>
                         Take the Assessment
                     </a>
@@ -660,7 +660,7 @@
                         <div class="text-left">
                             <p class="text-xs font-semibold uppercase tracking-wide" style="color: #6b7280;">Content Accuracy</p>
                             <p class="text-sm font-medium" style="color: #4c1d95;">
-                                Medically Reviewed by <a href="team.php" class="underline" style="color: #4c1d95;">Dr. Keerthy Sunder</a> - Board-Certified Psychiatrist, Karma TMS PC
+                                Medically Reviewed by <a href="/team" class="underline" style="color: #4c1d95;">Dr. Keerthy Sunder</a> - Board-Certified Psychiatrist, Karma TMS PC
                             </p>
                         </div>
                     </div>
@@ -753,25 +753,25 @@
         <div class="max-w-6xl mx-auto px-4">
             <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">Explore More Karma TMS Services</h2>
             <div class="grid md:grid-cols-4 gap-6">
-                <a href="anxiety.php"
+                <a href="/anxiety"
                     class="p-6 rounded-xl shadow-md hover:shadow-xl transition-all transform hover:-translate-y-1"
                     style="background: linear-gradient(to bottom right, #faf5ff, #f3e8ff); text-decoration: none;">
                     <h3 class="font-bold text-purple-600 mb-2 text-lg">Anxiety Treatment</h3>
                     <p class="text-sm text-gray-600">TMS therapy for anxiety disorders</p>
                 </a>
-                <a href="conditions.php"
+                <a href="/conditions"
                     class="p-6 rounded-xl shadow-md hover:shadow-xl transition-all transform hover:-translate-y-1"
                     style="background: linear-gradient(to bottom right, #faf5ff, #f3e8ff); text-decoration: none;">
                     <h3 class="font-bold text-purple-600 mb-2 text-lg">All Conditions</h3>
                     <p class="text-sm text-gray-600">View all mental health conditions we treat</p>
                 </a>
-                <a href="palm-springs.php"
+                <a href="/palm-springs"
                     class="p-6 rounded-xl shadow-md hover:shadow-xl transition-all transform hover:-translate-y-1"
                     style="background: linear-gradient(to bottom right, #faf5ff, #f3e8ff); text-decoration: none;">
                     <h3 class="font-bold text-purple-600 mb-2 text-lg">Palm Springs Location</h3>
                     <p class="text-sm text-gray-600">Visit our Coachella Valley center</p>
                 </a>
-                <a href="contact-us.php"
+                <a href="/contact-us"
                     class="p-6 rounded-xl shadow-md hover:shadow-xl transition-all transform hover:-translate-y-1"
                     style="background: linear-gradient(to bottom right, #faf5ff, #f3e8ff); text-decoration: none;">
                     <h3 class="font-bold text-purple-600 mb-2 text-lg">Contact Us</h3>
@@ -813,7 +813,7 @@
                             Serving Palm Springs, Cathedral City, Desert Hot Springs, Thousand Palms, Cabazon, and the western Coachella Valley.                        </p>
                     </div>
                     <div>
-                        <a href="depression-treatment-palm-springs.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/depression-treatment-palm-springs" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore Palm Springs Depression Care                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -835,7 +835,7 @@
                             Serving Rancho Mirage, Palm Desert, Indian Wells, La Quinta, Indio, and central Coachella Valley near Eisenhower Health.                        </p>
                     </div>
                     <div>
-                        <a href="depression-treatment-rancho-mirage.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/depression-treatment-rancho-mirage" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore Rancho Mirage Depression Care                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -857,7 +857,7 @@
                             Serving Marine Corps Base MCAGCC, Joshua Tree, Yucca Valley, Landers, and the greater Morongo Basin. TRICARE accepted.                        </p>
                     </div>
                     <div>
-                        <a href="depression-treatment-twentynine-palms.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/depression-treatment-twentynine-palms" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore 29 Palms Depression Care                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -873,7 +873,7 @@
                         <p class="text-xs text-gray-600 mb-3">Just 5 miles (8 mins) from El Paseo on Bob Hope Drive. Non-drug treatment for persistent depression.</p>
                     </div>
                     <div>
-                        <a href="depression-treatment-palm-desert.php" class="text-xs font-bold text-purple-700 hover:text-purple-900 inline-flex items-center gap-1 hover:underline">
+                        <a href="/depression-treatment-palm-desert" class="text-xs font-bold text-purple-700 hover:text-purple-900 inline-flex items-center gap-1 hover:underline">
                             View Palm Desert Care &rsaquo;
                         </a>
                     </div>
@@ -885,7 +885,7 @@
                         <p class="text-xs text-gray-600 mb-3">Just 12 miles (15 mins) via Hwy 111. Serving PGA West, Cove, and East Valley communities.</p>
                     </div>
                     <div>
-                        <a href="depression-treatment-la-quinta.php" class="text-xs font-bold text-purple-700 hover:text-purple-900 inline-flex items-center gap-1 hover:underline">
+                        <a href="/depression-treatment-la-quinta" class="text-xs font-bold text-purple-700 hover:text-purple-900 inline-flex items-center gap-1 hover:underline">
                             View La Quinta Care &rsaquo;
                         </a>
                     </div>
@@ -913,11 +913,11 @@
                                             </div>
                 </div>
                 <div class="flex-shrink-0 flex flex-col sm:flex-row gap-3">
-                    <a href="areas-we-serve.php" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold rounded-lg text-xs md:text-sm transition text-center" style="text-decoration: none;">
+                    <a href="/areas-we-serve" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold rounded-lg text-xs md:text-sm transition text-center" style="text-decoration: none;">
                         <i data-lucide="globe" style="width: 14px; height: 14px;"></i>
                         All 116+ Areas We Serve
                     </a>
-                    <a href="contact-us.php" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm text-center" style="text-decoration: none;">
+                    <a href="/contact-us" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm text-center" style="text-decoration: none;">
                         <i data-lucide="phone" style="width: 14px; height: 14px;"></i>
                         Call (760) 760-5675
                     </a>
@@ -1000,7 +1000,7 @@
             </div>
             
             <div class="text-center mt-12 fade-in-up">
-                <a href="testimonials.php" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
+                <a href="/testimonials" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
                     View All Testimonials
                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </a>

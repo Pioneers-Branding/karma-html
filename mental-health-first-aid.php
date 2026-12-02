@@ -254,7 +254,7 @@
       "dateModified": "2024-05-15",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/mental-health-first-aid"
+        "@id": "https://www.karmatms.com/blog/mental-health-first-aid"
       }
     }
     </script>
@@ -267,9 +267,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 40px;"> 
         <div class="container mx-auto px-4 py-4">
             <nav class="flex items-center text-sm text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Mental Health First Aid</span>
             </nav>
@@ -302,7 +302,7 @@
                     Learn the evidence-based strategies to identify, understand, and respond to signs of mental health and substance use challenges.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Get Support
                     </a>
                 </div>
@@ -347,7 +347,7 @@
                                 </button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center font-bold">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center font-bold">
                                     Schedule Consultation
                                 </a>
                             </div>
@@ -365,7 +365,7 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-lg leading-relaxed text-gray-700">
-                        Just as we learn CPR to help someone in a physical crisis, <a href="mental-health-first-aid.php" class="text-primary hover:underline font-medium">Mental Health First Aid (MHFA)</a> teaches us how to assist someone experiencing a mental health challenge or crisis. It is a vital skill that empowers individuals to provide initial support until appropriate professional help is received or until the crisis resolves.
+                        Just as we learn CPR to help someone in a physical crisis, <a href="/mental-health-first-aid" class="text-primary hover:underline font-medium">Mental Health First Aid (MHFA)</a> teaches us how to assist someone experiencing a mental health challenge or crisis. It is a vital skill that empowers individuals to provide initial support until appropriate professional help is received or until the crisis resolves.
                     </p>
                 </div>
 
@@ -591,8 +591,8 @@
                             <div class="p-6">
                                 <p class="mb-4 text-gray-700">Help them access professional support:</p>
                                 <ul class="space-y-2 text-gray-700">
-                                    <li class="flex items-start gap-2"><i data-lucide="arrow-right-circle" class="w-5 h-5 text-primary mt-0.5"></i> Suggest they talk to a therapist, counselor, or <a href="contact-us.php" class="text-primary hover:underline font-medium">doctor</a></li>
-                                    <li class="flex items-start gap-2"><i data-lucide="arrow-right-circle" class="w-5 h-5 text-primary mt-0.5"></i> Offer to help them find <a href="services.php" class="text-primary hover:underline font-medium">resources</a> or make appointments</li>
+                                    <li class="flex items-start gap-2"><i data-lucide="arrow-right-circle" class="w-5 h-5 text-primary mt-0.5"></i> Suggest they talk to a therapist, counselor, or <a href="/contact-us" class="text-primary hover:underline font-medium">doctor</a></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="arrow-right-circle" class="w-5 h-5 text-primary mt-0.5"></i> Offer to help them find <a href="/tms-therapy" class="text-primary hover:underline font-medium">resources</a> or make appointments</li>
                                     <li class="flex items-start gap-2"><i data-lucide="arrow-right-circle" class="w-5 h-5 text-primary mt-0.5"></i> If they're resistant, respect their autonomy while staying supportive</li>
                                     <li class="flex items-start gap-2"><i data-lucide="arrow-right-circle" class="w-5 h-5 text-primary mt-0.5"></i> Provide crisis line numbers: <strong>988</strong> or Crisis Text Line (text HOME to 741741)</li>
                                     <li class="flex items-start gap-2"><i data-lucide="arrow-right-circle" class="w-5 h-5 text-primary mt-0.5"></i> If in immediate danger, accompany them to emergency room</li>
@@ -680,7 +680,7 @@
                                 <li>Encourage professional treatment</li>
                                 <li>Be patient—depression isn't weakness or laziness</li>
                                 <li>Watch for suicidal thoughts</li>
-                                <li>Learn about treatment options like <a href="is-tms-therapy-legitimate.php" class="text-primary hover:underline font-medium">TMS therapy</a></li>
+                                <li>Learn about treatment options like <a href="/is-tms-therapy-legitimate" class="text-primary hover:underline font-medium">TMS therapy</a></li>
                             </ul>
                         </div>
 
@@ -866,7 +866,7 @@
                         If you or a loved one needs professional mental health support, including advanced treatments like TMS therapy, contact Karma TMS today.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Consultation
                         </a>
                     </div>
@@ -882,10 +882,10 @@
                                 alt="Tech And Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
-                                    <a href="tech-mental-health-impact.php" class="block">Tech And Mental Health</a>
+                                    <a href="/tech-mental-health-impact" class="block">Tech And Mental Health</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Understanding the impact of technology on mental wellbeing.</p>
-                                <a href="tech-mental-health-impact.php" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
+                                <a href="/tech-mental-health-impact" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-3 h-3 ml-1"></i>
                                 </a>
                             </div>
@@ -897,10 +897,10 @@
                                 alt="Social Media and Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
-                                    <a href="social-media-mental-wellbeing.php" class="block">Social Media & Wellbeing</a>
+                                    <a href="/social-media-mental-wellbeing" class="block">Social Media & Wellbeing</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">How social habits impact your mental health.</p>
-                                <a href="social-media-mental-wellbeing.php" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
+                                <a href="/social-media-mental-wellbeing" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-3 h-3 ml-1"></i>
                                 </a>
                             </div>
@@ -912,10 +912,10 @@
                                 alt="Managing Anxiety Triggers" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
-                                    <a href="managing-anxiety-triggers.php" class="block">Managing Anxiety Triggers</a>
+                                    <a href="/anxiety" class="block">Managing Anxiety Triggers</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Practical strategies for daily anxiety management.</p>
-                                <a href="managing-anxiety-triggers.php" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
+                                <a href="/anxiety" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-3 h-3 ml-1"></i>
                                 </a>
                             </div>

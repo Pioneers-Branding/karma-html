@@ -44,7 +44,7 @@
       "dateModified": "2026-03-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/depression-vs-burnout.php"
+        "@id": "https://www.karmatms.com/depression-vs-burnout"
       }
     }
     </script>
@@ -161,9 +161,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Depression vs Burnout</span>
             </nav>
@@ -196,7 +196,7 @@
                     They share overlapping symptoms, but they require very different approaches. Here's how to identify which one you're facing — and what to do about it.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -225,7 +225,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">FAQs</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Free Consult
                                 </a>
                             </div>
@@ -244,7 +244,7 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        You're exhausted, unmotivated, emotionally numb, and dreading each new day. But is what you're experiencing <a href="depression.php" class="text-primary hover:underline">clinical depression</a> — a neurobiological disorder — or burnout, the result of prolonged, overwhelming stress? The answer matters enormously, because while the symptoms can look remarkably similar, the underlying mechanisms and the most effective treatments differ significantly.
+                        You're exhausted, unmotivated, emotionally numb, and dreading each new day. But is what you're experiencing <a href="/depression" class="text-primary hover:underline">clinical depression</a> — a neurobiological disorder — or burnout, the result of prolonged, overwhelming stress? The answer matters enormously, because while the symptoms can look remarkably similar, the underlying mechanisms and the most effective treatments differ significantly.
                     </p>
                     <p class="text-gray-700">
                         Confusing depression with burnout — or vice versa — can lead to months or years of using the wrong recovery strategy. Someone with clinical depression who only takes a vacation will likely return just as depleted as they left. Someone with burnout who is immediately put on antidepressants without addressing root-cause stressors may cycle through medications without real relief.
@@ -496,7 +496,7 @@
                         <li><strong>Burnout evolves into or triggers clinical depression in predisposed individuals</strong></li>
                     </ol>
                     <p class="mb-6">
-                        When both are present simultaneously, treatment must address both: the clinical depression requires medical/psychiatric intervention (like <a href="tms-therapy.php" class="text-primary hover:underline">TMS therapy</a> or antidepressants), while the burnout requires systemic changes — workload reduction, boundary setting, and recovery practices. Treating only one when both exist will produce incomplete results.
+                        When both are present simultaneously, treatment must address both: the clinical depression requires medical/psychiatric intervention (like <a href="/tms-therapy" class="text-primary hover:underline">TMS therapy</a> or antidepressants), while the burnout requires systemic changes — workload reduction, boundary setting, and recovery practices. Treating only one when both exist will produce incomplete results.
                     </p>
                 </section>
 
@@ -511,7 +511,7 @@
                                 <li class="flex items-start gap-2"><i data-lucide="check" class="w-5 h-5 text-amber-700 mt-0.5 flex-shrink-0"></i><span><strong>Rest &amp; recovery</strong> — Extended time away from the stressor</span></li>
                                 <li class="flex items-start gap-2"><i data-lucide="check" class="w-5 h-5 text-amber-700 mt-0.5 flex-shrink-0"></i><span><strong>Boundary setting</strong> — Learning to say no and protect your time/energy</span></li>
                                 <li class="flex items-start gap-2"><i data-lucide="check" class="w-5 h-5 text-amber-700 mt-0.5 flex-shrink-0"></i><span><strong>Coaching or therapy</strong> — Addressing work-life balance and values alignment</span></li>
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-5 h-5 text-amber-700 mt-0.5 flex-shrink-0"></i><span><strong>Lifestyle adjustments</strong> — Exercise, sleep hygiene, nutrition, community. See our guide on <a href="four-as-stress-management.php" class="text-primary hover:underline">stress management</a></span></li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-5 h-5 text-amber-700 mt-0.5 flex-shrink-0"></i><span><strong>Lifestyle adjustments</strong> — Exercise, sleep hygiene, nutrition, community. See our guide on <a href="/four-as-stress-management" class="text-primary hover:underline">stress management</a></span></li>
                                 <li class="flex items-start gap-2"><i data-lucide="check" class="w-5 h-5 text-amber-700 mt-0.5 flex-shrink-0"></i><span><strong>Organizational changes</strong> — Workplace accommodations, role adjustments, or career transitions</span></li>
                             </ul>
                         </div>
@@ -520,19 +520,19 @@
                             <h3 class="font-bold text-gray-900 text-xl mb-4">For Clinical Depression</h3>
                             <ul class="space-y-3 text-gray-700">
                                 <li class="flex items-start gap-2"><i data-lucide="check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0"></i><span><strong>Psychotherapy (CBT/DBT)</strong> — Evidence-based talk therapy targeting thought and behavior patterns</span></li>
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0"></i><span><strong>Antidepressant medication</strong> — Under careful <a href="medication-management.php" class="text-primary hover:underline">medication management</a></span></li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0"></i><span><strong>Antidepressant medication</strong> — Under careful <a href="/medication-management" class="text-primary hover:underline">medication management</a></span></li>
                                 <li class="flex items-start gap-2"><i data-lucide="check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0"></i><span><strong>TMS therapy</strong> — FDA-cleared brain stimulation for treatment-resistant cases</span></li>
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0"></i><span><strong>PrTMS</strong> — Personalized, EEG-guided TMS for maximized brain-specific outcomes. <a href="what-is-prtms.php" class="text-primary hover:underline">Learn about PrTMS</a></span></li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0"></i><span><strong>PrTMS</strong> — Personalized, EEG-guided TMS for maximized brain-specific outcomes. <a href="/what-is-prtms" class="text-primary hover:underline">Learn about PrTMS</a></span></li>
                                 <li class="flex items-start gap-2"><i data-lucide="check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0"></i><span><strong>Lifestyle support</strong> — Complementary to clinical treatment, not a replacement</span></li>
                             </ul>
                         </div>
                     </div>
 
                     <p class="mb-6">
-                        At Karma TMS, we treat patients dealing with both burnout-triggered and standalone clinical <a href="depression.php" class="text-primary hover:underline">depression</a> using the most advanced, evidence-based tools available in Palm Springs and Rancho Mirage. Our integrated approach combines thorough psychiatric evaluation with <a href="brain-mapping.php" class="text-primary hover:underline">brain mapping</a>, TMS or PrTMS, and collaboration with your existing therapy team.
+                        At Karma TMS, we treat patients dealing with both burnout-triggered and standalone clinical <a href="/depression" class="text-primary hover:underline">depression</a> using the most advanced, evidence-based tools available in Palm Springs and Rancho Mirage. Our integrated approach combines thorough psychiatric evaluation with <a href="/brain-mapping" class="text-primary hover:underline">brain mapping</a>, TMS or PrTMS, and collaboration with your existing therapy team.
                     </p>
                     <p class="mb-6">
-                        Not sure which condition you're dealing with? The most important thing you can do right now is to <a href="contact-us.php" class="text-primary hover:underline">schedule a free consultation</a> with a qualified psychiatrist who can provide a proper assessment and personalized treatment recommendation.
+                        Not sure which condition you're dealing with? The most important thing you can do right now is to <a href="/contact-us" class="text-primary hover:underline">schedule a free consultation</a> with a qualified psychiatrist who can provide a proper assessment and personalized treatment recommendation.
                     </p>
                 </section>
 
@@ -624,7 +624,7 @@
                         Our team of experienced psychiatrists in Palm Springs can provide a comprehensive evaluation to determine whether you're experiencing burnout, depression, or both — and build a personalized treatment plan around your specific needs.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Free Consultation
                         </a>
                     </div>
@@ -639,9 +639,9 @@
                                 <img src="/assets/images/img-bee8ae415c8f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Four A's of Stress">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
-                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="four-as-stress-management.php" class="block" style="color:#000 !important;">The Four A's of Stress Management</a></h3>
+                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/four-as-stress-management" class="block" style="color:#000 !important;">The Four A's of Stress Management</a></h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Practical stress management techniques to help you avoid, alter, adapt, and accept.</p>
-                                <a href="four-as-stress-management.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/four-as-stress-management" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000 !important;">
@@ -649,9 +649,9 @@
                                 <img src="/assets/images/img-e38b35992ce9.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Signs Depression Needs Treatment">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
-                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="signs-your-depression-needs-professional-treatment.php" class="block" style="color:#000 !important;">Signs Your Depression Needs Professional Treatment</a></h3>
+                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/signs-your-depression-needs-professional-treatment" class="block" style="color:#000 !important;">Signs Your Depression Needs Professional Treatment</a></h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">10 warning signs that your depression has crossed the threshold for clinical care.</p>
-                                <a href="signs-your-depression-needs-professional-treatment.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/signs-your-depression-needs-professional-treatment" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000 !important;">
@@ -659,9 +659,9 @@
                                 <img src="/assets/images/img-a63632252039.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="TMS for Treatment Resistant Depression">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
-                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="tms-therapy-for-treatment-resistant-depression.php" class="block" style="color:#000 !important;">TMS for Treatment-Resistant Depression</a></h3>
+                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/tms-therapy-for-treatment-resistant-depression" class="block" style="color:#000 !important;">TMS for Treatment-Resistant Depression</a></h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">When antidepressants aren't enough, TMS offers evidence-backed hope.</p>
-                                <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                     </div>
@@ -676,7 +676,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. He is passionate about bringing advanced, evidence-based treatments to the Palm Springs community to help patients achieve lasting mental wellness.

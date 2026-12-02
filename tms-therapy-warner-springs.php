@@ -21,7 +21,7 @@
   {
    "@type": "MedicalBusiness",
    "name": "Karma TMS – Temecula Hub",
-   "url": "https://karmatms.com",
+   "url": "https://www.karmatms.com",
    "telephone": "(760) 760-5675",
    "email": "contact@karmatms.com",
    "address": {
@@ -121,19 +121,19 @@
      "@type": "ListItem",
      "position": 1,
      "name": "Home",
-     "item": "https://karmatms.com/"
+     "item": "https://www.karmatms.com/"
     },
     {
      "@type": "ListItem",
      "position": 2,
      "name": "Areas We Serve",
-     "item": "https://karmatms.com/areas-we-serve.php"
+     "item": "https://www.karmatms.com/areas-we-serve"
     },
     {
      "@type": "ListItem",
      "position": 3,
      "name": "TMS Therapy in Warner Springs",
-     "item": "https://karmatms.com/tms-therapy-warner-springs.php"
+     "item": "https://www.karmatms.com/tms-therapy-warner-springs"
     }
    ]
   }
@@ -301,9 +301,9 @@
 
 <nav class="loc-breadcrumb" aria-label="Breadcrumb">
  <div class="container mx-auto px-4">
-  <a href="index.php">Home</a>
+  <a href="/">Home</a>
   <span class="bc-sep">›</span>
-  <a href="areas-we-serve.php">Areas We Serve</a>
+  <a href="/areas-we-serve">Areas We Serve</a>
   <span class="bc-sep">›</span>
   <span class="bc-cur">TMS Therapy in Warner Springs</span>
  </div>
@@ -318,8 +318,8 @@
   <h1>TMS Therapy Near <span class="grad">Warner Springs</span>, CA</h1>
   <p class="loc-hero-sub">Warner Springs is a tranquil valley community known for its ranching heritage and natural hot springs. Residents deserve access to quality mental healthcare regardless of their rural location. Karma TMS does not have an office in Warner Springs; patients travel to one of our three clinics in Palm Springs, Rancho Mirage, or Twentynine Palms—no referral required.</p>
   <div class="loc-hero-btns">
-   <a href="contact-us.php" class="btn-primary-hero"><i data-lucide="calendar-check" style="width:16px;height:16px"></i>Schedule Free Assessment</a>
-   <a href="tms-quiz.php" class="btn-outline-hero"><i data-lucide="clipboard-list" style="width:16px;height:16px"></i>Am I a Candidate?</a>
+   <a href="/contact-us" class="btn-primary-hero"><i data-lucide="calendar-check" style="width:16px;height:16px"></i>Schedule Free Assessment</a>
+   <a href="/tms-quiz" class="btn-outline-hero"><i data-lucide="clipboard-list" style="width:16px;height:16px"></i>Am I a Candidate?</a>
   </div>
  </div>
 </section>
@@ -386,7 +386,7 @@
      <div class="loc-info-row"><div class="loc-info-label">Driving Distance</div><div class="loc-info-value">~70 miles (about 1 hr 40 min)<small><a href="#how-to-get-here">See all 3 clinics &amp; directions &rarr;</a></small></div></div>
      <div class="loc-info-row"><div class="loc-info-label">Session Duration</div><div class="loc-info-value">20–40 minutes per session</div></div>
      <div class="loc-info-row"><div class="loc-info-label">Hours</div><div class="loc-info-value">Mon–Fri: 9 AM – 5 PM</div></div>
-     <a href="contact-us.php" class="loc-info-cta">Verify My Insurance — Free</a>
+     <a href="/contact-us" class="loc-info-cta">Verify My Insurance — Free</a>
     </div>
     <div class="loc-reasons">
      <h4>Why Warner Springs Patients Choose Karma TMS</h4>
@@ -519,7 +519,7 @@
   <h2>Start Your Recovery from <span>Warner Springs</span></h2>
   <p>Whether you're in Warner Springs or anywhere across San Diego, Riverside, and Imperial Counties, Karma TMS is your partner in lasting mental health recovery. Our nearest clinic, in Rancho Mirage, is about 70 miles (roughly 1 hr 40 min) away and accepting new patients now.</p>
   <div class="loc-cta-btns">
-   <a href="contact-us.php" class="btn-cta-main"><i data-lucide="calendar-check" style="width:16px;height:16px"></i>Schedule Free Assessment</a>
+   <a href="/contact-us" class="btn-cta-main"><i data-lucide="calendar-check" style="width:16px;height:16px"></i>Schedule Free Assessment</a>
    <a href="tel:7607605675" class="btn-cta-phone"><i data-lucide="phone"></i>(760) 760-5675</a>
   </div>
  </div>

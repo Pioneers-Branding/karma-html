@@ -32,10 +32,10 @@
                     Transcranial Magnetic Stimulation (TMS) directly targets the brain circuits responsible for depression, anxiety, OCD, PTSD, and more — without medication side effects. Located in Palm Springs, serving all of Coachella Valley.
                 </p>
                 <div class="flex flex-wrap gap-4 justify-center">
-                    <a href="tms-quiz.php" class="bm-hero-btn" style="background-color: #572670; color: #fff;">
+                    <a href="/tms-quiz" class="bm-hero-btn" style="background-color: #572670; color: #fff;">
                         Take Self-Assessment
                     </a>
-                    <a href="contact-us.php" class="bm-hero-btn" style="background-color: #572670; color: #fff;">
+                    <a href="/contact-us" class="bm-hero-btn" style="background-color: #572670; color: #fff;">
                         Schedule Consultation
                     </a>
                 </div>
@@ -111,7 +111,7 @@
                     <p class="text-gray-700 mb-6">
                         <strong>Most insurance plans cover TMS therapy</strong> for conditions like treatment-resistant depression, and Karma TMS can help verify your benefits before you begin treatment.
                     </p>
-                    <a href="contact-us.php" class="bm-hero-btn" style="background-color: #572670;">
+                    <a href="/contact-us" class="bm-hero-btn" style="background-color: #572670;">
                         <i data-lucide="calendar" class="w-5 h-5 mr-2"></i>
                         Schedule Free Consultation
                     </a>
@@ -142,7 +142,7 @@
                             <strong>Why TMS works:</strong> TMS directly stimulates the underactive prefrontal cortex — the brain region that controls mood. When medications fail, TMS often succeeds. 60-70% response rate, 50% remission.
                         </p>
                     </div>
-                    <a href="depression.php" class="bm-hero-btn w-full text-center" style="background-color: #572670;">
+                    <a href="/depression" class="bm-hero-btn w-full text-center" style="background-color: #572670;">
                         Learn More
                     </a>
                 </div>
@@ -159,7 +159,7 @@
                             <strong>Why TMS works:</strong> TMS targets the amygdala and prefrontal cortex — the brain's fear processing centers. Reduces hypervigilance, persistent worry, and panic responses at the neurological source.
                         </p>
                     </div>
-                    <a href="anxiety.php" class="bm-hero-btn w-full text-center" style="background-color: #572670;">
+                    <a href="/anxiety" class="bm-hero-btn w-full text-center" style="background-color: #572670;">
                         Learn More
                     </a>
                 </div>
@@ -176,7 +176,7 @@
                             <strong>Why TMS works:</strong> FDA-cleared Deep TMS targets the medial prefrontal cortex and anterior cingulate cortex — the brain circuits responsible for compulsive thoughts and repetitive behaviors.
                         </p>
                     </div>
-                    <a href="ocd.php" class="bm-hero-btn w-full text-center" style="background-color: #572670;">
+                    <a href="/ocd" class="bm-hero-btn w-full text-center" style="background-color: #572670;">
                         Learn More
                     </a>
                 </div>
@@ -193,7 +193,7 @@
                             <strong>Why TMS works:</strong> TMS modulates the amygdala and prefrontal cortex to reduce trauma responses and intrusive memories. Especially effective for veterans and first responders in the Coachella Valley.
                         </p>
                     </div>
-                    <a href="ptsd.php" class="bm-hero-btn w-full text-center" style="background-color: #572670;">
+                    <a href="/ptsd" class="bm-hero-btn w-full text-center" style="background-color: #572670;">
                         Learn More
                     </a>
                 </div>
@@ -210,7 +210,7 @@
                             <strong>Why TMS works:</strong> Specialized TMS protocols help stabilize mood cycling by targeting the prefrontal cortex. Unlike medications, TMS does not carry the risk of triggering manic episodes.
                         </p>
                     </div>
-                    <a href="bipolar.php" class="bm-hero-btn w-full text-center" style="background-color: #572670;">
+                    <a href="/bipolar" class="bm-hero-btn w-full text-center" style="background-color: #572670;">
                         Learn More
                     </a>
                 </div>
@@ -227,7 +227,7 @@
                             <strong>Why TMS works:</strong> TMS targets the prefrontal cortex and reward circuit dysregulation at the root of cravings and compulsive use. Reduces the neurological drive behind addiction behaviors.
                         </p>
                     </div>
-                    <a href="addiction.php" class="bm-hero-btn w-full text-center" style="background-color: #572670;">
+                    <a href="/addiction" class="bm-hero-btn w-full text-center" style="background-color: #572670;">
                         Learn More
                     </a>
                 </div>
@@ -244,7 +244,7 @@
                             <strong>Why TMS works:</strong> Chronic stress damages the prefrontal cortex over time. TMS restores healthy neural activity in stress-response pathways, helping you regain balance and resilience.
                         </p>
                     </div>
-                    <a href="stress-management.php" class="bm-hero-btn w-full text-center"
+                    <a href="/four-as-stress-management" class="bm-hero-btn w-full text-center"
                         style="background-color: #572670;">
                         Learn More
                     </a>
@@ -262,7 +262,7 @@
                             <strong>Why TMS works:</strong> Conditions like perinatal depression and PMDD often involve hormonal effects on brain circuits. TMS directly stimulates those circuits, bypassing the need for medication adjustments.
                         </p>
                     </div>
-                    <a href="womens-mood.php" class="bm-hero-btn w-full text-center"
+                    <a href="/womens-mood" class="bm-hero-btn w-full text-center"
                         style="background-color: #572670;">
                         Learn More
                     </a>
@@ -304,7 +304,7 @@
                             Specializing in Depression, Anxiety, OCD, PTSD, Bipolar Depression, and Women’s Mood Disorders in the Coachella Valley.                        </p>
                     </div>
                     <div>
-                        <a href="palm-springs.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/palm-springs" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             View Palm Springs Clinical Center                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -326,7 +326,7 @@
                             Eisenhower Health corridor location specializing in Treatment-Resistant Depression, Anxiety, OCD, and PrTMS brain mapping.                        </p>
                     </div>
                     <div>
-                        <a href="rancho-mirage.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/rancho-mirage" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             View Rancho Mirage Clinical Center                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -348,7 +348,7 @@
                             Serving Marine Corps Base MCAGCC and the Morongo Basin with TRICARE-certified care for PTSD, Depression, and Anxiety.                        </p>
                     </div>
                     <div>
-                        <a href="twentynine-palms.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/twentynine-palms" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             View 29 Palms Clinical Center                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -377,11 +377,11 @@
                                             </div>
                 </div>
                 <div class="flex-shrink-0 flex flex-col sm:flex-row gap-3">
-                    <a href="areas-we-serve.php" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold rounded-lg text-xs md:text-sm transition text-center" style="text-decoration: none;">
+                    <a href="/areas-we-serve" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold rounded-lg text-xs md:text-sm transition text-center" style="text-decoration: none;">
                         <i data-lucide="globe" style="width: 14px; height: 14px;"></i>
                         All 116+ Areas We Serve
                     </a>
-                    <a href="contact-us.php" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm text-center" style="text-decoration: none;">
+                    <a href="/contact-us" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm text-center" style="text-decoration: none;">
                         <i data-lucide="phone" style="width: 14px; height: 14px;"></i>
                         Call (760) 760-5675
                     </a>
@@ -403,10 +403,10 @@
                     specific needs.
                 </p>
                 <div class="flex flex-wrap gap-4 justify-center">
-                    <a href="tms-quiz.php" class="bm-hero-btn" style="background-color: #572670;">
+                    <a href="/tms-quiz" class="bm-hero-btn" style="background-color: #572670;">
                         Take Assessment
                     </a>
-                    <a href="contact-us.php" class="bm-outline-btn" style="border-color: #572670; color: #572670;">
+                    <a href="/contact-us" class="bm-outline-btn" style="border-color: #572670; color: #572670;">
                         Contact Us
                     </a>
                 </div>
@@ -419,7 +419,7 @@
                         <div class="text-left">
                             <p class="text-xs font-semibold uppercase tracking-wide" style="color: #6b7280;">Content Accuracy</p>
                             <p class="text-sm font-medium" style="color: #4c1d95;">
-                                Medically Reviewed by <a href="team.php" class="underline" style="color: #4c1d95;">Dr. Keerthy Sunder</a> — Board-Certified Psychiatrist, Karma TMS PC
+                                Medically Reviewed by <a href="/team" class="underline" style="color: #4c1d95;">Dr. Keerthy Sunder</a> — Board-Certified Psychiatrist, Karma TMS PC
                             </p>
                         </div>
                     </div>

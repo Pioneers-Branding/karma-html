@@ -30,7 +30,7 @@
       "@graph": [
         {
           "@type": "Article",
-          "@id": "https://www.karmatms.com/top-tms-clinics-palm-springs.php#article",
+          "@id": "https://www.karmatms.com/top-tms-clinics-palm-springs#article",
           "headline": "Top 5 TMS Therapy Clinics in Palm Springs, CA (2025)",
           "description": "A comprehensive, expert-reviewed guide to the best TMS therapy providers in Palm Springs, CA and the Coachella Valley.",
           "image": "/assets/images/img-95afa2479a54.png",
@@ -40,7 +40,7 @@
             "@type": "Person",
             "name": "Dr. Keerthy Sunder",
             "jobTitle": "Board-Certified Psychiatrist",
-            "url": "https://www.karmatms.com/about.php"
+            "url": "https://www.karmatms.com/about"
           },
           "publisher": {
             "@type": "MedicalOrganization",
@@ -48,7 +48,7 @@
             "url": "https://www.karmatms.com",
             "logo": "https://www.karmatms.com/images/logo.png"
           },
-          "mainEntityOfPage": "https://www.karmatms.com/top-tms-clinics-palm-springs.php",
+          "mainEntityOfPage": "https://www.karmatms.com/top-tms-clinics-palm-springs",
           "keywords": ["TMS therapy", "Palm Springs", "Coachella Valley", "depression treatment", "brain stimulation"]
         },
         {
@@ -353,9 +353,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Top 5 TMS Clinics</span>
             </nav>
@@ -409,7 +409,7 @@
                             <button class="toc-button text-gray-600 hover:text-primary font-medium pl-0" onclick="scrollToSection('faq')">FAQs</button>
                         </nav>
                         <div class="mt-8">
-                            <a href="contact-us.php" class="btn w-full bg-primary text-white hover:bg-purple-800 justify-center py-3 rounded-xl font-bold text-lg shadow-md transition-all">
+                            <a href="/contact-us" class="btn w-full bg-primary text-white hover:bg-purple-800 justify-center py-3 rounded-xl font-bold text-lg shadow-md transition-all">
                                 Book Consultation
                             </a>
                         </div>
@@ -426,10 +426,10 @@
                          class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p>
-                        <strong>Transcranial Magnetic Stimulation (TMS) therapy</strong> has grown in popularity as a non-invasive, FDA-approved <a href="depression.php" class="text-primary hover:underline">treatment for depression</a> and other mood disorders. In Palm Springs and the surrounding Coachella Valley, several reputable providers offer this innovative brain stimulation therapy designed for individuals who haven’t seen relief from medication or traditional therapy.
+                        <strong>Transcranial Magnetic Stimulation (TMS) therapy</strong> has grown in popularity as a non-invasive, FDA-approved <a href="/depression" class="text-primary hover:underline">treatment for depression</a> and other mood disorders. In Palm Springs and the surrounding Coachella Valley, several reputable providers offer this innovative brain stimulation therapy designed for individuals who haven’t seen relief from medication or traditional therapy.
                     </p>
                     <p>
-                        Whether you’re new to TMS or comparing treatment options, here’s an updated list of the <strong>top <a href="tms-therapy.php" class="text-primary hover:underline">TMS therapy</a> clinics near Palm Springs, CA</strong>, what makes them noteworthy, and what to consider before booking a consultation.
+                        Whether you’re new to TMS or comparing treatment options, here’s an updated list of the <strong>top <a href="/tms-therapy" class="text-primary hover:underline">TMS therapy</a> clinics near Palm Springs, CA</strong>, what makes them noteworthy, and what to consider before booking a consultation.
                     </p>
                 </div>
 
@@ -444,7 +444,7 @@
                         
                         <div class="mb-4">
                             <h4 class="font-bold text-primary text-lg mb-2">Why It’s Top Rated:</h4>
-                            <p class="text-gray-700 mb-4">Karma TMS PC is one of the highest-reviewed and most trusted TMS providers directly in Palm Springs. They specialize in <a href="tms-therapy.php" class="text-primary hover:underline">personalized TMS therapy</a> tailored to each patient’s unique needs.</p>
+                            <p class="text-gray-700 mb-4">Karma TMS PC is one of the highest-reviewed and most trusted TMS providers directly in Palm Springs. They specialize in <a href="/tms-therapy" class="text-primary hover:underline">personalized TMS therapy</a> tailored to each patient’s unique needs.</p>
                         </div>
                         
                         <div class="grid md:grid-cols-2 gap-6 mb-4">
@@ -452,7 +452,7 @@
                                 <strong class="block text-primary mb-2"><i data-lucide="check-circle" class="w-4 h-4 inline mr-1"></i> What Sets Them Apart:</strong>
                                 <ul class="text-sm space-y-2 mb-0 pl-4 list-disc">
                                     <li>Focused exclusively on TMS treatment for depression and mood disorders.</li>
-                                    <li>Personalized treatment planning using advanced diagnostic tools like <a href="brain-mapping.php" class="text-primary hover:underline">quantitative EEG</a>.</li>
+                                    <li>Personalized treatment planning using advanced diagnostic tools like <a href="/brain-mapping" class="text-primary hover:underline">quantitative EEG</a>.</li>
                                     <li>Experienced medical team offering compassionate individualized care.</li>
                                 </ul>
                             </div>
@@ -463,7 +463,7 @@
                         </div>
                         
                         <div class="mt-4 pt-4 border-t border-gray-200">
-                            <a href="contact-us.php" class="btn bg-primary text-white px-6 py-2 rounded-lg font-semibold inline-flex items-center gap-2 hover:bg-purple-800 transition-colors">
+                            <a href="/contact-us" class="btn bg-primary text-white px-6 py-2 rounded-lg font-semibold inline-flex items-center gap-2 hover:bg-purple-800 transition-colors">
                                 Schedule Consultation <i data-lucide="arrow-right" class="w-4 h-4"></i>
                             </a>
                         </div>
@@ -478,7 +478,7 @@
                             <span class="rating-badge"><i data-lucide="star" class="w-4 h-4 fill-current"></i> 4.6 Psychiatric Practice</span>
                         </div>
                         
-                        <p class="mb-4">Though housed in the same location as Karma TMS PC, Karma Doctors & Associates is a broader psychiatric practice that also provides TMS therapy among other treatments. This clinic combines TMS with <a href="medication-management.php" class="text-primary hover:underline">medication management</a>, psychotherapy, and holistic brain wellness services.</p>
+                        <p class="mb-4">Though housed in the same location as Karma TMS PC, Karma Doctors & Associates is a broader psychiatric practice that also provides TMS therapy among other treatments. This clinic combines TMS with <a href="/medication-management" class="text-primary hover:underline">medication management</a>, psychotherapy, and holistic brain wellness services.</p>
                         
                          <div class="bg-gray-50 p-4 rounded-lg mb-4">
                              <h4 class="font-bold text-gray-900 text-lg mb-2">Highlights</h4>
@@ -582,7 +582,7 @@
                                 <div class="bg-white p-2 rounded-lg h-fit shadow-sm text-primary"><i data-lucide="credit-card" class="w-6 h-6"></i></div>
                                 <div>
                                     <h4 class="font-bold text-gray-900">Insurance and Cost Transparency</h4>
-                                    <p class="text-sm text-gray-600">Confirm whether the clinic works with your <a href="insurance-pricing.php" class="text-primary hover:underline">insurance</a> and can assist with pre-authorization — many providers help manage this.</p>
+                                    <p class="text-sm text-gray-600">Confirm whether the clinic works with your <a href="/insurance-pricing" class="text-primary hover:underline">insurance</a> and can assist with pre-authorization — many providers help manage this.</p>
                                 </div>
                             </div>
 
@@ -606,7 +606,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    <p>TMS (Transcranial Magnetic Stimulation) therapy uses precisely targeted magnetic pulses to stimulate the left dorsolateral prefrontal cortex — the brain region most associated with depression. It is <strong>FDA-approved since 2008</strong>, non-invasive, and requires no anesthesia. Clinical studies show approximately 50–85% of <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">treatment-resistant depression</a> patients experience meaningful improvement, with about 50% achieving full remission.</p>
+                                    <p>TMS (Transcranial Magnetic Stimulation) therapy uses precisely targeted magnetic pulses to stimulate the left dorsolateral prefrontal cortex — the brain region most associated with depression. It is <strong>FDA-approved since 2008</strong>, non-invasive, and requires no anesthesia. Clinical studies show approximately 50–85% of <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant depression</a> patients experience meaningful improvement, with about 50% achieving full remission.</p>
                                 </div>
                             </div>
                         </div>
@@ -618,7 +618,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    <p>A standard TMS course in Palm Springs consists of <strong>36 sessions over 6–8 weeks</strong>, with daily treatments (Monday–Friday) lasting approximately 19–20 minutes each. Patients can return to normal activities immediately after each session since there is no anesthesia and no recovery downtime. <a href="how-long-does-tms-take-to-work-for-depression.php" class="text-primary hover:underline">Learn when to expect results from TMS.</a></p>
+                                    <p>A standard TMS course in Palm Springs consists of <strong>36 sessions over 6–8 weeks</strong>, with daily treatments (Monday–Friday) lasting approximately 19–20 minutes each. Patients can return to normal activities immediately after each session since there is no anesthesia and no recovery downtime. <a href="/how-long-does-tms-take-to-work-for-depression" class="text-primary hover:underline">Learn when to expect results from TMS.</a></p>
                                 </div>
                             </div>
                         </div>
@@ -630,7 +630,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    <p>Yes, most major insurance plans in California — including Aetna, BlueCross BlueShield, Cigna, and Medicare — cover TMS therapy when specific clinical criteria are met (typically failed trials of 2–4 antidepressant medications). At Karma TMS PC in Palm Springs, our team handles all <a href="insurance-pricing.php" class="text-primary hover:underline">insurance verification and prior authorization</a> on your behalf at no extra cost.</p>
+                                    <p>Yes, most major insurance plans in California — including Aetna, BlueCross BlueShield, Cigna, and Medicare — cover TMS therapy when specific clinical criteria are met (typically failed trials of 2–4 antidepressant medications). At Karma TMS PC in Palm Springs, our team handles all <a href="/insurance-pricing" class="text-primary hover:underline">insurance verification and prior authorization</a> on your behalf at no extra cost.</p>
                                 </div>
                             </div>
                         </div>
@@ -642,7 +642,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    <p>Many patients experience lasting relief after completing a full TMS treatment course. Research shows that over <strong>60% of remitters maintain their improvement at 12-month follow-up</strong>. Some patients benefit from periodic maintenance sessions to sustain results long term. Read more about <a href="is-tms-therapy-permanent.php" class="text-primary hover:underline">whether TMS results are permanent</a>.</p>
+                                    <p>Many patients experience lasting relief after completing a full TMS treatment course. Research shows that over <strong>60% of remitters maintain their improvement at 12-month follow-up</strong>. Some patients benefit from periodic maintenance sessions to sustain results long term. Read more about <a href="/is-tms-therapy-permanent" class="text-primary hover:underline">whether TMS results are permanent</a>.</p>
                                 </div>
                             </div>
                         </div>
@@ -654,7 +654,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    <p>Out-of-pocket costs for TMS therapy in Palm Springs typically range from <strong>$6,000–$12,000 for a full course</strong>, depending on the clinic, protocol, and number of sessions. However, most patients with a qualifying diagnosis will have costs covered by insurance. <a href="insurance-pricing.php" class="text-primary hover:underline">Contact Karma TMS PC</a> for a complimentary benefits check and cost estimate tailored to your plan.</p>
+                                    <p>Out-of-pocket costs for TMS therapy in Palm Springs typically range from <strong>$6,000–$12,000 for a full course</strong>, depending on the clinic, protocol, and number of sessions. However, most patients with a qualifying diagnosis will have costs covered by insurance. <a href="/insurance-pricing" class="text-primary hover:underline">Contact Karma TMS PC</a> for a complimentary benefits check and cost estimate tailored to your plan.</p>
                                 </div>
                             </div>
                         </div>
@@ -666,7 +666,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    <p>TMS therapy is generally very well-tolerated. The most common side effects include <strong>mild scalp discomfort or headache</strong> at the treatment site during or shortly after sessions — these typically diminish after the first week. Unlike antidepressant medications, TMS does <em>not</em> cause weight gain, sexual dysfunction, or cognitive impairment. Serious side effects such as seizures are extremely rare (less than 0.1% incidence). Learn more about <a href="is-tms-therapy-safe.php" class="text-primary hover:underline">TMS therapy safety</a>.</p>
+                                    <p>TMS therapy is generally very well-tolerated. The most common side effects include <strong>mild scalp discomfort or headache</strong> at the treatment site during or shortly after sessions — these typically diminish after the first week. Unlike antidepressant medications, TMS does <em>not</em> cause weight gain, sexual dysfunction, or cognitive impairment. Serious side effects such as seizures are extremely rare (less than 0.1% incidence). Learn more about <a href="/is-tms-therapy-safe" class="text-primary hover:underline">TMS therapy safety</a>.</p>
                                 </div>
                             </div>
                         </div>
@@ -678,7 +678,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    <p>Ideal candidates for TMS therapy at a Palm Springs clinic are adults (18+) diagnosed with <a href="depression.php" class="text-primary hover:underline">major depressive disorder</a>, treatment-resistant depression, <a href="anxiety.php" class="text-primary hover:underline">anxiety disorders</a>, OCD, or PTSD who have not achieved adequate improvement from at least one antidepressant. TMS is also a strong option for patients who want to avoid medication side effects. Patients with metal implants in or near the head (e.g., cochlear implants, brain stimulators) are generally not candidates. Read our full guide on <a href="who-is-a-good-candidate-for-tms-therapy.php" class="text-primary hover:underline">who is a good candidate for TMS therapy</a>.</p>
+                                    <p>Ideal candidates for TMS therapy at a Palm Springs clinic are adults (18+) diagnosed with <a href="/depression" class="text-primary hover:underline">major depressive disorder</a>, treatment-resistant depression, <a href="/anxiety" class="text-primary hover:underline">anxiety disorders</a>, OCD, or PTSD who have not achieved adequate improvement from at least one antidepressant. TMS is also a strong option for patients who want to avoid medication side effects. Patients with metal implants in or near the head (e.g., cochlear implants, brain stimulators) are generally not candidates. Read our full guide on <a href="/who-is-a-good-candidate-for-tms-therapy" class="text-primary hover:underline">who is a good candidate for TMS therapy</a>.</p>
                                 </div>
                             </div>
                         </div>
@@ -696,14 +696,14 @@
                         <li><strong>Medication Management</strong> — integrative psychiatric care</li>
                     </ul>
                     <p class="mb-4">The clinic holds a <strong>4.9-star Google rating</strong> and accepts most major California insurance plans. Appointments are available Monday–Friday, 9:00 AM – 5:00 PM. Call <a href="tel:7607605675" class="text-primary hover:underline font-semibold">760-760-5675</a> to schedule a free consultation.</p>
-                    <p class="text-sm text-gray-500">Karma TMS PC also operates locations in <a href="rancho-mirage.php" class="text-primary hover:underline">Rancho Mirage</a> and <a href="twentynine-palms.php" class="text-primary hover:underline">Twentynine Palms</a>, serving patients throughout the Coachella Valley and greater Southern California.</p>
+                    <p class="text-sm text-gray-500">Karma TMS PC also operates locations in <a href="/rancho-mirage" class="text-primary hover:underline">Rancho Mirage</a> and <a href="/twentynine-palms" class="text-primary hover:underline">Twentynine Palms</a>, serving patients throughout the Coachella Valley and greater Southern California.</p>
                 </div>
 
                 <!-- Final Thoughts -->
                 <div class="mb-12">
                     <h2 class="text-2xl font-bold text-gray-900 mb-4">Final Thoughts: Choosing the Best TMS Clinic in Palm Springs</h2>
                     <p>
-                        Palm Springs and the Coachella Valley offer a growing selection of high-quality TMS therapy clinics — from highly specialized centers like <strong><a href="index.php" class="text-primary hover:underline">Karma TMS PC</a></strong> to comprehensive psychiatric groups that incorporate TMS into broader treatment plans. Whether you're seeking TMS as a first-line alternative or after years of medication and therapy, these providers offer strong options close to home.
+                        Palm Springs and the Coachella Valley offer a growing selection of high-quality TMS therapy clinics — from highly specialized centers like <strong><a href="/" class="text-primary hover:underline">Karma TMS PC</a></strong> to comprehensive psychiatric groups that incorporate TMS into broader treatment plans. Whether you're seeking TMS as a first-line alternative or after years of medication and therapy, these providers offer strong options close to home.
                     </p>
                     <p>
                         Choosing the right clinic depends on your individual needs, insurance, and treatment goals — so take advantage of free consultations and ask every clinic directly how they personalize care to your brain activity and diagnosis.
@@ -720,7 +720,7 @@
                         Contact Karma TMS today for a comprehensive evaluation and see if TMS therapy is right for you.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Free Consultation
                         </a>
                     </div>
@@ -738,12 +738,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="four-as-stress-management.php" class="block text-black" style="color: #000000 !important;">The Four A's of Stress Management</a>
+                                    <a href="/four-as-stress-management" class="block text-black" style="color: #000000 !important;">The Four A's of Stress Management</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Master stress management with the Four A's: Avoid, Alter, Adapt, and Accept.
                                 </p>
-                                <a href="four-as-stress-management.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/four-as-stress-management" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -754,12 +754,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="social-media-mental-wellbeing.php" class="block text-black" style="color: #000000 !important;">Social Media & Mental Wellbeing</a>
+                                    <a href="/social-media-mental-wellbeing" class="block text-black" style="color: #000000 !important;">Social Media & Mental Wellbeing</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Understand the impact of social media habits on your mental health.
                                 </p>
-                                <a href="social-media-mental-wellbeing.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/social-media-mental-wellbeing" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -770,12 +770,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="why-does-tms-require-multiple-sessions.php" class="block text-black" style="color: #000000 !important;">Why TMS Requires Multiple Sessions</a>
+                                    <a href="/why-tms-requires-multiple-sessions" class="block text-black" style="color: #000000 !important;">Why TMS Requires Multiple Sessions</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Understand the science of neuroplasticity and why a full course of treatment is key.
                                 </p>
-                                <a href="why-does-tms-require-multiple-sessions.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                     </div>
@@ -792,7 +792,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. He is passionate about bringing advanced, evidence-based treatments to the Palm Springs community to help patients achieve lasting mental wellness.

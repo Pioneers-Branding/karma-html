@@ -23,7 +23,7 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "@id": "https://www.karmatms.com/is-tms-shock-therapy.php#article",
+      "@id": "https://www.karmatms.com/is-tms-shock-therapy#article",
       "headline": "Is TMS Shock Therapy? The Truth About TMS vs. ECT",
       "description": "Is TMS shock therapy? Discover the truth about Transcranial Magnetic Stimulation, how it differs from ECT, and why it's a safe, non-invasive treatment for depression.",
       "image": "https://www.karmatms.com/images/blog/is-tms-shock-therapy-intro.png",
@@ -33,7 +33,7 @@
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
         "jobTitle": "Board-Certified Psychiatrist",
-        "url": "https://www.karmatms.com/team.php"
+        "url": "https://www.karmatms.com/team"
       },
       "publisher": {
         "@type": "MedicalOrganization",
@@ -46,14 +46,14 @@
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://www.karmatms.com/is-tms-shock-therapy.php"
+        "@id": "https://www.karmatms.com/is-tms-shock-therapy"
       },
       "articleSection": "TMS Therapy",
       "wordCount": 1800,
       "isPartOf": {
         "@type": "Blog",
         "name": "Mental Health Insights - Karma TMS Blog",
-        "url": "https://www.karmatms.com/blog.php"
+        "url": "https://www.karmatms.com/blog"
       },
       "about": [
         {"@type": "MedicalTherapy", "name": "TMS Therapy"},
@@ -222,8 +222,8 @@
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.karmatms.com/blog.php"},
-        {"@type": "ListItem", "position": 3, "name": "Is TMS Shock Therapy? The Truth About TMS vs. ECT", "item": "https://www.karmatms.com/is-tms-shock-therapy.php"}
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.karmatms.com/blog"},
+        {"@type": "ListItem", "position": 3, "name": "Is TMS Shock Therapy? The Truth About TMS vs. ECT", "item": "https://www.karmatms.com/is-tms-shock-therapy"}
       ]
     }
     </script>
@@ -231,9 +231,9 @@
     {
       "@context": "https://schema.org",
       "@type": "MedicalWebPage",
-      "@id": "https://www.karmatms.com/is-tms-shock-therapy.php#medicalwebpage",
+      "@id": "https://www.karmatms.com/is-tms-shock-therapy#medicalwebpage",
       "name": "Is TMS Shock Therapy? The Truth About TMS vs. ECT",
-      "url": "https://www.karmatms.com/is-tms-shock-therapy.php",
+      "url": "https://www.karmatms.com/is-tms-shock-therapy",
       "description": "Is TMS shock therapy? Discover the truth about Transcranial Magnetic Stimulation, how it differs from ECT, and why it's a safe, non-invasive treatment for depression.",
       "inLanguage": "en-US",
       "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patients"},
@@ -246,7 +246,7 @@
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
         "jobTitle": "Board-Certified Psychiatrist",
-        "url": "https://www.karmatms.com/team.php"
+        "url": "https://www.karmatms.com/team"
       },
       "publisher": {
         "@type": "MedicalOrganization",
@@ -280,9 +280,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Is TMS Shock Therapy?</span>
             </nav>
@@ -315,7 +315,7 @@
                     Separating medical fact from patient fear — why the word "shock" has no place in a conversation about TMS.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Consultation
                     </a>
                 </div>
@@ -344,7 +344,7 @@
                                 <button class="toc-button" onclick="scrollToSection('final-thoughts')">Final Thoughts</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Free Consult
                                 </a>
                             </div>
@@ -364,10 +364,10 @@
                         style="max-height: 480px; object-fit: cover;">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        If you've been researching <a href="tms-therapy.php" class="text-primary hover:underline">TMS therapy</a> for <a href="depression.php" class="text-primary hover:underline">depression</a>, you may have encountered the phrase "shock therapy" — sometimes applied to TMS in online forums, outdated articles, or even well-meaning but misinformed conversations. That association is not just misleading; it's medically inaccurate, and it may be stopping people who need help from seeking it.
+                        If you've been researching <a href="/tms-therapy" class="text-primary hover:underline">TMS therapy</a> for <a href="/depression" class="text-primary hover:underline">depression</a>, you may have encountered the phrase "shock therapy" — sometimes applied to TMS in online forums, outdated articles, or even well-meaning but misinformed conversations. That association is not just misleading; it's medically inaccurate, and it may be stopping people who need help from seeking it.
                     </p>
                     <p class="mt-4 text-gray-700">
-                        As a board-certified psychiatrist with over 30 years of experience, I want to set the record straight. <a href="is-tms-therapy-safe.php" class="text-primary hover:underline">TMS therapy is not shock therapy</a>. Understanding the difference could be the difference between years of suffering and meaningful, lasting relief.
+                        As a board-certified psychiatrist with over 30 years of experience, I want to set the record straight. <a href="/is-tms-therapy-safe" class="text-primary hover:underline">TMS therapy is not shock therapy</a>. Understanding the difference could be the difference between years of suffering and meaningful, lasting relief.
                     </p>
                 </div>
 
@@ -378,7 +378,7 @@
                         <strong>Transcranial Magnetic Stimulation (TMS)</strong> is a non-invasive, FDA-cleared treatment that uses precisely targeted magnetic pulses to stimulate specific areas of the brain involved in mood regulation — specifically the left dorsolateral prefrontal cortex.
                     </p>
                     <p class="mb-6">
-                        Think of it like a physical therapy session for your brain. Just as a physical therapist uses targeted exercise to strengthen a specific muscle, TMS uses magnetic energy to strengthen specific neural pathways that have become underactive in conditions like <a href="depression.php" class="text-primary hover:underline">depression</a> and <a href="anxiety.php" class="text-primary hover:underline">anxiety</a>.
+                        Think of it like a physical therapy session for your brain. Just as a physical therapist uses targeted exercise to strengthen a specific muscle, TMS uses magnetic energy to strengthen specific neural pathways that have become underactive in conditions like <a href="/depression" class="text-primary hover:underline">depression</a> and <a href="/anxiety" class="text-primary hover:underline">anxiety</a>.
                     </p>
                     <p class="mb-6">
                         During a TMS session, a small coil is placed gently against the scalp. It emits brief magnetic pulses — similar in strength to an MRI machine — that pass through the skull and into the brain without causing pain or requiring any invasive procedure.
@@ -465,7 +465,7 @@
                         Patients often ask: <em>"Will it hurt?"</em> The honest answer is: most patients report a tapping or tingling sensation on the scalp during the pulse — a sensation that is unusual, but not painful. It is nothing like an electric shock.
                     </p>
                     <p class="mb-6">
-                        During your first session at our <a href="palm-springs.php" class="text-primary hover:underline">Palm Springs</a> or <a href="rancho-mirage.php" class="text-primary hover:underline">Rancho Mirage</a> clinic, we determine your "motor threshold" — the precise magnetic intensity needed to produce a mild thumb twitch. This calibration ensures the treatment is both effective and comfortable at the lowest necessary dose.
+                        During your first session at our <a href="/palm-springs" class="text-primary hover:underline">Palm Springs</a> or <a href="/rancho-mirage" class="text-primary hover:underline">Rancho Mirage</a> clinic, we determine your "motor threshold" — the precise magnetic intensity needed to produce a mild thumb twitch. This calibration ensures the treatment is both effective and comfortable at the lowest necessary dose.
                     </p>
                     <ul class="list-disc pl-6 space-y-2 text-gray-700 mb-6">
                         <li>The tapping sensation is brief — each pulse lasts less than a second</li>
@@ -475,7 +475,7 @@
                         <li>You drive yourself home immediately afterward</li>
                     </ul>
                     <p class="text-gray-700">
-                        Learn more about what happens during a TMS session in our detailed guide to <a href="how-long-does-tms-take-to-work-for-depression.php" class="text-primary hover:underline">how long TMS therapy takes to work</a>.
+                        Learn more about what happens during a TMS session in our detailed guide to <a href="/how-long-does-tms-take-to-work-for-depression" class="text-primary hover:underline">how long TMS therapy takes to work</a>.
                     </p>
                 </section>
 
@@ -489,14 +489,14 @@
                         <li>Have not responded adequately to antidepressant medications</li>
                         <li>Experience significant medication side effects</li>
                         <li>Want to avoid adding more psychiatric medication</li>
-                        <li>Are seeking treatment for <a href="depression.php" class="text-primary hover:underline">treatment-resistant depression</a></li>
-                        <li>Are dealing with co-occurring <a href="anxiety.php" class="text-primary hover:underline">anxiety</a> or <a href="ocd.php" class="text-primary hover:underline">OCD</a></li>
+                        <li>Are seeking treatment for <a href="/depression" class="text-primary hover:underline">treatment-resistant depression</a></li>
+                        <li>Are dealing with co-occurring <a href="/anxiety" class="text-primary hover:underline">anxiety</a> or <a href="/ocd" class="text-primary hover:underline">OCD</a></li>
                     </ul>
                     <p class="mb-6">
-                        For veterans and military personnel struggling with <a href="how-to-help-veterans-ptsd.php" class="text-primary hover:underline">PTSD and depression</a>, TMS offers a non-invasive path to relief without the memory risks associated with other procedures.
+                        For veterans and military personnel struggling with <a href="/how-to-help-veterans-ptsd" class="text-primary hover:underline">PTSD and depression</a>, TMS offers a non-invasive path to relief without the memory risks associated with other procedures.
                     </p>
                     <p class="mb-6">
-                        Our <a href="twentynine-palms.php" class="text-primary hover:underline">Twentynine Palms location</a> specifically serves the MCAGCC community with TMS therapy for PTSD and co-occurring depression.
+                        Our <a href="/twentynine-palms" class="text-primary hover:underline">Twentynine Palms location</a> specifically serves the MCAGCC community with TMS therapy for PTSD and co-occurring depression.
                     </p>
                 </section>
 
@@ -504,7 +504,7 @@
                 <section id="safety" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">The Real Safety Profile of TMS</h2>
                     <p class="mb-6">
-                        After over 20 years of clinical use and more than 10 million TMS sessions performed in the United States alone, the safety record of TMS is well established. <a href="is-tms-therapy-safe.php" class="text-primary hover:underline">As outlined in our complete safety guide</a>:
+                        After over 20 years of clinical use and more than 10 million TMS sessions performed in the United States alone, the safety record of TMS is well established. <a href="/is-tms-therapy-safe" class="text-primary hover:underline">As outlined in our complete safety guide</a>:
                     </p>
                     <ul class="list-disc pl-6 space-y-2 text-gray-700 mb-6">
                         <li><strong>No systemic side effects</strong> — unlike medications, TMS does not affect the liver, kidneys, or digestive system</li>
@@ -607,10 +607,10 @@
                         The fear of "shock therapy" has kept too many patients from accessing one of the most effective, well-tolerated treatments available for depression today. If the word "shock" is what's holding you back from exploring TMS, I hope this article has given you the clarity and confidence to take the next step.
                     </p>
                     <p class="mb-4">
-                        TMS is not a last resort. It is a first-line option for patients who prefer a non-pharmacological approach — or for whom medications have not worked. <a href="is-tms-therapy-legitimate.php" class="text-primary hover:underline">TMS therapy is legitimate, evidence-based, and FDA-cleared</a>.
+                        TMS is not a last resort. It is a first-line option for patients who prefer a non-pharmacological approach — or for whom medications have not worked. <a href="/is-tms-therapy-legitimate" class="text-primary hover:underline">TMS therapy is legitimate, evidence-based, and FDA-cleared</a>.
                     </p>
                     <p class="mb-4">
-                        At <a href="index.php" class="text-primary hover:underline font-bold">Karma TMS</a>, every patient's journey begins with a thorough psychiatric evaluation to determine whether TMS is the right fit. We serve <a href="palm-springs.php" class="text-primary hover:underline">Palm Springs</a>, <a href="rancho-mirage.php" class="text-primary hover:underline">Rancho Mirage</a>, and <a href="twentynine-palms.php" class="text-primary hover:underline">Twentynine Palms</a>.
+                        At <a href="/" class="text-primary hover:underline font-bold">Karma TMS</a>, every patient's journey begins with a thorough psychiatric evaluation to determine whether TMS is the right fit. We serve <a href="/palm-springs" class="text-primary hover:underline">Palm Springs</a>, <a href="/rancho-mirage" class="text-primary hover:underline">Rancho Mirage</a>, and <a href="/twentynine-palms" class="text-primary hover:underline">Twentynine Palms</a>.
                     </p>
                 </section>
 
@@ -623,10 +623,10 @@
                         Schedule a consultation and learn whether TMS is the right treatment for you. No shock. No anesthesia. Just targeted, evidence-based care.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Consultation
                         </a>
-                        <a href="tms-quiz.php" class="btn border-2 border-white text-white hover:bg-white hover:text-[#572670] font-semibold px-8 py-3">
+                        <a href="/tms-quiz" class="btn border-2 border-white text-white hover:bg-white hover:text-[#572670] font-semibold px-8 py-3">
                             Take TMS Eligibility Quiz
                         </a>
                     </div>
@@ -643,12 +643,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="is-tms-therapy-safe.php" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Safe? What Patients Should Know</a>
+                                    <a href="/is-tms-therapy-safe" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Safe? What Patients Should Know</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     A complete guide to the TMS safety profile, side effects, and how it compares to other treatment options.
                                 </p>
-                                <a href="is-tms-therapy-safe.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/is-tms-therapy-safe" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -658,12 +658,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="why-tms-requires-multiple-sessions.php" class="block text-black" style="color: #000000 !important;">Why TMS Requires Multiple Sessions</a>
+                                    <a href="/why-tms-requires-multiple-sessions" class="block text-black" style="color: #000000 !important;">Why TMS Requires Multiple Sessions</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Understand the science of neuroplasticity and why a full course of TMS treatment is essential for lasting results.
                                 </p>
-                                <a href="why-tms-requires-multiple-sessions.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -673,12 +673,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="signs-your-depression-needs-professional-treatment.php" class="block text-black" style="color: #000000 !important;">Signs Your Depression Needs Professional Treatment</a>
+                                    <a href="/signs-your-depression-needs-professional-treatment" class="block text-black" style="color: #000000 !important;">Signs Your Depression Needs Professional Treatment</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     When self-help isn't enough — the key warning signs that it's time to see a psychiatrist.
                                 </p>
-                                <a href="signs-your-depression-needs-professional-treatment.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/signs-your-depression-needs-professional-treatment" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 

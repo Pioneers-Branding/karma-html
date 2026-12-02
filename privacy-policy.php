@@ -321,7 +321,7 @@
                             <div>
                                 <h4 class="font-bold text-gray-900 text-sm uppercase tracking-wider mb-1">Business Name</h4>
                                 <p class="text-gray-700">Karma TMS</p>
-                                <a href="https://karmatms.com" target="_blank" class="text-xs text-purple-600 hover:underline">karmatms.com</a>
+                                <a href="https://www.karmatms.com" target="_blank" class="text-xs text-purple-600 hover:underline">karmatms.com</a>
                             </div>
                         </div>
 
@@ -355,16 +355,16 @@
                 <div class="mt-12 text-center">
                     <h4 class="text-sm font-bold text-gray-500 uppercase tracking-wider mb-4">Related Privacy Documents</h4>
                     <div class="flex flex-wrap justify-center gap-4">
-                        <a href="terms-conditions.php" class="bm-outline-btn" style="text-decoration: none;">
+                        <a href="/terms-conditions" class="bm-outline-btn" style="text-decoration: none;">
                             Terms & Conditions
                         </a>
-                        <a href="hipaa.php" class="bm-outline-btn" style="text-decoration: none;">
+                        <a href="/hipaa" class="bm-outline-btn" style="text-decoration: none;">
                             HIPAA Notice
                         </a>
-                        <a href="disclaimer.php" class="bm-outline-btn" style="text-decoration: none;">
+                        <a href="/disclaimer" class="bm-outline-btn" style="text-decoration: none;">
                             Medical Disclaimer
                         </a>
-                        <a href="refund-policy.php" class="bm-outline-btn" style="text-decoration: none;">
+                        <a href="/refund-policy" class="bm-outline-btn" style="text-decoration: none;">
                             Refund Policy
                         </a>
                     </div>

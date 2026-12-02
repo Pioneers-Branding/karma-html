@@ -274,7 +274,7 @@
       "dateModified": "2026-02-03",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/how-to-help-veterans-ptsd"
+        "@id": "https://www.karmatms.com/blog/how-to-help-veterans-ptsd"
       }
     }
     </script>
@@ -287,9 +287,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">How to Help Veterans with PTSD</span>
             </nav>
@@ -322,7 +322,7 @@
                     A comprehensive guide to understanding, supporting, and empowering veterans living with Post-Traumatic Stress Disorder.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -350,7 +350,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">FAQ</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -368,7 +368,7 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        Transitioning from military service to civilian life is a significant challenge, especially for veterans carrying the invisible wounds of war. <a href="ptsd.php" class="text-primary hover:underline font-semibold">Post-Traumatic Stress Disorder (PTSD)</a> is a common condition that affects many veterans, impacting their daily lives, relationships, and overall well-being. Knowing how to help veterans with PTSD starts with understanding their experience and offering support with patience and compassion.
+                        Transitioning from military service to civilian life is a significant challenge, especially for veterans carrying the invisible wounds of war. <a href="/ptsd" class="text-primary hover:underline font-semibold">Post-Traumatic Stress Disorder (PTSD)</a> is a common condition that affects many veterans, impacting their daily lives, relationships, and overall well-being. Knowing how to help veterans with PTSD starts with understanding their experience and offering support with patience and compassion.
                     </p>
                 </div>
 
@@ -499,13 +499,13 @@
                              <li class="flex items-start gap-3">
                                 <div class="bg-white p-2 rounded-full text-indigo-600 shadow-sm"><i data-lucide="pill" class="w-5 h-5"></i></div>
                                 <div>
-                                    <strong><a href="medication-management.php" class="text-indigo-700 underline font-semibold">Medication</a>:</strong> Antidepressants can help manage symptoms like sadness, worry, and anger.
+                                    <strong><a href="/medication-management" class="text-indigo-700 underline font-semibold">Medication</a>:</strong> Antidepressants can help manage symptoms like sadness, worry, and anger.
                                 </div>
                             </li>
                              <li class="flex items-start gap-3">
                                 <div class="bg-white p-2 rounded-full text-indigo-600 shadow-sm"><i data-lucide="zap" class="w-5 h-5"></i></div>
                                 <div>
-                                    <strong>TMS Therapy:</strong> <a href="ptsd.php" class="text-indigo-700 underline font-semibold">Transcranial Magnetic Stimulation (TMS)</a> is a breakthrough, non-invasive treatment for treatment-resistant PTSD. It uses magnetic pulses to stimulate brain areas linked to mood and emotional regulation, offering hope when other treatments haven't worked.
+                                    <strong>TMS Therapy:</strong> <a href="/ptsd" class="text-indigo-700 underline font-semibold">Transcranial Magnetic Stimulation (TMS)</a> is a breakthrough, non-invasive treatment for treatment-resistant PTSD. It uses magnetic pulses to stimulate brain areas linked to mood and emotional regulation, offering hope when other treatments haven't worked.
                                 </div>
                             </li>
                         </ul>
@@ -519,7 +519,7 @@
                         Helping a veteran with PTSD is a journey of understanding, patience, and consistent support. By learning to recognize the signs, communicating effectively, and encouraging professional treatment, you can play a vital role in their path to recovery.
                     </p>
                     <p class="mb-6">
-                        At <a href="index.php" class="text-primary hover:underline font-medium">Karma TMS</a>, we are dedicated to supporting veterans in the <a href="palm-springs.php" class="text-primary hover:underline">Palm Springs</a> area. We offer advanced treatments like TMS therapy alongside compassionate care. If you or a loved one is struggling, please <a href="contact-us.php" class="text-primary hover:underline font-medium">reach out to us today</a>. You don't have to fight this battle alone.
+                        At <a href="/" class="text-primary hover:underline font-medium">Karma TMS</a>, we are dedicated to supporting veterans in the <a href="/palm-springs" class="text-primary hover:underline">Palm Springs</a> area. We offer advanced treatments like TMS therapy alongside compassionate care. If you or a loved one is struggling, please <a href="/contact-us" class="text-primary hover:underline font-medium">reach out to us today</a>. You don't have to fight this battle alone.
                     </p>
                 </section>
 
@@ -534,7 +534,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist with extensive experience in treating trauma and PTSD. He is committed to providing veterans with the highest standard of care using integrative and innovative treatment methods.
@@ -626,7 +626,7 @@
                         Karma TMS offers specialized care for veterans. Contact us to learn more about our PTSD treatment options.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Contact Us Today
                         </a>
                     </div>
@@ -643,10 +643,10 @@
                                 alt="Disability for Depression" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="can-you-get-disability-for-depression.php" class="block text-black" style="color: black !important;">Can You Get Disability for Depression?</a>
+                                    <a href="/can-you-get-disability-for-depression" class="block text-black" style="color: black !important;">Can You Get Disability for Depression?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Complete guide to disability benefits for depression, covering eligibility and treatment options.</p>
-                                <a href="can-you-get-disability-for-depression.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/can-you-get-disability-for-depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -658,10 +658,10 @@
                                 alt="TMS for Anxiety" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="tms-anxiety-veterans.php" class="block text-black" style="color: black !important;">TMS for Anxiety in Veterans</a>
+                                    <a href="/tms-anxiety-veterans" class="block text-black" style="color: black !important;">TMS for Anxiety in Veterans</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Discover how TMS helps veterans manage anxiety beyond medication.</p>
-                                <a href="tms-anxiety-veterans.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/tms-anxiety-veterans" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -673,10 +673,10 @@
                                 alt="Understanding PTSD" class="w-full h-48 object-cover" loading="lazy">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="understanding-ptsd-veterans.php" class="block text-black" style="color: black !important;">Understanding PTSD in Veterans</a>
+                                    <a href="/understanding-ptsd-veterans" class="block text-black" style="color: black !important;">Understanding PTSD in Veterans</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Complete guide to PTSD signs, symptoms, and treatment paths including TMS therapy.</p>
-                                <a href="understanding-ptsd-veterans.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/understanding-ptsd-veterans" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

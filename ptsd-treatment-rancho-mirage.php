@@ -35,19 +35,19 @@
             "@type": "ListItem",
             "position": 2,
             "name": "Conditions",
-            "item": "https://www.karmatms.com/conditions.php"
+            "item": "https://www.karmatms.com/conditions"
         },
         {
             "@type": "ListItem",
             "position": 3,
             "name": "PTSD & Trauma",
-            "item": "https://www.karmatms.com/ptsd.php"
+            "item": "https://www.karmatms.com/ptsd"
         },
         {
             "@type": "ListItem",
             "position": 4,
             "name": "Rancho Mirage",
-            "item": "https://www.karmatms.com/ptsd-treatment-rancho-mirage.php"
+            "item": "https://www.karmatms.com/ptsd-treatment-rancho-mirage"
         }
     ]
 }    </script>
@@ -58,9 +58,9 @@
         "MedicalBusiness",
         "LocalBusiness"
     ],
-    "@id": "https://www.karmatms.com/ptsd-treatment-rancho-mirage.php#location",
+    "@id": "https://www.karmatms.com/ptsd-treatment-rancho-mirage#location",
     "name": "Karma TMS PC \u2013 Rancho Mirage",
-    "url": "https://www.karmatms.com/ptsd-treatment-rancho-mirage.php",
+    "url": "https://www.karmatms.com/ptsd-treatment-rancho-mirage",
     "image": "https://www.karmatms.com/assets/images/img-0ab12df02fae.webp",
     "description": "Advanced PTSD treatment in Rancho Mirage, CA. Non-invasive TMS therapy for complex trauma, medical PTSD, and chronic stress. Insurance accepted.",
     "telephone": "+17607605675",
@@ -506,11 +506,11 @@
     <!-- Breadcrumb -->
     <nav class="loc-breadcrumb-bar" aria-label="Breadcrumb">
         <div class="max-w-6xl mx-auto px-4 flex items-center flex-wrap">
-            <a href="index.php">Home</a>
+            <a href="/">Home</a>
             <span class="sep">/</span>
-            <a href="conditions.php">Conditions</a>
+            <a href="/conditions">Conditions</a>
             <span class="sep">/</span>
-            <a href="ptsd.php">PTSD &amp; Trauma</a>
+            <a href="/ptsd">PTSD &amp; Trauma</a>
             <span class="sep">/</span>
             <span class="current">Rancho Mirage</span>
         </div>
@@ -529,7 +529,7 @@
             <p class="loc-hero-sub">
                 Targeted neuromodulation on Bob Hope Drive, designed to calm hypervigilance, restore restful sleep, and relieve deep somatic trauma responses.            </p>
             <div class="flex flex-wrap gap-4 items-center">
-                <a href="contact-us.php" class="btn-hero-primary">
+                <a href="/contact-us" class="btn-hero-primary">
                     <i data-lucide="calendar-check" style="width: 18px; height: 18px;"></i>
                     Schedule Free Consultation
                 </a>
@@ -599,7 +599,7 @@
                             <i data-lucide="map" style="width: 16px; height: 16px;"></i>
                             Open in Google Maps
                         </a>
-                        <a href="contact-us.php" class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-white hover:bg-purple-50 text-purple-900 border border-purple-300 font-bold rounded-lg transition text-sm text-center">
+                        <a href="/contact-us" class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-white hover:bg-purple-50 text-purple-900 border border-purple-300 font-bold rounded-lg transition text-sm text-center">
                             <i data-lucide="user-check" style="width: 16px; height: 16px;"></i>
                             Verify Insurance Benefits
                         </a>
@@ -871,7 +871,7 @@
                         </div>
                     </div>
                     <div class="lg:col-span-4 text-center lg:text-right">
-                        <a href="contact-us.php" class="inline-flex items-center gap-2 px-8 py-4 bg-white text-purple-900 font-extrabold rounded-xl shadow-lg hover:bg-purple-50 transition transform hover:-translate-y-1 text-base">
+                        <a href="/contact-us" class="inline-flex items-center gap-2 px-8 py-4 bg-white text-purple-900 font-extrabold rounded-xl shadow-lg hover:bg-purple-50 transition transform hover:-translate-y-1 text-base">
                             <i data-lucide="shield" style="width: 18px; height: 18px;"></i>
                             Verify Insurance Now
                         </a>
@@ -927,11 +927,11 @@
                     <div>
                         <h4 class="font-bold text-purple-900 mb-3 uppercase tracking-wide text-xs">Core Treatment Guides</h4>
                         <ul class="space-y-2">
-                            <li><a href="ptsd.php" class="text-purple-700 hover:text-purple-950 hover:underline font-semibold flex items-center gap-1.5"><i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i> Complete PTSD &amp; Trauma Guide</a></li>
-                            <li><a href="tms-therapy.php" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5"><i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i> Transcranial Magnetic Stimulation</a></li>
-                            <li><a href="prtms.php" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5"><i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i> PrTMS (Personalized Brain Mapping)</a></li>
-                            <li><a href="brain-mapping.php" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5"><i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i> Quantitative EEG (qEEG)</a></li>
-                            <li><a href="medication-management.php" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5"><i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i> Psychiatric Medication Management</a></li>
+                            <li><a href="/ptsd" class="text-purple-700 hover:text-purple-950 hover:underline font-semibold flex items-center gap-1.5"><i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i> Complete PTSD &amp; Trauma Guide</a></li>
+                            <li><a href="/tms-therapy" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5"><i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i> Transcranial Magnetic Stimulation</a></li>
+                            <li><a href="/prtms" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5"><i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i> PrTMS (Personalized Brain Mapping)</a></li>
+                            <li><a href="/brain-mapping" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5"><i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i> Quantitative EEG (qEEG)</a></li>
+                            <li><a href="/medication-management" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5"><i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i> Psychiatric Medication Management</a></li>
                         </ul>
                     </div>
 
@@ -940,27 +940,27 @@
                         <h4 class="font-bold text-purple-900 mb-3 uppercase tracking-wide text-xs">Other Conditions in Rancho Mirage</h4>
                         <ul class="space-y-2">
                                                                                             <li>
-                                    <a href="depression-treatment-rancho-mirage.php" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5">
+                                    <a href="/depression-treatment-rancho-mirage" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5">
                                         <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                                         Depression in Rancho Mirage                                    </a>
                                 </li>
                                                                 <li>
-                                    <a href="anxiety-treatment-rancho-mirage.php" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5">
+                                    <a href="/anxiety-treatment-rancho-mirage" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5">
                                         <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                                         Anxiety Disorders in Rancho Mirage                                    </a>
                                 </li>
                                                                 <li>
-                                    <a href="ocd-treatment-rancho-mirage.php" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5">
+                                    <a href="/ocd-treatment-rancho-mirage" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5">
                                         <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                                         Obsessive-Compulsive Disorder in Rancho Mirage                                    </a>
                                 </li>
                                                                 <li>
-                                    <a href="bipolar-treatment-rancho-mirage.php" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5">
+                                    <a href="/bipolar-treatment-rancho-mirage" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5">
                                         <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                                         Bipolar Depression in Rancho Mirage                                    </a>
                                 </li>
                                                                 <li>
-                                    <a href="addiction-treatment-rancho-mirage.php" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5">
+                                    <a href="/addiction-treatment-rancho-mirage" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5">
                                         <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                                         Addiction Recovery in Rancho Mirage                                    </a>
                                 </li>
@@ -972,19 +972,19 @@
                         <h4 class="font-bold text-purple-900 mb-3 uppercase tracking-wide text-xs">PTSD &amp; Trauma Across SoCal</h4>
                         <ul class="space-y-2">
                                                         <li>
-                                <a href="ptsd-treatment-twentynine-palms.php" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5">
+                                <a href="/ptsd-treatment-twentynine-palms" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5">
                                     <i data-lucide="map-pin" style="width: 14px; height: 14px;"></i>
                                     In Twentynine Palms, CA
                                 </a>
                             </li>
                                                         <li>
-                                <a href="ptsd-treatment-palm-springs.php" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5">
+                                <a href="/ptsd-treatment-palm-springs" class="text-gray-600 hover:text-purple-700 hover:underline flex items-center gap-1.5">
                                     <i data-lucide="map-pin" style="width: 14px; height: 14px;"></i>
                                     In Palm Springs, CA
                                 </a>
                             </li>
                                                         <li>
-                                <a href="areas-we-serve.php" class="text-purple-700 hover:text-purple-950 hover:underline font-bold flex items-center gap-1.5 mt-2">
+                                <a href="/areas-we-serve" class="text-purple-700 hover:text-purple-950 hover:underline font-bold flex items-center gap-1.5 mt-2">
                                     <i data-lucide="globe" style="width: 14px; height: 14px;"></i>
                                     View All 116+ Areas We Serve &rsaquo;
                                 </a>
@@ -1007,7 +1007,7 @@
                 Take the first step toward lasting mental wellness. Our clinical team is ready to verify your insurance benefits and answer all your questions.
             </p>
             <div class="flex flex-wrap gap-4 justify-center items-center">
-                <a href="contact-us.php" class="btn-hero-primary">
+                <a href="/contact-us" class="btn-hero-primary">
                     <i data-lucide="calendar" style="width: 18px; height: 18px;"></i>
                     Schedule Free Consultation
                 </a>

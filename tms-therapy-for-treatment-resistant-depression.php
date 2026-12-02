@@ -244,7 +244,7 @@
       "dateModified": "2024-05-28",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blogs/TMSTherapyForTreatmentResistantDepression"
+        "@id": "https://www.karmatms.com/blogs/TMSTherapyForTreatmentResistantDepression"
       }
     }
     </script>
@@ -306,9 +306,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 1px;"> 
         <div class="container mx-auto px-4 py-4">
             <nav class="flex items-center text-sm text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">TMS for Treatment Resistant Depression</span>
             </nav>
@@ -342,7 +342,7 @@
                     treatments
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                    
@@ -384,7 +384,7 @@
                                 </button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Schedule Consultation
                                 </a>
                             </div>
@@ -424,7 +424,7 @@
                     </div>
 
                     <p class="mb-4">
-                        Living with <a href="depression.php" class="text-primary font-medium">treatment-resistant depression</a> can feel hopeless, but it's important to understand that this is a medical condition, not a personal failure. Several factors can contribute to TRD:
+                        Living with <a href="/depression" class="text-primary font-medium">treatment-resistant depression</a> can feel hopeless, but it's important to understand that this is a medical condition, not a personal failure. Several factors can contribute to TRD:
                     </p>
 
                     <ul class="list-disc pl-6 mb-6 space-y-2">
@@ -442,7 +442,7 @@
                         Treatment-Resistant Depression</h2>
 
                     <p class="mb-4">
-                        <a href="tms-therapy.php" class="text-primary font-medium">TMS therapy</a> uses
+                        <a href="/tms-therapy" class="text-primary font-medium">TMS therapy</a> uses
                         magnetic pulses to stimulate specific areas of the brain that are underactive in people with
                         depression. Unlike medications that affect your entire body, TMS directly targets the brain
                         regions responsible for mood regulation.
@@ -757,7 +757,7 @@
                         you've been looking for. Schedule a free consultation to learn more.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Free Consultation
                         </a>
                      
@@ -829,7 +829,7 @@
                 </div>
                 <div>
                     <p class="text-xs font-semibold uppercase tracking-wide text-gray-500">Content Accuracy</p>
-                    <p class="text-sm font-medium" style="color: #572670;">Medically Reviewed by <a href="team.php" class="underline hover:text-purple-800">Dr. Keerthy Sunder</a> — Board-Certified Psychiatrist, Karma TMS PC</p>
+                    <p class="text-sm font-medium" style="color: #572670;">Medically Reviewed by <a href="/team" class="underline hover:text-purple-800">Dr. Keerthy Sunder</a> — Board-Certified Psychiatrist, Karma TMS PC</p>
                 </div>
             </div>
         </div>

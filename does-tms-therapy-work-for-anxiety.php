@@ -258,7 +258,7 @@
       "dateModified": "2026-02-02",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/does-tms-therapy-work-for-anxiety"
+        "@id": "https://www.karmatms.com/blog/does-tms-therapy-work-for-anxiety"
       }
     }
     </script>
@@ -271,9 +271,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Does TMS Therapy Work for Anxiety?</span>
             </nav>
@@ -306,7 +306,7 @@
                     Understanding how Transcranial Magnetic Stimulation (TMS) provides a new hope for chronic anxiety sufferers.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -333,7 +333,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">FAQ</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -351,10 +351,10 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        <strong>Anxiety can feel overwhelming, affecting every aspect of your life—from work performance to personal relationships.</strong> If you've been struggling with <a href="anxiety.php" class="text-primary hover:underline">anxiety</a> and traditional treatments haven't provided adequate relief, you might be wondering: <em>does TMS therapy work for anxiety?</em>
+                        <strong>Anxiety can feel overwhelming, affecting every aspect of your life—from work performance to personal relationships.</strong> If you've been struggling with <a href="/anxiety" class="text-primary hover:underline">anxiety</a> and traditional treatments haven't provided adequate relief, you might be wondering: <em>does TMS therapy work for anxiety?</em>
                     </p>
                     <p class="mt-4 text-gray-700">
-                        The answer is increasingly promising, with growing evidence supporting <a href="tms-therapy.php" class="text-primary hover:underline">TMS</a> as an effective treatment for various anxiety disorders.
+                        The answer is increasingly promising, with growing evidence supporting <a href="/tms-therapy" class="text-primary hover:underline">TMS</a> as an effective treatment for various anxiety disorders.
                     </p>
                 </div>
 
@@ -369,7 +369,7 @@
                         <h3 class="font-bold text-purple-900 mb-4">Common Anxiety Disorders Include:</h3>
                         <ul class="grid md:grid-cols-2 gap-y-2 gap-x-4">
                             <li class="flex items-center gap-2">
-                                <i data-lucide="circle-dot" class="w-4 h-4 text-primary"></i> <a href="anxiety.php" class="hover:text-primary">Generalized Anxiety Disorder (GAD)</a>
+                                <i data-lucide="circle-dot" class="w-4 h-4 text-primary"></i> <a href="/anxiety" class="hover:text-primary">Generalized Anxiety Disorder (GAD)</a>
                             </li>
                             <li class="flex items-center gap-2">
                                 <i data-lucide="circle-dot" class="w-4 h-4 text-primary"></i> Panic Disorder
@@ -378,10 +378,10 @@
                                 <i data-lucide="circle-dot" class="w-4 h-4 text-primary"></i> Social Anxiety Disorder
                             </li>
                             <li class="flex items-center gap-2">
-                                <i data-lucide="circle-dot" class="w-4 h-4 text-primary"></i> <a href="understanding-ptsd-veterans.php" class="hover:text-primary">Post-Traumatic Stress Disorder (PTSD)</a>
+                                <i data-lucide="circle-dot" class="w-4 h-4 text-primary"></i> <a href="/understanding-ptsd-veterans" class="hover:text-primary">Post-Traumatic Stress Disorder (PTSD)</a>
                             </li>
                             <li class="flex items-center gap-2">
-                                <i data-lucide="circle-dot" class="w-4 h-4 text-primary"></i> <a href="obsessive-compulsive-disorder.php" class="hover:text-primary">Obsessive-Compulsive Disorder (OCD)</a>
+                                <i data-lucide="circle-dot" class="w-4 h-4 text-primary"></i> <a href="/ocd" class="hover:text-primary">Obsessive-Compulsive Disorder (OCD)</a>
                             </li>
                         </ul>
                     </div>
@@ -395,7 +395,7 @@
                 <section id="what-is-tms" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">What Is TMS Therapy for Anxiety?</h2>
                     <p class="mb-6">
-                        <strong>Transcranial Magnetic Stimulation (TMS)</strong> is a non-invasive treatment that uses magnetic pulses to stimulate specific areas of the brain associated with mood and anxiety regulation. Originally FDA-approved for <a href="depression.php" class="text-primary hover:underline">depression</a>, TMS has shown remarkable effectiveness in treating anxiety disorders as well.
+                        <strong>Transcranial Magnetic Stimulation (TMS)</strong> is a non-invasive treatment that uses magnetic pulses to stimulate specific areas of the brain associated with mood and anxiety regulation. Originally FDA-approved for <a href="/depression" class="text-primary hover:underline">depression</a>, TMS has shown remarkable effectiveness in treating anxiety disorders as well.
                     </p>
 
                     <h3 class="text-2xl font-bold text-gray-900 mb-6 mt-8">How TMS Differs from Traditional Anxiety Treatments</h3>
@@ -583,7 +583,7 @@
                                     <li>Comprehensive psychiatric evaluation</li>
                                     <li>Brain mapping session to identify optimal treatment location</li>
                                     <li>Discussion of treatment goals and expectations</li>
-                                    <li><a href="is-tms-therapy-covered-by-insurance.php" class="text-primary hover:underline">Insurance verification</a> and treatment plan development</li>
+                                    <li><a href="/is-tms-therapy-covered-by-insurance" class="text-primary hover:underline">Insurance verification</a> and treatment plan development</li>
                                 </ul>
                             </div>
                         </div>
@@ -656,7 +656,7 @@
                         <li>You've been diagnosed with an anxiety disorder (GAD, panic disorder, social anxiety, etc.)</li>
                         <li>You haven't found adequate relief from anxiety medications</li>
                         <li>You experience intolerable side effects from anxiety medications</li>
-                        <li>You have anxiety co-occurring with <a href="depression.php" class="text-primary hover:underline">depression</a></li>
+                        <li>You have anxiety co-occurring with <a href="/depression" class="text-primary hover:underline">depression</a></li>
                         <li>You prefer a non-medication treatment approach</li>
                         <li>You don't have contraindications (metal implants in head, history of seizures)</li>
                     </ul>
@@ -666,7 +666,7 @@
                  <section id="karma-experience" class="mb-12 bg-gray-50 rounded-xl p-8 border border-gray-200">
                     <h2 class="text-3xl font-bold text-primary mb-6">TMS Therapy Experience at Karma TMS</h2>
                     <p class="mb-6">
-                        At <a href="palm-springs.php" class="text-primary hover:underline">Karma TMS</a>, we specialize in providing compassionate, evidence-based TMS therapy for anxiety and other mental health conditions. Our approach includes:
+                        At <a href="/palm-springs" class="text-primary hover:underline">Karma TMS</a>, we specialize in providing compassionate, evidence-based TMS therapy for anxiety and other mental health conditions. Our approach includes:
                     </p>
                     <div class="grid md:grid-cols-2 gap-6">
                         <div class="flex gap-4">
@@ -718,7 +718,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. He is passionate about bringing advanced, evidence-based treatments to the Palm Springs community to help patients achieve lasting mental wellness.
@@ -837,7 +837,7 @@
                         Don't let anxiety control your life any longer. See if TMS is right for you.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Free Consultation
                         </a>
                     </div>
@@ -855,10 +855,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 0% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="what-are-the-4-as-of-stress-management.php" class="block text-black" style="color: black !important;">What are the 4 A's of Stress Management?</a>
+                                    <a href="/four-as-stress-management" class="block text-black" style="color: black !important;">What are the 4 A's of Stress Management?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Discover the 4 A's of stress management: Avoid, Alter, Adapt, and Accept. Learn practical strategies to reduce stress.</p>
-                                <a href="what-are-the-4-as-of-stress-management.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/four-as-stress-management" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -869,10 +869,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 50% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="mindfulness-practices-for-stress-management.php" class="block text-black" style="color: black !important;">Mindfulness Practices for Stress Management</a>
+                                    <a href="/four-as-stress-management" class="block text-black" style="color: black !important;">Mindfulness Practices for Stress Management</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Discover evidence-based mindfulness practices for stress management and anxiety reduction.</p>
-                                <a href="mindfulness-practices-for-stress-management.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/four-as-stress-management" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -883,10 +883,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 100% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="managing-anxiety-triggers-in-everyday-life.php" class="block text-black" style="color: black !important;">Managing Anxiety Triggers in Everyday Life</a>
+                                    <a href="/anxiety" class="block text-black" style="color: black !important;">Managing Anxiety Triggers in Everyday Life</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Learn practical strategies to identify and manage anxiety triggers effectively in your daily routine.</p>
-                                <a href="managing-anxiety-triggers-in-everyday-life.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/anxiety" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

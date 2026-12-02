@@ -16,8 +16,8 @@
     {
       "@context": "https://schema.org",
       "@type": "AboutPage",
-      "@id": "https://www.karmatms.com/about.php",
-      "url": "https://www.karmatms.com/about.php",
+      "@id": "https://www.karmatms.com/about",
+      "url": "https://www.karmatms.com/about",
       "name": "About Karma TMS PC",
       "description": "Learn about Karma TMS, our mission, and our dedicated team of mental health professionals providing cutting-edge TMS therapy in Palm Springs, CA.",
       "isPartOf": {"@id": "https://www.karmatms.com/#website"},
@@ -53,7 +53,7 @@
         "@type": "BreadcrumbList",
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"},
-          {"@type": "ListItem", "position": 2, "name": "About Us", "item": "https://www.karmatms.com/about.php"}
+          {"@type": "ListItem", "position": 2, "name": "About Us", "item": "https://www.karmatms.com/about"}
         ]
       }
     }
@@ -78,10 +78,10 @@
                         therapy, compassionate care, and a commitment to helping patients reclaim their lives.
                     </p>
                     <div class="flex flex-wrap gap-4">
-                        <a href="tms-therapy.php" class="btn btn-primary btn-lg">
+                        <a href="/tms-therapy" class="btn btn-primary btn-lg">
                             Our Services <i data-lucide="arrow-right" class="w-5 h-5 ml-2"></i>
                         </a>
-                        <a href="contact-us.php" class="btn btn-outline btn-lg">
+                        <a href="/contact-us" class="btn btn-outline btn-lg">
                             Schedule Consultation
                         </a>
                     </div>
@@ -138,12 +138,12 @@
                             <h3>Our Story</h3>
                             <p>Founded in 2015 in the heart of Palm Springs, Karma TMS emerged from a vision to bring
                                 cutting-edge mental health treatment to Southern California. Our founder, <a
-                                    href="team.php" class="text-primary hover:underline">Dr. Keerthy Sunder</a>.</p>
+                                    href="/team" class="text-primary hover:underline">Dr. Keerthy Sunder</a>.</p>
                             <p>What started as a small clinic has grown into a leading center for innovative mental
                                 health care, treating over 5,000 patients and maintaining a 95% success rate. We've
-                                expanded our services to include <a href="brain-mapping.php"
+                                expanded our services to include <a href="/brain-mapping"
                                     class="text-primary hover:underline">brain mapping</a>, and comprehensive <a
-                                    href="medication-management.php"
+                                    href="/medication-management"
                                     class="text-primary hover:underline ml-1">medication management</a>.</p>
                             <div class="story-mission">
                                 <i data-lucide="sparkles" class="w-6 h-6 text-primary flex-shrink-0"></i>
@@ -247,8 +247,8 @@
                     </div>
                     <div class="text-center mt-12">
                         <div class="flex flex-wrap justify-center gap-4">
-                            <a href="tms-therapy.php" class="btn btn-primary">Explore TMS Therapy</a>
-                            <a href="brain-mapping.php" class="btn btn-outline">Brain Mapping Info</a>
+                            <a href="/tms-therapy" class="btn btn-primary">Explore TMS Therapy</a>
+                            <a href="/brain-mapping" class="btn btn-outline">Brain Mapping Info</a>
                         </div>
                     </div>
                 </div>
@@ -312,7 +312,7 @@
                 <a href="tel:760-760-5675" class="btn btn-white btn-lg">
                     <i data-lucide="phone" class="w-5 h-5 mr-2"></i> Call Now: 760-760-5675
                 </a>
-                <a href="contact-us.php" class="btn btn-outline btn-lg bg-black text-white border-white">
+                <a href="/contact-us" class="btn btn-outline btn-lg bg-black text-white border-white">
                     Schedule Consultation
                 </a>
             </div>

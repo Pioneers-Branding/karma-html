@@ -14,7 +14,7 @@
     <meta property="og:description"
         content="Exploring OCD as a disability. Understand your rights under the ADA, how to qualify for benefits, and effective treatments for severe OCD.">
     <meta property="og:image"
-        content="https://karmatms.com/images/blog/Is OCD a Disability.png">
+        content="https://www.karmatms.com/images/blog/Is OCD a Disability.png">
     <meta property="og:type" content="article">
 
     <?php include 'includes/header-links.php'; ?>
@@ -211,7 +211,7 @@
       "@type": "Article",
       "headline": "Is OCD a Disability? ADA Rights, Benefits & Treatment Options",
       "description": "Is OCD a disability? Learn about OCD disability benefits, ADA coverage, severe OCD symptoms, and treatment options including TMS therapy.",
-      "image": "https://karmatms.com/images/blog/Is OCD a Disability.png",
+      "image": "https://www.karmatms.com/images/blog/Is OCD a Disability.png",
       "author": {
         "@type": "Person",
         "name": "KarmaTMS",
@@ -229,7 +229,7 @@
       "dateModified": "2026-04-07",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/is-ocd-a-disability/"
+        "@id": "https://www.karmatms.com/is-ocd-a-disability/"
       }
     }
     </script>
@@ -270,9 +270,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Is OCD a Disability?</span>
             </nav>
@@ -304,7 +304,7 @@
                     Exploring the legal and medical definitions of OCD as a disability, and the support systems available for those affected.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Get Help Today
                     </a>
                 </div>
@@ -346,7 +346,7 @@
                         Obsessive-Compulsive Disorder (OCD) is often trivialized in popular culture, used as a shorthand for being neat or organized. In reality, OCD is a complex and often debilitating mental health condition. For those living with it, a common question arises: <strong>Is OCD a disability?</strong>
                     </p>
                     <p class="mt-4 text-gray-700">
-                        Understanding whether <strong>obsessive compulsive disorder disability</strong> is recognized legally and medically is crucial for accessing workplace protections, financial support, and specialized treatments. This blog explores the rights afforded to those with OCD and how to manage <a href="ocd.php" class="text-primary hover:underline">severe OCD symptoms</a>.
+                        Understanding whether <strong>obsessive compulsive disorder disability</strong> is recognized legally and medically is crucial for accessing workplace protections, financial support, and specialized treatments. This blog explores the rights afforded to those with OCD and how to manage <a href="/ocd" class="text-primary hover:underline">severe OCD symptoms</a>.
                     </p>
                 </div>
 
@@ -375,7 +375,7 @@
                     <p class="mb-6">
                         To qualify for Social Security Disability Insurance (SSDI) or Supplemental Security Income (SSI), you must provide medical evidence that your OCD prevents you from engaging in "substantial gainful activity" (working) for at least 12 months.
                     </p>
-                    <p>For more information on the process, see our guide on <a href="can-you-get-disability-for-depression.php" class="text-primary hover:underline">disability for mental health</a>, which follows a similar framework.</p>
+                    <p>For more information on the process, see our guide on <a href="/can-you-get-disability-for-depression" class="text-primary hover:underline">disability for mental health</a>, which follows a similar framework.</p>
                 </section>
 
                 <!-- Section: Symptoms -->
@@ -396,10 +396,10 @@
                 <section id="treatment" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Treatment for Disabling OCD</h2>
                     <p class="mb-6">
-                        If you feel that your <a href="ocd.php" class="text-primary hover:underline">OCD</a> has reached the level of a disability, it's time to look at advanced treatment options. While SSRIs and CBT (specifically ERP) are the gold standard, they don't work for everyone.
+                        If you feel that your <a href="/ocd" class="text-primary hover:underline">OCD</a> has reached the level of a disability, it's time to look at advanced treatment options. While SSRIs and CBT (specifically ERP) are the gold standard, they don't work for everyone.
                     </p>
                     <p class="mb-6">
-                        This is where <strong>TMS therapy</strong> comes in. <a href="tms-therapy.php" class="text-primary hover:underline">Transcranial Magnetic Stimulation</a> was FDA-cleared for OCD in 2018. It targets the deeper circuits of the brain that are overactive in OCD patients, offering a new path to relief.
+                        This is where <strong>TMS therapy</strong> comes in. <a href="/tms-therapy" class="text-primary hover:underline">Transcranial Magnetic Stimulation</a> was FDA-cleared for OCD in 2018. It targets the deeper circuits of the brain that are overactive in OCD patients, offering a new path to relief.
                     </p>
                     <p>Many patients who were unable to work due to their symptoms have found that TMS helps reduce their "obsession noise" enough to regain their independence.</p>
                 </section>
@@ -448,7 +448,7 @@
                 <div class="bg-primary rounded-xl text-white p-8 text-center mb-12 shadow-lg">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4">Don't Let OCD Define Your Future</h3>
                     <p class="text-lg mb-8 text-white/90">Contact us to see how our specialized treatments can help you regain control.</p>
-                    <a href="contact-us.php" class="btn bg-white text-primary font-semibold px-8 py-3">Consult with a Specialist</a>
+                    <a href="/contact-us" class="btn bg-white text-primary font-semibold px-8 py-3">Consult with a Specialist</a>
                 </div>
 
                 <!-- Related -->
@@ -456,14 +456,14 @@
                     <h2 class="text-3xl font-bold text-primary mb-8">Related Articles</h2>
                     <div class="grid md:grid-cols-2 gap-6">
                         <div class="bg-white border rounded-xl overflow-hidden p-6">
-                             <h4 class="font-bold mb-2"><a href="ocd.php" class="text-black">OCD Treatment Guide</a></h4>
+                             <h4 class="font-bold mb-2"><a href="/ocd" class="text-black">OCD Treatment Guide</a></h4>
                              <p class="text-sm text-gray-600 mb-4">Learn more about the various ways OCD is treated at Karma TMS.</p>
-                             <a href="ocd.php" class="text-primary text-sm font-medium">Read Article →</a>
+                             <a href="/ocd" class="text-primary text-sm font-medium">Read Article →</a>
                         </div>
                         <div class="bg-white border rounded-xl overflow-hidden p-6">
-                             <h4 class="font-bold mb-2"><a href="can-you-get-disability-for-depression.php" class="text-black">Disability for Depression</a></h4>
+                             <h4 class="font-bold mb-2"><a href="/can-you-get-disability-for-depression" class="text-black">Disability for Depression</a></h4>
                              <p class="text-sm text-gray-600 mb-4">Understanding the legal landscape for mental health disabilities.</p>
-                             <a href="can-you-get-disability-for-depression.php" class="text-primary text-sm font-medium">Read Article →</a>
+                             <a href="/can-you-get-disability-for-depression" class="text-primary text-sm font-medium">Read Article →</a>
                         </div>
                     </div>
                 </section>

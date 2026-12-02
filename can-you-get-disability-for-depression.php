@@ -250,7 +250,7 @@
       "@type": "Article",
       "headline": "Can You Get Disability for Depression?",
       "description": "Wondering if you can get disability for depression? Learn about the criteria, application process, and how treatments like TMS can impact your claim.",
-      "image": "https://karmatms.com/images/blog/is-depression-a-disability-intro.png",
+      "image": "https://www.karmatms.com/images/blog/is-depression-a-disability-intro.png",
       "author": {
         "@type": "Person",
         "name": "KarmaTMS",
@@ -272,7 +272,7 @@
       "dateModified": "2026-02-03",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/can-you-get-disability-for-depression"
+        "@id": "https://www.karmatms.com/blog/can-you-get-disability-for-depression"
       }
     }
     </script>
@@ -285,9 +285,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Can You Get Disability for Depression?</span>
             </nav>
@@ -320,7 +320,7 @@
                     Understanding your rights and the path to benefits when depression impacts your ability to work.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -348,7 +348,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">FAQ</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -366,7 +366,7 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                       If you're struggling with severe depression, you may be wondering: <strong>"Can you get disability for depression?"</strong> The answer is yes—depression can qualify you for disability benefits through Social Security Disability Insurance (SSDI) or Supplemental Security Income (SSI) if it significantly impairs your ability to work and maintain daily functioning. This comprehensive guide explains eligibility requirements, the application process, necessary documentation, and how innovative treatments like <a href="tms-therapy.php" class="text-primary hover:underline font-semibold">TMS therapy</a> can help you manage symptoms and potentially return to work.
+                       If you're struggling with severe depression, you may be wondering: <strong>"Can you get disability for depression?"</strong> The answer is yes—depression can qualify you for disability benefits through Social Security Disability Insurance (SSDI) or Supplemental Security Income (SSI) if it significantly impairs your ability to work and maintain daily functioning. This comprehensive guide explains eligibility requirements, the application process, necessary documentation, and how innovative treatments like <a href="/tms-therapy" class="text-primary hover:underline font-semibold">TMS therapy</a> can help you manage symptoms and potentially return to work.
                     </p>
                 </div>
 
@@ -375,7 +375,7 @@
                     <h2 class="text-3xl font-bold text-primary mb-6">Understanding Disability Benefits for Depression</h2>
                     <h3 class="text-2xl font-bold text-gray-900 mb-4">What Qualifies Depression as a Disability?</h3>
                     <p>
-                        The Social Security Administration (SSA) recognizes <a href="depression.php" class="text-primary hover:underline">major depressive disorder</a> as a qualifying disability when it substantially limits your ability to perform basic work activities and is expected to last at least 12 months or result in death. The severity of symptoms, duration, treatment history, and functional limitations all factor into disability determinations.
+                        The Social Security Administration (SSA) recognizes <a href="/depression" class="text-primary hover:underline">major depressive disorder</a> as a qualifying disability when it substantially limits your ability to perform basic work activities and is expected to last at least 12 months or result in death. The severity of symptoms, duration, treatment history, and functional limitations all factor into disability determinations.
                     </p>
                     
                     <h3 class="text-2xl font-bold text-gray-900 mb-4 mt-8">Why Depression May Qualify for Disability</h3>
@@ -412,7 +412,7 @@
                     <div class="bg-blue-50 border-l-4 border-blue-500 p-6 my-8 rounded-r-xl">
                         <h4 class="text-lg font-bold text-blue-900 mb-2">Depression and Anxiety Often Co-Occur</h4>
                         <p class="text-blue-800">
-                            Many people with depression also experience <a href="anxiety.php" class="text-blue-700 hover:underline underline">anxiety disorders</a>, which can compound functional limitations. Co-occurring conditions strengthen disability claims by demonstrating multiple impairments affecting work capacity and daily functioning.
+                            Many people with depression also experience <a href="/anxiety" class="text-blue-700 hover:underline underline">anxiety disorders</a>, which can compound functional limitations. Co-occurring conditions strengthen disability claims by demonstrating multiple impairments affecting work capacity and daily functioning.
                         </p>
                     </div>
                 </section>
@@ -654,11 +654,11 @@
                     <div class="bg-purple-50 rounded-xl p-6 border border-purple-100 mb-8">
                         <h4 class="text-xl font-bold text-primary mb-3">TMS Therapy: A Breakthrough</h4>
                         <p class="mb-4">
-                            <a href="tms-therapy.php" class="text-primary hover:underline font-semibold">Transcranial Magnetic Stimulation (TMS)</a> is an FDA-approved, non-invasive treatment that uses magnetic pulses to stimulate underactive brain regions.
+                            <a href="/tms-therapy" class="text-primary hover:underline font-semibold">Transcranial Magnetic Stimulation (TMS)</a> is an FDA-approved, non-invasive treatment that uses magnetic pulses to stimulate underactive brain regions.
                         </p>
                         <div class="grid sm:grid-cols-2 gap-4 mb-4">
                             <ul class="space-y-2 text-sm text-gray-700">
-                                <li class="flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-purple-600 mt-0.5"></i> 50-60% response rate for <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">treatment-resistant depression</a></li>
+                                <li class="flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-purple-600 mt-0.5"></i> 50-60% response rate for <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant depression</a></li>
                                 <li class="flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-purple-600 mt-0.5"></i> 30-40% achieve complete remission</li>
                             </ul>
                             <ul class="space-y-2 text-sm text-gray-700">
@@ -666,7 +666,7 @@
                                 <li class="flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-purple-600 mt-0.5"></i> Covered by most insurance (incl. Medicare)</li>
                             </ul>
                         </div>
-                         <a href="how-does-tms-work.php" class="text-primary font-bold text-sm hover:underline">Learn more about how TMS works →</a>
+                         <a href="/tms-therapy" class="text-primary font-bold text-sm hover:underline">Learn more about how TMS works →</a>
                     </div>
                     
                     <h3 class="text-xl font-bold text-gray-900 mb-4">Other Comprehensive Approaches</h3>
@@ -688,7 +688,7 @@
                     <div class="mt-8 bg-gray-50 border-l-4 border-gray-600 p-6 rounded-r-xl">
                         <h4 class="font-bold text-gray-900 mb-2">Special Considerations for Veterans</h4>
                         <p class="text-gray-700 text-sm">
-                            Veterans with service-connected depression or <a href="ptsd.php" class="text-primary hover:underline">PTSD</a> may be eligible for VA disability in addition to Social Security. TMS is increasingly available through VA centers and community care.
+                            Veterans with service-connected depression or <a href="/ptsd" class="text-primary hover:underline">PTSD</a> may be eligible for VA disability in addition to Social Security. TMS is increasingly available through VA centers and community care.
                         </p>
                     </div>
                 </section>
@@ -737,7 +737,7 @@
                         Securing disability benefits for depression is a complex process, but it is possible for those who are genuinely unable to work. Focus on maintaining consistent medical care and documenting your symptoms accurately.
                     </p>
                     <p class="mb-6">
-                        At <a href="index.php" class="text-primary hover:underline font-medium">Karma TMS</a> in Palm Springs, we understand the burden of severe depression. We offer comprehensive evaluations and cutting-edge treatments to help you regain control of your life. If you are struggling, please <a href="contact-us.php" class="text-primary hover:underline font-medium">contact us today</a>.
+                        At <a href="/" class="text-primary hover:underline font-medium">Karma TMS</a> in Palm Springs, we understand the burden of severe depression. We offer comprehensive evaluations and cutting-edge treatments to help you regain control of your life. If you are struggling, please <a href="/contact-us" class="text-primary hover:underline font-medium">contact us today</a>.
                     </p>
                 </section>
 
@@ -752,10 +752,10 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
-                            Dr. Keerthy Sunder is a board-certified psychiatrist dedicated to helping patients overcome <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">treatment-resistant mental health conditions</a>. He specializes in advanced therapies including <a href="tms-therapy.php" class="text-primary hover:underline">TMS</a> and personalized <a href="medication-management.php" class="text-primary hover:underline">medication management</a>.
+                            Dr. Keerthy Sunder is a board-certified psychiatrist dedicated to helping patients overcome <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant mental health conditions</a>. He specializes in advanced therapies including <a href="/tms-therapy" class="text-primary hover:underline">TMS</a> and personalized <a href="/medication-management" class="text-primary hover:underline">medication management</a>.
                         </p>
                     </div>
                 </div>
@@ -844,7 +844,7 @@
                         Don't let depression define your future. Karma TMS offers proven treatments to help you feel like yourself again.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Start Your Recovery
                         </a>
                     </div>
@@ -861,10 +861,10 @@
                                 alt="Is Depression a Disability" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-base mb-2 text-gray-900 transition-colors">
-                                    <a href="is-depression-a-disability.php" class="block text-black" style="color: black !important;">Is Depression a Disability?</a>
+                                    <a href="/is-depression-a-disability" class="block text-black" style="color: black !important;">Is Depression a Disability?</a>
                                 </h3>
                                 <p class="text-gray-600 text-xs mb-4">Comprehensive guide on depression as a disability, including legal rights and support resources.</p>
-                                <a href="is-depression-a-disability.php" class="text-primary font-medium text-xs inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/is-depression-a-disability" class="text-primary font-medium text-xs inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -876,10 +876,10 @@
                                 alt="TMS for Anxiety" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-base mb-2 text-gray-900 transition-colors">
-                                    <a href="tms-anxiety-veterans.php" class="block text-black" style="color: black !important;">TMS for Anxiety in Veterans</a>
+                                    <a href="/tms-anxiety-veterans" class="block text-black" style="color: black !important;">TMS for Anxiety in Veterans</a>
                                 </h3>
                                 <p class="text-gray-600 text-xs mb-4">Discover how TMS helps veterans manage anxiety beyond medication.</p>
-                                <a href="tms-anxiety-veterans.php" class="text-primary font-medium text-xs inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/tms-anxiety-veterans" class="text-primary font-medium text-xs inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -891,10 +891,10 @@
                                 alt="Understanding PTSD" class="w-full h-48 object-cover" loading="lazy">
                             <div class="p-6">
                                 <h3 class="font-bold text-base mb-2 text-gray-900 transition-colors">
-                                    <a href="understanding-ptsd-veterans.php" class="block text-black" style="color: black !important;">Understanding PTSD in Veterans</a>
+                                    <a href="/understanding-ptsd-veterans" class="block text-black" style="color: black !important;">Understanding PTSD in Veterans</a>
                                 </h3>
                                 <p class="text-gray-600 text-xs mb-4">Complete guide to PTSD signs, symptoms, and treatment paths including TMS therapy.</p>
-                                <a href="understanding-ptsd-veterans.php" class="text-primary font-medium text-xs inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/understanding-ptsd-veterans" class="text-primary font-medium text-xs inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

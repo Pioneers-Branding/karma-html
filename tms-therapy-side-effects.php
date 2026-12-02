@@ -14,13 +14,13 @@
 <?php include 'includes/header-links.php'; ?>
 </head>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"TMS Therapy Side Effects: What to Expect in Palm Springs & Rancho Mirage, CA","description":"Wondering about TMS therapy side effects? Our Palm Springs psychiatrists explain what to expect, how long side effects last, and why TMS is safer than antidepressants.","image":"https://www.karmatms.com/images/blog/tms-therapy-side-effects-banner.png","author":{"@type":"Person","name":"Dr. Keerthy Sunder","jobTitle":"Board-Certified Psychiatrist","url":"https://www.karmatms.com/team.php"},"publisher":{"@type":"Organization","name":"Karma TMS","logo":{"@type":"ImageObject","url":"https://www.karmatms.com/images/logo.png"}},"datePublished":"2026-05-19","dateModified":"2026-05-19","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.karmatms.com/tms-therapy-side-effects.php"},"articleSection":"TMS Therapy","wordCount":2200},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is TMS therapy painful?","acceptedAnswer":{"@type":"Answer","text":"Most patients describe a tapping sensation on the scalp. It is not painful for most people, though mild discomfort can occur in early sessions and typically resolves within the first week."}},{"@type":"Question","name":"Can TMS cause memory loss?","acceptedAnswer":{"@type":"Answer","text":"No. Unlike ECT, TMS does not cause memory loss or cognitive impairment. Patients remain fully alert during and after each session."}},{"@type":"Question","name":"How common are TMS side effects?","acceptedAnswer":{"@type":"Answer","text":"The most common side effect is mild scalp discomfort or headache, occurring in roughly 30-40% of patients during early sessions. Serious adverse events are extremely rare."}},{"@type":"Question","name":"Can I drive after TMS therapy?","acceptedAnswer":{"@type":"Answer","text":"Yes. TMS requires no sedation and has no effect on cognitive function. Patients drive themselves to and from every session."}},{"@type":"Question","name":"Who should not get TMS therapy?","acceptedAnswer":{"@type":"Answer","text":"Patients with metallic implants in or near the head, active seizure disorders, or certain cochlear implants may not be candidates. A thorough evaluation at Karma TMS determines eligibility."}}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"TMS Therapy Side Effects: What to Expect in Palm Springs & Rancho Mirage, CA","description":"Wondering about TMS therapy side effects? Our Palm Springs psychiatrists explain what to expect, how long side effects last, and why TMS is safer than antidepressants.","image":"https://www.karmatms.com/images/blog/tms-therapy-side-effects-banner.png","author":{"@type":"Person","name":"Dr. Keerthy Sunder","jobTitle":"Board-Certified Psychiatrist","url":"https://www.karmatms.com/team"},"publisher":{"@type":"Organization","name":"Karma TMS","logo":{"@type":"ImageObject","url":"https://www.karmatms.com/images/logo.png"}},"datePublished":"2026-05-19","dateModified":"2026-05-19","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.karmatms.com/tms-therapy-side-effects"},"articleSection":"TMS Therapy","wordCount":2200},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is TMS therapy painful?","acceptedAnswer":{"@type":"Answer","text":"Most patients describe a tapping sensation on the scalp. It is not painful for most people, though mild discomfort can occur in early sessions and typically resolves within the first week."}},{"@type":"Question","name":"Can TMS cause memory loss?","acceptedAnswer":{"@type":"Answer","text":"No. Unlike ECT, TMS does not cause memory loss or cognitive impairment. Patients remain fully alert during and after each session."}},{"@type":"Question","name":"How common are TMS side effects?","acceptedAnswer":{"@type":"Answer","text":"The most common side effect is mild scalp discomfort or headache, occurring in roughly 30-40% of patients during early sessions. Serious adverse events are extremely rare."}},{"@type":"Question","name":"Can I drive after TMS therapy?","acceptedAnswer":{"@type":"Answer","text":"Yes. TMS requires no sedation and has no effect on cognitive function. Patients drive themselves to and from every session."}},{"@type":"Question","name":"Who should not get TMS therapy?","acceptedAnswer":{"@type":"Answer","text":"Patients with metallic implants in or near the head, active seizure disorders, or certain cochlear implants may not be candidates. A thorough evaluation at Karma TMS determines eligibility."}}]}]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.karmatms.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.karmatms.com/blog.php"},{"@type":"ListItem","position":3,"name":"TMS Therapy Side Effects","item":"https://www.karmatms.com/tms-therapy-side-effects.php"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.karmatms.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.karmatms.com/blog"},{"@type":"ListItem","position":3,"name":"TMS Therapy Side Effects","item":"https://www.karmatms.com/tms-therapy-side-effects"}]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"MedicalWebPage","@id":"https://www.karmatms.com/tms-therapy-side-effects.php#medicalwebpage","name":"TMS Therapy Side Effects: What to Expect in Palm Springs & Rancho Mirage, CA","url":"https://www.karmatms.com/tms-therapy-side-effects.php","description":"Wondering about TMS therapy side effects? Our Palm Springs psychiatrists explain what to expect, how long side effects last, and why TMS is safer than antidepressants.","inLanguage":"en-US","medicalAudience":{"@type":"MedicalAudience","audienceType":"Patients"},"about":[{"@type":"MedicalTherapy","name":"Transcranial Magnetic Stimulation (TMS)"},{"@type":"MedicalCondition","name":"Major Depressive Disorder"}],"reviewedBy":{"@type":"Person","name":"Dr. Keerthy Sunder","jobTitle":"Board-Certified Psychiatrist","url":"https://www.karmatms.com/team.php"},"publisher":{"@type":"MedicalOrganization","name":"Karma TMS PC","url":"https://www.karmatms.com"}}
+{"@context":"https://schema.org","@type":"MedicalWebPage","@id":"https://www.karmatms.com/tms-therapy-side-effects#medicalwebpage","name":"TMS Therapy Side Effects: What to Expect in Palm Springs & Rancho Mirage, CA","url":"https://www.karmatms.com/tms-therapy-side-effects","description":"Wondering about TMS therapy side effects? Our Palm Springs psychiatrists explain what to expect, how long side effects last, and why TMS is safer than antidepressants.","inLanguage":"en-US","medicalAudience":{"@type":"MedicalAudience","audienceType":"Patients"},"about":[{"@type":"MedicalTherapy","name":"Transcranial Magnetic Stimulation (TMS)"},{"@type":"MedicalCondition","name":"Major Depressive Disorder"}],"reviewedBy":{"@type":"Person","name":"Dr. Keerthy Sunder","jobTitle":"Board-Certified Psychiatrist","url":"https://www.karmatms.com/team"},"publisher":{"@type":"MedicalOrganization","name":"Karma TMS PC","url":"https://www.karmatms.com"}}
 </script>
 <style>
 html{scroll-behavior:smooth}
@@ -62,9 +62,9 @@ a{text-decoration:none}
 <div class="bg-gray-50 border-b relative z-10" style="margin-top:55px">
   <div class="container mx-auto px-4 py-3">
     <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-      <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+      <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
       <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-      <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+      <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
       <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
       <span class="text-gray-900 font-medium">TMS Therapy Side Effects</span>
     </nav>
@@ -92,7 +92,7 @@ a{text-decoration:none}
         Wondering about TMS therapy side effects? Learn what to expect, how long side effects last, and why TMS is safer than traditional antidepressants.
       </p>
       <div class="flex flex-wrap justify-center gap-4">
-        <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+        <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
           Schedule Consultation
         </a>
       </div>
@@ -119,7 +119,7 @@ a{text-decoration:none}
               <button class="toc-button" onclick="scrollToSection('conclusion')">Conclusion</button>
             </nav>
             <div class="mt-6 pt-6 border-t border-gray-100">
-              <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+              <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                 Book Free Consult
               </a>
             </div>
@@ -132,7 +132,7 @@ a{text-decoration:none}
       <div class="mb-12 scroll-target" id="intro">
         <img src="images/blog/tms-therapy-side-effects-banner.png" alt="TMS Therapy Side Effects" class="w-full object-cover rounded-xl mb-8 shadow-md" style="max-height: 480px; object-fit: cover;">
         <p class="text-xl leading-relaxed text-gray-700">
-          When considering a new treatment for depression or anxiety, one of the first questions most patients ask is: "What are the side effects?" For individuals who have struggled with the systemic side effects of traditional antidepressants—such as weight gain, sexual dysfunction, and fatigue—the prospect of <a href="tms-therapy.php" class="text-primary hover:underline font-semibold">TMS (Transcranial Magnetic Stimulation)</a> can seem almost too good to be true. 
+          When considering a new treatment for depression or anxiety, one of the first questions most patients ask is: "What are the side effects?" For individuals who have struggled with the systemic side effects of traditional antidepressants—such as weight gain, sexual dysfunction, and fatigue—the prospect of <a href="/tms-therapy" class="text-primary hover:underline font-semibold">TMS (Transcranial Magnetic Stimulation)</a> can seem almost too good to be true. 
         </p>
         <p class="mt-4 text-gray-700">
           Because TMS is a non-systemic, non-invasive treatment, its side effect profile is vastly different from medication. In this comprehensive guide, we will break down the common and rare side effects of TMS therapy, how long they last, and why it has become a preferred option for patients seeking relief without the heavy burden of medication side effects.

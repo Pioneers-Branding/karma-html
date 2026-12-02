@@ -136,7 +136,7 @@ $pageDescription = "Join us for A Celebration of Cultural Collaboration on Augus
       "@type": "Event",
       "name": "A Celebration of Cultural Collaboration",
       "description": "Indian classical traditions met American jazz in the high desert. An evening of live music & dance presented by the Sunder Foundation.",
-      "image": "https://karmatms.com/images/f30da5d6-629d-4d49-9453-c9de8f87edb6.jpeg",
+      "image": "https://www.karmatms.com/images/f30da5d6-629d-4d49-9453-c9de8f87edb6.jpeg",
       "startDate": "2026-08-29T17:30:00-07:00",
       "endDate": "2026-08-29T21:30:00-07:00",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -170,7 +170,7 @@ $pageDescription = "Join us for A Celebration of Cultural Collaboration on Augus
       "organizer": {
         "@type": "Organization",
         "name": "Sunder Foundation",
-        "url": "https://karmatms.com"
+        "url": "https://www.karmatms.com"
       }
     }
     </script>
@@ -183,9 +183,9 @@ $pageDescription = "Join us for A Celebration of Cultural Collaboration on Augus
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Cultural Collaboration Event</span>
             </nav>
@@ -241,7 +241,7 @@ $pageDescription = "Join us for A Celebration of Cultural Collaboration on Augus
                                 <button class="toc-button" onclick="scrollToSection('get-tickets')">Missed the Event?</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center text-center flex items-center py-2 rounded-lg">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center text-center flex items-center py-2 rounded-lg">
                                     Contact Us
                                 </a>
                             </div>
@@ -303,17 +303,17 @@ $pageDescription = "Join us for A Celebration of Cultural Collaboration on Augus
                         The Healing Power of Music and Community
                     </h2>
                     <p class="mb-6 text-gray-700">
-                        At <a href="tms-therapy.php" class="text-blue-700 hover:underline font-semibold">Karma TMS</a>, we understand that mental wellness extends far beyond clinical treatments. Healing is holistic, and the environment, community, and experiences we immerse ourselves in play a profound role in brain health.
+                        At <a href="/tms-therapy" class="text-blue-700 hover:underline font-semibold">Karma TMS</a>, we understand that mental wellness extends far beyond clinical treatments. Healing is holistic, and the environment, community, and experiences we immerse ourselves in play a profound role in brain health.
                     </p>
                     <p class="mb-6 text-gray-700">
-                        Music, particularly the complex structures of Indian classical ragas and the expressive freedom of jazz, has been shown to stimulate neuroplasticity—the brain's ability to form new connections. Attending live cultural events can significantly reduce stress, combat feelings of isolation, and promote emotional regulation. This aligns perfectly with our mission of treating <a href="depression.php" class="text-blue-700 hover:underline font-semibold">depression</a>, <a href="anxiety.php" class="text-blue-700 hover:underline font-semibold">anxiety</a>, and <a href="ptsd.php" class="text-blue-700 hover:underline font-semibold">PTSD</a> by fostering resilience and joy.
+                        Music, particularly the complex structures of Indian classical ragas and the expressive freedom of jazz, has been shown to stimulate neuroplasticity—the brain's ability to form new connections. Attending live cultural events can significantly reduce stress, combat feelings of isolation, and promote emotional regulation. This aligns perfectly with our mission of treating <a href="/depression" class="text-blue-700 hover:underline font-semibold">depression</a>, <a href="/anxiety" class="text-blue-700 hover:underline font-semibold">anxiety</a>, and <a href="/ptsd" class="text-blue-700 hover:underline font-semibold">PTSD</a> by fostering resilience and joy.
                     </p>
 
                     <!-- In-between CTA -->
                     <div class="bg-gradient-to-br from-[#572670] to-[#7B3FA0] rounded-xl text-white p-8 text-center my-6 shadow-md" style="background-color: #572670">
                         <h3 class="text-2xl font-bold mb-3 text-white">Struggling with Your Mental Health?</h3>
                         <p class="mb-6 text-white/90">While music heals the soul, sometimes the brain needs a different kind of tune-up. Discover how TMS therapy can help rewire your brain for a brighter tomorrow.</p>
-                        <a href="tms-quiz.php" class="inline-block bg-white text-[#572670] font-bold py-3 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-sm">
+                        <a href="/tms-quiz" class="inline-block bg-white text-[#572670] font-bold py-3 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-sm">
                             Take Our TMS Assessment
                         </a>
                     </div>
@@ -373,7 +373,7 @@ $pageDescription = "Join us for A Celebration of Cultural Collaboration on Augus
                         In Indian classical music, the <em>Raga</em> provides a melodic framework, while the <em>Tala</em> provides the rhythmic cycle. Within these boundaries, the musicians are entirely free to improvise, creating spontaneous melodies that reflect their emotional state and the energy of the audience. Similarly, jazz relies heavily on spontaneous solos layered over chord progressions and swinging rhythms.
                     </p>
                     <p class="mb-6 text-gray-800">
-                        When these two genres collide, as they did at the Noble Hall, the result is a mesmerizing dialogue. The soaring notes of George Brooks' saxophone seamlessly intertwined with Rajib Karmakar's sitar, anchored by the incredibly complex polyrhythms of the tabla. This musical conversation is deeply meditative, requiring the artists to be entirely present in the moment—a state of mindfulness that we often encourage our patients to cultivate during their <a href="tms-therapy.php" class="text-amber-700 hover:underline font-semibold">TMS therapy</a> journey.
+                        When these two genres collide, as they did at the Noble Hall, the result is a mesmerizing dialogue. The soaring notes of George Brooks' saxophone seamlessly intertwined with Rajib Karmakar's sitar, anchored by the incredibly complex polyrhythms of the tabla. This musical conversation is deeply meditative, requiring the artists to be entirely present in the moment—a state of mindfulness that we often encourage our patients to cultivate during their <a href="/tms-therapy" class="text-amber-700 hover:underline font-semibold">TMS therapy</a> journey.
                     </p>
                 </section>
 
@@ -390,7 +390,7 @@ $pageDescription = "Join us for A Celebration of Cultural Collaboration on Augus
                         Organizations like the <strong>Military Spouses' Association</strong> and <strong>Mil-Tree</strong> played a pivotal role in bringing this event to life. Mil-Tree, in particular, focuses on bridging the gap between the military and civilian communities through arts and dialogue.
                     </p>
                     <p class="mb-6 text-gray-800">
-                        For veterans grappling with <a href="understanding-ptsd-veterans.php" class="text-green-700 hover:underline font-semibold">Post-Traumatic Stress Disorder (PTSD)</a>, the arts offer a non-verbal outlet for processing trauma. Listening to complex, emotionally resonant music can lower cortisol levels, reduce the hyper-arousal symptoms associated with PTSD, and foster a sense of safety and community. At Karma TMS, we frequently treat veterans using advanced, non-invasive therapies, but we firmly believe that community gatherings and the arts are an essential piece of the holistic healing puzzle.
+                        For veterans grappling with <a href="/understanding-ptsd-veterans" class="text-green-700 hover:underline font-semibold">Post-Traumatic Stress Disorder (PTSD)</a>, the arts offer a non-verbal outlet for processing trauma. Listening to complex, emotionally resonant music can lower cortisol levels, reduce the hyper-arousal symptoms associated with PTSD, and foster a sense of safety and community. At Karma TMS, we frequently treat veterans using advanced, non-invasive therapies, but we firmly believe that community gatherings and the arts are an essential piece of the holistic healing puzzle.
                     </p>
                 </section>
 
@@ -428,7 +428,7 @@ $pageDescription = "Join us for A Celebration of Cultural Collaboration on Augus
                         </div>
                         <div class="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
                             <h3 class="font-bold text-lg text-primary mb-2">Military Spouses' Association (MCAGCC 29 Palms)</h3>
-                            <p class="text-gray-600 text-sm">Supporting the military families who sacrifice so much for our country. We deeply value our <a href="understanding-ptsd-veterans.php" class="text-primary hover:underline">veterans and their families</a>.</p>
+                            <p class="text-gray-600 text-sm">Supporting the military families who sacrifice so much for our country. We deeply value our <a href="/understanding-ptsd-veterans" class="text-primary hover:underline">veterans and their families</a>.</p>
                         </div>
                         <div class="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
                             <h3 class="font-bold text-lg text-primary mb-2">Joshua Tree Retreat Center & Mil-Tree</h3>
@@ -448,7 +448,7 @@ $pageDescription = "Join us for A Celebration of Cultural Collaboration on Augus
                     <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
                         <div class="text-center">
                             <p class="font-semibold text-gray-800 mb-2">Have questions about our mental health services?</p>
-                            <a href="contact-us.php" class="btn bg-white text-primary border-2 border-primary hover:bg-gray-50 font-semibold px-8 py-3 rounded-full inline-block transition-colors">
+                            <a href="/contact-us" class="btn bg-white text-primary border-2 border-primary hover:bg-gray-50 font-semibold px-8 py-3 rounded-full inline-block transition-colors">
                                 Contact Karma TMS
                             </a>
                         </div>

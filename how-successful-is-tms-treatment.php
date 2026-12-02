@@ -255,7 +255,7 @@
       "dateModified": "2025-05-12",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/how-successful-tms-treatment"
+        "@id": "https://www.karmatms.com/blog/how-successful-tms-treatment"
       }
     }
     </script>
@@ -268,9 +268,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">How Successful is TMS Treatment?</span>
             </nav>
@@ -303,7 +303,7 @@
                     Dive deeper into the clinical outcomes, understanding response vs. remission, and what to expect from your TMS journey.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Consultation
                     </a>
                 </div>
@@ -344,7 +344,7 @@
                                 </button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center mb-6">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center mb-6">
                                     Book Consultation
                                 </a>
                                 <img src="images/blog/how-successful-sidebar.png" alt="How Successful is TMS?" class="w-full rounded-xl shadow-sm">
@@ -363,7 +363,7 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        When considering a new medical treatment, especially for mental health conditions like <a href="depression.php" class="text-primary hover:underline">Major Depressive Disorder (MDD)</a> or <a href="anxiety.php" class="text-primary hover:underline">Anxiety</a>, the most pressing question is often: "Does it work?" For patients who have not found relief with traditional medications, TMS involves a significant commitment of time and hope. Fortunately, the data is compelling.
+                        When considering a new medical treatment, especially for mental health conditions like <a href="/depression" class="text-primary hover:underline">Major Depressive Disorder (MDD)</a> or <a href="/anxiety" class="text-primary hover:underline">Anxiety</a>, the most pressing question is often: "Does it work?" For patients who have not found relief with traditional medications, TMS involves a significant commitment of time and hope. Fortunately, the data is compelling.
                     </p>
                 </div>
 
@@ -392,7 +392,7 @@
                     <h2 class="text-3xl font-bold text-primary mb-6">The Statistics: What the Data Shows</h2>
                     
                     <p class="mb-6">
-                        TMS has been extensively studied in both clinical trials and real-world practice. For patients dealing with <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">Treatment-Resistant Depression (TRD)</a>—those who have failed multiple medications—TMS outcomes are remarkably positive.
+                        TMS has been extensively studied in both clinical trials and real-world practice. For patients dealing with <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">Treatment-Resistant Depression (TRD)</a>—those who have failed multiple medications—TMS outcomes are remarkably positive.
                     </p>
 
                     <div class="grid md:grid-cols-2 gap-6 mb-8">
@@ -443,7 +443,7 @@
                     <!-- TMS Effectiveness for Depression -->
                     <div class="mb-10">
                         <h2 class="text-3xl font-bold text-primary mb-4">TMS Effectiveness for Depression</h2>
-                        <p class="mb-6"><a href="depression.php" class="text-primary hover:underline">Depression</a> is the most extensively studied condition for TMS therapy, with the strongest evidence base.</p>
+                        <p class="mb-6"><a href="/depression" class="text-primary hover:underline">Depression</a> is the most extensively studied condition for TMS therapy, with the strongest evidence base.</p>
                         
                         <h3 class="text-xl font-bold text-gray-900 mb-4">Clinical Trial Results</h3>
                         
@@ -532,7 +532,7 @@
                             <!-- Anxiety -->
                             <div class="bg-white border rounded-xl p-6 shadow-sm">
                                 <h4 class="text-lg font-bold text-gray-900 mb-2">Anxiety Disorders</h4>
-                                <p class="text-primary font-medium mb-3"><a href="anxiety.php" class="text-primary hover:underline">Anxiety</a> responds well to TMS therapy, particularly when it co-occurs with depression.</p>
+                                <p class="text-primary font-medium mb-3"><a href="/anxiety" class="text-primary hover:underline">Anxiety</a> responds well to TMS therapy, particularly when it co-occurs with depression.</p>
                                 <ul class="space-y-2 text-gray-700 text-sm">
                                     <li class="flex items-start gap-2"><span class="text-gray-400">•</span> <strong>Generalized Anxiety:</strong> 50-70% response rate</li>
                                     <li class="flex items-start gap-2"><span class="text-gray-400">•</span> <strong>Panic Disorder:</strong> 40-60% symptom reduction</li>
@@ -544,7 +544,7 @@
                             <!-- OCD -->
                             <div class="bg-white border rounded-xl p-6 shadow-sm">
                                 <h4 class="text-lg font-bold text-gray-900 mb-2">Obsessive-Compulsive Disorder (OCD)</h4>
-                                <p class="text-primary font-medium mb-3"><a href="ocd.php" class="text-primary hover:underline">OCD</a> is the second condition to receive FDA approval for TMS treatment.</p>
+                                <p class="text-primary font-medium mb-3"><a href="/ocd" class="text-primary hover:underline">OCD</a> is the second condition to receive FDA approval for TMS treatment.</p>
                                 <ul class="space-y-2 text-gray-700 text-sm">
                                     <li class="flex items-start gap-2"><span class="text-gray-400">•</span> <strong>Response Rate:</strong> 35-45% show significant improvement</li>
                                     <li class="flex items-start gap-2"><span class="text-gray-400">•</span> <strong>FDA Approval:</strong> Granted in 2018 based on strong clinical evidence</li>
@@ -556,7 +556,7 @@
                             <!-- PTSD -->
                             <div class="bg-white border rounded-xl p-6 shadow-sm">
                                 <h4 class="text-lg font-bold text-gray-900 mb-2">Post-Traumatic Stress Disorder (PTSD)</h4>
-                                <p class="text-primary font-medium mb-3">Emerging evidence shows TMS can help with <a href="ptsd.php" class="text-primary hover:underline">PTSD</a> symptoms, especially in veterans.</p>
+                                <p class="text-primary font-medium mb-3">Emerging evidence shows TMS can help with <a href="/ptsd" class="text-primary hover:underline">PTSD</a> symptoms, especially in veterans.</p>
                                 <ul class="space-y-2 text-gray-700 text-sm">
                                     <li class="flex items-start gap-2"><span class="text-gray-400">•</span> <strong>Response Rate:</strong> 40-55% in preliminary studies</li>
                                     <li class="flex items-start gap-2"><span class="text-gray-400">•</span> Reduces intrusive thoughts, hypervigilance, and emotional numbness</li>
@@ -575,7 +575,7 @@
                         The success rates of TMS therapy offer a beacon of hope for those who have exhausted other options. With high response rates, a favorable safety profile, and durable results, it stands as one of the most effective treatments in modern psychiatry.
                     </p>
                     <p class="text-gray-700 leading-relaxed">
-                        If you are ready to see if you can be part of the success story, <strong><a href="contact-us.php" class="text-primary hover:underline">schedule a consultation with Dr. Sunder</a></strong> today.
+                        If you are ready to see if you can be part of the success story, <strong><a href="/contact-us" class="text-primary hover:underline">schedule a consultation with Dr. Sunder</a></strong> today.
                     </p>
                 </section>
 
@@ -590,7 +590,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-lg md:text-xl font-bold mb-1" style="color: #572670;">Medical Director</h4>
-                        <h3 class="text-xl md:text-2xl font-bold text-gray-900 mb-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-xl md:text-2xl font-bold text-gray-900 mb-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-sm">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-sm md:text-base">
                             Dr. Keerthy Sunder oversees all TMS treatments at KarmaTMS. He is dedicated to providing legitimate, evidence-based care to the Palm Springs community.
@@ -696,7 +696,7 @@
                         Schedule a free consultation to discuss if FDA-approved TMS therapy is right for you.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Consultation
                         </a>
                     </div>
@@ -712,10 +712,10 @@
                                 alt="Is TMS Therapy Permanent?" class="w-full h-48 object-cover object-left">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="is-tms-therapy-permanent.php" class="block text-gray-900">Is TMS Therapy Permanent?</a>
+                                    <a href="/is-tms-therapy-permanent" class="block text-gray-900">Is TMS Therapy Permanent?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Discover the long-term effectiveness of TMS and what to expect.</p>
-                                <a href="is-tms-therapy-permanent.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/is-tms-therapy-permanent" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -727,10 +727,10 @@
                                 alt="Is TMS Therapy Legitimate?" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="is-tms-therapy-legitimate.php" class="block text-gray-900">Is TMS Therapy Legitimate?</a>
+                                    <a href="/is-tms-therapy-legitimate" class="block text-gray-900">Is TMS Therapy Legitimate?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Learn about the science, FDA approval, and legitimacy of TMS.</p>
-                                <a href="is-tms-therapy-legitimate.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/is-tms-therapy-legitimate" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -742,10 +742,10 @@
                                 alt="Why TMS Requires Multiple Sessions" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="why-tms-requires-multiple-sessions.php" class="block text-gray-900">Why TMS Requires Multiple Sessions</a>
+                                    <a href="/why-tms-requires-multiple-sessions" class="block text-gray-900">Why TMS Requires Multiple Sessions</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Understand the protocol and why neuroplasticity takes time.</p>
-                                <a href="why-tms-requires-multiple-sessions.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

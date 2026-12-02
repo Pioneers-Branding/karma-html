@@ -47,7 +47,7 @@
       "dateModified": "2026-03-03",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/how-long-does-tms-take-to-work-for-depression.php"
+        "@id": "https://www.karmatms.com/how-long-does-tms-take-to-work-for-depression"
       }
     }
     </script>
@@ -177,9 +177,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">How Long Does TMS Take to Work?</span>
             </nav>
@@ -212,7 +212,7 @@
                     A week-by-week breakdown of what to expect during TMS treatment — and why patience pays off.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -240,7 +240,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">FAQs</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Free Consult
                                 </a>
                             </div>
@@ -259,7 +259,7 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        If you or someone you love has been struggling with <a href="depression.php" class="text-primary hover:underline">depression</a> and antidepressants haven't delivered satisfactory results, <a href="tms-therapy.php" class="text-primary hover:underline">TMS (Transcranial Magnetic Stimulation) therapy</a> may already be on your radar. One of the most common questions patients at our Palm Springs clinic ask is: <strong>How long does TMS therapy take to work?</strong>
+                        If you or someone you love has been struggling with <a href="/depression" class="text-primary hover:underline">depression</a> and antidepressants haven't delivered satisfactory results, <a href="/tms-therapy" class="text-primary hover:underline">TMS (Transcranial Magnetic Stimulation) therapy</a> may already be on your radar. One of the most common questions patients at our Palm Springs clinic ask is: <strong>How long does TMS therapy take to work?</strong>
                     </p>
                     <p class="text-gray-700">
                         The answer is nuanced. Unlike taking a pill where you might feel effects within hours or days, TMS works by gradually reshaping neural pathways in the brain through repeated stimulation — a process that takes time. Understanding the realistic timeline can help you approach treatment with the right expectations and stay committed to the process.
@@ -295,7 +295,7 @@
                 <section id="what-is-tms" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">What Is TMS Therapy and How Does It Work?</h2>
                     <p class="mb-6">
-                        <strong>Transcranial Magnetic Stimulation (TMS)</strong> is an FDA-cleared, non-invasive brain stimulation therapy used primarily for <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">treatment-resistant depression</a>. During a session, a trained technician places an electromagnetic coil against your scalp. The coil emits focused magnetic pulses that penetrate the skull and stimulate targeted neurons in the prefrontal cortex — the brain region heavily involved in mood regulation.
+                        <strong>Transcranial Magnetic Stimulation (TMS)</strong> is an FDA-cleared, non-invasive brain stimulation therapy used primarily for <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant depression</a>. During a session, a trained technician places an electromagnetic coil against your scalp. The coil emits focused magnetic pulses that penetrate the skull and stimulate targeted neurons in the prefrontal cortex — the brain region heavily involved in mood regulation.
                     </p>
                     <p class="mb-6">
                         Over repeated sessions, this stimulation encourages <strong>neuroplasticity</strong> — the brain's ability to reorganize itself by forming new neural connections. This is why TMS doesn't produce instant results: real, lasting changes in brain chemistry and circuit function require cumulative, consistent stimulation over several weeks.
@@ -386,7 +386,7 @@
                                 <i data-lucide="brain" class="w-5 h-5 text-primary"></i>
                                 Severity of Depression
                             </h3>
-                            <p class="text-gray-600">Patients with moderate depression may respond faster than those with severe, long-standing <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">treatment-resistant depression</a>. Deeper depression generally involves more entrenched neural patterns that take longer to rewire.</p>
+                            <p class="text-gray-600">Patients with moderate depression may respond faster than those with severe, long-standing <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant depression</a>. Deeper depression generally involves more entrenched neural patterns that take longer to rewire.</p>
                         </div>
 
                         <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
@@ -394,7 +394,7 @@
                                 <i data-lucide="pills" class="w-5 h-5 text-primary"></i>
                                 Concurrent Medications
                             </h3>
-                            <p class="text-gray-600">Some antidepressants taken alongside TMS may enhance responsiveness. Conversely, certain benzodiazepines or medications that suppress cortical excitability can dampen TMS effectiveness. Discuss your current <a href="medication-management.php" class="text-primary hover:underline">medication management</a> with your provider.</p>
+                            <p class="text-gray-600">Some antidepressants taken alongside TMS may enhance responsiveness. Conversely, certain benzodiazepines or medications that suppress cortical excitability can dampen TMS effectiveness. Discuss your current <a href="/medication-management" class="text-primary hover:underline">medication management</a> with your provider.</p>
                         </div>
 
                         <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
@@ -418,7 +418,7 @@
                                 <i data-lucide="dna" class="w-5 h-5 text-primary"></i>
                                 Genetics & Neurobiology
                             </h3>
-                            <p class="text-gray-600">Individual brain anatomy and genetic factors naturally influence how quickly and robustly a patient responds. Tools like <a href="brain-mapping.php" class="text-primary hover:underline">brain mapping (EEG)</a> can help personalize treatment parameters for better outcomes.</p>
+                            <p class="text-gray-600">Individual brain anatomy and genetic factors naturally influence how quickly and robustly a patient responds. Tools like <a href="/brain-mapping" class="text-primary hover:underline">brain mapping (EEG)</a> can help personalize treatment parameters for better outcomes.</p>
                         </div>
 
                         <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
@@ -426,7 +426,7 @@
                                 <i data-lucide="user-check" class="w-5 h-5 text-primary"></i>
                                 TMS Protocol Used
                             </h3>
-                            <p class="text-gray-600">Standard repetitive TMS (rTMS), <a href="prtms.php" class="text-primary hover:underline">personalized rTMS (PrTMS)</a>, and Theta Burst Stimulation (TBS) each have different timelines and response profiles. Your clinical team will select the most appropriate protocol for your case.</p>
+                            <p class="text-gray-600">Standard repetitive TMS (rTMS), <a href="/prtms" class="text-primary hover:underline">personalized rTMS (PrTMS)</a>, and Theta Burst Stimulation (TBS) each have different timelines and response profiles. Your clinical team will select the most appropriate protocol for your case.</p>
                         </div>
                     </div>
                 </section>
@@ -442,7 +442,7 @@
                         <li><strong>Communicate openly with your provider.</strong> Share detailed symptom updates at each visit or check-in. Your clinical team can adjust stimulation parameters if needed.</li>
                         <li><strong>Track your mood daily.</strong> Depression can make it hard to notice gradual improvements. A simple mood journal or app helps reveal positive trends you might otherwise miss.</li>
                         <li><strong>Ask about augmentation strategies.</strong> Combining TMS with psychotherapy, particularly CBT, has been shown in multiple studies to enhance outcomes compared to TMS alone.</li>
-                        <li><strong>Consider advanced protocols.</strong> Options like <a href="what-is-prtms.php" class="text-primary hover:underline">PrTMS</a>, which uses EEG-guided personalization, may offer improved outcomes for patients who don't respond adequately to standard TMS.</li>
+                        <li><strong>Consider advanced protocols.</strong> Options like <a href="/what-is-prtms" class="text-primary hover:underline">PrTMS</a>, which uses EEG-guided personalization, may offer improved outcomes for patients who don't respond adequately to standard TMS.</li>
                     </ul>
                 </section>
 
@@ -460,7 +460,7 @@
                             <strong>Prioritize sleep.</strong> The brain's natural repair and consolidation processes happen during sleep. Poor sleep directly impairs the neuroplasticity that TMS is trying to stimulate. Aim for 7–9 hours per night.
                         </li>
                         <li>
-                            <strong>Exercise regularly.</strong> Physical activity has been shown to boost BDNF (brain-derived neurotrophic factor), a protein that supports neuroplasticity — the same mechanism TMS leverages. Even 30 minutes of moderate walking 5 days per week can make a difference. Review the <a href="four-as-stress-management.php" class="text-primary hover:underline">4 A's of Stress Management</a> for complementary wellness strategies.
+                            <strong>Exercise regularly.</strong> Physical activity has been shown to boost BDNF (brain-derived neurotrophic factor), a protein that supports neuroplasticity — the same mechanism TMS leverages. Even 30 minutes of moderate walking 5 days per week can make a difference. Review the <a href="/four-as-stress-management" class="text-primary hover:underline">4 A's of Stress Management</a> for complementary wellness strategies.
                         </li>
                         <li>
                             <strong>Limit alcohol.</strong> Alcohol is a CNS depressant that can counteract the excitatory effects of TMS. Minimizing or eliminating alcohol during your treatment course is strongly advised.
@@ -478,7 +478,7 @@
                 <section id="after-tms" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">How Long Do TMS Results Last After Treatment?</h2>
                     <p class="mb-6">
-                        One of the most frequently asked follow-up questions is: <em>once TMS works, how long will it last?</em> According to the research on <a href="is-tms-therapy-permanent.php" class="text-primary hover:underline">TMS therapy's long-term effectiveness</a>, the majority of responders maintain their improvement for at least 6–12 months following a completed treatment course. Many sustain benefits for significantly longer.
+                        One of the most frequently asked follow-up questions is: <em>once TMS works, how long will it last?</em> According to the research on <a href="/is-tms-therapy-permanent" class="text-primary hover:underline">TMS therapy's long-term effectiveness</a>, the majority of responders maintain their improvement for at least 6–12 months following a completed treatment course. Many sustain benefits for significantly longer.
                     </p>
                     <p class="mb-6">
                         Factors that influence the duration of TMS remission include:
@@ -490,7 +490,7 @@
                         <li>Timely re-treatment or maintenance TMS sessions if early relapse signs emerge</li>
                     </ul>
                     <p class="mb-6">
-                        At Karma TMS, we offer maintenance TMS programs for patients who've completed a full course and want to sustain their gains long-term. <a href="contact-us.php" class="text-primary hover:underline">Contact us</a> to learn more about maintenance options.
+                        At Karma TMS, we offer maintenance TMS programs for patients who've completed a full course and want to sustain their gains long-term. <a href="/contact-us" class="text-primary hover:underline">Contact us</a> to learn more about maintenance options.
                     </p>
                 </section>
 
@@ -586,7 +586,7 @@
                         The sooner you start, the sooner you can begin experiencing relief. Schedule a free consultation with our Palm Springs TMS team today.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Free Consultation
                         </a>
                     </div>
@@ -603,10 +603,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="is-tms-therapy-permanent.php" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Permanent?</a>
+                                    <a href="/is-tms-therapy-permanent" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Permanent?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Explore the long-term effectiveness of TMS and what to expect after completing treatment.</p>
-                                <a href="is-tms-therapy-permanent.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/is-tms-therapy-permanent" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -616,10 +616,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="tms-therapy-for-treatment-resistant-depression.php" class="block text-black" style="color: #000000 !important;">TMS for Treatment-Resistant Depression</a>
+                                    <a href="/tms-therapy-for-treatment-resistant-depression" class="block text-black" style="color: #000000 !important;">TMS for Treatment-Resistant Depression</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">A comprehensive guide to TMS therapy as an effective treatment when antidepressants fall short.</p>
-                                <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -629,10 +629,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="how-successful-is-tms-treatment.php" class="block text-black" style="color: #000000 !important;">How Successful Is TMS Treatment?</a>
+                                    <a href="/how-successful-is-tms-treatment" class="block text-black" style="color: #000000 !important;">How Successful Is TMS Treatment?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Discover TMS success rates based on clinical research and real patient outcomes.</p>
-                                <a href="how-successful-is-tms-treatment.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/how-successful-is-tms-treatment" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -650,7 +650,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. He is passionate about bringing advanced, evidence-based treatments to the Palm Springs community to help patients achieve lasting mental wellness.

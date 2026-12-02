@@ -25,7 +25,7 @@
       "@type": "BlogPosting",
       "headline": "How Long Does TMS Therapy Last? Treatment Timeline",
       "description": "Learn how long TMS therapy lasts, including treatment sessions, duration, and what to expect from TMS therapy at Karma TMS in Palm Springs.",
-      "image": "https://karmatms.com/images/blog/how-long-does-tms-therapy-last-thumb.jpg",
+      "image": "https://www.karmatms.com/images/blog/how-long-does-tms-therapy-last-thumb.jpg",
       "author": {
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
@@ -40,14 +40,14 @@
         "name": "Karma TMS",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://karmatms.com/assets/images/img-135947b0fa55.png"
+          "url": "https://www.karmatms.com/assets/images/img-135947b0fa55.png"
         }
       },
       "datePublished": "2026-09-24",
       "dateModified": "2026-09-24",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/how-long-does-tms-therapy-last.php"
+        "@id": "https://www.karmatms.com/how-long-does-tms-therapy-last"
       }
     }
     </script>
@@ -193,9 +193,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">How Long Does TMS Therapy Last?</span>
             </nav>
@@ -228,7 +228,7 @@
                     Learn how long TMS therapy lasts, including treatment sessions, duration, and what to expect from TMS therapy at Karma TMS in Palm Springs.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -257,7 +257,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">FAQs</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -276,13 +276,13 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        When evaluating non-invasive depression treatments, one question tops almost every patient’s list: <strong>how long does TMS therapy last?</strong> Whether you are considering <a href="tms-therapy.php" class="text-primary hover:underline">TMS therapy</a> for yourself or a loved one, understanding the timeline is vital. TMS involves three critical time horizons: how long an individual daily treatment session takes, how many weeks a full treatment course spans, and how long the therapeutic benefits and remission last once treatment ends.
+                        When evaluating non-invasive depression treatments, one question tops almost every patient’s list: <strong>how long does TMS therapy last?</strong> Whether you are considering <a href="/tms-therapy" class="text-primary hover:underline">TMS therapy</a> for yourself or a loved one, understanding the timeline is vital. TMS involves three critical time horizons: how long an individual daily treatment session takes, how many weeks a full treatment course spans, and how long the therapeutic benefits and remission last once treatment ends.
                     </p>
                     <p class="text-gray-700">
-                        Unlike prescription antidepressants, which require daily oral dosing for months or years and often carry persistent side effects, <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">TMS therapy for treatment-resistant depression</a> works by directly retraining underactive neural circuits in the brain. Through cumulative magnetic stimulation, TMS fosters durable <strong>neuroplasticity</strong>, providing relief that continues long after the final session is completed.
+                        Unlike prescription antidepressants, which require daily oral dosing for months or years and often carry persistent side effects, <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">TMS therapy for treatment-resistant depression</a> works by directly retraining underactive neural circuits in the brain. Through cumulative magnetic stimulation, TMS fosters durable <strong>neuroplasticity</strong>, providing relief that continues long after the final session is completed.
                     </p>
                     <p class="text-gray-700">
-                        In this detailed, physician-backed guide from <a href="about.php" class="text-primary hover:underline">Karma TMS</a> in Palm Springs, we provide an answer-first breakdown of <strong>how long TMS therapy lasts</strong> across all three dimensions, detailed week-by-week expectations, research-backed longevity data, and guidance on maintaining your mental wellness over the long run.
+                        In this detailed, physician-backed guide from <a href="/about" class="text-primary hover:underline">Karma TMS</a> in Palm Springs, we provide an answer-first breakdown of <strong>how long TMS therapy lasts</strong> across all three dimensions, detailed week-by-week expectations, research-backed longevity data, and guidance on maintaining your mental wellness over the long run.
                     </p>
                 </div>
 
@@ -344,13 +344,13 @@
                             </li>
                             <li class="flex items-start gap-2">
                                 <i data-lucide="check-circle-2" class="w-5 h-5 text-blue-600 mt-1 flex-shrink-0"></i>
-                                <span><strong>Personalized TMS (<a href="prtms.php" class="text-primary hover:underline">PrTMS</a>):</strong> 20 to 30 minutes. Utilizes low-amplitude, spectral EEG-guided pulse patterns customized to your individual brain wave data.</span>
+                                <span><strong>Personalized TMS (<a href="/prtms" class="text-primary hover:underline">PrTMS</a>):</strong> 20 to 30 minutes. Utilizes low-amplitude, spectral EEG-guided pulse patterns customized to your individual brain wave data.</span>
                             </li>
                         </ul>
                     </div>
 
                     <p class="mb-6">
-                        During those 20 to 30 minutes, you can read, listen to music, watch TV, or chat with your certified TMS technician. Because no anesthesia or sedation is required, there is zero recovery downtime. As soon as the session concludes, you can immediately drive home, return to work in Palm Springs, or resume your normal daily routine. For more detail on what happens inside your brain during treatment, read our guide on <a href="your-brain-on-tms.php" class="text-primary hover:underline">Your Brain on TMS</a>.
+                        During those 20 to 30 minutes, you can read, listen to music, watch TV, or chat with your certified TMS technician. Because no anesthesia or sedation is required, there is zero recovery downtime. As soon as the session concludes, you can immediately drive home, return to work in Palm Springs, or resume your normal daily routine. For more detail on what happens inside your brain during treatment, read our guide on <a href="/your-brain-on-tms" class="text-primary hover:underline">Your Brain on TMS</a>.
                     </p>
                 </section>
 
@@ -389,7 +389,7 @@
                         <div class="timeline-content">
                             <h4 class="text-xl font-bold text-gray-900 mb-2">Weeks 3–4 (Sessions 11–20): The Response Window</h4>
                             <p class="text-gray-700 mb-2">This is the critical "turning point" for the majority of TMS patients. Family members and friends often notice subtle positive shifts—such as increased conversation, brighter facial expressions, or renewed interest in hobbies—before the patient fully recognizes them.</p>
-                            <p class="text-gray-700"><strong>What to expect:</strong> Noticeable reduction in brain fog, decreased depressive heaviness, improved daily motivation, and less anxiety. For deeper insights into this phase, see our breakdown on <a href="how-long-does-tms-take-to-work-for-depression.php" class="text-primary hover:underline">how long TMS takes to work for depression</a>.</p>
+                            <p class="text-gray-700"><strong>What to expect:</strong> Noticeable reduction in brain fog, decreased depressive heaviness, improved daily motivation, and less anxiety. For deeper insights into this phase, see our breakdown on <a href="/how-long-does-tms-take-to-work-for-depression" class="text-primary hover:underline">how long TMS takes to work for depression</a>.</p>
                         </div>
                     </div>
 
@@ -407,7 +407,7 @@
                         <div class="timeline-content">
                             <h4 class="text-xl font-bold text-gray-900 mb-2">Week 7 (Sessions 31–36): Tapering Phase</h4>
                             <p class="text-gray-700 mb-2">The final 6 sessions are stepped down gradually (e.g., 3 sessions in week 6/7, 2 sessions the next week, and 1 final session). This taper ensures your brain smoothly transitions into maintaining its newly established neural pathways without abrupt cessation.</p>
-                            <p class="text-gray-700"><strong>What to expect:</strong> Consolidation of long-term gains and personalized discharge planning for ongoing mental wellness. Learn more about <a href="why-tms-requires-multiple-sessions.php" class="text-primary hover:underline">why TMS requires multiple sessions</a>.</p>
+                            <p class="text-gray-700"><strong>What to expect:</strong> Consolidation of long-term gains and personalized discharge planning for ongoing mental wellness. Learn more about <a href="/why-tms-requires-multiple-sessions" class="text-primary hover:underline">why TMS requires multiple sessions</a>.</p>
                         </div>
                     </div>
                 </section>
@@ -423,7 +423,7 @@
                             </p>
                         </div>
                         <div class="flex-shrink-0">
-                            <a href="contact-us.php" class="btn font-bold px-6 py-3 shadow-md transition-all inline-block" style="background-color: #ffffff !important; color: #572670 !important; border-radius: 0.5rem; text-decoration: none;">
+                            <a href="/contact-us" class="btn font-bold px-6 py-3 shadow-md transition-all inline-block" style="background-color: #ffffff !important; color: #572670 !important; border-radius: 0.5rem; text-decoration: none;">
                                 Book Free Consultation
                             </a>
                         </div>
@@ -462,7 +462,7 @@
                         Unlike prescription medications—where stopping the pill often causes rapid symptom rebound—TMS changes the underlying physical brain architecture. Because neuroplastic pathways are reinforced over 6 weeks of daily firing, the brain learns to maintain healthy serotonin and dopamine signaling naturally.
                     </p>
                     <p class="mb-6">
-                        For a deeper exploration into whether results can be permanent, read our comprehensive article on <a href="is-tms-therapy-permanent.php" class="text-primary hover:underline">Is TMS Therapy Permanent?</a>.
+                        For a deeper exploration into whether results can be permanent, read our comprehensive article on <a href="/is-tms-therapy-permanent" class="text-primary hover:underline">Is TMS Therapy Permanent?</a>.
                     </p>
                 </section>
 
@@ -484,7 +484,7 @@
                     </div>
 
                     <p class="mb-6">
-                        To review the full clinical safety profile and compare benefits versus risks, visit our guide on <a href="tms-therapy-pros-and-cons.php" class="text-primary hover:underline">TMS Therapy Pros and Cons</a> and <a href="tms-therapy-side-effects.php" class="text-primary hover:underline">TMS Therapy Side Effects</a>.
+                        To review the full clinical safety profile and compare benefits versus risks, visit our guide on <a href="/tms-therapy-pros-and-cons" class="text-primary hover:underline">TMS Therapy Pros and Cons</a> and <a href="/tms-therapy-side-effects" class="text-primary hover:underline">TMS Therapy Side Effects</a>.
                     </p>
                 </section>
 
@@ -508,7 +508,7 @@
                                 <i data-lucide="brain-circuit" class="w-5 h-5 text-primary"></i>
                                 Brain Mapping & Diagnostics
                             </h3>
-                            <p class="text-gray-600">Using advanced diagnostic technologies like <a href="brain-mapping.php" class="text-primary hover:underline">Brain Mapping (EEG)</a> ensures ultra-precise coil targeting, yielding deeper and longer-lasting remission.</p>
+                            <p class="text-gray-600">Using advanced diagnostic technologies like <a href="/brain-mapping" class="text-primary hover:underline">Brain Mapping (EEG)</a> ensures ultra-precise coil targeting, yielding deeper and longer-lasting remission.</p>
                         </div>
                         <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
                             <h3 class="font-bold text-lg text-gray-900 mb-2 flex items-center gap-2">
@@ -522,7 +522,7 @@
                                 <i data-lucide="message-square" class="w-5 h-5 text-primary"></i>
                                 Ongoing Psychotherapy & Care
                             </h3>
-                            <p class="text-gray-600">Combining TMS with cognitive-behavioral therapy (CBT) helps rewire thought patterns while TMS rewires neural circuits. Review our <a href="four-as-stress-management.php" class="text-primary hover:underline">4 A's of Stress Management</a> for coping strategies.</p>
+                            <p class="text-gray-600">Combining TMS with cognitive-behavioral therapy (CBT) helps rewire thought patterns while TMS rewires neural circuits. Review our <a href="/four-as-stress-management" class="text-primary hover:underline">4 A's of Stress Management</a> for coping strategies.</p>
                         </div>
                     </div>
                 </section>
@@ -531,13 +531,13 @@
                 <section id="maintenance-tms" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Maintenance TMS & Relapse Prevention</h2>
                     <p class="mb-6">
-                        If depressive symptoms begin to return months or years after your primary course, you do not have to start from square one. At <a href="palm-springs.php" class="text-primary hover:underline">Karma TMS Palm Springs</a>, we offer personalized <strong>maintenance TMS</strong> and periodic booster sessions designed to protect your hard-won remission.
+                        If depressive symptoms begin to return months or years after your primary course, you do not have to start from square one. At <a href="/palm-springs" class="text-primary hover:underline">Karma TMS Palm Springs</a>, we offer personalized <strong>maintenance TMS</strong> and periodic booster sessions designed to protect your hard-won remission.
                     </p>
                     <p class="mb-6">
                         Maintenance TMS can involve periodic single sessions (e.g., once or twice a month) or a brief 5-to-10 session booster course if early signs of low mood emerge. Research shows that booster sessions rapidly restore full therapeutic benefits in over 80% of prior TMS responders.
                     </p>
                     <p class="mb-6">
-                        Furthermore, most major insurance providers—including Medicare, Tricare, and commercial plans—cover re-treatment or booster TMS for patients who previously responded to care. Learn more on our <a href="is-tms-therapy-covered-by-insurance.php" class="text-primary hover:underline">TMS Insurance Coverage</a> and <a href="how-much-does-tms-therapy-cost-in-the-us.php" class="text-primary hover:underline">TMS Therapy Costs</a> pages.
+                        Furthermore, most major insurance providers—including Medicare, Tricare, and commercial plans—cover re-treatment or booster TMS for patients who previously responded to care. Learn more on our <a href="/is-tms-therapy-covered-by-insurance" class="text-primary hover:underline">TMS Insurance Coverage</a> and <a href="/how-much-does-tms-therapy-cost-in-the-us" class="text-primary hover:underline">TMS Therapy Costs</a> pages.
                     </p>
                 </section>
 
@@ -645,7 +645,7 @@
                         Don't let depression dictate your life. Discover how personalized TMS therapy at Karma TMS in Palm Springs can restore your mental wellness.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn font-semibold px-8 py-3 inline-block" style="background-color: #ffffff !important; color: #572670 !important; border-radius: 0.5rem; text-decoration: none;">
+                        <a href="/contact-us" class="btn font-semibold px-8 py-3 inline-block" style="background-color: #ffffff !important; color: #572670 !important; border-radius: 0.5rem; text-decoration: none;">
                             Schedule Free Consultation
                         </a>
                     </div>
@@ -662,10 +662,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="is-tms-therapy-permanent.php" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Permanent?</a>
+                                    <a href="/is-tms-therapy-permanent" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Permanent?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Explore the long-term effectiveness of TMS and what to expect after completing treatment.</p>
-                                <a href="is-tms-therapy-permanent.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/is-tms-therapy-permanent" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -675,10 +675,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="how-long-does-tms-take-to-work-for-depression.php" class="block text-black" style="color: #000000 !important;">How Long Does TMS Take to Work?</a>
+                                    <a href="/how-long-does-tms-take-to-work-for-depression" class="block text-black" style="color: #000000 !important;">How Long Does TMS Take to Work?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">A week-by-week breakdown of what to expect during TMS treatment and when results begin.</p>
-                                <a href="how-long-does-tms-take-to-work-for-depression.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/how-long-does-tms-take-to-work-for-depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -688,10 +688,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="why-tms-requires-multiple-sessions.php" class="block text-black" style="color: #000000 !important;">Why Does TMS Require Multiple Sessions?</a>
+                                    <a href="/why-tms-requires-multiple-sessions" class="block text-black" style="color: #000000 !important;">Why Does TMS Require Multiple Sessions?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Understand why repetitive sessions are required for neuroplasticity and lasting depression relief.</p>
-                                <a href="why-tms-requires-multiple-sessions.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -709,7 +709,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | Karma TMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. He is passionate about bringing advanced, evidence-based treatments to the Palm Springs community to help patients achieve lasting mental wellness.

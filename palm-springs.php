@@ -36,9 +36,9 @@
     {
       "@context": "https://schema.org",
       "@type": ["MedicalBusiness", "LocalBusiness"],
-      "@id": "https://www.karmatms.com/palm-springs.php#location",
+      "@id": "https://www.karmatms.com/palm-springs#location",
       "name": "Karma TMS PC – Palm Springs",
-      "url": "https://www.karmatms.com/palm-springs.php",
+      "url": "https://www.karmatms.com/palm-springs",
       "image": "/assets/images/img-0ab12df02fae.jpg",
       "description": "Leading TMS therapy center in Palm Springs, CA. FDA-approved depression treatment, anxiety therapy, and mental health services serving the Coachella Valley. Veterans welcome.",
       "telephone": "+17607605675",
@@ -171,7 +171,7 @@
           "@type": "ListItem",
           "position": 2,
           "name": "Palm Springs TMS Therapy",
-          "item": "https://www.karmatms.com/palm-springs.php"
+          "item": "https://www.karmatms.com/palm-springs"
         }
       ]
     }
@@ -204,10 +204,10 @@
                 evidence-based care
             </p>
             <div class="flex flex-row flex-wrap gap-4">
-                <a href="contact-us.php" class="bm-hero-btn text-white" style="background-color: #9333ea;">
+                <a href="/contact-us" class="bm-hero-btn text-white" style="background-color: #9333ea;">
                     Schedule Consultation
                 </a>
-                <a href="tms-quiz.php"
+                <a href="/tms-quiz"
                     class="bm-outline-btn text-white border-white hover:bg-white hover:text-purple-600"
                     style="background-color: #1a1a1a;">
                     Take TMS Quiz
@@ -234,7 +234,7 @@
                         <h3 class="text-2xl font-bold mb-4">Why Palm Springs Chooses KarmaTMS</h3>
                         <p class="text-lg text-gray-700 mb-4">
                             Located in the heart of the Coachella Valley, our
-                            <a href="tms-therapy.php" class="text-purple-600" style="text-decoration: none;">TMS
+                            <a href="/tms-therapy" class="text-purple-600" style="text-decoration: none;">TMS
                                 therapy centers</a>
                             combine advanced technology with personalized care. We understand the unique needs of our
                             desert community and provide treatments specifically designed for lasting results.
@@ -242,9 +242,9 @@
                         <p class="text-lg text-gray-700 mb-6">
                             Whether you're from Palm Springs, Desert Hot Springs, Cathedral City, or anywhere in the
                             valley, our experienced team is here to help you overcome
-                            <a href="depression.php" class="text-purple-600"
+                            <a href="/depression" class="text-purple-600"
                                 style="text-decoration: none;">depression</a>,
-                            <a href="anxiety.php" class="text-purple-600" style="text-decoration: none;">anxiety</a>,
+                            <a href="/anxiety" class="text-purple-600" style="text-decoration: none;">anxiety</a>,
                             and other mental
                             health challenges.
                         </p>
@@ -356,7 +356,7 @@
                     </div>
                 </div>
                 <div class="text-center">
-                    <a href="contact-us.php" class="bm-hero-btn text-white" style="background-color: #7e22ce;">
+                    <a href="/contact-us" class="bm-hero-btn text-white" style="background-color: #7e22ce;">
                         Find Out If TMS Is Right for You
                     </a>
                 </div>
@@ -422,7 +422,7 @@
                     </div>
                 </div>
                 <div class="text-center mt-10" style="margin-top: 2rem;">
-                    <a href="tms-therapy.php" class="bm-hero-btn" style="background-color: #9333ea;">
+                    <a href="/tms-therapy" class="bm-hero-btn" style="background-color: #9333ea;">
                         Learn More About TMS Therapy
                     </a>
                 </div>
@@ -510,7 +510,7 @@
                         <div>
                             <h3 class="text-xl font-bold mb-2">Board-Certified Experts</h3>
                             <p class="text-gray-700">
-                                Our <a href="team.php" class="text-purple-600"
+                                Our <a href="/team" class="text-purple-600"
                                     style="text-decoration: none;">experienced
                                     psychiatrists and clinicians</a> specialize in TMS therapy and treatment-resistant
                                 depression.
@@ -524,7 +524,7 @@
                         <div>
                             <h3 class="text-xl font-bold mb-2">Veterans Welcome</h3>
                             <p class="text-gray-700">
-                                Proud to serve <a href="veterans.php" class="text-purple-600"
+                                Proud to serve <a href="/veterans" class="text-purple-600"
                                     style="text-decoration: none;">military
                                     members and veterans</a> with Tricare and VA benefits accepted.
                             </p>
@@ -538,7 +538,7 @@
                             <h3 class="text-xl font-bold mb-2">Insurance Accepted</h3>
                             <p class="text-gray-700">
                                 We accept most major insurance plans. Our team handles all <a
-                                    href="insurance-pricing.php" class="text-purple-600"
+                                    href="/insurance-pricing" class="text-purple-600"
                                     style="text-decoration: none;">insurance
                                     verification and authorization</a>.
                             </p>
@@ -705,7 +705,7 @@
                 </div>
 
                 <div class="text-center mt-8">
-                    <a href="faqs.php" class="bm-outline-btn">View All FAQs</a>
+                    <a href="/faqs" class="bm-outline-btn">View All FAQs</a>
                 </div>
             </div>
         </div>
@@ -822,7 +822,7 @@
             </div>
             
             <div class="text-center mt-12 fade-in-up">
-                <a href="testimonials.php" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
+                <a href="/testimonials" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
                     View All Testimonials
                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </a>
@@ -841,10 +841,10 @@
                 Rancho Mirage location today.
             </p>
             <div class="flex flex-row flex-wrap gap-4 justify-center">
-                <a href="contact-us.php" class="bm-hero-btn text-white" style="background-color: #9333ea;">
+                <a href="/contact-us" class="bm-hero-btn text-white" style="background-color: #9333ea;">
                     Contact Us Today
                 </a>
-                <a href="tms-quiz.php"
+                <a href="/tms-quiz"
                     class="bm-outline-btn text-white border-white hover:bg-white hover:text-purple-600"
                     style="background-color: #1a1a1a;">
                     Take TMS Quiz
@@ -978,7 +978,7 @@
                             <div>
                                 <p class="text-xs font-semibold uppercase tracking-wide" style="color: #6b7280;">Content Accuracy</p>
                                 <p class="text-sm font-medium" style="color: #4c1d95;">
-                                    Medically Reviewed by <a href="team.php" class="underline" style="color: #4c1d95;">Dr. Keerthy Sunder</a> - Board-Certified Psychiatrist, Karma TMS PC
+                                    Medically Reviewed by <a href="/team" class="underline" style="color: #4c1d95;">Dr. Keerthy Sunder</a> - Board-Certified Psychiatrist, Karma TMS PC
                                 </p>
                             </div>
                         </div>

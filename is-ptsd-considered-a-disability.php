@@ -43,7 +43,7 @@
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
         "jobTitle": "Board-Certified Psychiatrist",
-        "url": "https://www.karmatms.com/about.php",
+        "url": "https://www.karmatms.com/about",
         "affiliation": {
           "@type": "Organization",
           "name": "Karma TMS"
@@ -69,7 +69,7 @@
       "inLanguage": "en-US",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://www.karmatms.com/is-ptsd-considered-a-disability.php"
+        "@id": "https://www.karmatms.com/is-ptsd-considered-a-disability"
       }
     }
     </script>
@@ -81,8 +81,8 @@
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.karmatms.com/blog.php"},
-        {"@type": "ListItem", "position": 3, "name": "Is PTSD Considered a Disability?", "item": "https://www.karmatms.com/is-ptsd-considered-a-disability.php"}
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.karmatms.com/blog"},
+        {"@type": "ListItem", "position": 3, "name": "Is PTSD Considered a Disability?", "item": "https://www.karmatms.com/is-ptsd-considered-a-disability"}
       ]
     }
     </script>
@@ -272,9 +272,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Is PTSD Considered a Disability?</span>
             </nav>
@@ -307,7 +307,7 @@
                     How Social Security, the VA, and the ADA recognize PTSD, what evidence strengthens your claim, and how expert psychiatric care supports both recovery and documentation.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -337,7 +337,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">Frequently Asked Questions</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -360,10 +360,10 @@
                         If nightmares, flashbacks, panic, or constant hypervigilance are making it hard to hold a job or get through the day, you may be asking: <strong>is PTSD considered a disability?</strong> The short answer is yes. Post-traumatic stress disorder can qualify as a disability for Social Security benefits, VA compensation, and workplace protections. But qualifying depends on how severely your symptoms limit your life and how well they are documented.
                     </p>
                     <p class="text-gray-700">
-                        <a href="ptsd.php" class="text-primary hover:underline">PTSD</a> is a recognized psychiatric condition that can develop after combat, assault, accidents, abuse, disasters, or medical trauma. As the <a href="https://en.wikipedia.org/wiki/Post-traumatic_stress_disorder" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline font-medium">Wikipedia overview of post-traumatic stress disorder</a> explains, symptoms include intrusive memories, avoidance, negative changes in mood and thinking, and heightened arousal. When those symptoms persist, they can affect concentration, memory, relationships, and the ability to work.
+                        <a href="/ptsd" class="text-primary hover:underline">PTSD</a> is a recognized psychiatric condition that can develop after combat, assault, accidents, abuse, disasters, or medical trauma. As the <a href="https://en.wikipedia.org/wiki/Post-traumatic_stress_disorder" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline font-medium">Wikipedia overview of post-traumatic stress disorder</a> explains, symptoms include intrusive memories, avoidance, negative changes in mood and thinking, and heightened arousal. When those symptoms persist, they can affect concentration, memory, relationships, and the ability to work.
                     </p>
                     <p class="text-gray-700">
-                        In this guide, <a href="about.php" class="text-primary hover:underline">Dr. Keerthy Sunder</a> and the clinical team at <a href="index.php" class="text-primary hover:underline">Karma TMS</a> explain how each major disability system evaluates PTSD, what evidence matters most, and how consistent psychiatric care helps patients in Palm Springs, Rancho Mirage, and Twentynine Palms both heal and build a strong record.
+                        In this guide, <a href="/about" class="text-primary hover:underline">Dr. Keerthy Sunder</a> and the clinical team at <a href="/" class="text-primary hover:underline">Karma TMS</a> explain how each major disability system evaluates PTSD, what evidence matters most, and how consistent psychiatric care helps patients in Palm Springs, Rancho Mirage, and Twentynine Palms both heal and build a strong record.
                     </p>
                 </div>
 
@@ -435,7 +435,7 @@
 
                     <h3 class="text-2xl font-bold text-gray-900 mb-4">What If You Don't Meet the Listing?</h3>
                     <p class="mb-6">
-                        Many people are approved without meeting listing 12.15 exactly. SSA can assess your <strong>residual functional capacity (RFC)</strong>, meaning what you can still do despite PTSD. If your symptoms prevent you from doing your past work or any other job, considering your age, education, and experience, you may still qualify. Memory and concentration problems often play a major role here; learn more in our article on <a href="does-ptsd-cause-memory-loss.php" class="text-primary hover:underline">whether PTSD causes memory loss</a>.
+                        Many people are approved without meeting listing 12.15 exactly. SSA can assess your <strong>residual functional capacity (RFC)</strong>, meaning what you can still do despite PTSD. If your symptoms prevent you from doing your past work or any other job, considering your age, education, and experience, you may still qualify. Memory and concentration problems often play a major role here; learn more in our article on <a href="/does-ptsd-cause-memory-loss" class="text-primary hover:underline">whether PTSD causes memory loss</a>.
                     </p>
 
                     <h3 class="text-2xl font-bold text-gray-900 mb-4">SSDI vs. SSI for PTSD</h3>
@@ -463,7 +463,7 @@
                         </table>
                     </div>
                     <p class="mb-6">
-                        The process is similar for other mental health conditions. For comparison, see our guides on <a href="is-depression-a-disability.php" class="text-primary hover:underline">whether depression is a disability</a> and <a href="is-ocd-a-disability.php" class="text-primary hover:underline">whether OCD is a disability</a>.
+                        The process is similar for other mental health conditions. For comparison, see our guides on <a href="/is-depression-a-disability" class="text-primary hover:underline">whether depression is a disability</a> and <a href="/is-ocd-a-disability" class="text-primary hover:underline">whether OCD is a disability</a>.
                     </p>
                 </section>
 
@@ -495,7 +495,7 @@
                         </table>
                     </div>
                     <p class="mb-6">
-                        Veterans who cannot maintain substantially gainful employment because of service-connected conditions may also be eligible for <strong>Total Disability Individual Unemployability (TDIU)</strong>, which pays at the 100% rate. The <a href="https://www.ptsd.va.gov/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline font-medium">VA National Center for PTSD</a> offers additional resources. For support strategies, read our guides on <a href="understanding-ptsd-veterans.php" class="text-primary hover:underline">understanding PTSD in veterans</a> and <a href="how-to-help-veterans-ptsd.php" class="text-primary hover:underline">how to help veterans with PTSD</a>.
+                        Veterans who cannot maintain substantially gainful employment because of service-connected conditions may also be eligible for <strong>Total Disability Individual Unemployability (TDIU)</strong>, which pays at the 100% rate. The <a href="https://www.ptsd.va.gov/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline font-medium">VA National Center for PTSD</a> offers additional resources. For support strategies, read our guides on <a href="/understanding-ptsd-veterans" class="text-primary hover:underline">understanding PTSD in veterans</a> and <a href="/how-to-help-veterans-ptsd" class="text-primary hover:underline">how to help veterans with PTSD</a>.
                     </p>
                 </section>
 
@@ -510,7 +510,7 @@
                             </p>
                         </div>
                         <div class="flex-shrink-0">
-                            <a href="contact-us.php" class="btn font-bold px-6 py-3 shadow-md transition-all inline-block" style="background-color: #ffffff !important; color: #572670 !important; border-radius: 0.5rem; text-decoration: none;">
+                            <a href="/contact-us" class="btn font-bold px-6 py-3 shadow-md transition-all inline-block" style="background-color: #ffffff !important; color: #572670 !important; border-radius: 0.5rem; text-decoration: none;">
                                 Schedule Confidential Assessment
                             </a>
                         </div>
@@ -591,13 +591,13 @@
                     <p class="mb-4">At Karma TMS, PTSD care is personalized and may include:</p>
                     <ul class="space-y-3 mb-6">
                         <li><strong>Comprehensive psychiatric evaluation</strong> to confirm the diagnosis and identify co-occurring depression, anxiety, or substance use.</li>
-                        <li><strong><a href="medication-management.php" class="text-primary hover:underline">Medication management</a></strong> with careful monitoring of response and side effects.</li>
-                        <li><strong><a href="brain-mapping.php" class="text-primary hover:underline">qEEG brain mapping</a></strong> to understand individual brain activity patterns.</li>
-                        <li><strong><a href="tms-therapy.php" class="text-primary hover:underline">TMS therapy</a> and <a href="prtms.php" class="text-primary hover:underline">PrTMS</a></strong>, which are FDA-cleared for major depression. Depression frequently co-occurs with PTSD, and research into TMS for PTSD symptoms is promising, though its use for PTSD itself is currently off-label.</li>
+                        <li><strong><a href="/medication-management" class="text-primary hover:underline">Medication management</a></strong> with careful monitoring of response and side effects.</li>
+                        <li><strong><a href="/brain-mapping" class="text-primary hover:underline">qEEG brain mapping</a></strong> to understand individual brain activity patterns.</li>
+                        <li><strong><a href="/tms-therapy" class="text-primary hover:underline">TMS therapy</a> and <a href="/prtms" class="text-primary hover:underline">PrTMS</a></strong>, which are FDA-cleared for major depression. Depression frequently co-occurs with PTSD, and research into TMS for PTSD symptoms is promising, though its use for PTSD itself is currently off-label.</li>
                         <li><strong>Coordination with trauma-focused therapies</strong> such as CPT, prolonged exposure, or EMDR.</li>
                     </ul>
                     <p class="mb-6">
-                        For veterans and military families, see our <a href="veterans.php" class="text-primary hover:underline">veterans program</a> and our guide to <a href="does-tricare-cover-tms-therapy.php" class="text-primary hover:underline">TRICARE coverage for TMS therapy</a>.
+                        For veterans and military families, see our <a href="/veterans" class="text-primary hover:underline">veterans program</a> and our guide to <a href="/does-tricare-cover-tms-therapy" class="text-primary hover:underline">TRICARE coverage for TMS therapy</a>.
                     </p>
                 </section>
 
@@ -605,7 +605,7 @@
                 <section id="local-care" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">PTSD Evaluation &amp; Treatment Near Palm Springs</h2>
                     <p class="mb-6">
-                        Under the leadership of <a href="about.php" class="text-primary hover:underline">Dr. Keerthy Sunder</a>, Karma TMS provides trauma-informed psychiatric care across the Coachella Valley and High Desert:
+                        Under the leadership of <a href="/about" class="text-primary hover:underline">Dr. Keerthy Sunder</a>, Karma TMS provides trauma-informed psychiatric care across the Coachella Valley and High Desert:
                     </p>
                     <div class="grid md:grid-cols-3 gap-6 mb-8">
                         <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm flex flex-col justify-between">
@@ -613,7 +613,7 @@
                                 <h3 class="text-lg font-bold text-primary mb-2">Palm Springs</h3>
                                 <p class="text-sm text-gray-600 mb-4">Serving Palm Springs, Cathedral City, and Desert Hot Springs with private, patient-centered PTSD care.</p>
                             </div>
-                            <a href="ptsd-treatment-palm-springs.php" class="text-primary font-semibold text-sm hover:underline flex items-center gap-1">
+                            <a href="/ptsd-treatment-palm-springs" class="text-primary font-semibold text-sm hover:underline flex items-center gap-1">
                                 Palm Springs PTSD Care <i data-lucide="arrow-right" class="w-4 h-4"></i>
                             </a>
                         </div>
@@ -622,7 +622,7 @@
                                 <h3 class="text-lg font-bold text-primary mb-2">Rancho Mirage</h3>
                                 <p class="text-sm text-gray-600 mb-4">Convenient for Rancho Mirage, Palm Desert, Indian Wells, and La Quinta residents.</p>
                             </div>
-                            <a href="ptsd-treatment-rancho-mirage.php" class="text-primary font-semibold text-sm hover:underline flex items-center gap-1">
+                            <a href="/ptsd-treatment-rancho-mirage" class="text-primary font-semibold text-sm hover:underline flex items-center gap-1">
                                 Rancho Mirage PTSD Care <i data-lucide="arrow-right" class="w-4 h-4"></i>
                             </a>
                         </div>
@@ -631,13 +631,13 @@
                                 <h3 class="text-lg font-bold text-primary mb-2">Twentynine Palms</h3>
                                 <p class="text-sm text-gray-600 mb-4">Veteran-focused care serving MCAGCC 29 Palms, Yucca Valley, and Joshua Tree.</p>
                             </div>
-                            <a href="ptsd-treatment-twentynine-palms.php" class="text-primary font-semibold text-sm hover:underline flex items-center gap-1">
+                            <a href="/ptsd-treatment-twentynine-palms" class="text-primary font-semibold text-sm hover:underline flex items-center gap-1">
                                 29 Palms PTSD Care <i data-lucide="arrow-right" class="w-4 h-4"></i>
                             </a>
                         </div>
                     </div>
                     <p class="mb-6">
-                        Questions about coverage? Visit our <a href="insurance-pricing.php" class="text-primary hover:underline">insurance and pricing page</a> or call our team directly.
+                        Questions about coverage? Visit our <a href="/insurance-pricing" class="text-primary hover:underline">insurance and pricing page</a> or call our team directly.
                     </p>
                 </section>
 
@@ -666,7 +666,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | Karma TMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist, neuromodulation specialist, and medical director of Karma TMS. With extensive clinical experience in integrative psychiatry, trauma recovery, and Transcranial Magnetic Stimulation, Dr. Sunder is dedicated to helping veterans, first responders, and trauma survivors throughout Palm Springs, Rancho Mirage, and the High Desert.
@@ -791,7 +791,7 @@
                         Whether you need a thorough evaluation, consistent treatment, or a new approach after other options haven't helped, Dr. Keerthy Sunder and the Karma TMS team are here for you in Palm Springs, Rancho Mirage, and 29 Palms.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn font-semibold px-8 py-3 inline-block" style="background-color: #ffffff !important; color: #572670 !important; border-radius: 0.5rem; text-decoration: none;">
+                        <a href="/contact-us" class="btn font-semibold px-8 py-3 inline-block" style="background-color: #ffffff !important; color: #572670 !important; border-radius: 0.5rem; text-decoration: none;">
                             Schedule Free Consultation
                         </a>
                         <a href="tel:7605484838" class="btn bg-white/10 hover:bg-white/20 text-white font-semibold px-8 py-3 inline-flex items-center justify-center gap-2" style="border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 0.5rem; text-decoration: none;">
@@ -811,10 +811,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="does-ptsd-cause-memory-loss.php" class="block text-black hover:text-primary transition-colors">Does PTSD Cause Memory Loss?</a>
+                                    <a href="/does-ptsd-cause-memory-loss" class="block text-black hover:text-primary transition-colors">Does PTSD Cause Memory Loss?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Learn how trauma affects the hippocampus, why memory gaps happen, and how treatment helps restore cognitive clarity.</p>
-                                <a href="does-ptsd-cause-memory-loss.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/does-ptsd-cause-memory-loss" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -824,10 +824,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="is-depression-a-disability.php" class="block text-black hover:text-primary transition-colors">Is Depression a Disability?</a>
+                                    <a href="/is-depression-a-disability" class="block text-black hover:text-primary transition-colors">Is Depression a Disability?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Understand how depression is evaluated for disability benefits and workplace protections, and what treatment options can help.</p>
-                                <a href="is-depression-a-disability.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/is-depression-a-disability" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -837,10 +837,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="understanding-ptsd-veterans.php" class="block text-black hover:text-primary transition-colors">Understanding PTSD in Veterans</a>
+                                    <a href="/understanding-ptsd-veterans" class="block text-black hover:text-primary transition-colors">Understanding PTSD in Veterans</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Explore the complexities of PTSD in military veterans, its impact on the brain, and how innovative therapies bring lasting relief.</p>
-                                <a href="understanding-ptsd-veterans.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/understanding-ptsd-veterans" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 

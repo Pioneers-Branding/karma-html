@@ -9,7 +9,7 @@
         "readTime": "10 min read",
         "image": "images/blog/is-ptsd-considered-a-disability-thumb.jpg",
         "featured": false,
-        "url": "is-ptsd-considered-a-disability.php"
+        "url": "/is-ptsd-considered-a-disability"
     },
     {
         "id": 67,
@@ -21,7 +21,7 @@
         "readTime": "10 min read",
         "image": "images/blog/does-iehp-cover-tms-therapy-thumb.jpg",
         "featured": false,
-        "url": "does-iehp-cover-tms-therapy.php"
+        "url": "/does-iehp-cover-tms-therapy"
     },
     {
         "id": 66,
@@ -33,7 +33,7 @@
         "readTime": "11 min read",
         "image": "images/blog/does-ptsd-cause-memory-loss-thumb.jpg",
         "featured": false,
-        "url": "does-ptsd-cause-memory-loss.php"
+        "url": "/does-ptsd-cause-memory-loss"
     },
     {
         "id": 65,
@@ -45,7 +45,7 @@
         "readTime": "11 min read",
         "image": "images/blog/how-safe-is-tms-for-depression-treatment-thumb.jpg",
         "featured": false,
-        "url": "how-safe-is-tms-for-depression-treatment.php"
+        "url": "/how-safe-is-tms-for-depression-treatment"
     },
     {
         "id": 64,
@@ -57,7 +57,7 @@
         "readTime": "10 min read",
         "image": "images/blog/how-long-does-tms-therapy-last-thumb.jpg",
         "featured": false,
-        "url": "how-long-does-tms-therapy-last.php"
+        "url": "/how-long-does-tms-therapy-last"
     },
     {
         "id": 63,
@@ -69,7 +69,7 @@
         "readTime": "10 min read",
         "image": "images/blog/classical-indian-music-and-the-brain-hero.jpg",
         "featured": true,
-        "url": "classical-indian-music-and-the-brain.php"
+        "url": "/classical-indian-music-and-the-brain"
     },
     {
         "id": 62,
@@ -81,7 +81,7 @@
         "readTime": "11 min read",
         "image": "images/blog/which-is-worse-bipolar-1-or-bipolar-2-thumb.jpg",
         "featured": false,
-        "url": "which-is-worse-bipolar-1-or-bipolar-2.php"
+        "url": "/which-is-worse-bipolar-1-or-bipolar-2"
     },
     {
         "id": 61,
@@ -93,7 +93,7 @@
         "readTime": "6 min read",
         "image": "images/f30da5d6-629d-4d49-9453-c9de8f87edb6.jpeg",
         "featured": false,
-        "url": "cultural-collaboration-event.php"
+        "url": "/cultural-collaboration-event"
     },
     {
         "id": 57,
@@ -105,7 +105,7 @@
         "readTime": "9 min read",
         "image": "images/blog/tms-therapy-pros-and-cons-thumb.webp",
         "featured": false,
-        "url": "tms-therapy-pros-and-cons.php"
+        "url": "/tms-therapy-pros-and-cons"
     },
     {
         "id": 56,
@@ -117,7 +117,7 @@
         "readTime": "8 min read",
         "image": "images/blog/tms-therapy-contraindications-thumb.webp",
         "featured": false,
-        "url": "tms-therapy-contraindications.php"
+        "url": "/tms-therapy-contraindications"
     },
     {
         "id": 55,
@@ -129,7 +129,7 @@
         "readTime": "8 min read",
         "image": "images/blog/do-psychiatrists-do-therapy-thumb.webp",
         "featured": false,
-        "url": "do-psychiatrists-do-therapy.php"
+        "url": "/do-psychiatrists-do-therapy"
     },
     {
         "id": 54,
@@ -141,7 +141,7 @@
         "readTime": "8 min read",
         "image": "images/blog/mental-health-awareness-month-thumb.webp",
         "featured": false,
-        "url": "mental-health-awareness-month.php"
+        "url": "/mental-health-awareness-month"
     },
     {
         "id": 53,
@@ -153,7 +153,7 @@
         "readTime": "9 min read",
         "image": "images/blog/is-tms-shock-therapy-banner.png",
         "featured": false,
-        "url": "is-tms-shock-therapy.php"
+        "url": "/is-tms-shock-therapy"
     },
     {
         "id": 52,
@@ -165,7 +165,7 @@
         "readTime": "11 min read",
         "image": "images/blog/why-tms-works-when-antidepressants-dont-banner.png",
         "featured": false,
-        "url": "why-tms-works-when-antidepressants-dont.php"
+        "url": "/why-tms-works-when-antidepressants-dont"
     },
     {
         "id": 51,
@@ -177,7 +177,7 @@
         "readTime": "10 min read",
         "image": "images/blog/your-brain-on-tms-banner.png",
         "featured": false,
-        "url": "your-brain-on-tms.php"
+        "url": "/your-brain-on-tms"
     },
     {
         "id": 50,
@@ -189,7 +189,7 @@
         "readTime": "12 min read",
         "image": "images/blog/does tricare cover tms therapy--.png",
         "featured": true,
-        "url": "does-tricare-cover-tms-therapy.php"
+        "url": "/does-tricare-cover-tms-therapy"
     },
     {
         "id": 49,
@@ -201,7 +201,7 @@
         "readTime": "15 min read",
         "image": "images/blog/Is OCD a Disability.png",
         "featured": false,
-        "url": "is-ocd-a-disability.php"
+        "url": "/is-ocd-a-disability"
     },
     {
         "id": 48,
@@ -213,7 +213,7 @@
         "readTime": "10 min read",
         "image": "images/blog/When Anxiety Becomes a Disorder.png",
         "featured": false,
-        "url": "when-anxiety-becomes-a-disorder.php"
+        "url": "/when-anxiety-becomes-a-disorder"
     },
     {
         "id": 47,
@@ -225,7 +225,7 @@
         "readTime": "11 min read",
         "image": "images/blog/Depression vs Burnout How to Tell the Difference.png",
         "featured": false,
-        "url": "depression-vs-burnout.php"
+        "url": "/depression-vs-burnout"
     },
     {
         "id": 46,
@@ -237,7 +237,7 @@
         "readTime": "10 min read",
         "image": "images/blog/Karma blog 2.png",
         "featured": false,
-        "url": "signs-your-depression-needs-professional-treatment.php"
+        "url": "/signs-your-depression-needs-professional-treatment"
     },
     {
         "id": 45,
@@ -249,7 +249,7 @@
         "readTime": "9 min read",
         "image": "images/blog/KARMA TMS_Blog 1.png",
         "featured": false,
-        "url": "how-long-does-tms-take-to-work-for-depression.php"
+        "url": "/how-long-does-tms-take-to-work-for-depression"
     },
     {
         "id": 44,
@@ -261,7 +261,7 @@
         "readTime": "5 min read",
         "image": "images/blog/is-tms-therapy-covered-by-insurance-intro.png",
         "featured": false,
-        "url": "does-medicaid-cover-tms-therapy.php"
+        "url": "/does-medicaid-cover-tms-therapy"
     },
     {
         "id": 42,
@@ -273,7 +273,7 @@
         "readTime": "8 min read",
         "image": "images/blog/is-tms-therapy-permanent-banner.png",
         "featured": false,
-        "url": "is-tms-therapy-worth-it.php"
+        "url": "/is-tms-therapy-worth-it"
     },
     {
         "id": 43,
@@ -285,7 +285,7 @@
         "readTime": "7 min read",
         "image": "images/blog/mental-health-first-aid.png",
         "featured": false,
-        "url": "what-are-the-first-signs-of-schizophrenia.php"
+        "url": "/what-are-the-first-signs-of-schizophrenia"
     },
     {
         "id": 41,
@@ -297,7 +297,7 @@
         "readTime": "8 min read",
         "image": "/assets/images/img-cbff17e75158.jpg",
         "featured": false,
-        "url": "what-is-prtms.php"
+        "url": "/what-is-prtms"
     },
     {
         "id": 40,
@@ -309,7 +309,7 @@
         "readTime": "8 min read",
         "image": "/assets/images/img-47a17a2656ac.png",
         "featured": false,
-        "url": "is-tms-therapy-safe.php"
+        "url": "/is-tms-therapy-safe"
     },
     {
         "id": 39,
@@ -321,7 +321,7 @@
         "readTime": "8 min read",
         "image": "/assets/images/img-95afa2479a54.png",
         "featured": false,
-        "url": "top-tms-clinics-palm-springs.php"
+        "url": "/top-tms-clinics-palm-springs"
     },
     {
         "id": 38,
@@ -333,7 +333,7 @@
         "readTime": "9 min read",
         "image": "/assets/images/img-50f1920d630a.png",
         "featured": false,
-        "url": "is-tms-a-hoax.php"
+        "url": "/is-tms-a-hoax"
     },
     {
         "id": 37,
@@ -345,7 +345,7 @@
         "readTime": "12 min read",
         "image": "/assets/images/img-858747b3a953.png",
         "featured": false,
-        "url": "who-is-a-good-candidate-for-tms-therapy.php"
+        "url": "/who-is-a-good-candidate-for-tms-therapy"
     },
     {
         "id": 36,
@@ -357,7 +357,7 @@
         "readTime": "15 min read",
         "image": "images/blog/insurance-coverage-card.svg",
         "featured": false,
-        "url": "is-tms-therapy-covered-by-insurance.php"
+        "url": "/is-tms-therapy-covered-by-insurance"
     },
     {
         "id": 35,
@@ -369,7 +369,7 @@
         "readTime": "16 min read",
         "image": "/assets/images/img-10ee87c8d2d8.png",
         "featured": false,
-        "url": "can-you-get-disability-for-depression.php"
+        "url": "/can-you-get-disability-for-depression"
     },
     {
         "id": 34,
@@ -381,7 +381,7 @@
         "readTime": "15 min read",
         "image": "/assets/images/img-e38b35992ce9.png",
         "featured": false,
-        "url": "is-depression-a-disability.php"
+        "url": "/is-depression-a-disability"
     },
     {
         "id": 33,
@@ -393,7 +393,7 @@
         "readTime": "14 min read",
         "image": "images/blog/does-tms-work-anxiety-card.svg",
         "featured": false,
-        "url": "does-tms-therapy-work-for-anxiety.php"
+        "url": "/does-tms-therapy-work-for-anxiety"
     },
     {
         "id": 32,
@@ -405,7 +405,7 @@
         "readTime": "10 min read",
         "image": "/assets/images/img-4a604bf630c6.png",
         "featured": false,
-        "url": "how-to-avoid-stress-during-holidays.php"
+        "url": "/how-to-avoid-stress-during-holidays"
     },
     {
         "id": 31,
@@ -417,7 +417,7 @@
         "readTime": "12 min read",
         "image": "/assets/images/img-4d547f28c7e0.png",
         "featured": false,
-        "url": "how-does-adhd-treatment-work.php"
+        "url": "/how-does-adhd-treatment-work"
     },
     {
         "id": 7,
@@ -429,7 +429,7 @@
         "readTime": "13 min read",
         "image": "/assets/images/img-48f822a9b4fa.png",
         "featured": false,
-        "url": "tms-anxiety-veterans.php"
+        "url": "/tms-anxiety-veterans"
     },
     {
         "id": 6,
@@ -441,7 +441,7 @@
         "readTime": "14 min read",
         "image": "images/blog/understanding-ptsd-veterans-thumb.webp",
         "featured": false,
-        "url": "understanding-ptsd-veterans.php"
+        "url": "/understanding-ptsd-veterans"
     },
     {
         "id": 5,
@@ -453,7 +453,7 @@
         "readTime": "17 min read",
         "image": "/assets/images/img-70937b3cbb7f.png",
         "featured": false,
-        "url": "how-to-help-veterans-ptsd.php"
+        "url": "/how-to-help-veterans-ptsd"
     },
     {
         "id": 10,
@@ -465,7 +465,7 @@
         "readTime": "10 min read",
         "image": "/assets/images/img-295dc00c0c2f.png",
         "featured": false,
-        "url": "why-tms-requires-multiple-sessions.php"
+        "url": "/why-tms-requires-multiple-sessions"
     },
     {
         "id": 11,
@@ -477,7 +477,7 @@
         "readTime": "12 min read",
         "image": "/assets/images/img-bee8ae415c8f.png",
         "featured": false,
-        "url": "four-as-stress-management.php"
+        "url": "/four-as-stress-management"
     },
     {
         "id": 12,
@@ -489,7 +489,7 @@
         "readTime": "10 min read",
         "image": "/assets/images/img-9c72581f956c.png",
         "featured": false,
-        "url": "is-tms-therapy-permanent.php"
+        "url": "/is-tms-therapy-permanent"
     },
     {
         "id": 13,
@@ -501,7 +501,7 @@
         "readTime": "8 min read",
         "image": "/assets/images/img-bbfd41cb5565.png",
         "featured": false,
-        "url": "is-tms-therapy-legitimate.php"
+        "url": "/is-tms-therapy-legitimate"
     },
     {
         "id": 14,
@@ -513,7 +513,7 @@
         "readTime": "9 min read",
         "image": "/assets/images/img-5f2d44271549.png",
         "featured": false,
-        "url": "how-successful-is-tms-treatment.php"
+        "url": "/how-successful-is-tms-treatment"
     },
     {
         "id": 15,
@@ -525,7 +525,7 @@
         "readTime": "11 min read",
         "image": "/assets/images/img-5d843761216c.png",
         "featured": false,
-        "url": "screen-time-mental-health.php"
+        "url": "/screen-time-mental-health"
     },
     {
         "id": 17,
@@ -537,7 +537,7 @@
         "readTime": "13 min read",
         "image": "/assets/images/img-4a0a0258e707.png",
         "featured": false,
-        "url": "tech-mental-health-impact.php"
+        "url": "/tech-mental-health-impact"
     },
     {
         "id": 18,
@@ -549,7 +549,7 @@
         "readTime": "15 min read",
         "image": "/assets/images/img-bcde2b74767f.png",
         "featured": false,
-        "url": "mental-health-first-aid.php"
+        "url": "/mental-health-first-aid"
     },
     {
         "id": 26,
@@ -561,7 +561,7 @@
         "readTime": "13 min read",
         "image": "/assets/images/img-ad8e84594761.png",
         "featured": false,
-        "url": "social-media-mental-wellbeing.php"
+        "url": "/social-media-mental-wellbeing"
     },
     {
         "id": 30,
@@ -573,7 +573,7 @@
         "readTime": "14 min read",
         "image": "/assets/images/img-a63632252039.png",
         "featured": false,
-        "url": "tms-therapy-for-treatment-resistant-depression.php"
+        "url": "/tms-therapy-for-treatment-resistant-depression"
     },
     {
         "id": 58,
@@ -585,7 +585,7 @@
         "readTime": "10 min read",
         "image": "images/blog/can-tms-therapy-make-depression-worse-thumb.webp",
         "featured": false,
-        "url": "can-tms-therapy-make-depression-worse.php"
+        "url": "/can-tms-therapy-make-depression-worse"
     },
     {
         "id": 59,
@@ -597,7 +597,7 @@
         "readTime": "12 min read",
         "image": "images/blog/what-is-tms-therapy-used-for-thumb.webp",
         "featured": false,
-        "url": "what-is-tms-therapy-used-for.php"
+        "url": "/what-is-tms-therapy-used-for"
     },
     {
         "id": 60,
@@ -609,7 +609,7 @@
         "readTime": "12 min read",
         "image": "images/blog/what-are-the-treatments-for-anxiety-disorders-photo.png",
         "featured": false,
-        "url": "what-are-the-treatments-for-anxiety-disorders.php"
+        "url": "/what-are-the-treatments-for-anxiety-disorders"
     },
     {
         "id": 61,
@@ -621,6 +621,6 @@
         "readTime": "14 min read",
         "image": "images/blog/how-much-does-depression-treatment-cost-photo.jpg",
         "featured": false,
-        "url": "how-much-does-depression-treatment-cost.php"
+        "url": "/how-much-does-depression-treatment-cost"
     }
 ]

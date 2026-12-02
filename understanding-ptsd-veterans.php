@@ -258,7 +258,7 @@
       "dateModified": "2026-01-16",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/understanding-ptsd-veterans"
+        "@id": "https://www.karmatms.com/blog/understanding-ptsd-veterans"
       }
     }
     </script>
@@ -271,9 +271,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Understanding PTSD in Veterans</span>
             </nav>
@@ -306,7 +306,7 @@
                     A comprehensive guide to recognizing and treating PTSD in war veterans, including breakthrough TMS therapy
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -334,7 +334,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">FAQ</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -357,9 +357,9 @@
                         <strong>For many veterans, the battle doesn't end when they return home.</strong> The transition to civilian life is often accompanied by an invisible struggle—Post-Traumatic Stress Disorder (PTSD). It is a silent epidemic that affects relationships, employment, and overall quality of life. Understanding PTSD is not just about recognizing symptoms; it's about acknowledging the deep biological and psychological impact of trauma and finding a path forward.
                     </p>
                     <p class="mt-4 text-gray-700">
-                        Patients often experience co-occurring conditions like <a href="depression.php" class="text-primary hover:underline">severe depression</a> or <a href="anxiety.php" class="text-primary hover:underline">anxiety</a>, making diagnosis and treatment complex.
+                        Patients often experience co-occurring conditions like <a href="/depression" class="text-primary hover:underline">severe depression</a> or <a href="/anxiety" class="text-primary hover:underline">anxiety</a>, making diagnosis and treatment complex.
                     <p class="mt-4 text-gray-700">
-                        At <a href="palm-springs.php" class="text-primary hover:underline">Karma TMS</a>, we specialize in treating veterans. Led by Dr. Keerthy Sunder, our approach combines compassion with cutting-edge science to help veterans find relief when traditional therapies fall short.
+                        At <a href="/palm-springs" class="text-primary hover:underline">Karma TMS</a>, we specialize in treating veterans. Led by Dr. Keerthy Sunder, our approach combines compassion with cutting-edge science to help veterans find relief when traditional therapies fall short.
                     </p>
                 </div>
 
@@ -480,7 +480,7 @@
                 <section id="tms-solution" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">How TMS Therapy Works for PTSD</h2>
                     <p class="mb-6">
-                        <a href="tms-therapy.php" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a> is a revolutionary treatment that targets these exact brain regions. By using focused magnetic pulses, TMS works to:
+                        <a href="/tms-therapy" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a> is a revolutionary treatment that targets these exact brain regions. By using focused magnetic pulses, TMS works to:
                     </p>
                     <div class="bg-green-50 border border-green-100 rounded-xl p-8 mb-8">
                         <ul class="space-y-4">
@@ -516,7 +516,7 @@
                 <section id="benefits" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Why Veterans Choose Karma TMS</h2>
                     <p class="mb-6">
-                        For veterans who have tried therapy and medications without success (<a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">Treatment-Resistant Depression</a> or PTSD), TMS offers a new path.
+                        For veterans who have tried therapy and medications without success (<a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">Treatment-Resistant Depression</a> or PTSD), TMS offers a new path.
                     </p>
                     <div class="grid md:grid-cols-2 gap-4 mb-8">
                         <div class="bg-white p-4 rounded-lg border border-gray-200 shadow-sm">
@@ -554,7 +554,7 @@
                             </li>
                             <li class="flex items-start gap-3">
                                 <div class="mt-1 bg-amber-100 p-1 rounded-full text-amber-800"><i data-lucide="heart-handshake" class="w-4 h-4"></i></div>
-                                <span class="text-gray-800"><strong>Encourage Professional Help:</strong> Gently suggest exploring treatments like <a href="tms-therapy.php" class="text-amber-900 underline font-bold">TMS Therapy</a> if medications aren't working.</span>
+                                <span class="text-gray-800"><strong>Encourage Professional Help:</strong> Gently suggest exploring treatments like <a href="/tms-therapy" class="text-amber-900 underline font-bold">TMS Therapy</a> if medications aren't working.</span>
                             </li>
                         </ul>
                      </div>
@@ -578,7 +578,7 @@
                         PTSD is a heavy burden, but it is one you do not have to carry forever. TMS therapy represents hope—a chance to quiet the noise and find peace again.
                     </p>
                     <p class="text-gray-700 italic">
-                        If you or a loved one is a veteran struggling with PTSD, contact <a href="contact-us.php" class="text-primary hover:underline font-bold">Karma TMS</a> in Palm Springs today. We are here to serve you.
+                        If you or a loved one is a veteran struggling with PTSD, contact <a href="/contact-us" class="text-primary hover:underline font-bold">Karma TMS</a> in Palm Springs today. We are here to serve you.
                     </p>
                 </section>
 
@@ -593,7 +593,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy for veterans and treatment-resistant mental health conditions. With extensive experience in neuroscience and innovative treatment modalities, Dr. Sunder is dedicated to helping individuals overcome depression, anxiety, and PTSD through evidence-based, compassionate care.
@@ -686,7 +686,7 @@
                         You served us. Now let us serve you. Contact Karma TMS for a confidential consultation.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Free Consultation
                         </a>
                     </div>
@@ -702,10 +702,10 @@
                                 alt="Is TMS Therapy Permanent?" class="w-full h-48 object-cover object-left">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="is-tms-therapy-permanent.php" class="block text-black" style="color: black !important;">Is TMS Therapy Permanent?</a>
+                                    <a href="/is-tms-therapy-permanent" class="block text-black" style="color: black !important;">Is TMS Therapy Permanent?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Discover the long-term effectiveness of TMS and what to expect.</p>
-                                <a href="is-tms-therapy-permanent.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/is-tms-therapy-permanent" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -717,10 +717,10 @@
                                 alt="Insurance Coverage" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="is-tms-therapy-covered-by-insurance.php" class="block text-black" style="color: black !important;">Insurance Coverage for TMS</a>
+                                    <a href="/is-tms-therapy-covered-by-insurance" class="block text-black" style="color: black !important;">Insurance Coverage for TMS</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Learn about insurance eligibility, costs, and approvals.</p>
-                                <a href="is-tms-therapy-covered-by-insurance.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/is-tms-therapy-covered-by-insurance" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -732,10 +732,10 @@
                                 alt="Why TMS Requires Multiple Sessions" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="why-tms-requires-multiple-sessions.php" class="block text-black" style="color: black !important;">Why TMS Requires Multiple Sessions</a>
+                                    <a href="/why-tms-requires-multiple-sessions" class="block text-black" style="color: black !important;">Why TMS Requires Multiple Sessions</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Understand the protocol and why neuroplasticity takes time.</p>
-                                <a href="why-tms-requires-multiple-sessions.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

@@ -36,9 +36,9 @@
     {
       "@context": "https://schema.org",
       "@type": ["MedicalBusiness", "LocalBusiness"],
-      "@id": "https://www.karmatms.com/twentynine-palms.php#location",
+      "@id": "https://www.karmatms.com/twentynine-palms#location",
       "name": "Karma TMS PC – Twentynine Palms",
-      "url": "https://www.karmatms.com/twentynine-palms.php",
+      "url": "https://www.karmatms.com/twentynine-palms",
       "image": "/assets/images/img-342c2fa6ae0e.jpg",
       "description": "TMS therapy center in Twentynine Palms near MCAGCC. Specialized PTSD treatment for veterans and active military. Depression and anxiety care. Tricare and VA benefits accepted.",
       "telephone": "+17607605675",
@@ -151,7 +151,7 @@
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Twentynine Palms TMS", "item": "https://www.karmatms.com/twentynine-palms.php"}
+        {"@type": "ListItem", "position": 2, "name": "Twentynine Palms TMS", "item": "https://www.karmatms.com/twentynine-palms"}
       ]
     }
     </script>
@@ -182,10 +182,10 @@
                 Serving MCAGCC Marines, veterans, and High Desert families with FDA-cleared TMS therapy for PTSD, combat trauma, and treatment-resistant depression
             </p>
             <div class="flex flex-row flex-wrap gap-4">
-                <a href="contact-us.php" class="bm-hero-btn text-white" style="background-color: #9333ea;">
+                <a href="/contact-us" class="bm-hero-btn text-white" style="background-color: #9333ea;">
                     Schedule Consultation
                 </a>
-                <a href="tms-quiz.php"
+                <a href="/tms-quiz"
                     class="bm-outline-btn text-white border-white hover:bg-white hover:text-purple-600"
                     style="background-color: #1a1a1a;">
                     Take TMS Quiz
@@ -215,12 +215,12 @@
                         </p>
                         <p class="text-lg text-gray-700 mb-6">
                             Our team has specialized experience treating
-                            <a href="ptsd.php" class="text-purple-600" style="text-decoration: none;">PTSD</a>,
+                            <a href="/ptsd" class="text-purple-600" style="text-decoration: none;">PTSD</a>,
                             combat-related trauma,
-                            <a href="depression.php" class="text-purple-600"
+                            <a href="/depression" class="text-purple-600"
                                 style="text-decoration: none;">depression</a>,
                             and
-                            <a href="anxiety.php" class="text-purple-600" style="text-decoration: none;">anxiety</a>
+                            <a href="/anxiety" class="text-purple-600" style="text-decoration: none;">anxiety</a>
                             common among service members. We accept Tricare and work seamlessly with military insurance.
                         </p>
                         <div class="grid grid-cols-2 gap-4">
@@ -311,10 +311,10 @@
                     </div>
                 </div>
                 <div class="text-center mt-10 space-y-4">
-                    <a href="veterans.php" class="bm-hero-btn mr-4" style="background-color: #9333ea;">
+                    <a href="/veterans" class="bm-hero-btn mr-4" style="background-color: #9333ea;">
                         Veterans Services
                     </a>
-                    <a href="tms-therapy.php" class="bm-outline-btn">
+                    <a href="/tms-therapy" class="bm-outline-btn">
                         Learn About TMS
                     </a>
                 </div>
@@ -422,7 +422,7 @@
                         <div>
                             <h3 class="text-xl font-bold mb-2">Military-Focused Care</h3>
                             <p class="text-gray-700">
-                                Our team specializes in treating service members and <a href="veterans.php"
+                                Our team specializes in treating service members and <a href="/veterans"
                                     class="text-purple-600" style="text-decoration: none;">understands military
                                     culture</a> and the challenges of active duty life.
                             </p>
@@ -435,7 +435,7 @@
                         <div>
                             <h3 class="text-xl font-bold mb-2">Tricare Experts</h3>
                             <p class="text-gray-700">
-                                We handle all <a href="insurance-pricing.php" class="text-purple-600"
+                                We handle all <a href="/insurance-pricing" class="text-purple-600"
                                     style="text-decoration: none;">Tricare authorization and paperwork</a> to make your
                                 care seamless and stress-free.
                             </p>
@@ -589,7 +589,7 @@
                             <div>
                                 <p class="text-xs font-semibold uppercase tracking-wide" style="color: #6b7280;">Content Accuracy</p>
                                 <p class="text-sm font-medium" style="color: #4c1d95;">
-                                    Medically Reviewed by <a href="team.php" class="underline" style="color: #4c1d95;">Dr. Keerthy Sunder</a> — Board-Certified Psychiatrist, Karma TMS PC
+                                    Medically Reviewed by <a href="/team" class="underline" style="color: #4c1d95;">Dr. Keerthy Sunder</a> — Board-Certified Psychiatrist, Karma TMS PC
                                 </p>
                             </div>
                         </div>
@@ -760,7 +760,7 @@
                 </div>
 
                 <div class="text-center mt-8">
-                    <a href="faqs.php" class="bm-outline-btn">View All FAQs</a>
+                    <a href="/faqs" class="bm-outline-btn">View All FAQs</a>
                 </div>
             </div>
         </div>
@@ -877,7 +877,7 @@
             </div>
             
             <div class="text-center mt-12 fade-in-up">
-                <a href="testimonials.php" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
+                <a href="/testimonials" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
                     View All Testimonials
                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </a>
@@ -897,10 +897,10 @@
                 anxiety, we're here to help. Schedule your consultation today.
             </p>
             <div class="flex flex-row flex-wrap gap-4 justify-center">
-                <a href="contact-us.php" class="bm-hero-btn text-white" style="background-color: #9333ea;">
+                <a href="/contact-us" class="bm-hero-btn text-white" style="background-color: #9333ea;">
                     Contact Us Today
                 </a>
-                <a href="tms-quiz.php"
+                <a href="/tms-quiz"
                     class="bm-outline-btn text-white border-white hover:bg-white hover:text-purple-600"
                     style="background-color: #1a1a1a;">
                     Take TMS Quiz

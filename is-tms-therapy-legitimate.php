@@ -255,7 +255,7 @@
       "dateModified": "2025-05-05",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/is-tms-therapy-legitimate"
+        "@id": "https://www.karmatms.com/blog/is-tms-therapy-legitimate"
       }
     }
     </script>
@@ -268,9 +268,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Is TMS Therapy Legitimate?</span>
             </nav>
@@ -303,7 +303,7 @@
                     Learn about the scientific evidence and FDA approval behind TMS therapy, and discover why it has become a trusted treatment.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Consultation
                     </a>
                 </div>
@@ -347,7 +347,7 @@
                                 </button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -365,10 +365,10 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        In an era of emerging wellness trends and alternative therapies, it is only natural to ask: <strong>"Is TMS therapy legitimate?"</strong> When looking for <a href="depression.php" class="text-primary hover:underline">effective treatment options for depression</a>—especially when medications haven't worked—you need assurance that the solution is backed by science, not just hype.
+                        In an era of emerging wellness trends and alternative therapies, it is only natural to ask: <strong>"Is TMS therapy legitimate?"</strong> When looking for <a href="/depression" class="text-primary hover:underline">effective treatment options for depression</a>—especially when medications haven't worked—you need assurance that the solution is backed by science, not just hype.
                     </p>
                     <p class="text-xl leading-relaxed text-gray-700">
-                        The answer is unequivocal: <strong>Yes, TMS (Transcranial Magnetic Stimulation) is a legitimate, FDA-approved medical treatment.</strong> It is widely recognized by the medical community, major insurance providers, and global health organizations as a standard-of-care for <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">treatment-resistant depression</a>.
+                        The answer is unequivocal: <strong>Yes, TMS (Transcranial Magnetic Stimulation) is a legitimate, FDA-approved medical treatment.</strong> It is widely recognized by the medical community, major insurance providers, and global health organizations as a standard-of-care for <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant depression</a>.
                     </p>
                 </div>
 
@@ -383,7 +383,7 @@
                     <div class="grid md:grid-cols-2 gap-6 mb-8">
                         <div class="bg-white border text-card-foreground shadow-sm rounded-xl p-6">
                             <h4 class="font-bold text-gray-900 mb-2 text-lg">2008 Approval</h4>
-                            <p class="text-sm text-gray-600">The FDA granted its first clearance for TMS therapy for the treatment of <a href="depression.php" class="text-primary hover:underline">Major Depressive Disorder (MDD)</a> in adult patients who have failed to achieve satisfactory improvement from prior antidepressant medication.</p>
+                            <p class="text-sm text-gray-600">The FDA granted its first clearance for TMS therapy for the treatment of <a href="/depression" class="text-primary hover:underline">Major Depressive Disorder (MDD)</a> in adult patients who have failed to achieve satisfactory improvement from prior antidepressant medication.</p>
                         </div>
                         <div class="bg-white border text-card-foreground shadow-sm rounded-xl p-6">
                             <h4 class="font-bold text-gray-900 mb-2 text-lg">2013 Expansion</h4>
@@ -530,7 +530,7 @@
                         The question "Is TMS therapy legitimate?" has been answered by decades of research, FDA clearances, and thousands of patient success stories. It is a vital tool in modern psychiatry, offering hope to those who have been left behind by traditional treatments.
                     </p>
                     <p class="text-gray-700 leading-relaxed">
-                        If you are struggling with depression and looking for a proven, evidence-based solution, <strong><a href="contact-us.php" class="text-primary hover:underline">contact Karma TMS today</a></strong>. Our expert team represents the gold standard in delivering legitimate, compassionate, and effective mental health care in Palm Springs.
+                        If you are struggling with depression and looking for a proven, evidence-based solution, <strong><a href="/contact-us" class="text-primary hover:underline">contact Karma TMS today</a></strong>. Our expert team represents the gold standard in delivering legitimate, compassionate, and effective mental health care in Palm Springs.
                     </p>
                 </section>
 
@@ -545,7 +545,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-lg md:text-xl font-bold mb-1" style="color: #572670;">Medical Director</h4>
-                        <h3 class="text-xl md:text-2xl font-bold text-gray-900 mb-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-xl md:text-2xl font-bold text-gray-900 mb-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-sm">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-sm md:text-base">
                             Dr. Keerthy Sunder oversees all TMS treatments at KarmaTMS. He is dedicated to providing legitimate, evidence-based care to the Palm Springs community.
@@ -569,7 +569,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    Yes, TMS therapy is FDA-approved. It was deemed safe and effective for the treatment of Major Depressive Disorder (MDD) in 2008. Since then, the FDA has also cleared TMS for treating <a href="ocd.php" class="text-primary hover:underline">Obsessive-Compulsive Disorder (OCD)</a>, smoking cessation, and <a href="anxiety.php" class="text-primary hover:underline">anxiety</a> symptoms associated with depression.
+                                    Yes, TMS therapy is FDA-approved. It was deemed safe and effective for the treatment of Major Depressive Disorder (MDD) in 2008. Since then, the FDA has also cleared TMS for treating <a href="/ocd" class="text-primary hover:underline">Obsessive-Compulsive Disorder (OCD)</a>, smoking cessation, and <a href="/anxiety" class="text-primary hover:underline">anxiety</a> symptoms associated with depression.
                                 </div>
                             </div>
                         </div>
@@ -651,7 +651,7 @@
                         Schedule a free consultation to discuss if FDA-approved TMS therapy is right for you.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Consultation
                         </a>
                     </div>
@@ -667,10 +667,10 @@
                                 alt="Is TMS Therapy Permanent?" class="w-full h-48 object-cover object-left">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="is-tms-therapy-permanent.php" class="block text-gray-900">Is TMS Therapy Permanent?</a>
+                                    <a href="/is-tms-therapy-permanent" class="block text-gray-900">Is TMS Therapy Permanent?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Discover the long-term effectiveness of TMS and what to expect.</p>
-                                <a href="is-tms-therapy-permanent.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/is-tms-therapy-permanent" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -682,10 +682,10 @@
                                 alt="How Successful is TMS Treatment?" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="how-successful-is-tms-treatment.php" class="block text-gray-900">How Successful is TMS Treatment?</a>
+                                    <a href="/how-successful-is-tms-treatment" class="block text-gray-900">How Successful is TMS Treatment?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Dive deeper into the clinical outcomes and success rates of TMS.</p>
-                                <a href="how-successful-is-tms-treatment.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/how-successful-is-tms-treatment" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -697,10 +697,10 @@
                                 alt="Why TMS Requires Multiple Sessions" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="why-tms-requires-multiple-sessions.php" class="block text-gray-900">Why TMS Requires Multiple Sessions</a>
+                                    <a href="/why-tms-requires-multiple-sessions" class="block text-gray-900">Why TMS Requires Multiple Sessions</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Understand the protocol and why neuroplasticity takes time.</p>
-                                <a href="why-tms-requires-multiple-sessions.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

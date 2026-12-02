@@ -1320,7 +1320,7 @@ function initBlogPage() {
         readTime: "10 min read",
         image: "images/blog/is-ptsd-considered-a-disability-thumb.jpg",
         featured: false,
-        url: "is-ptsd-considered-a-disability.php",
+        url: "/is-ptsd-considered-a-disability",
       },
       {
         id: 67,
@@ -1333,7 +1333,7 @@ function initBlogPage() {
         readTime: "10 min read",
         image: "images/blog/does-iehp-cover-tms-therapy-thumb.jpg",
         featured: false,
-        url: "does-iehp-cover-tms-therapy.php",
+        url: "/does-iehp-cover-tms-therapy",
       },
       {
         id: 66,
@@ -1346,7 +1346,7 @@ function initBlogPage() {
         readTime: "11 min read",
         image: "images/blog/does-ptsd-cause-memory-loss-thumb.jpg",
         featured: false,
-        url: "does-ptsd-cause-memory-loss.php",
+        url: "/does-ptsd-cause-memory-loss",
       },
       {
         id: 65,
@@ -1359,7 +1359,7 @@ function initBlogPage() {
         readTime: "11 min read",
         image: "images/blog/how-safe-is-tms-for-depression-treatment-thumb.jpg",
         featured: false,
-        url: "how-safe-is-tms-for-depression-treatment.php",
+        url: "/how-safe-is-tms-for-depression-treatment",
       },
       {
         id: 64,
@@ -1372,7 +1372,7 @@ function initBlogPage() {
         readTime: "10 min read",
         image: "images/blog/how-long-does-tms-therapy-last-thumb.jpg",
         featured: false,
-        url: "how-long-does-tms-therapy-last.php",
+        url: "/how-long-does-tms-therapy-last",
       },
       {
         id: 63,
@@ -1385,7 +1385,7 @@ function initBlogPage() {
         readTime: "10 min read",
         image: "images/blog/classical-indian-music-and-the-brain-hero.jpg",
         featured: true,
-        url: "classical-indian-music-and-the-brain.php",
+        url: "/classical-indian-music-and-the-brain",
       },
       {
         id: 62,
@@ -1398,7 +1398,7 @@ function initBlogPage() {
         readTime: "11 min read",
         image: "images/blog/which-is-worse-bipolar-1-or-bipolar-2-thumb.jpg",
         featured: false,
-        url: "which-is-worse-bipolar-1-or-bipolar-2.php",
+        url: "/which-is-worse-bipolar-1-or-bipolar-2",
       },
       {
         id: 61,
@@ -1410,7 +1410,7 @@ function initBlogPage() {
         readTime: "6 min read",
         image: "images/f30da5d6-629d-4d49-9453-c9de8f87edb6.jpeg",
         featured: false,
-        url: "cultural-collaboration-event.php",
+        url: "/cultural-collaboration-event",
       },
       {
         id: 57,
@@ -1423,7 +1423,7 @@ function initBlogPage() {
         readTime: "9 min read",
         image: "images/blog/tms-therapy-pros-and-cons-thumb.webp",
         featured: false,
-        url: "tms-therapy-pros-and-cons.php",
+        url: "/tms-therapy-pros-and-cons",
       },
       {
         id: 56,
@@ -1436,7 +1436,7 @@ function initBlogPage() {
         readTime: "8 min read",
         image: "images/blog/tms-therapy-contraindications-thumb.webp",
         featured: false,
-        url: "tms-therapy-contraindications.php",
+        url: "/tms-therapy-contraindications",
       },
       {
         id: 55,
@@ -1449,7 +1449,7 @@ function initBlogPage() {
         readTime: "12 min read",
         image: "images/blog/do-psychiatrists-do-therapy-thumb.webp",
         featured: false,
-        url: "do-psychiatrists-do-therapy.php",
+        url: "/do-psychiatrists-do-therapy",
       },
       {
         id: 52,
@@ -1463,7 +1463,7 @@ function initBlogPage() {
         readTime: "11 min read",
         image: "images/blog/why-tms-works-when-antidepressants-dont-banner.png",
         featured: false,
-        url: "why-tms-works-when-antidepressants-dont.php",
+        url: "/why-tms-works-when-antidepressants-dont",
       },
       {
         id: 51,
@@ -1477,7 +1477,7 @@ function initBlogPage() {
         readTime: "10 min read",
         image: "images/blog/your-brain-on-tms-banner.png",
         featured: false,
-        url: "your-brain-on-tms.php",
+        url: "/your-brain-on-tms",
       },
       {
         id: 50,
@@ -1490,7 +1490,7 @@ function initBlogPage() {
         readTime: "12 min read",
         image: "images/blog/does tricare cover tms therapy--.png",
         featured: true,
-        url: "does-tricare-cover-tms-therapy.php",
+        url: "/does-tricare-cover-tms-therapy",
       },
       {
         id: 49,
@@ -1503,7 +1503,7 @@ function initBlogPage() {
         readTime: "15 min read",
         image: "images/blog/Is OCD a Disability.png",
         featured: false,
-        url: "is-ocd-a-disability.php",
+        url: "/is-ocd-a-disability",
       },
       {
         id: 53,
@@ -1516,7 +1516,7 @@ function initBlogPage() {
         readTime: "8 min read",
         image: "images/blog/mental-health-awareness-month-thumb.webp",
         featured: false,
-        url: "mental-health-awareness-month.php",
+        url: "/mental-health-awareness-month",
       },
       {
         id: 54,
@@ -1529,7 +1529,7 @@ function initBlogPage() {
         readTime: "9 min read",
         image: "images/blog/is-tms-shock-therapy-banner.png",
         featured: false,
-        url: "is-tms-shock-therapy.php",
+        url: "/is-tms-shock-therapy",
       },
       {
         id: 149,
@@ -1542,7 +1542,7 @@ function initBlogPage() {
         readTime: "8 min read",
         image: "images/blog/How Much Does TMS Therapy Cost in the US.png",
         featured: false,
-        url: "how-much-does-tms-therapy-cost-in-the-us.php",
+        url: "/how-much-does-tms-therapy-cost-in-the-us",
       },
       {
         id: 48,
@@ -1555,7 +1555,7 @@ function initBlogPage() {
         readTime: "10 min read",
         image: "images/blog/When Anxiety Becomes a Disorder.png",
         featured: true,
-        url: "when-anxiety-becomes-a-disorder.php",
+        url: "/when-anxiety-becomes-a-disorder",
       },
       {
         id: 47,
@@ -1569,7 +1569,7 @@ function initBlogPage() {
         image:
           "images/blog/Depression vs Burnout How to Tell the Difference.png",
         featured: false,
-        url: "depression-vs-burnout.php",
+        url: "/depression-vs-burnout",
       },
       {
         id: 46,
@@ -1582,7 +1582,7 @@ function initBlogPage() {
         readTime: "10 min read",
         image: "images/blog/Karma blog 2.png",
         featured: false,
-        url: "signs-your-depression-needs-professional-treatment.php",
+        url: "/signs-your-depression-needs-professional-treatment",
       },
       {
         id: 45,
@@ -1595,7 +1595,7 @@ function initBlogPage() {
         readTime: "9 min read",
         image: "images/blog/KARMA TMS_Blog 1.png",
         featured: false,
-        url: "how-long-does-tms-take-to-work-for-depression.php",
+        url: "/how-long-does-tms-take-to-work-for-depression",
       },
       {
         id: 44,
@@ -1609,7 +1609,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-4edeb8afa4c5.png",
         featured: false,
-        url: "does-medicaid-cover-tms-therapy.php",
+        url: "/does-medicaid-cover-tms-therapy",
       },
       {
         id: 43,
@@ -1623,7 +1623,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-ad8138d19d0e.png",
         featured: false,
-        url: "what-are-the-first-signs-of-schizophrenia.php",
+        url: "/what-are-the-first-signs-of-schizophrenia",
       },
       {
         id: 42,
@@ -1637,7 +1637,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-97a24a70989e.png",
         featured: false,
-        url: "is-tms-therapy-worth-it.php",
+        url: "/is-tms-therapy-worth-it",
       },
       {
         id: 41,
@@ -1652,7 +1652,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-cbff17e75158.jpg",
         featured: false,
-        url: "what-is-prtms.php",
+        url: "/what-is-prtms",
       },
       {
         id: 40,
@@ -1667,7 +1667,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-47a17a2656ac.png",
         featured: false,
-        url: "is-tms-therapy-safe.php",
+        url: "/is-tms-therapy-safe",
       },
       {
         id: 39,
@@ -1681,7 +1681,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-95afa2479a54.png",
         featured: false,
-        url: "top-tms-clinics-palm-springs.php",
+        url: "/top-tms-clinics-palm-springs",
       },
       {
         id: 38,
@@ -1696,7 +1696,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-50f1920d630a.png",
         featured: false,
-        url: "is-tms-a-hoax.php",
+        url: "/is-tms-a-hoax",
       },
       {
         id: 37,
@@ -1710,7 +1710,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-858747b3a953.png",
         featured: false,
-        url: "who-is-a-good-candidate-for-tms-therapy.php",
+        url: "/who-is-a-good-candidate-for-tms-therapy",
       },
       {
         id: 36,
@@ -1723,7 +1723,7 @@ function initBlogPage() {
         readTime: "15 min read",
         image: "images/blog/insurance-coverage-card.svg",
         featured: false,
-        url: "is-tms-therapy-covered-by-insurance.php",
+        url: "/is-tms-therapy-covered-by-insurance",
       },
       {
         id: 35,
@@ -1738,7 +1738,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-10ee87c8d2d8.png",
         featured: false,
-        url: "can-you-get-disability-for-depression.php",
+        url: "/can-you-get-disability-for-depression",
       },
       {
         id: 34,
@@ -1753,7 +1753,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-e38b35992ce9.png",
         featured: false,
-        url: "is-depression-a-disability.php",
+        url: "/is-depression-a-disability",
       },
       {
         id: 33,
@@ -1766,7 +1766,7 @@ function initBlogPage() {
         readTime: "14 min read",
         image: "images/blog/does-tms-work-anxiety-card.svg",
         featured: false,
-        url: "does-tms-therapy-work-for-anxiety.php",
+        url: "/does-tms-therapy-work-for-anxiety",
       },
       {
         id: 32,
@@ -1780,7 +1780,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-4a604bf630c6.png",
         featured: false,
-        url: "how-to-avoid-stress-during-holidays.php",
+        url: "/how-to-avoid-stress-during-holidays",
       },
       {
         id: 31,
@@ -1794,7 +1794,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-4d547f28c7e0.png",
         featured: false,
-        url: "how-does-adhd-treatment-work.php",
+        url: "/how-does-adhd-treatment-work",
       },
       {
         id: 30,
@@ -1808,7 +1808,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-a63632252039.png",
         featured: false,
-        url: "tms-therapy-for-treatment-resistant-depression.php",
+        url: "/tms-therapy-for-treatment-resistant-depression",
       },
       {
         id: 26,
@@ -1822,7 +1822,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-ad8e84594761.png",
         featured: false,
-        url: "social-media-mental-wellbeing.php",
+        url: "/social-media-mental-wellbeing",
       },
       {
         id: 5,
@@ -1836,7 +1836,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-70937b3cbb7f.png",
         featured: false,
-        url: "how-to-help-veterans-ptsd.php",
+        url: "/how-to-help-veterans-ptsd",
       },
       {
         id: 6,
@@ -1851,7 +1851,7 @@ function initBlogPage() {
         image:
           "images/blog/understanding-ptsd-veterans-thumb.webp",
         featured: false,
-        url: "understanding-ptsd-veterans.php",
+        url: "/understanding-ptsd-veterans",
       },
       {
         id: 7,
@@ -1866,7 +1866,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-48f822a9b4fa.png",
         featured: false,
-        url: "tms-anxiety-veterans.php",
+        url: "/tms-anxiety-veterans",
       },
       {
         id: 10,
@@ -1880,7 +1880,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-295dc00c0c2f.png",
         featured: false,
-        url: "why-tms-requires-multiple-sessions.php",
+        url: "/why-tms-requires-multiple-sessions",
       },
       {
         id: 11,
@@ -1894,7 +1894,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-bee8ae415c8f.png",
         featured: false,
-        url: "four-as-stress-management.php",
+        url: "/four-as-stress-management",
       },
       {
         id: 12,
@@ -1908,7 +1908,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-9c72581f956c.png",
         featured: false,
-        url: "is-tms-therapy-permanent.php",
+        url: "/is-tms-therapy-permanent",
       },
       {
         id: 13,
@@ -1922,7 +1922,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-bbfd41cb5565.png",
         featured: false,
-        url: "is-tms-therapy-legitimate.php",
+        url: "/is-tms-therapy-legitimate",
       },
       {
         id: 14,
@@ -1936,7 +1936,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-5f2d44271549.png",
         featured: false,
-        url: "how-successful-is-tms-treatment.php",
+        url: "/how-successful-is-tms-treatment",
       },
       {
         id: 15,
@@ -1950,7 +1950,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-5d843761216c.png",
         featured: false,
-        url: "screen-time-mental-health.php",
+        url: "/screen-time-mental-health",
       },
       {
         id: 17,
@@ -1965,7 +1965,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-4a0a0258e707.png",
         featured: false,
-        url: "tech-mental-health-impact.php",
+        url: "/tech-mental-health-impact",
       },
       {
         id: 18,
@@ -1979,7 +1979,7 @@ function initBlogPage() {
         image:
           "/assets/images/img-bcde2b74767f.png",
         featured: false,
-        url: "mental-health-first-aid.php",
+        url: "/mental-health-first-aid",
       },
       {
         id: 58,
@@ -1992,7 +1992,7 @@ function initBlogPage() {
         readTime: "10 min read",
         image: "images/blog/can-tms-therapy-make-depression-worse-thumb.webp",
         featured: false,
-        url: "can-tms-therapy-make-depression-worse.php",
+        url: "/can-tms-therapy-make-depression-worse",
       },
       {
         id: 59,
@@ -2005,7 +2005,7 @@ function initBlogPage() {
         readTime: "12 min read",
         image: "images/blog/what-is-tms-therapy-used-for-thumb.webp",
         featured: false,
-        url: "what-is-tms-therapy-used-for.php",
+        url: "/what-is-tms-therapy-used-for",
       },
       {
         id: 60,
@@ -2018,7 +2018,7 @@ function initBlogPage() {
         readTime: "12 min read",
         image: "images/blog/what-are-the-treatments-for-anxiety-disorders-photo.png",
         featured: false,
-        url: "what-are-the-treatments-for-anxiety-disorders.php",
+        url: "/what-are-the-treatments-for-anxiety-disorders",
       },
       {
         id: 61,
@@ -2031,7 +2031,7 @@ function initBlogPage() {
         readTime: "14 min read",
         image: "images/blog/how-much-does-depression-treatment-cost-photo.jpg",
         featured: false,
-        url: "how-much-does-depression-treatment-cost.php",
+        url: "/how-much-does-depression-treatment-cost",
       },
     ];
 

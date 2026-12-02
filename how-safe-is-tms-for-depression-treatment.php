@@ -25,7 +25,7 @@
       "@type": "BlogPosting",
       "headline": "How Safe Is TMS for Depression Treatment? Risks & Benefits",
       "description": "Learn how safe TMS therapy is for depression, including its benefits, side effects, and potential risks. Discover what to expect at Karma TMS.",
-      "image": "https://karmatms.com/images/blog/how-safe-is-tms-for-depression-treatment-thumb.jpg",
+      "image": "https://www.karmatms.com/images/blog/how-safe-is-tms-for-depression-treatment-thumb.jpg",
       "author": {
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
@@ -40,14 +40,14 @@
         "name": "Karma TMS",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://karmatms.com/assets/images/img-135947b0fa55.png"
+          "url": "https://www.karmatms.com/assets/images/img-135947b0fa55.png"
         }
       },
       "datePublished": "2026-10-13",
       "dateModified": "2026-10-13",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/how-safe-is-tms-for-depression-treatment.php"
+        "@id": "https://www.karmatms.com/how-safe-is-tms-for-depression-treatment"
       }
     }
     </script>
@@ -190,9 +190,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">How Safe Is TMS for Depression Treatment?</span>
             </nav>
@@ -225,7 +225,7 @@
                     Learn how safe TMS therapy is for depression, including its benefits, side effects, and potential risks. Discover what to expect at Karma TMS.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -255,7 +255,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">Frequently Asked Questions</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -274,13 +274,13 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        When people search for alternatives to psychiatric medications, one central question naturally arises: <strong>how safe is TMS for depression treatment?</strong> For individuals living with major depressive disorder (MDD) or <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">treatment-resistant depression</a>, finding a therapy that delivers substantial clinical relief without debilitating side effects can be life-changing. 
+                        When people search for alternatives to psychiatric medications, one central question naturally arises: <strong>how safe is TMS for depression treatment?</strong> For individuals living with major depressive disorder (MDD) or <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant depression</a>, finding a therapy that delivers substantial clinical relief without debilitating side effects can be life-changing. 
                     </p>
                     <p class="text-gray-700">
-                        Transcranial Magnetic Stimulation (TMS) is an FDA-cleared, non-invasive therapy that uses gentle magnetic pulses to stimulate underactive brain networks responsible for mood regulation. Unlike traditional antidepressants, which must circulate through your entire bloodstream and affect multiple organ systems, <a href="tms-therapy.php" class="text-primary hover:underline">TMS therapy</a> acts locally on the brain. As a result, it carries none of the systemic side effects that lead so many patients to discontinue medications—such as chronic weight gain, sexual dysfunction, chronic fatigue, nausea, or emotional blunting.
+                        Transcranial Magnetic Stimulation (TMS) is an FDA-cleared, non-invasive therapy that uses gentle magnetic pulses to stimulate underactive brain networks responsible for mood regulation. Unlike traditional antidepressants, which must circulate through your entire bloodstream and affect multiple organ systems, <a href="/tms-therapy" class="text-primary hover:underline">TMS therapy</a> acts locally on the brain. As a result, it carries none of the systemic side effects that lead so many patients to discontinue medications—such as chronic weight gain, sexual dysfunction, chronic fatigue, nausea, or emotional blunting.
                     </p>
                     <p class="text-gray-700">
-                        In this comprehensive, physician-guided review from <a href="about.php" class="text-primary hover:underline">Dr. Keerthy Sunder</a> and the psychiatric team at <a href="index.php" class="text-primary hover:underline">Karma TMS</a> in Palm Springs, we examine the clinical safety profile of TMS therapy, analyze peer-reviewed risk data, compare its tolerability against oral antidepressants, and highlight the protocols that ensure patient safety every day across the Coachella Valley.
+                        In this comprehensive, physician-guided review from <a href="/about" class="text-primary hover:underline">Dr. Keerthy Sunder</a> and the psychiatric team at <a href="/" class="text-primary hover:underline">Karma TMS</a> in Palm Springs, we examine the clinical safety profile of TMS therapy, analyze peer-reviewed risk data, compare its tolerability against oral antidepressants, and highlight the protocols that ensure patient safety every day across the Coachella Valley.
                     </p>
                 </div>
 
@@ -326,7 +326,7 @@
                         To truly understand <strong>how safe is TMS for depression treatment</strong>, one must first understand how the technology works. Transcranial Magnetic Stimulation operates using Faraday’s principle of electromagnetic induction—the same basic physical principle behind MRI scans. A specialized treatment coil is positioned gently over the patient's scalp, delivering highly focused, repetitive magnetic pulses into the left <strong>dorsolateral prefrontal cortex (DLPFC)</strong>.
                     </p>
                     <p class="mb-6">
-                        In people suffering from clinical <a href="depression.php" class="text-primary hover:underline">depression</a>, neural activity and glucose metabolism in the DLPFC and connected limbic circuits are noticeably diminished. TMS gently stimulates these hypometabolic neurons, promoting the release of key neurotransmitters (serotonin, dopamine, and norepinephrine) and triggering long-term potentiation (LTP). This biological process fosters <em>neuroplasticity</em>, enabling the brain to rebuild healthy neural networks over a standard 4 to 7-week treatment course. For a deeper look at timeline expectations, explore our article on <a href="how-long-does-tms-therapy-last.php" class="text-primary hover:underline">how long TMS therapy lasts</a>.
+                        In people suffering from clinical <a href="/depression" class="text-primary hover:underline">depression</a>, neural activity and glucose metabolism in the DLPFC and connected limbic circuits are noticeably diminished. TMS gently stimulates these hypometabolic neurons, promoting the release of key neurotransmitters (serotonin, dopamine, and norepinephrine) and triggering long-term potentiation (LTP). This biological process fosters <em>neuroplasticity</em>, enabling the brain to rebuild healthy neural networks over a standard 4 to 7-week treatment course. For a deeper look at timeline expectations, explore our article on <a href="/how-long-does-tms-therapy-last" class="text-primary hover:underline">how long TMS therapy lasts</a>.
                     </p>
                     <p class="mb-6">
                         Crucially, according to documentation archived on <a href="https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Wikipedia's Transcranial Magnetic Stimulation clinical repository</a>, the magnetic pulses only penetrate approximately 1.5 to 2.5 centimeters into cortical tissue. The energy is localized and does not radiate through the rest of the body, internal organs, or systemic circulation. This local mechanism explains why TMS avoids virtually all the whole-body toxicity associated with long-term psychotropic medications.
@@ -404,7 +404,7 @@
                     </div>
 
                     <p class="mb-6">
-                        Importantly, patient dropout rates in TMS clinical trials due to adverse events are remarkably low—typically under <strong>3% to 5%</strong>, compared to over <strong>20% to 35%</strong> in clinical trials for oral antidepressant medications. For a detailed discussion on what patients experience during mood fluctuations, read our article on <a href="can-tms-therapy-make-depression-worse.php" class="text-primary hover:underline">whether TMS therapy can temporarily make depression worse</a>.
+                        Importantly, patient dropout rates in TMS clinical trials due to adverse events are remarkably low—typically under <strong>3% to 5%</strong>, compared to over <strong>20% to 35%</strong> in clinical trials for oral antidepressant medications. For a detailed discussion on what patients experience during mood fluctuations, read our article on <a href="/can-tms-therapy-make-depression-worse" class="text-primary hover:underline">whether TMS therapy can temporarily make depression worse</a>.
                     </p>
                 </section>
 
@@ -440,7 +440,7 @@
                         </li>
                         <li>
                             <strong>Myth 3: "TMS uses dangerous electrical shock."</strong><br>
-                            <span class="text-gray-600"><strong>The Clinical Fact:</strong> TMS uses magnetic fields, not electrical shocks. No current passes through the skin or scalp. To learn more about this distinction, explore our guide on <a href="is-tms-shock-therapy.php" class="text-primary hover:underline">is TMS shock therapy? The truth about TMS vs. ECT</a>.</span>
+                            <span class="text-gray-600"><strong>The Clinical Fact:</strong> TMS uses magnetic fields, not electrical shocks. No current passes through the skin or scalp. To learn more about this distinction, explore our guide on <a href="/is-tms-shock-therapy" class="text-primary hover:underline">is TMS shock therapy? The truth about TMS vs. ECT</a>.</span>
                         </li>
                     </ul>
                 </section>
@@ -456,7 +456,7 @@
                             </p>
                         </div>
                         <div class="flex-shrink-0">
-                            <a href="contact-us.php" class="btn font-bold px-6 py-3 shadow-md transition-all inline-block" style="background-color: #ffffff !important; color: #572670 !important; border-radius: 0.5rem; text-decoration: none;">
+                            <a href="/contact-us" class="btn font-bold px-6 py-3 shadow-md transition-all inline-block" style="background-color: #ffffff !important; color: #572670 !important; border-radius: 0.5rem; text-decoration: none;">
                                 Book Free Consultation
                             </a>
                         </div>
@@ -524,7 +524,7 @@
                     </div>
 
                     <p class="mb-6">
-                        For an in-depth clinical analysis of why TMS succeeds when pharmaceuticals fail, see our guide on <a href="why-tms-works-when-antidepressants-dont.php" class="text-primary hover:underline">the reason TMS works when antidepressants don't</a>, as well as our balanced overview of <a href="tms-therapy-pros-and-cons.php" class="text-primary hover:underline">TMS therapy pros and cons</a>.
+                        For an in-depth clinical analysis of why TMS succeeds when pharmaceuticals fail, see our guide on <a href="/why-tms-works-when-antidepressants-dont" class="text-primary hover:underline">the reason TMS works when antidepressants don't</a>, as well as our balanced overview of <a href="/tms-therapy-pros-and-cons" class="text-primary hover:underline">TMS therapy pros and cons</a>.
                     </p>
                 </section>
 
@@ -566,7 +566,7 @@
                     </ul>
 
                     <p class="mb-6">
-                        For an extensive medical list of exclusionary criteria, read our dedicated clinical guide on <a href="tms-therapy-contraindications.php" class="text-primary hover:underline">TMS therapy contraindications: who should avoid TMS</a> and <a href="who-is-a-good-candidate-for-tms-therapy.php" class="text-primary hover:underline">who is a good candidate for TMS therapy</a>.
+                        For an extensive medical list of exclusionary criteria, read our dedicated clinical guide on <a href="/tms-therapy-contraindications" class="text-primary hover:underline">TMS therapy contraindications: who should avoid TMS</a> and <a href="/who-is-a-good-candidate-for-tms-therapy" class="text-primary hover:underline">who is a good candidate for TMS therapy</a>.
                     </p>
                 </section>
 
@@ -574,7 +574,7 @@
                 <section id="safety-protocols" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Clinical Safety Protocols: How Patient Safety Is Ensured During Treatment</h2>
                     <p class="mb-6">
-                        At Karma TMS, patient safety and clinical excellence are our highest priorities. Led by <a href="about.php" class="text-primary hover:underline">Dr. Keerthy Sunder</a>, a dual board-certified psychiatrist with extensive neuroscience expertise, our clinics in <a href="palm-springs.php" class="text-primary hover:underline">Palm Springs</a> and serving <a href="rancho-mirage.php" class="text-primary hover:underline">Rancho Mirage</a> and <a href="tms-therapy-palm-desert.php" class="text-primary hover:underline">Palm Desert</a> uphold rigorous medical protocols at every stage of care:
+                        At Karma TMS, patient safety and clinical excellence are our highest priorities. Led by <a href="/about" class="text-primary hover:underline">Dr. Keerthy Sunder</a>, a dual board-certified psychiatrist with extensive neuroscience expertise, our clinics in <a href="/palm-springs" class="text-primary hover:underline">Palm Springs</a> and serving <a href="/rancho-mirage" class="text-primary hover:underline">Rancho Mirage</a> and <a href="/tms-therapy-palm-desert" class="text-primary hover:underline">Palm Desert</a> uphold rigorous medical protocols at every stage of care:
                     </p>
 
                     <div class="grid md:grid-cols-2 gap-6 mb-8">
@@ -589,14 +589,14 @@
                             <div class="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-primary font-bold mb-3">2</div>
                             <h3 class="text-xl font-bold text-gray-900 mb-2">Precision Brain Mapping</h3>
                             <p class="text-gray-600 text-sm leading-relaxed m-0">
-                                During your initial session, we conduct precise motor threshold determination and <a href="brain-mapping.php" class="text-primary hover:underline">brain mapping</a> to calibrate the exact magnetic energy needed for your unique neuroanatomy.
+                                During your initial session, we conduct precise motor threshold determination and <a href="/brain-mapping" class="text-primary hover:underline">brain mapping</a> to calibrate the exact magnetic energy needed for your unique neuroanatomy.
                             </p>
                         </div>
                         <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-xs">
                             <div class="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-primary font-bold mb-3">3</div>
                             <h3 class="text-xl font-bold text-gray-900 mb-2">Personalized Low-Energy Protocols</h3>
                             <p class="text-gray-600 text-sm leading-relaxed m-0">
-                                In addition to standard rTMS, we offer <a href="prtms.php" class="text-primary hover:underline">PrTMS (Personalized repetitive TMS)</a>, which uses quantitative EEG brainwave analysis to deliver ultra-gentle, low-amplitude pulses tailored to your brain's intrinsic frequency.
+                                In addition to standard rTMS, we offer <a href="/prtms" class="text-primary hover:underline">PrTMS (Personalized repetitive TMS)</a>, which uses quantitative EEG brainwave analysis to deliver ultra-gentle, low-amplitude pulses tailored to your brain's intrinsic frequency.
                             </p>
                         </div>
                         <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-xs">
@@ -609,7 +609,7 @@
                     </div>
 
                     <p class="mb-6">
-                        This meticulous commitment to individualized care ensures that your treatment experience is not only clinically transformative, but also exceptionally comfortable and secure. Discover how our center compares among <a href="top-tms-clinics-palm-springs.php" class="text-primary hover:underline">the top TMS clinics in Palm Springs</a>.
+                        This meticulous commitment to individualized care ensures that your treatment experience is not only clinically transformative, but also exceptionally comfortable and secure. Discover how our center compares among <a href="/top-tms-clinics-palm-springs" class="text-primary hover:underline">the top TMS clinics in Palm Springs</a>.
                     </p>
                 </section>
 
@@ -636,7 +636,7 @@
                     </div>
 
                     <p class="mb-6">
-                        Whether you are considering standard repetitive TMS or individualized <a href="prtms.php" class="text-primary hover:underline">PrTMS therapy</a>, entering treatment with complete confidence begins with open dialogue. Our team at <a href="about.php" class="text-primary hover:underline">Karma TMS</a> conducts comprehensive safety screenings to ensure that every patient is a safe candidate, tailors treatment parameters with pinpoint precision, and stays with you at every step of your recovery.
+                        Whether you are considering standard repetitive TMS or individualized <a href="/prtms" class="text-primary hover:underline">PrTMS therapy</a>, entering treatment with complete confidence begins with open dialogue. Our team at <a href="/about" class="text-primary hover:underline">Karma TMS</a> conducts comprehensive safety screenings to ensure that every patient is a safe candidate, tailors treatment parameters with pinpoint precision, and stays with you at every step of your recovery.
                     </p>
                 </section>
 
@@ -651,7 +651,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | Karma TMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in Transcranial Magnetic Stimulation (TMS), neuromodulation, and integrative mental health care. He is dedicated to providing compassionate, scientifically-proven treatments to patients throughout Palm Springs and the Coachella Valley.
@@ -764,7 +764,7 @@
                         You don't have to navigate chronic depression alone or settle for debilitating medication side effects. Schedule a free, no-obligation consultation with Karma TMS in Palm Springs today.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn font-semibold px-8 py-3 inline-block" style="background-color: #ffffff !important; color: #572670 !important; border-radius: 0.5rem; text-decoration: none;">
+                        <a href="/contact-us" class="btn font-semibold px-8 py-3 inline-block" style="background-color: #ffffff !important; color: #572670 !important; border-radius: 0.5rem; text-decoration: none;">
                             Schedule Free Consultation
                         </a>
                         <a href="tel:7605484838" class="btn bg-white/10 hover:bg-white/20 text-white font-semibold px-8 py-3 inline-flex items-center justify-center gap-2" style="border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 0.5rem; text-decoration: none;">
@@ -784,10 +784,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="is-tms-therapy-safe.php" class="block text-black hover:text-primary transition-colors">Is TMS Therapy Safe?</a>
+                                    <a href="/is-tms-therapy-safe" class="block text-black hover:text-primary transition-colors">Is TMS Therapy Safe?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Discover how this FDA-cleared treatment works, its safety profile, and why it's a safe option for depression.</p>
-                                <a href="is-tms-therapy-safe.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/is-tms-therapy-safe" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -797,10 +797,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="how-long-does-tms-therapy-last.php" class="block text-black hover:text-primary transition-colors">How Long Does TMS Therapy Last?</a>
+                                    <a href="/how-long-does-tms-therapy-last" class="block text-black hover:text-primary transition-colors">How Long Does TMS Therapy Last?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Learn about treatment course duration, session length, and the long-term durability of TMS remission.</p>
-                                <a href="how-long-does-tms-therapy-last.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/how-long-does-tms-therapy-last" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -810,10 +810,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="tms-therapy-pros-and-cons.php" class="block text-black hover:text-primary transition-colors">TMS Therapy Pros and Cons</a>
+                                    <a href="/tms-therapy-pros-and-cons" class="block text-black hover:text-primary transition-colors">TMS Therapy Pros and Cons</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Compare benefits, side effects, costs, and commitment to decide if TMS therapy is right for you.</p>
-                                <a href="tms-therapy-pros-and-cons.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/tms-therapy-pros-and-cons" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 

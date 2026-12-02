@@ -271,9 +271,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Is TMS Therapy Covered by Insurance?</span>
             </nav>
@@ -307,7 +307,7 @@
                     Is TMS therapy covered by insurance? Learn eligibility, approval criteria, costs, and coverage details to access effective TMS treatment.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Consultation
                     </a>
                 </div>
@@ -338,7 +338,7 @@
                                 <button class="toc-button" onclick="scrollToSection('is-it-worth-it')">Is It Worth It?</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Verify Insurance
                                 </a>
                             </div>
@@ -356,7 +356,7 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        <strong>"Is TMS therapy covered by insurance?"</strong> is one of the most searched and most important questions for people considering advanced mental health treatment. When someone has lived with depression or other mental health conditions for years and traditional medications have not helped enough, Transcranial Magnetic Stimulation can feel like a real source of hope. At the same time, uncertainty about cost and insurance approval often becomes a major barrier. For patients exploring <a href="palm-springs.php" class="text-primary hover:underline">TMS Therapy in Palm Springs</a>, understanding insurance coverage clearly and realistically is the first step toward confident decision making.
+                        <strong>"Is TMS therapy covered by insurance?"</strong> is one of the most searched and most important questions for people considering advanced mental health treatment. When someone has lived with depression or other mental health conditions for years and traditional medications have not helped enough, Transcranial Magnetic Stimulation can feel like a real source of hope. At the same time, uncertainty about cost and insurance approval often becomes a major barrier. For patients exploring <a href="/palm-springs" class="text-primary hover:underline">TMS Therapy in Palm Springs</a>, understanding insurance coverage clearly and realistically is the first step toward confident decision making.
                     </p>
                     <p class="mt-4 text-gray-700">
                         This in-depth guide is written to help patients and families understand how insurance coverage for TMS therapy really works in the United States, what insurance companies look for, how approvals are obtained, and how to improve the chances of coverage while staying fully aligned with current Google content quality and medical transparency guidelines.
@@ -367,7 +367,7 @@
                 <section id="understanding-tms" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Understanding TMS Therapy and Why Insurance Coverage Matters</h2>
                     <p class="mb-6">
-                        Transcranial Magnetic Stimulation, commonly called <a href="tms-therapy.php" class="text-primary hover:underline">TMS therapy</a>, is a non-invasive treatment that uses focused magnetic pulses to stimulate areas of the brain involved in mood regulation. It is most often recommended for people with <a href="depression.php" class="text-primary hover:underline">major depressive disorder</a> who have not experienced adequate relief from antidepressant medications or psychotherapy.
+                        Transcranial Magnetic Stimulation, commonly called <a href="/tms-therapy" class="text-primary hover:underline">TMS therapy</a>, is a non-invasive treatment that uses focused magnetic pulses to stimulate areas of the brain involved in mood regulation. It is most often recommended for people with <a href="/depression" class="text-primary hover:underline">major depressive disorder</a> who have not experienced adequate relief from antidepressant medications or psychotherapy.
                     </p>
                     <p class="mb-6">
                         TMS does not involve surgery, anesthesia, or medication changes. Patients remain awake during sessions and typically return to normal activities immediately afterward. However, treatment is delivered over multiple sessions, usually five days a week for several weeks. Because of this structure, the total cost of care can be significant, which makes mental health insurance coverage for TMS a critical concern for most patients.
@@ -482,7 +482,7 @@
                 <section id="other-conditions" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Mental Health Insurance Coverage for TMS Beyond Depression</h2>
                     <p class="mb-6">
-                        While depression is the most commonly covered condition, patients often ask about mental health insurance coverage for TMS in other diagnoses. Coverage for conditions such as <a href="ocd.php" class="text-primary hover:underline">obsessive compulsive disorder</a>, <a href="ptsd.php" class="text-primary hover:underline">post traumatic stress disorder</a>, and <a href="bipolar.php" class="text-primary hover:underline">bipolar depression</a> may be available in some cases, but it is less consistent.
+                        While depression is the most commonly covered condition, patients often ask about mental health insurance coverage for TMS in other diagnoses. Coverage for conditions such as <a href="/ocd" class="text-primary hover:underline">obsessive compulsive disorder</a>, <a href="/ptsd" class="text-primary hover:underline">post traumatic stress disorder</a>, and <a href="/bipolar" class="text-primary hover:underline">bipolar depression</a> may be available in some cases, but it is less consistent.
                     </p>
                     <p class="mb-6">
                         Approval for these conditions depends on FDA clearance, insurer specific policies, and the strength of clinical justification. Because coverage rules are more complex, careful insurance verification is especially important when TMS is being considered for diagnoses other than depression.
@@ -520,7 +520,7 @@
                         Is TMS therapy covered by insurance is a question that deserves a clear and honest answer. For many patients, particularly those with major depressive disorder that has not responded to standard treatments, insurance coverage is available and achievable with proper evaluation and documentation. Understanding the process, requirements, and potential costs helps patients move forward with confidence.
                     </p>
                     <p class="text-gray-700 italic">
-                        If you are considering <strong>TMS Therapy in Palm Springs</strong>, <a href="index.php" class="text-primary hover:underline font-bold">Karma TMS</a>, the best next step is a comprehensive psychiatric consultation and insurance verification. With the right guidance, many patients find that TMS therapy is not only clinically meaningful but also financially accessible through their insurance plan.
+                        If you are considering <strong>TMS Therapy in Palm Springs</strong>, <a href="/" class="text-primary hover:underline font-bold">Karma TMS</a>, the best next step is a comprehensive psychiatric consultation and insurance verification. With the right guidance, many patients find that TMS therapy is not only clinically meaningful but also financially accessible through their insurance plan.
                     </p>
                 </section>
 
@@ -536,7 +536,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy for veterans and treatment-resistant mental health conditions. With extensive experience in neuroscience and innovative treatment modalities, Dr. Sunder is dedicated to helping individuals overcome depression, anxiety, and PTSD through evidence-based, compassionate care.
@@ -644,7 +644,7 @@
                         Don't let depression control your life. Contact us to learn about advanced treatment options.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Consultation
                         </a>
                     </div>
@@ -660,10 +660,10 @@
                                 alt="Is TMS Therapy Permanent?" class="w-full h-48 object-cover object-left">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="is-tms-therapy-permanent.php" class="block text-black" style="color: black !important;">Is TMS Therapy Permanent?</a>
+                                    <a href="/is-tms-therapy-permanent" class="block text-black" style="color: black !important;">Is TMS Therapy Permanent?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Discover the long-term effectiveness of TMS and what to expect.</p>
-                                <a href="is-tms-therapy-permanent.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/is-tms-therapy-permanent" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -675,10 +675,10 @@
                                 alt="How Successful is TMS Treatment?" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="how-successful-is-tms-treatment.php" class="block text-black" style="color: black !important;">How Successful is TMS Treatment?</a>
+                                    <a href="/how-successful-is-tms-treatment" class="block text-black" style="color: black !important;">How Successful is TMS Treatment?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Dive deeper into the clinical outcomes and success rates of TMS.</p>
-                                <a href="how-successful-is-tms-treatment.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/how-successful-is-tms-treatment" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -690,10 +690,10 @@
                                 alt="Why TMS Requires Multiple Sessions" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="why-tms-requires-multiple-sessions.php" class="block text-black" style="color: black !important;">Why TMS Requires Multiple Sessions</a>
+                                    <a href="/why-tms-requires-multiple-sessions" class="block text-black" style="color: black !important;">Why TMS Requires Multiple Sessions</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Understand the protocol and why neuroplasticity takes time.</p>
-                                <a href="why-tms-requires-multiple-sessions.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

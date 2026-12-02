@@ -252,7 +252,7 @@
       "dateModified": "2025-07-22",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/why-tms-requires-multiple-sessions"
+        "@id": "https://www.karmatms.com/blog/why-tms-requires-multiple-sessions"
       }
     }
     </script>
@@ -265,9 +265,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 135px;"> 
         <div class="container mx-auto px-4 py-4">
             <nav class="flex items-center text-sm text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Why TMS Requires Multiple Sessions</span>
             </nav>
@@ -300,7 +300,7 @@
                     Understanding the science of neuroplasticity and why a full course of treatment is key to lasting recovery
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Start Your Journey
                     </a>
                 </div>
@@ -341,7 +341,7 @@
                                 </button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Get Evaluated
                                 </a>
                             </div>
@@ -359,7 +359,7 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        When patients inquire about <a href="tms-therapy.php" class="text-primary hover:underline">TMS therapy in Palm Springs</a>, one of the most common questions is: "Why does it take so many sessions?" Unlike a medication that enters your system immediately, TMS is a retraining process for your brain. Understanding the biological mechanisms behind this treatment reveals why a sustained course is necessary for profound, lasting change.
+                        When patients inquire about <a href="/tms-therapy" class="text-primary hover:underline">TMS therapy in Palm Springs</a>, one of the most common questions is: "Why does it take so many sessions?" Unlike a medication that enters your system immediately, TMS is a retraining process for your brain. Understanding the biological mechanisms behind this treatment reveals why a sustained course is necessary for profound, lasting change.
                     </p>
                 </div>
 
@@ -611,10 +611,10 @@
                         Ready to Commit to Better Mental Health?
                     </h3>
                     <p class="text-lg mb-8 text-white/90 max-w-2xl mx-auto">
-                        Don't let the time commitment hold you back. 6 weeks can change the rest of your life. Contact us today to see if <a href="tms-therapy.php" class="underline text-white hover:text-gray-200">TMS therapy in Palm Springs, CA</a> is right for you.
+                        Don't let the time commitment hold you back. 6 weeks can change the rest of your life. Contact us today to see if <a href="/tms-therapy" class="underline text-white hover:text-gray-200">TMS therapy in Palm Springs, CA</a> is right for you.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Consultation
                         </a>
                     </div>
@@ -630,10 +630,10 @@
                                 alt="Is TMS Therapy Legitimate?" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
-                                    <a href="tms-therapy.php" class="block">Is TMS Therapy Legitimate?</a>
+                                    <a href="/tms-therapy" class="block">Is TMS Therapy Legitimate?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Explore the FDA approval and scientific backing of TMS therapy.</p>
-                                <a href="tms-therapy.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap">
+                                <a href="/tms-therapy" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                 </a>
                             </div>
@@ -645,10 +645,10 @@
                                 alt="How Successful is TMS?" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
-                                    <a href="research.php" class="block">How Successful is TMS Treatment?</a>
+                                    <a href="/research" class="block">How Successful is TMS Treatment?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Dive into the success rates and clinical outcomes of TMS therapy.</p>
-                                <a href="research.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap">
+                                <a href="/research" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                 </a>
                             </div>
@@ -660,10 +660,10 @@
                                 alt="Social Media and Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
-                                    <a href="social-media-mental-wellbeing.php" class="block">Social Media & Mental Wellbeing</a>
+                                    <a href="/social-media-mental-wellbeing" class="block">Social Media & Mental Wellbeing</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Understand the impact of social media habits on your mental health.</p>
-                                <a href="social-media-mental-wellbeing.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap">
+                                <a href="/social-media-mental-wellbeing" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                 </a>
                             </div>

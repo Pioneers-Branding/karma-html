@@ -34,7 +34,7 @@
       },
       "datePublished": "2026-03-14",
       "dateModified": "2026-03-14",
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://karmatms.com/when-anxiety-becomes-a-disorder.php" }
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.karmatms.com/when-anxiety-becomes-a-disorder" }
     }
     </script>
 
@@ -133,9 +133,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">When Anxiety Becomes a Disorder</span>
             </nav>
@@ -164,7 +164,7 @@
                     Anxiety is a normal human emotion — until it isn't. Learn how to recognize when anxiety has crossed the line into a clinical disorder and what you can do about it.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Free Consultation
                     </a>
                 </div>
@@ -192,7 +192,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">FAQs</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">Book Free Consult</a>
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">Book Free Consult</a>
                             </div>
                         </div>
                     </div>
@@ -207,7 +207,7 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        A racing heart before a job interview. Knots in your stomach on the morning of a big presentation. Worry about a loved one traveling in bad weather. These are all perfectly normal, healthy expressions of <a href="anxiety.php" class="text-primary hover:underline">anxiety</a> — the body and mind's built-in alarm system that has helped humans survive for millennia.
+                        A racing heart before a job interview. Knots in your stomach on the morning of a big presentation. Worry about a loved one traveling in bad weather. These are all perfectly normal, healthy expressions of <a href="/anxiety" class="text-primary hover:underline">anxiety</a> — the body and mind's built-in alarm system that has helped humans survive for millennia.
                     </p>
                     <p class="text-gray-700">
                         But for approximately <strong>40 million adults in the United States</strong> — nearly 20% of the adult population — anxiety has crossed a critical line, according to the <a href="https://adaa.org/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Anxiety and Depression Association of America (ADAA)</a>. It has moved from being a useful protective mechanism into a disorder: excessive, persistent, hard to control, and significantly impairing daily life.
@@ -345,7 +345,7 @@
 
                     <div class="bg-blue-50 border-l-4 border-blue-200 p-6 rounded-r-xl mt-6">
                         <h4 class="font-bold text-blue-900 mb-2">Note on OCD and PTSD</h4>
-                        <p class="text-blue-900 text-sm">Obsessive-Compulsive Disorder <a href="ocd.php" class="hover:underline font-medium">(OCD)</a> and Post-Traumatic Stress Disorder <a href="ptsd.php" class="hover:underline font-medium">(PTSD)</a> were previously classified under anxiety disorders but now have their own categories in DSM-5. Both involve significant anxiety components and are frequently co-diagnosed with anxiety disorders.</p>
+                        <p class="text-blue-900 text-sm">Obsessive-Compulsive Disorder <a href="/ocd" class="hover:underline font-medium">(OCD)</a> and Post-Traumatic Stress Disorder <a href="/ptsd" class="hover:underline font-medium">(PTSD)</a> were previously classified under anxiety disorders but now have their own categories in DSM-5. Both involve significant anxiety components and are frequently co-diagnosed with anxiety disorders.</p>
                     </div>
                 </section>
 
@@ -381,7 +381,7 @@
                         The <a href="https://www.nimh.nih.gov/health/topics/anxiety-disorders" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">National Institute of Mental Health</a> estimates that anxiety disorders are among the most undertreated mental health conditions despite being among the most treatable. Delaying care carries serious consequences:
                     </p>
                     <ul class="list-disc pl-6 space-y-3 text-gray-700 mb-6">
-                        <li><strong>Co-occurring depression:</strong> Up to 50% of people with an anxiety disorder also develop <a href="depression.php" class="text-primary hover:underline">major depression</a>. The two conditions worsen each other when untreated simultaneously.</li>
+                        <li><strong>Co-occurring depression:</strong> Up to 50% of people with an anxiety disorder also develop <a href="/depression" class="text-primary hover:underline">major depression</a>. The two conditions worsen each other when untreated simultaneously.</li>
                         <li><strong>Substance misuse:</strong> Many individuals with untreated anxiety turn to alcohol or drugs for relief. Approximately 20% of people with anxiety disorders have a co-occurring substance use disorder.</li>
                         <li><strong>Physical health deterioration:</strong> Chronic anxiety activates the HPA axis and sympathetic nervous system continuously, contributing to hypertension, cardiovascular disease, a weakened immune system, and gastrointestinal disorders.</li>
                         <li><strong>Social isolation:</strong> Avoidance behaviors compound over time, progressively limiting social connection, career advancement, and quality of life.</li>
@@ -408,21 +408,21 @@
                             <h3 class="font-bold text-blue-900 text-lg mb-3 flex items-center gap-2">
                                 <i data-lucide="pill" class="w-5 h-5 text-blue-700"></i> Medication
                             </h3>
-                            <p class="text-gray-700">SSRIs (selective serotonin reuptake inhibitors) and SNRIs are first-line pharmacological treatments for most anxiety disorders. Buspirone, beta-blockers, and short-term benzodiazepines may also be used in specific circumstances. Expert <a href="medication-management.php" class="text-primary hover:underline">medication management</a> ensures optimal drug selection and dosing.</p>
+                            <p class="text-gray-700">SSRIs (selective serotonin reuptake inhibitors) and SNRIs are first-line pharmacological treatments for most anxiety disorders. Buspirone, beta-blockers, and short-term benzodiazepines may also be used in specific circumstances. Expert <a href="/medication-management" class="text-primary hover:underline">medication management</a> ensures optimal drug selection and dosing.</p>
                         </div>
 
                         <div class="bg-amber-50 p-6 rounded-xl border border-amber-200">
                             <h3 class="font-bold text-amber-900 text-lg mb-3 flex items-center gap-2">
                                 <i data-lucide="activity" class="w-5 h-5 text-amber-700"></i> Lifestyle Interventions
                             </h3>
-                            <p class="text-gray-700">Regular aerobic exercise (shown to reduce anxiety significantly in clinical trials), sleep hygiene improvement, caffeine and alcohol reduction, mindfulness/meditation practices, and <a href="four-as-stress-management.php" class="text-primary hover:underline">structured stress management techniques</a> all provide meaningful complementary support.</p>
+                            <p class="text-gray-700">Regular aerobic exercise (shown to reduce anxiety significantly in clinical trials), sleep hygiene improvement, caffeine and alcohol reduction, mindfulness/meditation practices, and <a href="/four-as-stress-management" class="text-primary hover:underline">structured stress management techniques</a> all provide meaningful complementary support.</p>
                         </div>
 
                         <div class="bg-purple-50 p-6 rounded-xl border border-purple-100">
                             <h3 class="font-bold text-gray-900 text-lg mb-3 flex items-center gap-2">
                                 <i data-lucide="zap" class="w-5 h-5 text-primary"></i> TMS Therapy
                             </h3>
-                            <p class="text-gray-700">For anxiety that hasn't adequately responded to medication and therapy, <a href="does-tms-therapy-work-for-anxiety.php" class="text-primary hover:underline">TMS therapy for anxiety</a> is an increasingly studied and used option, particularly for anxiety co-occurring with depression. TMS for OCD has received FDA clearance. See the dedicated section below for more detail.</p>
+                            <p class="text-gray-700">For anxiety that hasn't adequately responded to medication and therapy, <a href="/does-tms-therapy-work-for-anxiety" class="text-primary hover:underline">TMS therapy for anxiety</a> is an increasingly studied and used option, particularly for anxiety co-occurring with depression. TMS for OCD has received FDA clearance. See the dedicated section below for more detail.</p>
                         </div>
                     </div>
                 </section>
@@ -431,17 +431,17 @@
                 <section id="tms-anxiety" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">TMS Therapy for Anxiety: What the Evidence Shows</h2>
                     <p class="mb-6">
-                        <a href="tms-therapy.php" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a> is best known for its FDA-cleared use in <a href="depression.php" class="text-primary hover:underline">major depressive disorder</a>, but a growing body of research supports its role in anxiety treatment as well.
+                        <a href="/tms-therapy" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a> is best known for its FDA-cleared use in <a href="/depression" class="text-primary hover:underline">major depressive disorder</a>, but a growing body of research supports its role in anxiety treatment as well.
                     </p>
 
                     <div class="grid md:grid-cols-2 gap-6 mb-8">
                         <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
                             <h3 class="font-bold text-gray-900 mb-3 text-lg">TMS for OCD</h3>
-                            <p class="text-gray-600 text-sm">TMS received FDA clearance for <a href="ocd.php" class="text-primary hover:underline">OCD</a> (Deep TMS) in 2018. Studies show significant reduction in obsessive-compulsive symptoms, with response rates around 38% in controlled trials — meaningful for a notoriously treatment-resistant condition.</p>
+                            <p class="text-gray-600 text-sm">TMS received FDA clearance for <a href="/ocd" class="text-primary hover:underline">OCD</a> (Deep TMS) in 2018. Studies show significant reduction in obsessive-compulsive symptoms, with response rates around 38% in controlled trials — meaningful for a notoriously treatment-resistant condition.</p>
                         </div>
                         <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
                             <h3 class="font-bold text-gray-900 mb-3 text-lg">TMS for GAD & PTSD Anxiety</h3>
-                            <p class="text-gray-600 text-sm">Research published in peer-reviewed journals shows TMS targeting the right dorsolateral prefrontal cortex (DLPFC) reduced anxiety symptoms in GAD patients. For <a href="ptsd.php" class="text-primary hover:underline">PTSD</a>-related anxiety, <a href="tms-anxiety-veterans.php" class="text-primary hover:underline">TMS for veterans</a> has demonstrated significant promise.</p>
+                            <p class="text-gray-600 text-sm">Research published in peer-reviewed journals shows TMS targeting the right dorsolateral prefrontal cortex (DLPFC) reduced anxiety symptoms in GAD patients. For <a href="/ptsd" class="text-primary hover:underline">PTSD</a>-related anxiety, <a href="/tms-anxiety-veterans" class="text-primary hover:underline">TMS for veterans</a> has demonstrated significant promise.</p>
                         </div>
                         <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
                             <h3 class="font-bold text-gray-900 mb-3 text-lg">Comorbid Anxiety + Depression</h3>
@@ -449,12 +449,12 @@
                         </div>
                         <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
                             <h3 class="font-bold text-gray-900 mb-3 text-lg">PrTMS for Personalized Care</h3>
-                            <p class="text-gray-600 text-sm"><a href="what-is-prtms.php" class="text-primary hover:underline">PrTMS (Personalized rTMS)</a> uses EEG brain mapping to customize stimulation parameters to the patient's unique neural signature, potentially offering improved anxiety outcomes compared to standard one-size-fits-all TMS protocols.</p>
+                            <p class="text-gray-600 text-sm"><a href="/what-is-prtms" class="text-primary hover:underline">PrTMS (Personalized rTMS)</a> uses EEG brain mapping to customize stimulation parameters to the patient's unique neural signature, potentially offering improved anxiety outcomes compared to standard one-size-fits-all TMS protocols.</p>
                         </div>
                     </div>
 
                     <p class="mb-6">
-                        At <a href="index.php" class="text-primary hover:underline">Karma TMS</a> in Palm Springs and Rancho Mirage, we evaluate each patient's specific anxiety profile and design a personalized treatment plan that may include TMS, PrTMS, medication management, and coordination with your therapy team. <a href="contact-us.php" class="text-primary hover:underline">Contact us for a free consultation</a>.
+                        At <a href="/" class="text-primary hover:underline">Karma TMS</a> in Palm Springs and Rancho Mirage, we evaluate each patient's specific anxiety profile and design a personalized treatment plan that may include TMS, PrTMS, medication management, and coordination with your therapy team. <a href="/contact-us" class="text-primary hover:underline">Contact us for a free consultation</a>.
                     </p>
                 </section>
 
@@ -545,7 +545,7 @@
                         If your anxiety has been controlling your life, our team of psychiatrists in Palm Springs can help you find the right diagnosis and personalized treatment plan. Your free consultation is the first step.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Free Consultation
                         </a>
                     </div>
@@ -560,9 +560,9 @@
                                 <img src="images/blog/does-tms-work-anxiety-card.svg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="TMS for Anxiety">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
-                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="does-tms-therapy-work-for-anxiety.php" class="block" style="color:#000 !important;">Does TMS Therapy Work for Anxiety?</a></h3>
+                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/does-tms-therapy-work-for-anxiety" class="block" style="color:#000 !important;">Does TMS Therapy Work for Anxiety?</a></h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Discover how TMS therapy effectively treats anxiety disorders with clinical evidence.</p>
-                                <a href="does-tms-therapy-work-for-anxiety.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/does-tms-therapy-work-for-anxiety" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border:1px solid #000 !important;">
@@ -570,9 +570,9 @@
                                 <img src="/assets/images/img-e38b35992ce9.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Signs Depression Needs Treatment">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
-                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="signs-your-depression-needs-professional-treatment.php" class="block" style="color:#000 !important;">Signs Your Depression Needs Professional Treatment</a></h3>
+                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/signs-your-depression-needs-professional-treatment" class="block" style="color:#000 !important;">Signs Your Depression Needs Professional Treatment</a></h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">10 warning signs that your depression has crossed into clinical territory.</p>
-                                <a href="signs-your-depression-needs-professional-treatment.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/signs-your-depression-needs-professional-treatment" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border:1px solid #000 !important;">
@@ -580,9 +580,9 @@
                                 <img src="/assets/images/img-5d843761216c.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Depression vs Burnout">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
-                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="depression-vs-burnout.php" class="block" style="color:#000 !important;">Depression vs Burnout: How to Tell the Difference</a></h3>
+                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/depression-vs-burnout" class="block" style="color:#000 !important;">Depression vs Burnout: How to Tell the Difference</a></h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">Learn the critical differences between burnout and clinical depression.</p>
-                                <a href="depression-vs-burnout.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/depression-vs-burnout" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                     </div>
@@ -597,7 +597,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color:#572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. He is passionate about bringing advanced, evidence-based treatments to the Palm Springs community to help patients achieve lasting mental wellness.</p>
                     </div>

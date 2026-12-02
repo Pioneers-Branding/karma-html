@@ -35,7 +35,7 @@
                     with superior outcomes.
                 </p>
                 <div class="bm-hero-actions">
-                    <a href="contact-us.php" class="bm-hero-btn">
+                    <a href="/contact-us" class="bm-hero-btn">
                         <i data-lucide="phone" class="bm-icon-md mr-2"></i>
                         Get Personalized Assessment
                     </a>
@@ -165,7 +165,7 @@
                         Personalized rTMS protocols show significantly higher remission rates compared to standard TMS
                         treatments, with faster onset and longer-lasting results.
                     </p>
-                    <a href="brain-mapping.php" class="bm-hero-btn">
+                    <a href="/brain-mapping" class="bm-hero-btn">
                         Learn About Brain Mapping Process
                         <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
                     </a>
@@ -285,7 +285,7 @@
                     Select the items above to check your eligibility.
                 </p>
                 <div class="flex flex-row flex-wrap gap-4 justify-center">
-                    <a href="tms-quiz.php" class="bm-outline-btn">
+                    <a href="/tms-quiz" class="bm-outline-btn">
                         Take Detailed TMS Quiz
                         <i data-lucide="arrow-right" class="w-5 h-5 ml-2"></i>
                     </a>
@@ -294,7 +294,7 @@
 
             <!-- Footer Links -->
             <div class="mt-8 text-center flex flex-wrap justify-center gap-4">
-                <a href="tms-therapy.php" class="bm-outline-btn text-sm">
+                <a href="/tms-therapy" class="bm-outline-btn text-sm">
                     Compare with Standard TMS
                     <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
                 </a>
@@ -334,7 +334,7 @@
                             Proprietary qEEG weekly mapping and personalized frequency-tuned TMS on S. Paseo Dorotea.                        </p>
                     </div>
                     <div>
-                        <a href="prtms-palm-springs.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/prtms-palm-springs" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore Palm Springs PrTMS                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -356,7 +356,7 @@
                             High-precision PrTMS protocols on Bob Hope Drive near Eisenhower Health for depression, anxiety, and cognitive focus.                        </p>
                     </div>
                     <div>
-                        <a href="prtms-rancho-mirage.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/prtms-rancho-mirage" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore Rancho Mirage PrTMS                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -378,7 +378,7 @@
                             Personalized brain mapping and gentle neuromodulation for veterans, military personnel, and High Desert residents.                        </p>
                     </div>
                     <div>
-                        <a href="prtms-twentynine-palms.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/prtms-twentynine-palms" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore 29 Palms PrTMS                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -405,11 +405,11 @@
                                             </div>
                 </div>
                 <div class="flex-shrink-0 flex flex-col sm:flex-row gap-3">
-                    <a href="areas-we-serve.php" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold rounded-lg text-xs md:text-sm transition text-center" style="text-decoration: none;">
+                    <a href="/areas-we-serve" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold rounded-lg text-xs md:text-sm transition text-center" style="text-decoration: none;">
                         <i data-lucide="globe" style="width: 14px; height: 14px;"></i>
                         All 116+ Areas We Serve
                     </a>
-                    <a href="contact-us.php" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm text-center" style="text-decoration: none;">
+                    <a href="/contact-us" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm text-center" style="text-decoration: none;">
                         <i data-lucide="phone" style="width: 14px; height: 14px;"></i>
                         Call (760) 760-5675
                     </a>
@@ -492,7 +492,7 @@
             </div>
             
             <div class="text-center mt-12 fade-in-up">
-                <a href="testimonials.php" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
+                <a href="/testimonials" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
                     View All Testimonials
                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </a>

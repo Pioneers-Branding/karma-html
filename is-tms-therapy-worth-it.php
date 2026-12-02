@@ -253,9 +253,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Is TMS Therapy Worth It?</span>
             </nav>
@@ -288,7 +288,7 @@
                     If you’ve tried antidepressants without success, you deserve a no-hype answer about whether TMS is the right investment for your mental health.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white hover:bg-gray-100 font-bold px-8 py-3 text-lg" style="color: #572670 !important;">
+                    <a href="/contact-us" class="btn bg-white hover:bg-gray-100 font-bold px-8 py-3 text-lg" style="color: #572670 !important;">
                         Schedule Consultation
                     </a>
                 </div>
@@ -316,7 +316,7 @@
                             <button class="toc-button text-gray-600 hover:text-[#572670] transition-colors text-left w-full font-medium" onclick="scrollToSection('faq-tms-worth')">FAQs</button>
                         </nav>
                         <div class="mt-8 pt-4">
-                            <a href="contact-us.php" class="block w-full text-center py-3 rounded-lg bg-[#572670] text-white font-bold hover:bg-[#451d59] transition-colors">
+                            <a href="/contact-us" class="block w-full text-center py-3 rounded-lg bg-[#572670] text-white font-bold hover:bg-[#451d59] transition-colors">
                                 Book Consultation
                             </a>
                         </div>
@@ -336,7 +336,7 @@
                         When you’ve tried antidepressants, switched medications, adjusted dosage, waited weeks for results, and still feel stuck, one question naturally comes up: <strong>Is TMS therapy actually worth it?</strong>
                     </p>
                     <p class="mt-4 text-gray-700">
-                        It’s a fair question. Time is valuable. Money matters. Your mental health is deeply personal. If you're considering <a href="tms-therapy.php" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a>, you deserve a transparent, no-hype answer.
+                        It’s a fair question. Time is valuable. Money matters. Your mental health is deeply personal. If you're considering <a href="/tms-therapy" class="text-primary hover:underline">Transcranial Magnetic Stimulation (TMS)</a>, you deserve a transparent, no-hype answer.
                     </p>
                     <p class="text-gray-700">
                         This guide walks you through what TMS really offers, who benefits most, potential drawbacks, and how to decide if it’s right for you.
@@ -350,10 +350,10 @@
                         Transcranial Magnetic Stimulation (TMS) is a non-invasive, FDA-approved brain stimulation treatment primarily used for:
                     </p>
                     <ul class="list-disc pl-6 space-y-2 text-gray-700 mb-6">
-                        <li><a href="depression.php" class="text-primary hover:underline">Major Depressive Disorder (MDD)</a></li>
-                        <li><a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">Treatment-resistant depression</a></li>
-                        <li><a href="ocd.php" class="text-primary hover:underline">OCD</a> (in some protocols)</li>
-                        <li>Depression with <a href="anxiety.php" class="text-primary hover:underline">anxiety features</a></li>
+                        <li><a href="/depression" class="text-primary hover:underline">Major Depressive Disorder (MDD)</a></li>
+                        <li><a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">Treatment-resistant depression</a></li>
+                        <li><a href="/ocd" class="text-primary hover:underline">OCD</a> (in some protocols)</li>
+                        <li>Depression with <a href="/anxiety" class="text-primary hover:underline">anxiety features</a></li>
                     </ul>
                     <p class="mb-6">
                         TMS uses targeted magnetic pulses to stimulate areas of the brain associated with mood regulation, particularly the left dorsolateral prefrontal cortex.
@@ -406,7 +406,7 @@
                         <li>Many report sustained benefits</li>
                     </ul>
                     <p class="mb-6">
-                        TMS is especially effective for <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">treatment-resistant depression</a>, when medications have failed. Patients often report increased motivation, improved focus, better sleep, emotional clarity, and a return of joy.
+                        TMS is especially effective for <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant depression</a>, when medications have failed. Patients often report increased motivation, improved focus, better sleep, emotional clarity, and a return of joy.
                     </p>
                 </section>
 
@@ -498,7 +498,7 @@
                         This is often the biggest concern. TMS can cost several thousand dollars without insurance.
                     </p>
                     <p class="mb-6">
-                        But here’s the good news: <strong>Most major <a href="is-tms-therapy-covered-by-insurance.php" class="text-primary hover:underline">insurance plans</a>, including Medicare and many private insurers, cover TMS for treatment-resistant depression when criteria are met.</strong>
+                        But here’s the good news: <strong>Most major <a href="/is-tms-therapy-covered-by-insurance" class="text-primary hover:underline">insurance plans</a>, including Medicare and many private insurers, cover TMS for treatment-resistant depression when criteria are met.</strong>
                     </p>
                     <p class="mb-6">Coverage typically requires:</p>
                     <ul class="list-disc pl-6 space-y-2 text-gray-700 mb-6">
@@ -619,7 +619,7 @@
                 <section class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">11. Mental Health in Palm Springs & Surrounding Areas</h2>
                     <p class="mb-6">
-                        Communities like <a href="palm-springs.php" class="text-primary hover:underline">Palm Springs</a>, <a href="twentynine-palms.php" class="text-primary hover:underline">29 Palms</a>, and <a href="rancho-mirage.php" class="text-primary hover:underline">Rancho Mirage</a> are vibrant but not immune to mental health struggles. Retirees, military families, and professionals all face unique challenges. TMS offers a discreet, modern option for those seeking recovery without stigma.
+                        Communities like <a href="/palm-springs" class="text-primary hover:underline">Palm Springs</a>, <a href="/twentynine-palms" class="text-primary hover:underline">29 Palms</a>, and <a href="/rancho-mirage" class="text-primary hover:underline">Rancho Mirage</a> are vibrant but not immune to mental health struggles. Retirees, military families, and professionals all face unique challenges. TMS offers a discreet, modern option for those seeking recovery without stigma.
                     </p>
                 </section>
 
@@ -759,7 +759,7 @@
                         Schedule a consultation with Karma TMS today. Ask questions. Explore options.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white hover:bg-gray-100 font-semibold px-8 py-3" style="color: #572670 !important;">
+                        <a href="/contact-us" class="btn bg-white hover:bg-gray-100 font-semibold px-8 py-3" style="color: #572670 !important;">
                             Schedule Consultation
                         </a>
                     </div>
@@ -777,12 +777,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="how-successful-is-tms-treatment.php" class="block text-black" style="color: #000000 !important;">How Successful Is TMS Treatment?</a>
+                                    <a href="/how-successful-is-tms-treatment" class="block text-black" style="color: #000000 !important;">How Successful Is TMS Treatment?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Dive deeper into the effectiveness and success rates of TMS.
                                 </p>
-                                <a href="how-successful-is-tms-treatment.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/how-successful-is-tms-treatment" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -793,12 +793,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="is-tms-therapy-covered-by-insurance.php" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Covered By Insurance?</a>
+                                    <a href="/is-tms-therapy-covered-by-insurance" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Covered By Insurance?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     A comprehensive guide to insurance coverage for TMS.
                                 </p>
-                                <a href="is-tms-therapy-covered-by-insurance.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/is-tms-therapy-covered-by-insurance" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -809,12 +809,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="why-does-tms-require-multiple-sessions.php" class="block text-black" style="color: #000000 !important;">Why TMS Requires Multiple Sessions</a>
+                                    <a href="/why-tms-requires-multiple-sessions" class="block text-black" style="color: #000000 !important;">Why TMS Requires Multiple Sessions</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Understanding the reason behind the treatment schedule.
                                 </p>
-                                <a href="why-does-tms-require-multiple-sessions.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                     </div>

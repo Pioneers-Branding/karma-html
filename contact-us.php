@@ -36,8 +36,8 @@
     {
       "@context": "https://schema.org",
       "@type": "ContactPage",
-      "@id": "https://www.karmatms.com/contact-us.php",
-      "url": "https://www.karmatms.com/contact-us.php",
+      "@id": "https://www.karmatms.com/contact-us",
+      "url": "https://www.karmatms.com/contact-us",
       "name": "Contact KarmaTMS | TMS Therapy in Palm Springs",
       "description": "Contact KarmaTMS for depression treatment and mental health services in Palm Springs. Call 760-760-5675. Multiple locations serving Southern California.",
       "isPartOf": {"@id": "https://www.karmatms.com/#website"},
@@ -46,7 +46,7 @@
         "@type": "BreadcrumbList",
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"},
-          {"@type": "ListItem", "position": 2, "name": "Contact Us", "item": "https://www.karmatms.com/contact-us.php"}
+          {"@type": "ListItem", "position": 2, "name": "Contact Us", "item": "https://www.karmatms.com/contact-us"}
         ]
       }
     }
@@ -387,7 +387,7 @@
             <div class="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
 
                 <!-- Link 1: Depression Treatment -->
-                <a href="depression.php" class="p-6 bg-gray-50 rounded-lg text-center hover:bg-[#f8f6f9] hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
+                <a href="/depression" class="p-6 bg-gray-50 rounded-lg text-center hover:bg-[#f8f6f9] hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
                     style="text-decoration: none;">
                     <h3 class="font-bold text-lg mb-2" style="color: #572670;">
                         Depression Treatment
@@ -409,7 +409,7 @@
                 </a>
 
                 <!-- Link 3: TMS Assessment -->
-                <a href="tms-quiz.php" class="p-6 bg-gray-50 rounded-lg text-center hover:bg-[#f8f6f9] hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
+                <a href="/tms-quiz" class="p-6 bg-gray-50 rounded-lg text-center hover:bg-[#f8f6f9] hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
                     style="text-decoration: none;">
                     <h3 class="font-bold text-lg mb-2" style="color: #572670;">
                         TMS Assessment
@@ -698,8 +698,7 @@
                             </div>
                             <div>
                                 <h4 class="font-bold text-gray-900 text-lg">Fax</h4>
-                                <a href="tel:760-406-5060"
-                                    class="text-gray-600 hover:text-[#572670] transition-colors">760-406-5060</a>
+                                <span class="text-gray-600">760-406-5060</span>
                             </div>
                         </div>
 

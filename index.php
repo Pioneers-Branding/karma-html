@@ -94,7 +94,7 @@
           "@type": ["Person", "MedicalBusiness"],
           "@id": "https://www.karmatms.com/#dr-sunder",
           "name": "Dr. Keerthy Sunder, MD",
-          "url": "https://www.karmatms.com/team.php",
+          "url": "https://www.karmatms.com/team",
           "telephone": "+1-760-760-5675",
           "email": "contact@karmatms.com",
           "image": "https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg",
@@ -105,28 +105,28 @@
           "@type": "MedicalBusiness",
           "@id": "https://www.karmatms.com/#tms-service",
           "name": "TMS Therapy (Transcranial Magnetic Stimulation)",
-          "url": "https://www.karmatms.com/tms-therapy.php",
+          "url": "https://www.karmatms.com/tms-therapy",
           "description": "FDA-cleared, non-invasive brain stimulation therapy using targeted magnetic pulses to treat depression, anxiety, OCD, and PTSD. Sessions are approximately 20 minutes, Monday through Friday for 6-8 weeks (36 total sessions)."
         },
         {
           "@type": "MedicalBusiness",
           "@id": "https://www.karmatms.com/#prtms-service",
           "name": "PrTMS (Personalized Repetitive TMS with qEEG Brain Mapping)",
-          "url": "https://www.karmatms.com/prtms.php",
+          "url": "https://www.karmatms.com/prtms",
           "description": "Advanced TMS guided by quantitative EEG (qEEG) brain mapping to personalize treatment parameters and maximize therapeutic outcomes. qEEG data informs individualized treatment parameters for each patient."
         },
         {
           "@type": "MedicalBusiness",
           "@id": "https://www.karmatms.com/#brain-mapping-service",
           "name": "Brain Mapping (Quantitative EEG / qEEG)",
-          "url": "https://www.karmatms.com/brain-mapping.php",
+          "url": "https://www.karmatms.com/brain-mapping",
           "description": "Advanced neurophysiological assessment using quantitative EEG to visualize brain activity patterns and guide personalized TMS treatment planning. High-density electrode array records brain electrical activity to identify dysregulated regions."
         },
         {
           "@type": "MedicalBusiness",
           "@id": "https://www.karmatms.com/#medication-service",
           "name": "Psychiatric Medication Management",
-          "url": "https://www.karmatms.com/medication-management.php",
+          "url": "https://www.karmatms.com/medication-management",
           "description": "Expert psychiatric medication evaluation, prescription, and monitoring by Dr. Keerthy Sunder for optimal outcomes in depression, anxiety, OCD, PTSD, and other conditions."
         },
         {
@@ -306,11 +306,11 @@
                     </p>
 
                     <div class="hero-cta-row">
-                        <a href="tms-quiz.php" class="btn btn-gradient btn-lg">
+                        <a href="/tms-quiz" class="btn btn-gradient btn-lg">
                             Take Mental Health Quiz
                             <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
                         </a>
-                        <a href="contact-us.php" class="btn btn-ghost-light btn-lg">
+                        <a href="/contact-us" class="btn btn-ghost-light btn-lg">
                             <i data-lucide="phone" class="w-4 h-4 mr-2"></i>
                             Talk to a Specialist
                         </a>
@@ -457,7 +457,7 @@
                 </div>
             </div>
             <div class="text-center mt-12">
-                <a href="about.php" class="btn btn-primary">
+                <a href="/about" class="btn btn-primary">
                     Learn More About Us <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
                 </a>
             </div>
@@ -575,7 +575,7 @@
                         <i data-lucide="phone" class="w-5 h-5 mr-2"></i>
                         Verify My Insurance
                     </a>
-                    <a href="is-tms-therapy-covered-by-insurance.php" class="bm-outline-btn"
+                    <a href="/is-tms-therapy-covered-by-insurance" class="bm-outline-btn"
                         style="border-color: #572670; color: #572670;">
                         <i data-lucide="file-text" class="w-5 h-5 mr-2"></i>
                         Does Insurance Cover TMS?
@@ -753,7 +753,7 @@
                         lasting 12+ months.</p>
                     <div class="flex items-center justify-between mt-auto">
                         <span class="condition-badge mb-0">85% improvement rate</span>
-                        <a href="depression.php"
+                        <a href="/depression"
                             class="text-sm font-semibold text-purple-700 hover:text-purple-900 flex items-center"
                             style="color: #572670 !important;">
                             Learn More <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i>
@@ -779,7 +779,7 @@
                         for Coachella Valley residents.</p>
                     <div class="flex items-center justify-between mt-auto">
                         <span class="condition-badge mb-0">Significant relief in 6-8 weeks</span>
-                        <a href="anxiety.php"
+                        <a href="/anxiety"
                             class="text-sm font-semibold text-purple-700 hover:text-purple-900 flex items-center"
                             style="color: #572670 !important;">
                             Learn More <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i>
@@ -805,7 +805,7 @@
                         protocols.</p>
                     <div class="flex items-center justify-between mt-auto">
                         <span class="condition-badge mb-0">Clinically proven results</span>
-                        <a href="ptsd.php"
+                        <a href="/ptsd"
                             class="text-sm font-semibold text-purple-700 hover:text-purple-900 flex items-center"
                             style="color: #572670 !important;">
                             Learn More <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i>
@@ -831,7 +831,7 @@
                         breakthrough protocol.</p>
                     <div class="flex items-center justify-between mt-auto">
                         <span class="condition-badge mb-0">FDA-cleared protocol</span>
-                        <a href="ocd.php"
+                        <a href="/ocd"
                             class="text-sm font-semibold text-purple-700 hover:text-purple-900 flex items-center"
                             style="color: #572670 !important;">
                             Learn More <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i>
@@ -857,7 +857,7 @@
                         treatment for women's mental health across all life stages.</p>
                     <div class="flex items-center justify-between mt-auto">
                         <span class="condition-badge mb-0">Safe during pregnancy</span>
-                        <a href="womens-mood.php"
+                        <a href="/womens-mood"
                             class="text-sm font-semibold text-purple-700 hover:text-purple-900 flex items-center"
                             style="color: #572670 !important;">
                             Learn More <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i>
@@ -883,7 +883,7 @@
                         Valley TMS locations.</p>
                     <div class="flex items-center justify-between mt-auto">
                         <span class="condition-badge mb-0">Rapid symptom relief</span>
-                        <a href="conditions.php"
+                        <a href="/conditions"
                             class="text-sm font-semibold text-purple-700 hover:text-purple-900 flex items-center"
                             style="color: #572670 !important;">
                             Learn More <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i>
@@ -909,7 +909,7 @@
                         treatment plan.</p>
                     <div class="flex items-center justify-between mt-auto">
                         <span class="condition-badge mb-0">Individualized Care</span>
-                        <a href="how-does-adhd-treatment-work.php"
+                        <a href="/how-does-adhd-treatment-work"
                             class="text-sm font-semibold text-purple-700 hover:text-purple-900 flex items-center"
                             style="color: #572670 !important;">
                             Learn More <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i>
@@ -928,7 +928,7 @@
                     <span class="badge badge-purple">Scientific Breakthrough</span>
                     <h2 class="section-title-left">How TMS Works</h2>
                     <div class="space-y-4">
-                        <p><strong>It's not you, it's the brain.</strong> <a href="depression.php"
+                        <p><strong>It's not you, it's the brain.</strong> <a href="/depression"
                                 class="text-purple-600 hover:text-purple-800 underline">Depression</a> is caused by
                             insufficient activity
                             in the left dorsolateral prefrontal cortex.</p>
@@ -948,7 +948,7 @@
                         <p class="stats-detail">85% show clinically meaningful improvement.</p>
                     </div>
 
-                    <a href="tms-therapy.php" class="btn btn-primary">Learn More About the Science</a>
+                    <a href="/tms-therapy" class="btn btn-primary">Learn More About the Science</a>
                 </div>
 
                 <div class="tms-works-visual">
@@ -1046,7 +1046,7 @@
             <div class="testimonial-thumbnails-react"></div>
 
             <div class="text-center">
-                <a href="testimonials.php" class="btn btn-primary mt-8 inline-flex">Read More Success Stories</a>
+                <a href="/testimonials" class="btn btn-primary mt-8 inline-flex">Read More Success Stories</a>
             </div>
         </div>
     </section> -->
@@ -1191,7 +1191,7 @@
                         <a href="tel:760-760-5675" class="btn btn-primary">
                             <i data-lucide="calendar" class="w-5 h-5"></i> Schedule a Free Consultation
                         </a>
-                        <a href="team.php" class="btn btn-outline">
+                        <a href="/team" class="btn btn-outline">
                             <i data-lucide="users" class="w-5 h-5"></i> Learn More About Our Team
                         </a>
                     </div>
@@ -1403,7 +1403,7 @@
                 <p class="cta-text-react">
                     Take the first step toward mental wellness with our proven TMS therapy.
                 </p>
-                <a href="contact-us.php" class="btn-cta-react">
+                <a href="/contact-us" class="btn-cta-react">
                     <i data-lucide="clock" class="h-5 w-5"></i>
                     Start your journey today
                     <i data-lucide="arrow-right" class="h-5 w-5"></i>
@@ -1495,7 +1495,7 @@
                                     Springs</strong> if you are experiencing persistent sadness, anxiety, mood
                                 swings, or if your current treatment plan isn't providing relief. Our specialized
                                 team offers comprehensive evaluations and advanced, non-drug treatments like <a
-                                    href="tms-therapy.php" class="text-purple-600 hover:text-purple-800 underline">TMS
+                                    href="/tms-therapy" class="text-purple-600 hover:text-purple-800 underline">TMS
                                     therapy</a> for
                                 lasting wellness.
                             </p>
@@ -1514,9 +1514,9 @@
                                     Many patients seek alternatives to medication. We specialize in TMS (Transcranial
                                     Magnetic Stimulation), an FDA-cleared, non-invasive treatment that uses magnetic
                                     pulses to stimulate brain activity. It is an effective solution for <a
-                                        href="depression.php"
+                                        href="/depression"
                                         class="text-purple-600 hover:text-purple-800 underline">treatment-resistant
-                                        depression</a> and <a href="anxiety.php"
+                                        depression</a> and <a href="/anxiety"
                                         class="text-purple-600 hover:text-purple-800 underline">anxiety</a> for those
                                     who haven't found relief with standard medications from a general
                                     <strong>psychiatrist in Palm Springs</strong>.
@@ -1538,9 +1538,9 @@
                                 Many patients seek alternatives to medication. We specialize in TMS (Transcranial
                                 Magnetic Stimulation), a FDA-cleared, non-invasive treatment that uses magnetic
                                 pulses to stimulate brain activity. It is an effective solution for <a
-                                    href="depression.php"
+                                    href="/depression"
                                     class="text-purple-600 hover:text-purple-800 underline">treatment-resistant
-                                    depression</a> and <a href="anxiety.php"
+                                    depression</a> and <a href="/anxiety"
                                     class="text-purple-600 hover:text-purple-800 underline">anxiety</a> for those
                                 who haven't found relief with standard medications from a general
                                 <strong>psychiatrist in Palm Springs</strong>.
@@ -1683,7 +1683,7 @@
                             <i data-lucide="printer" class="method-icon"></i>
                             <div>
                                 <h4 class="method-label">Fax</h4>
-                                <a href="tel:760-406-5060" class="method-value">760-406-5060</a>
+                                <span class="method-value">760-406-5060</span>
                             </div>
                         </div>
 
@@ -1761,7 +1761,7 @@
                     <h3 class="resource-title">Research & Studies</h3>
                     <p class="resource-description">Access published research and clinical studies on TMS therapy
                         effectiveness</p>
-                    <a href="research.php" class="btn btn-outline w-full">
+                    <a href="/research" class="btn btn-outline w-full">
                         View Research <i data-lucide="external-link" class="w-4 h-4"></i>
                     </a>
                 </div>
@@ -1776,7 +1776,7 @@
                     <h3 class="resource-title">Patient Resources</h3>
                     <p class="resource-description">Treatment guides, FAQs, and preparation materials for your TMS
                         journey</p>
-                    <a href="faqs.php" class="btn btn-outline w-full">
+                    <a href="/faqs" class="btn btn-outline w-full">
                         Download Guides <i data-lucide="external-link" class="w-4 h-4"></i>
                     </a>
                 </div>
@@ -1791,7 +1791,7 @@
                     <h3 class="resource-title">Mental Health Blog</h3>
                     <p class="resource-description">Latest insights, tips, and news about mental health and TMS therapy
                     </p>
-                    <a href="blog.php" class="btn btn-outline w-full">
+                    <a href="/blog" class="btn btn-outline w-full">
                         Read Articles <i data-lucide="external-link" class="w-4 h-4"></i>
                     </a>
                 </div>

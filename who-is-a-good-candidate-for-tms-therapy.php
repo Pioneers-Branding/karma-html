@@ -258,7 +258,7 @@
       "dateModified": "2026-01-20",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/who-is-a-good-candidate-for-tms-therapy"
+        "@id": "https://www.karmatms.com/blog/who-is-a-good-candidate-for-tms-therapy"
       }
     }
     </script>
@@ -271,9 +271,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Who Is a Good Candidate for TMS Therapy?</span>
             </nav>
@@ -306,7 +306,7 @@
                     Are you struggling with depression despite taking medication? improved sleep, mood, and energy might be closer than you think. Learn who benefits most from TMS.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Check Eligibility
                     </a>
                 </div>
@@ -334,7 +334,7 @@
                                 <button class="toc-button" onclick="scrollToSection('faq')">FAQ</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Am I a Candidate?
                                 </a>
                             </div>
@@ -355,7 +355,7 @@
                         <strong>For millions of people living with depression, finding the right treatment is a frustrating journey.</strong> You may have tried multiple antidepressants, attended therapy sessions, and adjusted your lifestyle, yet the heavy fog of depression remains. If this sounds familiar, you might be asking: <em>"Am I a good candidate for TMS therapy?"</em>
                     </p>
                     <p class="mt-4 text-gray-700">
-                        Transcranial Magnetic Stimulation (TMS) has emerged as a life-changing solution for <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">treatment-resistant depression</a>. It is non-invasive, FDA-approved, and does not require surgery or sedation. But it’s not for everyone. Understanding the criteria for candidacy is the first step toward reclaiming your mental health.
+                        Transcranial Magnetic Stimulation (TMS) has emerged as a life-changing solution for <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">treatment-resistant depression</a>. It is non-invasive, FDA-approved, and does not require surgery or sedation. But it’s not for everyone. Understanding the criteria for candidacy is the first step toward reclaiming your mental health.
                     </p>
                 </div>
 
@@ -363,7 +363,7 @@
                 <section id="signs-candidate" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Signs You Are a Good Candidate for TMS</h2>
                     <p class="mb-6">
-                        Before starting treatment, a qualified psychiatrist will evaluate your medical history. Generally, you may be an excellent candidate for <a href="tms-therapy.php" class="text-primary hover:underline">TMS Therapy</a> if:
+                        Before starting treatment, a qualified psychiatrist will evaluate your medical history. Generally, you may be an excellent candidate for <a href="/tms-therapy" class="text-primary hover:underline">TMS Therapy</a> if:
                     </p>
                     
                     <div class="bg-green-50 border border-green-100 rounded-xl p-8 mb-8">
@@ -421,7 +421,7 @@
                         The strongest indicator that you are a candidate for TMS is a diagnosis of <strong>Treatment-Resistant Depression</strong>. This doesn't mean your depression <em>can't</em> be treated; it means standard medications aren't the right tool for your specific brain chemistry.
                     </p>
                     <p class="mb-6">
-                        Research shows that after two failed medication trials, the chance of a third medication working drops significantly. At this stage, <a href="is-tms-therapy-covered-by-insurance.php" class="text-primary hover:underline">insurance providers</a> and medical guidelines often recommend TMS as the next appropriate step.
+                        Research shows that after two failed medication trials, the chance of a third medication working drops significantly. At this stage, <a href="/is-tms-therapy-covered-by-insurance" class="text-primary hover:underline">insurance providers</a> and medical guidelines often recommend TMS as the next appropriate step.
                     </p>
                 </section>
 
@@ -512,7 +512,7 @@
                 <section id="evaluation" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">The Medical Evaluation: What to Expect</h2>
                     <p class="mb-6">
-                        Determining if you are a good candidate starts with a consultation at <a href="palm-springs.php" class="text-primary hover:underline">Karma TMS in Palm Springs</a>. During this visit, we will review:
+                        Determining if you are a good candidate starts with a consultation at <a href="/palm-springs" class="text-primary hover:underline">Karma TMS in Palm Springs</a>. During this visit, we will review:
                     </p>
                     <ol class="list-decimal pl-6 space-y-4 mb-6">
                         <li><strong>Your Diagnosis:</strong> confirming major depressive disorder (or other treatable conditions like OCD).</li>
@@ -563,7 +563,7 @@
                         If you are feeling stuck in your recovery, know that you are not out of options. Being a "good candidate" simply means you are a person who deserves a treatment that actually works. TMS has helped thousands of patients find remission when medications failed.
                     </p>
                     <p class="text-gray-700 italic">
-                        Ready to find out if TMS is right for you? Contact <a href="contact-us.php" class="text-primary hover:underline font-bold">Karma TMS</a> today to schedule your comprehensive evaluation in Palm Springs.
+                        Ready to find out if TMS is right for you? Contact <a href="/contact-us" class="text-primary hover:underline font-bold">Karma TMS</a> today to schedule your comprehensive evaluation in Palm Springs.
                     </p>
                 </section>
 
@@ -578,7 +578,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy for veterans and treatment-resistant mental health conditions. With extensive experience in neuroscience and innovative treatment modalities, Dr. Sunder is dedicated to helping individuals overcome depression, anxiety, and PTSD through evidence-based, compassionate care.
@@ -671,7 +671,7 @@
                         A better life is possible. Contact us to find out if you are a candidate for TMS therapy today.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Free Consultation
                         </a>
                     </div>
@@ -687,10 +687,10 @@
                                 alt="Is TMS Therapy Permanent?" class="w-full h-48 object-cover object-left">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="is-tms-therapy-permanent.php" class="block text-black" style="color: black !important;">Is TMS Therapy Permanent?</a>
+                                    <a href="/is-tms-therapy-permanent" class="block text-black" style="color: black !important;">Is TMS Therapy Permanent?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Discover the long-term effectiveness of TMS and what to expect.</p>
-                                <a href="is-tms-therapy-permanent.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/is-tms-therapy-permanent" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -702,10 +702,10 @@
                                 alt="Insurance Coverage" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="is-tms-therapy-covered-by-insurance.php" class="block text-black" style="color: black !important;">Insurance Coverage for TMS</a>
+                                    <a href="/is-tms-therapy-covered-by-insurance" class="block text-black" style="color: black !important;">Insurance Coverage for TMS</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Learn about insurance eligibility, costs, and approvals.</p>
-                                <a href="is-tms-therapy-covered-by-insurance.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/is-tms-therapy-covered-by-insurance" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -717,10 +717,10 @@
                                 alt="Why TMS Requires Multiple Sessions" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="why-tms-requires-multiple-sessions.php" class="block text-black" style="color: black !important;">Why TMS Requires Multiple Sessions</a>
+                                    <a href="/why-tms-requires-multiple-sessions" class="block text-black" style="color: black !important;">Why TMS Requires Multiple Sessions</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Understand the protocol and why neuroplasticity takes time.</p>
-                                <a href="why-tms-requires-multiple-sessions.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

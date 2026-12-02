@@ -250,7 +250,7 @@
       "dateModified": "2025-08-20",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/is-tms-therapy-permanent"
+        "@id": "https://www.karmatms.com/blog/is-tms-therapy-permanent"
       }
     }
     </script>
@@ -263,9 +263,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 135px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-sm text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Is TMS Therapy Permanent?</span>
             </nav>
@@ -298,7 +298,7 @@
                     Discover how long TMS effects last and what you can do to maintain your mental health improvements
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Consultation
                     </a>
                 </div>
@@ -342,7 +342,7 @@
                                 </button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -518,7 +518,7 @@
                     </p>
                     <ul class="list-disc pl-6 space-y-4 mb-6">
                         <li><strong>Completing the Course:</strong> It is vital to attend all prescribed sessions (usually 36) to ensure the brain changes are fully consolidated.</li>
-                        <li><strong>Lifestyle Changes:</strong> Incorporating the <strong><a href="four-as-stress-management.php" class="text-primary hover:underline">4 A's of stress management</a></strong>, regular exercise, and good sleep hygiene will protect your remission.</li>
+                        <li><strong>Lifestyle Changes:</strong> Incorporating the <strong><a href="/four-as-stress-management" class="text-primary hover:underline">4 A's of stress management</a></strong>, regular exercise, and good sleep hygiene will protect your remission.</li>
                         <li><strong>Severity:</strong> Patients with highly treatment-resistant depression may require more aggressive maintenance than those with mild depression.</li>
                     </ul>
                 </section>
@@ -527,10 +527,10 @@
                 <section id="conclusion" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Conclusion: A Lasting Change</h2>
                     <p class="text-gray-700 leading-relaxed mb-6">
-                        While no medical professional can guarantee a "permanent" cure for depression, <strong><a href="tms-therapy.php" class="text-primary font-bold hover:underline">TMS Therapy in Palm Springs, CA</a></strong> offers one of the most durable and effective treatment options available today. By addressing the root biological causes of depression through neuroplasticity, it provides patients with the opportunity for long-lasting remission and a return to their true selves.
+                        While no medical professional can guarantee a "permanent" cure for depression, <strong><a href="/tms-therapy" class="text-primary font-bold hover:underline">TMS Therapy in Palm Springs, CA</a></strong> offers one of the most durable and effective treatment options available today. By addressing the root biological causes of depression through neuroplasticity, it provides patients with the opportunity for long-lasting remission and a return to their true selves.
                     </p>
                     <p class="text-gray-700 leading-relaxed">
-                        If you are tired of the temporary fix of medications or are looking for a more sustainable solution for your mental health, contact <strong><a href="index.php" class="text-primary hover:underline">Karma TMS</a></strong> today to learn more about how TMS can help you build a brighter, more permanent future.
+                        If you are tired of the temporary fix of medications or are looking for a more sustainable solution for your mental health, contact <strong><a href="/" class="text-primary hover:underline">Karma TMS</a></strong> today to learn more about how TMS can help you build a brighter, more permanent future.
                     </p>
                 </section>
 
@@ -645,7 +645,7 @@
                         Don't let varied stressors control your life. Schedule a consultation to discuss how our treatments can help you manage stress and anxiety effectively.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Consultation
                         </a>
                     </div>
@@ -661,10 +661,10 @@
                                 alt="Four A's of Stress Management" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="four-as-stress-management.php" class="block text-gray-900">The Four A's of Stress Management</a>
+                                    <a href="/four-as-stress-management" class="block text-gray-900">The Four A's of Stress Management</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Master stress management with the Four A's: Avoid, Alter, Adapt, and Accept.</p>
-                                <a href="four-as-stress-management.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap">
+                                <a href="/four-as-stress-management" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -676,10 +676,10 @@
                                 alt="Social Media and Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="social-media-mental-wellbeing.php" class="block text-gray-900">Social Media & Mental Wellbeing</a>
+                                    <a href="/social-media-mental-wellbeing" class="block text-gray-900">Social Media & Mental Wellbeing</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Understand the impact of social media habits on your mental health.</p>
-                                <a href="social-media-mental-wellbeing.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap">
+                                <a href="/social-media-mental-wellbeing" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -691,10 +691,10 @@
                                 alt="Why TMS Requires Multiple Sessions" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="why-tms-requires-multiple-sessions.php" class="block text-gray-900">Why TMS Requires Multiple Sessions</a>
+                                    <a href="/why-tms-requires-multiple-sessions" class="block text-gray-900">Why TMS Requires Multiple Sessions</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Understand the science of neuroplasticity and why a full course of treatment is key.</p>
-                                <a href="why-tms-requires-multiple-sessions.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap">
+                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 mt-[1px]"></i>
                                 </a>
                             </div>

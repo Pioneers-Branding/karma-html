@@ -14,7 +14,7 @@
     <meta property="og:description"
         content="Exploring TRICARE coverage for Transcranial Magnetic Stimulation (TMS). Find out if you're eligible for this life-changing depression treatment.">
     <meta property="og:image"
-        content="https://karmatms.com/images/blog/does tricare cover tms therapy--.png">
+        content="https://www.karmatms.com/images/blog/does tricare cover tms therapy--.png">
     <meta property="og:type" content="article">
 
     <?php include 'includes/header-links.php'; ?>
@@ -236,7 +236,7 @@
       "@type": "Article",
       "headline": "Does TRICARE Cover TMS Therapy? Coverage, Costs & Requirements",
       "description": "Does TRICARE cover TMS therapy? Learn about TRICARE TMS coverage, eligibility requirements, costs, and how to access TMS for depression and OCD.",
-      "image": "https://karmatms.com/images/blog/does tricare cover tms therapy--.png",
+      "image": "https://www.karmatms.com/images/blog/does tricare cover tms therapy--.png",
       "author": {
         "@type": "Person",
         "name": "KarmaTMS",
@@ -258,7 +258,7 @@
       "dateModified": "2026-04-14",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/does-tricare-cover-tms-therapy/"
+        "@id": "https://www.karmatms.com/does-tricare-cover-tms-therapy/"
       }
     }
     </script>
@@ -306,9 +306,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Does TRICARE Cover TMS?</span>
             </nav>
@@ -340,7 +340,7 @@
                     Navigating insurance coverage for Transcranial Magnetic Stimulation can be complex. Here is a detailed guide on TRICARE TMS coverage.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Check Your Coverage
                     </a>
                 </div>
@@ -367,7 +367,7 @@
                                 <button class="toc-button" onclick="scrollToSection('conclusion')">Conclusion</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -396,10 +396,10 @@
                 <section id="what-is-tms" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">What is Transcranial Magnetic Stimulation (TMS)?</h2>
                     <p class="mb-6">
-                        <a href="tms-therapy.php" class="text-primary hover:underline">TMS therapy</a> is a non-invasive procedure that uses magnetic fields to stimulate nerve cells in the brain. It is primarily used to treat <a href="depression.php" class="text-primary hover:underline">major depressive disorder</a>, particularly when other treatments haven't been effective.
+                        <a href="/tms-therapy" class="text-primary hover:underline">TMS therapy</a> is a non-invasive procedure that uses magnetic fields to stimulate nerve cells in the brain. It is primarily used to treat <a href="/depression" class="text-primary hover:underline">major depressive disorder</a>, particularly when other treatments haven't been effective.
                     </p>
                     <p class="mb-6">
-                        During a session, an electromagnetic coil is placed against the scalp. The coil delivers painless magnetic pulses that reach specific areas of the brain involved in mood control. By stimulating these areas, TMS can help "reset" neural activity and alleviate symptoms of depression and <a href="ocd.php" class="text-primary hover:underline">OCD</a>.
+                        During a session, an electromagnetic coil is placed against the scalp. The coil delivers painless magnetic pulses that reach specific areas of the brain involved in mood control. By stimulating these areas, TMS can help "reset" neural activity and alleviate symptoms of depression and <a href="/ocd" class="text-primary hover:underline">OCD</a>.
                     </p>
                     <div class="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-r-xl">
                         <p class="text-blue-900 font-medium">
@@ -423,7 +423,7 @@
                         <li><strong>Major Depressive Disorder (MDD):</strong> This is the primary condition for which TMS is covered.</li>
                         <li><strong>Treatment-Resistant Depression:</strong> Specifically for patients who have tried multiple medications without relief.</li>
                     </ul>
-                    <p>While TMS is also used for <a href="ptsd.php" class="text-primary hover:underline">PTSD</a> and <a href="anxiety.php" class="text-primary hover:underline">anxiety</a>, coverage for these conditions under TRICARE may require additional documentation or be considered on a case-by-case basis.</p>
+                    <p>While TMS is also used for <a href="/ptsd" class="text-primary hover:underline">PTSD</a> and <a href="/anxiety" class="text-primary hover:underline">anxiety</a>, coverage for these conditions under TRICARE may require additional documentation or be considered on a case-by-case basis.</p>
                 </section>
 
                 <!-- Section: Requirements -->
@@ -489,7 +489,7 @@
                         <li><strong>TRICARE Select:</strong> May involve a deductible and a percentage of the allowable charge (cost-share).</li>
                         <li><strong>For Active Duty:</strong> TMS is typically fully covered when referred by a military treatment facility.</li>
                     </ul>
-                    <p>For a detailed breakdown of costs and how we handle insurance, visit our <a href="insurance-pricing.php" class="text-primary hover:underline">insurance and pricing page</a>.</p>
+                    <p>For a detailed breakdown of costs and how we handle insurance, visit our <a href="/insurance-pricing" class="text-primary hover:underline">insurance and pricing page</a>.</p>
                 </section>
 
                 <!-- Section: Does Insurance Cover TMS? -->
@@ -571,7 +571,7 @@
                         Contact Karma TMS today to verify your TRICARE coverage and schedule your consultation.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Free Consultation
                         </a>
                     </div>
@@ -587,10 +587,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="is-tms-therapy-covered-by-insurance.php" class="block text-black">Is TMS Covered By Insurance?</a>
+                                    <a href="/is-tms-therapy-covered-by-insurance" class="block text-black">Is TMS Covered By Insurance?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4 flex-grow">A broader look at insurance coverage for TMS treatments.</p>
-                                <a href="is-tms-therapy-covered-by-insurance.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
+                                <a href="/is-tms-therapy-covered-by-insurance" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                 </a>
                             </div>
@@ -601,10 +601,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="does-medicaid-cover-tms-therapy.php" class="block text-black">Does Medicaid Cover TMS?</a>
+                                    <a href="/does-medicaid-cover-tms-therapy" class="block text-black">Does Medicaid Cover TMS?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4 flex-grow">Learning about Medicaid options for mental health services.</p>
-                                <a href="does-medicaid-cover-tms-therapy.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
+                                <a href="/does-medicaid-cover-tms-therapy" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                 </a>
                             </div>
@@ -615,10 +615,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="tms-anxiety-veterans.php" class="block text-black">TMS for Veterans</a>
+                                    <a href="/tms-anxiety-veterans" class="block text-black">TMS for Veterans</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4 flex-grow">Specialized TMS treatments tailored for our veterans.</p>
-                                <a href="tms-anxiety-veterans.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
+                                <a href="/tms-anxiety-veterans" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                 </a>
                             </div>
@@ -637,7 +637,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy and integrative psychiatry. He is dedicated to helping service members and their families find lasting relief from mental health conditions.

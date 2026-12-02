@@ -255,7 +255,7 @@
       "dateModified": "2025-05-20",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://karmatms.com/blog/is-depression-a-disability"
+        "@id": "https://www.karmatms.com/blog/is-depression-a-disability"
       }
     }
     </script>
@@ -268,9 +268,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Is Depression a Disability?</span>
             </nav>
@@ -306,7 +306,7 @@
                     Comprehensive guide to disability rights, legal protections, and effective treatments for depression
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Schedule Consultation
                     </a>
                 </div>
@@ -350,7 +350,7 @@
                                 </button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Consultation
                                 </a>
                             </div>
@@ -368,7 +368,7 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        If you're living with depression, you may wonder: <strong>"Is depression a disability?"</strong> The answer is yes—depression can qualify as a disability under federal laws like the Americans with Disabilities Act (ADA) and Social Security Administration (SSA) guidelines. Understanding your rights and available support is crucial for protecting yourself at work, accessing benefits, and finding effective treatment. This comprehensive guide explains when depression qualifies as a disability, what protections you're entitled to, and how innovative treatments like <a href="tms-therapy.php" class="text-primary hover:underline">TMS therapy</a> can help restore your independence and wellness.
+                        If you're living with depression, you may wonder: <strong>"Is depression a disability?"</strong> The answer is yes—depression can qualify as a disability under federal laws like the Americans with Disabilities Act (ADA) and Social Security Administration (SSA) guidelines. Understanding your rights and available support is crucial for protecting yourself at work, accessing benefits, and finding effective treatment. This comprehensive guide explains when depression qualifies as a disability, what protections you're entitled to, and how innovative treatments like <a href="/tms-therapy" class="text-primary hover:underline">TMS therapy</a> can help restore your independence and wellness.
                     </p>
                 </div>
 
@@ -378,7 +378,7 @@
                     
                     <h3 class="text-2xl font-bold text-gray-900 mb-4">Legal Definition of Disability</h3>
                     <p class="mb-6">
-                        Under the ADA, a disability is defined as a physical or mental impairment that substantially limits one or more major life activities. <a href="depression.php" class="text-primary hover:underline">Depression</a> qualifies when it significantly impacts activities such as working, concentrating, sleeping, caring for oneself, or interacting with others.
+                        Under the ADA, a disability is defined as a physical or mental impairment that substantially limits one or more major life activities. <a href="/depression" class="text-primary hover:underline">Depression</a> qualifies when it significantly impacts activities such as working, concentrating, sleeping, caring for oneself, or interacting with others.
                     </p>
                 </section>
 
@@ -426,7 +426,7 @@
                     <div class="bg-blue-50 border border-blue-200 rounded-xl p-6 mb-6">
                         <h4 class="font-bold text-blue-900 mb-2">Depression Coexisting with Anxiety</h4>
                         <p class="text-blue-800 text-sm">
-                            Many people with depression also experience <a href="anxiety.php" class="text-blue-700 hover:underline font-medium">anxiety disorders</a>. When both conditions are present, they can compound functional limitations. Anxiety disorders can also qualify as disabilities under the same legal frameworks, providing additional protection and support options.
+                            Many people with depression also experience <a href="/anxiety" class="text-blue-700 hover:underline font-medium">anxiety disorders</a>. When both conditions are present, they can compound functional limitations. Anxiety disorders can also qualify as disabilities under the same legal frameworks, providing additional protection and support options.
                         </p>
                     </div>
                 </section>
@@ -637,7 +637,7 @@
                 <section id="treatment-options" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Treatment Options to Restore Independence</h2>
                     <p class="mb-6">
-                        While legal protections are important, effective treatment is essential for managing depression. Many treatments are available, including innovative approaches like <a href="palm-springs.php" class="text-primary hover:underline">TMS therapy in Palm Springs</a>.
+                        While legal protections are important, effective treatment is essential for managing depression. Many treatments are available, including innovative approaches like <a href="/palm-springs" class="text-primary hover:underline">TMS therapy in Palm Springs</a>.
                     </p>
 
                     <div class="grid md:grid-cols-2 gap-6 mb-6">
@@ -647,7 +647,7 @@
                         </div>
                         <div class="bg-gray-50 p-6 rounded-xl">
                             <h4 class="font-bold text-gray-900 mb-2">Medication Management</h4>
-                            <p class="text-sm text-gray-600"><a href="medication-management.php" class="text-primary hover:underline">Antidepressant medications</a> can be effective. Working with a psychiatrist ensures proper selection and monitoring.</p>
+                            <p class="text-sm text-gray-600"><a href="/medication-management" class="text-primary hover:underline">Antidepressant medications</a> can be effective. Working with a psychiatrist ensures proper selection and monitoring.</p>
                         </div>
                         <div class="bg-gray-50 p-6 rounded-xl">
                             <h4 class="font-bold text-gray-900 mb-2">Lifestyle Modifications</h4>
@@ -722,7 +722,7 @@
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-1" style="color: #572670;">About the Author</h4>
-                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-1"><a href="about.php" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-1"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-1">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
                             Dr. Keerthy Sunder is a board-certified psychiatrist specializing in TMS therapy for veterans and treatment-resistant mental health conditions. With extensive experience in neuroscience and innovative treatment modalities, Dr. Sunder is dedicated to helping individuals overcome depression, anxiety, and PTSD through evidence-based, compassionate care.
@@ -802,7 +802,7 @@
                         Don't let depression control your life. Contact us to learn about advanced treatment options.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Consultation
                         </a>
                     </div>
@@ -818,10 +818,10 @@
                                 alt="Is TMS Therapy Permanent?" class="w-full h-48 object-cover object-left">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="is-tms-therapy-permanent.php" class="block text-black" style="color: black !important;">Is TMS Therapy Permanent?</a>
+                                    <a href="/is-tms-therapy-permanent" class="block text-black" style="color: black !important;">Is TMS Therapy Permanent?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Discover the long-term effectiveness of TMS and what to expect.</p>
-                                <a href="is-tms-therapy-permanent.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/is-tms-therapy-permanent" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -833,10 +833,10 @@
                                 alt="How Successful is TMS Treatment?" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="how-successful-is-tms-treatment.php" class="block text-black" style="color: black !important;">How Successful is TMS Treatment?</a>
+                                    <a href="/how-successful-is-tms-treatment" class="block text-black" style="color: black !important;">How Successful is TMS Treatment?</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Dive deeper into the clinical outcomes and success rates of TMS.</p>
-                                <a href="how-successful-is-tms-treatment.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/how-successful-is-tms-treatment" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>
@@ -848,10 +848,10 @@
                                 alt="Why TMS Requires Multiple Sessions" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="why-tms-requires-multiple-sessions.php" class="block text-black" style="color: black !important;">Why TMS Requires Multiple Sessions</a>
+                                    <a href="/why-tms-requires-multiple-sessions" class="block text-black" style="color: black !important;">Why TMS Requires Multiple Sessions</a>
                                 </h3>
                                 <p class="text-gray-600 text-sm mb-4">Understand the protocol and why neuroplasticity takes time.</p>
-                                <a href="why-tms-requires-multiple-sessions.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

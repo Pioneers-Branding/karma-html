@@ -33,7 +33,7 @@
                     activity, revealing patterns that guide personalized treatment for optimal outcomes.
                 </p>
                 <div class="bm-hero-actions">
-                    <a href="contact-us.php" class="bm-hero-btn">
+                    <a href="/contact-us" class="bm-hero-btn">
                         <i data-lucide="phone" class="bm-icon-md mr-2"></i>
                         Schedule Brain Map
                     </a>
@@ -332,7 +332,7 @@
                             Full-spectrum qEEG brainwave diagnostics and 3D visual topography scans in Palm Springs.                        </p>
                     </div>
                     <div>
-                        <a href="brain-mapping-palm-springs.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/brain-mapping-palm-springs" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore Palm Springs Brain Mapping                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -354,7 +354,7 @@
                             Objective biomarker evaluation on Bob Hope Drive near Eisenhower Health for depression, memory, and cognitive health.                        </p>
                     </div>
                     <div>
-                        <a href="brain-mapping-rancho-mirage.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/brain-mapping-rancho-mirage" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore Rancho Mirage Brain Mapping                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -376,7 +376,7 @@
                             Objective brainwave scans for blast injury, PTSD, and cognitive fatigue on 29 Palms Highway.                        </p>
                     </div>
                     <div>
-                        <a href="brain-mapping-twentynine-palms.php" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
+                        <a href="/brain-mapping-twentynine-palms" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm" style="text-decoration: none;">
                             Explore 29 Palms Brain Mapping                            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
                         </a>
                     </div>
@@ -403,11 +403,11 @@
                                             </div>
                 </div>
                 <div class="flex-shrink-0 flex flex-col sm:flex-row gap-3">
-                    <a href="areas-we-serve.php" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold rounded-lg text-xs md:text-sm transition text-center" style="text-decoration: none;">
+                    <a href="/areas-we-serve" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold rounded-lg text-xs md:text-sm transition text-center" style="text-decoration: none;">
                         <i data-lucide="globe" style="width: 14px; height: 14px;"></i>
                         All 116+ Areas We Serve
                     </a>
-                    <a href="contact-us.php" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm text-center" style="text-decoration: none;">
+                    <a href="/contact-us" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-lg text-xs md:text-sm transition shadow-sm text-center" style="text-decoration: none;">
                         <i data-lucide="phone" style="width: 14px; height: 14px;"></i>
                         Call (760) 760-5675
                     </a>
@@ -490,7 +490,7 @@
             </div>
             
             <div class="text-center mt-12 fade-in-up">
-                <a href="testimonials.php" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
+                <a href="/testimonials" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary-brand text-primary-brand rounded-md font-semibold hover:bg-primary-brand hover:text-white transition">
                     View All Testimonials
                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </a>
@@ -508,11 +508,11 @@
                             Get detailed insights into your brain function and discover personalized treatment options.
                         </p>
                         <div class="flex flex-row flex-wrap gap-4 justify-center">
-                            <a href="contact-us.php" class="bm-hero-btn">
+                            <a href="/contact-us" class="bm-hero-btn">
                                 <i data-lucide="phone" class="bm-icon-md mr-2"></i>
                                 Schedule Assessment
                             </a>
-                            <a href="tms-therapy.php" class="bm-outline-btn">
+                            <a href="/tms-therapy" class="bm-outline-btn">
                                 Learn About TMS
                                 <i data-lucide="arrow-right" class="bm-icon-md ml-2"></i>
                             </a>
@@ -619,7 +619,7 @@
                 <div class="bg-purple-50 rounded-xl p-6 border border-purple-100">
                     <h4 class="font-bold text-gray-900 mb-4">Recommended Next Steps:</h4>
                     <div class="bm-space-y-4">
-                        <a href="prtms.php" class="flex items-center justify-start px-6 py-4 bg-gradient-purple text-white font-bold rounded-lg hover:shadow-lg transition-all">
+                        <a href="/prtms" class="flex items-center justify-start px-6 py-4 bg-gradient-purple text-white font-bold rounded-lg hover:shadow-lg transition-all">
                             <i data-lucide="arrow-right" class="bm-icon-md mr-3"></i>Personalized rTMS Protocol
                         </a>                        
                     </div>

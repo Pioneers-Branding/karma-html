@@ -23,7 +23,7 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "@id": "https://www.karmatms.com/mental-health-awareness-month.php#article",
+      "@id": "https://www.karmatms.com/mental-health-awareness-month#article",
       "headline": "Mental Health Awareness Month: Why It Matters More Than Ever",
       "description": "Mental Health Awareness Month every May is a reminder that mental health is health. Learn why awareness matters, how to reduce stigma, and what resources are available.",
       "image": "https://www.karmatms.com/images/blog/mental-health-awareness-month-photo.webp",
@@ -33,7 +33,7 @@
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
         "jobTitle": "Board-Certified Psychiatrist",
-        "url": "https://www.karmatms.com/team.php"
+        "url": "https://www.karmatms.com/team"
       },
       "publisher": {
         "@type": "MedicalOrganization",
@@ -46,14 +46,14 @@
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://www.karmatms.com/mental-health-awareness-month.php"
+        "@id": "https://www.karmatms.com/mental-health-awareness-month"
       },
       "articleSection": "Mental Health",
       "wordCount": 1800,
       "isPartOf": {
         "@type": "Blog",
         "name": "Mental Health Insights - Karma TMS Blog",
-        "url": "https://www.karmatms.com/blog.php"
+        "url": "https://www.karmatms.com/blog"
       },
       "about": [
         {"@type": "MedicalCondition", "name": "Mental Health"},
@@ -206,8 +206,8 @@
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.karmatms.com/blog.php"},
-        {"@type": "ListItem", "position": 3, "name": "Mental Health Awareness Month: Why It Matters More Than Ever", "item": "https://www.karmatms.com/mental-health-awareness-month.php"}
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.karmatms.com/blog"},
+        {"@type": "ListItem", "position": 3, "name": "Mental Health Awareness Month: Why It Matters More Than Ever", "item": "https://www.karmatms.com/mental-health-awareness-month"}
       ]
     }
     </script>
@@ -215,9 +215,9 @@
     {
       "@context": "https://schema.org",
       "@type": "MedicalWebPage",
-      "@id": "https://www.karmatms.com/mental-health-awareness-month.php#medicalwebpage",
+      "@id": "https://www.karmatms.com/mental-health-awareness-month#medicalwebpage",
       "name": "Mental Health Awareness Month: Why It Matters More Than Ever",
-      "url": "https://www.karmatms.com/mental-health-awareness-month.php",
+      "url": "https://www.karmatms.com/mental-health-awareness-month",
       "description": "Mental Health Awareness Month every May is a reminder that mental health is health. Learn why awareness matters, how to reduce stigma, and what resources are available.",
       "inLanguage": "en-US",
       "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patients"},
@@ -230,7 +230,7 @@
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
         "jobTitle": "Board-Certified Psychiatrist",
-        "url": "https://www.karmatms.com/team.php"
+        "url": "https://www.karmatms.com/team"
       },
       "publisher": {
         "@type": "MedicalOrganization",
@@ -252,9 +252,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;">
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Mental Health Awareness Month</span>
             </nav>
@@ -287,7 +287,7 @@
                     Breaking the stigma, understanding the signs, and exploring innovative treatments for lasting mental wellness.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
+                    <a href="/contact-us" class="btn bg-white text-primary hover:bg-gray-100 font-bold px-8 py-3 text-lg">
                         Reach Out For Help
                     </a>
                 </div>
@@ -315,7 +315,7 @@
                                 <button class="toc-button" onclick="scrollToSection('final-thoughts')">Final Thoughts</button>
                             </nav>
                             <div class="mt-6 pt-6 border-t border-gray-100">
-                                <a href="contact-us.php" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
+                                <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center">
                                     Book Free Consult
                                 </a>
                             </div>
@@ -336,7 +336,7 @@
                         style="aspect-ratio: 12 / 5; object-fit: cover;">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        Since 1949, May has been recognized as <strong>Mental Health Awareness Month</strong>. What began as a vital initiative to educate the public has evolved into a global movement aimed at erasing stigma, encouraging open conversations, and ensuring that those struggling with conditions like <a href="depression.php" class="text-primary hover:underline">depression</a> and <a href="anxiety.php" class="text-primary hover:underline">anxiety</a> know they are not alone.
+                        Since 1949, May has been recognized as <strong>Mental Health Awareness Month</strong>. What began as a vital initiative to educate the public has evolved into a global movement aimed at erasing stigma, encouraging open conversations, and ensuring that those struggling with conditions like <a href="/depression" class="text-primary hover:underline">depression</a> and <a href="/anxiety" class="text-primary hover:underline">anxiety</a> know they are not alone.
                     </p>
                     <p class="mt-4 text-gray-700">
                         Despite significant progress over the decades, the need for mental health awareness remains critical. Today, we face unique stressors—from the digital age's impact on our well-being to complex socioeconomic challenges. In this article, we'll explore why mental health awareness matters more than ever and how we can collectively foster a more supportive society.
@@ -366,7 +366,7 @@
                 <section id="recognizing-the-signs" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Recognizing the Signs</h2>
                     <p class="mb-6">
-                        One of the core pillars of Mental Health Awareness Month is education. Knowing the <a href="signs-your-depression-needs-professional-treatment.php" class="text-primary hover:underline">signs that someone may need professional help</a> can make a critical difference.
+                        One of the core pillars of Mental Health Awareness Month is education. Knowing the <a href="/signs-your-depression-needs-professional-treatment" class="text-primary hover:underline">signs that someone may need professional help</a> can make a critical difference.
                     </p>
                     <ul class="list-disc pl-6 space-y-2 text-gray-700 mb-6">
                         <li><strong>Changes in Mood:</strong> Persistent sadness, irritability, or dramatic mood swings.</li>
@@ -376,7 +376,7 @@
                         <li><strong>Unexplained Physical Ailments:</strong> Frequent headaches, stomachaches, or chronic pain without an obvious physical cause.</li>
                     </ul>
                     <p class="mb-6">
-                        If you notice these signs in yourself or a loved one, it may be time to seek support. Conditions like <a href="ptsd.php" class="text-primary hover:underline">PTSD</a> or <a href="bipolar.php" class="text-primary hover:underline">Bipolar Disorder</a> require specialized professional care.
+                        If you notice these signs in yourself or a loved one, it may be time to seek support. Conditions like <a href="/ptsd" class="text-primary hover:underline">PTSD</a> or <a href="/bipolar" class="text-primary hover:underline">Bipolar Disorder</a> require specialized professional care.
                     </p>
                 </section>
 
@@ -401,16 +401,16 @@
                         A major focus of mental health awareness is educating the public about the highly effective treatments available today. While traditional approaches like medication and talk therapy are foundational, they aren't effective for everyone.
                     </p>
                     <p class="mb-6">
-                        For those suffering from <a href="depression.php" class="text-primary hover:underline">treatment-resistant depression</a>, advanced therapies offer renewed hope:
+                        For those suffering from <a href="/depression" class="text-primary hover:underline">treatment-resistant depression</a>, advanced therapies offer renewed hope:
                     </p>
                     <div class="bg-gray-50 border p-6 rounded-xl mb-6">
                         <h3 class="text-xl font-bold text-primary mb-3">TMS Therapy</h3>
                         <p class="text-gray-700 mb-4">
-                            <a href="tms-therapy.php" class="text-primary hover:underline font-semibold">Transcranial Magnetic Stimulation (TMS)</a> is a non-invasive, FDA-cleared treatment that uses magnetic pulses to stimulate underactive areas of the brain. It is highly effective, safe, and typically free of the systemic side effects associated with traditional antidepressants.
+                            <a href="/tms-therapy" class="text-primary hover:underline font-semibold">Transcranial Magnetic Stimulation (TMS)</a> is a non-invasive, FDA-cleared treatment that uses magnetic pulses to stimulate underactive areas of the brain. It is highly effective, safe, and typically free of the systemic side effects associated with traditional antidepressants.
                         </p>
                         <h3 class="text-xl font-bold text-primary mb-3">PrTMS</h3>
                         <p class="text-gray-700">
-                            <a href="what-is-prtms.php" class="text-primary hover:underline font-semibold">Personalized Repetitive TMS (PrTMS)</a> takes this a step further by utilizing EEG brain mapping to customize the stimulation protocol to your brain's unique activity patterns, offering highly personalized care.
+                            <a href="/what-is-prtms" class="text-primary hover:underline font-semibold">Personalized Repetitive TMS (PrTMS)</a> takes this a step further by utilizing EEG brain mapping to customize the stimulation protocol to your brain's unique activity patterns, offering highly personalized care.
                         </p>
                     </div>
                 </section>
@@ -496,7 +496,7 @@
                         Mental health is a journey, not a destination. Whether you are actively managing a condition or simply striving for better emotional balance, taking proactive steps towards mental wellness is crucial.
                     </p>
                     <p class="mb-4">
-                        At <a href="index.php" class="text-primary hover:underline font-bold">Karma TMS</a>, we are dedicated to providing cutting-edge, compassionate care to the communities of <a href="palm-springs.php" class="text-primary hover:underline">Palm Springs</a>, <a href="rancho-mirage.php" class="text-primary hover:underline">Rancho Mirage</a>, and beyond. If you or someone you know is struggling, do not hesitate to reach out.
+                        At <a href="/" class="text-primary hover:underline font-bold">Karma TMS</a>, we are dedicated to providing cutting-edge, compassionate care to the communities of <a href="/palm-springs" class="text-primary hover:underline">Palm Springs</a>, <a href="/rancho-mirage" class="text-primary hover:underline">Rancho Mirage</a>, and beyond. If you or someone you know is struggling, do not hesitate to reach out.
                     </p>
                 </section>
 
@@ -509,10 +509,10 @@
                         Your mental health matters. Schedule a consultation with our expert team to explore personalized treatment options like TMS therapy.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
+                        <a href="/contact-us" class="btn bg-white text-[#572670] hover:bg-gray-100 font-semibold px-8 py-3">
                             Schedule Consultation
                         </a>
-                        <a href="tms-quiz.php" class="btn border-2 border-white text-white hover:bg-white hover:text-[#572670] font-semibold px-8 py-3">
+                        <a href="/tms-quiz" class="btn border-2 border-white text-white hover:bg-white hover:text-[#572670] font-semibold px-8 py-3">
                             Take Eligibility Quiz
                         </a>
                     </div>
@@ -529,12 +529,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="does-tms-therapy-work-for-anxiety.php" class="block text-black" style="color: #000000 !important;">Does TMS Therapy Work for Anxiety?</a>
+                                    <a href="/does-tms-therapy-work-for-anxiety" class="block text-black" style="color: #000000 !important;">Does TMS Therapy Work for Anxiety?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Discover how TMS therapy effectively treats anxiety disorders and offers hope beyond traditional medications.
                                 </p>
-                                <a href="does-tms-therapy-work-for-anxiety.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/does-tms-therapy-work-for-anxiety" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -544,12 +544,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="mental-health-first-aid.php" class="block text-black" style="color: #000000 !important;">Mental Health First Aid: How to Help Someone in Crisis</a>
+                                    <a href="/mental-health-first-aid" class="block text-black" style="color: #000000 !important;">Mental Health First Aid: How to Help Someone in Crisis</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Learn essential mental health first aid skills to recognize crisis signs and provide immediate support.
                                 </p>
-                                <a href="mental-health-first-aid.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/mental-health-first-aid" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -559,12 +559,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="is-tms-shock-therapy.php" class="block text-black" style="color: #000000 !important;">Is TMS Shock Therapy? The Truth About TMS vs. ECT</a>
+                                    <a href="/is-tms-shock-therapy" class="block text-black" style="color: #000000 !important;">Is TMS Shock Therapy? The Truth About TMS vs. ECT</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Does TMS use shock therapy? Learn the critical differences between TMS and ECT, and why the word 'shock' is misleading.
                                 </p>
-                                <a href="is-tms-shock-therapy.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/is-tms-shock-therapy" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 

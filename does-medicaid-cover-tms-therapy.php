@@ -253,9 +253,9 @@
     <div class="bg-gray-50 border-b relative z-10" style="margin-top: 55px;"> 
         <div class="container mx-auto px-4 py-3">
             <nav class="flex items-center text-xs text-gray-500" aria-label="Breadcrumb">
-                <a href="index.php" class="hover:text-purple-500 transition-colors">Home</a>
+                <a href="/" class="hover:text-purple-500 transition-colors">Home</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
-                <a href="blog.php" class="hover:text-purple-500 transition-colors">Blog</a>
+                <a href="/blog" class="hover:text-purple-500 transition-colors">Blog</a>
                 <i data-lucide="chevron-right" class="w-4 h-4 mx-2"></i>
                 <span class="text-gray-900 font-medium">Does Medicaid Cover TMS?</span>
             </nav>
@@ -288,7 +288,7 @@
                     Navigating mental health coverage can be confusing. Here’s everything you need to know about accessing TMS therapy through Medicaid.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="contact-us.php" class="btn bg-white hover:bg-gray-100 font-bold px-8 py-3 text-lg" style="color: #572670 !important;">
+                    <a href="/contact-us" class="btn bg-white hover:bg-gray-100 font-bold px-8 py-3 text-lg" style="color: #572670 !important;">
                         Check My Coverage
                     </a>
                 </div>
@@ -313,7 +313,7 @@
                             <button class="toc-button text-gray-600 hover:text-[#572670] transition-colors text-left w-full font-medium" onclick="scrollToSection('faq-medicaid')">FAQs</button>
                         </nav>
                         <div class="mt-8 pt-4">
-                            <a href="contact-us.php" class="block w-full text-center py-3 rounded-lg bg-[#572670] text-white font-bold hover:bg-[#451d59] transition-colors">
+                            <a href="/contact-us" class="block w-full text-center py-3 rounded-lg bg-[#572670] text-white font-bold hover:bg-[#451d59] transition-colors">
                                 Verify Insurance
                             </a>
                         </div>
@@ -330,7 +330,7 @@
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
                     <p class="text-xl leading-relaxed text-gray-700">
-                        For millions of Americans battling <a href="depression.php" class="text-primary hover:underline">severe depression</a>, finding an effective treatment that is also affordable can feel like an uphill battle. If you rely on Medicaid, you might be asking: <strong>Does Medicaid cover TMS therapy?</strong>
+                        For millions of Americans battling <a href="/depression" class="text-primary hover:underline">severe depression</a>, finding an effective treatment that is also affordable can feel like an uphill battle. If you rely on Medicaid, you might be asking: <strong>Does Medicaid cover TMS therapy?</strong>
                     </p>
                     <p class="mt-4 text-gray-700">
                         The short answer is: <strong>Yes, in most states.</strong> Medicaid generally covers Transcranial Magnetic Stimulation (TMS) for Major Depressive Disorder (MDD), provided you meet specific medical necessity criteria.
@@ -344,7 +344,7 @@
                 <section id="medicaid-basics" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Medicaid and TMS: The Basics</h2>
                     <p class="mb-6">
-                        <a href="tms-therapy.php" class="text-primary hover:underline">TMS Therapy</a> has become a gold-standard treatment for treatment-resistant depression. Recognizing its effectiveness and cost-efficiency compared to long-term hospitalization or disability, most Medicaid programs have added it to their covered benefits.
+                        <a href="/tms-therapy" class="text-primary hover:underline">TMS Therapy</a> has become a gold-standard treatment for treatment-resistant depression. Recognizing its effectiveness and cost-efficiency compared to long-term hospitalization or disability, most Medicaid programs have added it to their covered benefits.
                     </p>
                     <div class="bg-blue-50 border-l-4 border-blue-200 p-6 rounded-r-xl mb-6">
                         <h3 class="font-bold text-blue-900 mb-2">Key Takeaway</h3>
@@ -358,19 +358,19 @@
                 <section id="requirements" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Standard Coverage Requirements</h2>
                     <p class="mb-6">
-                        To get approved for TMS under Medicaid (or Medi-Cal), you typically need to meet the following criteria. These are designed to ensure that TMS is used for cases where it is most needed—specifically, <a href="tms-therapy-for-treatment-resistant-depression.php" class="text-primary hover:underline">Treatment-Resistant Depression (TRD)</a>.
+                        To get approved for TMS under Medicaid (or Medi-Cal), you typically need to meet the following criteria. These are designed to ensure that TMS is used for cases where it is most needed—specifically, <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">Treatment-Resistant Depression (TRD)</a>.
                     </p>
                     
                     <h3 class="text-2xl font-bold text-gray-900 mb-4 mt-8">1. Diagnosis</h3>
                     <ul class="list-disc pl-6 space-y-2 text-gray-700 mb-6">
-                        <li>You must have a primary diagnosis of <a href="depression.php" class="text-primary hover:underline">Major Depressive Disorder (MDD)</a>, severe or recurrent.</li>
+                        <li>You must have a primary diagnosis of <a href="/depression" class="text-primary hover:underline">Major Depressive Disorder (MDD)</a>, severe or recurrent.</li>
                         <li>Some states may cover it for other conditions, but MDD is the primary covered indication.</li>
                     </ul>
 
                     <h3 class="text-2xl font-bold text-gray-900 mb-4">2. Medication Trials</h3>
                     <p class="mb-4">You usually need to show that antidepressants haven't worked for you. Typical requirements include:</p>
                     <ul class="list-disc pl-6 space-y-2 text-gray-700 mb-6">
-                        <li>Evidence of failure (meaning lack of significant improvement) on <strong>2 to 4 different <a href="medication-management.php" class="text-primary hover:underline">antidepressant medications</a></strong> from distinct classes.</li>
+                        <li>Evidence of failure (meaning lack of significant improvement) on <strong>2 to 4 different <a href="/medication-management" class="text-primary hover:underline">antidepressant medications</a></strong> from distinct classes.</li>
                         <li>Evidence that you took these medications at the therapeutic dose for an adequate duration.</li>
                     </ul>
 
@@ -395,7 +395,7 @@
                         <ol class="list-decimal pl-6 space-y-4 text-gray-700">
                             <li><strong>Check the Back of Your Card:</strong> Call the Member Services number listed on your Medicaid card.</li>
                             <li><strong>Ask About CPT Codes:</strong> Ask specifically if they cover CPT codes <strong>90867, 90868, and 90869</strong>. These are the standard medical codes for TMS therapy.</li>
-                            <li><strong>Contact a TMS Provider:</strong> Clinics like <a href="contact-us.php" class="text-primary hover:underline">Karma TMS</a> have dedicated insurance specialists. We can run a "benefits check" for you specifically for TMS services, often within 24 hours.</li>
+                            <li><strong>Contact a TMS Provider:</strong> Clinics like <a href="/contact-us" class="text-primary hover:underline">Karma TMS</a> have dedicated insurance specialists. We can run a "benefits check" for you specifically for TMS services, often within 24 hours.</li>
                         </ol>
                     </div>
                 </section>
@@ -444,7 +444,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    Currently, most Medicaid plans only explicitly cover TMS for Major Depressive Disorder (MDD). However, many patients with depression also suffer from <a href="anxiety.php" class="text-primary hover:underline">anxiety</a>, and treating the depression often alleviates anxiety symptoms. Coverage for anxiety alone is less common but expanding.
+                                    Currently, most Medicaid plans only explicitly cover TMS for Major Depressive Disorder (MDD). However, many patients with depression also suffer from <a href="/anxiety" class="text-primary hover:underline">anxiety</a>, and treating the depression often alleviates anxiety symptoms. Coverage for anxiety alone is less common but expanding.
                                 </div>
                             </div>
                         </div>
@@ -470,7 +470,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    Yes, Medi-Cal is California's Medicaid program. Medi-Cal does cover TMS therapy for eligible residents in <a href="palm-springs.php" class="text-primary hover:underline">Palm Springs</a> and across California.
+                                    Yes, Medi-Cal is California's Medicaid program. Medi-Cal does cover TMS therapy for eligible residents in <a href="/palm-springs" class="text-primary hover:underline">Palm Springs</a> and across California.
                                 </div>
                             </div>
                         </div>
@@ -481,7 +481,7 @@
                 <section class="mb-12 scroll-target">
                      <h2 class="text-3xl font-bold text-primary mb-6">Conclusion</h2>
                      <p class="mb-4">
-                        Do not let financial worries stop you from seeking the care you deserve. If you are on Medicaid and struggling with <a href="depression.php" class="text-primary hover:underline">depression</a> that won't lift, TMS therapy is a viable, covered option.
+                        Do not let financial worries stop you from seeking the care you deserve. If you are on Medicaid and struggling with <a href="/depression" class="text-primary hover:underline">depression</a> that won't lift, TMS therapy is a viable, covered option.
                     </p>
                     <p class="mb-6">
                         At Karma TMS, we believe everyone deserves access to cutting-edge mental health care. We work directly with Medicaid and Medi-Cal to help our patients navigate the approval process smoothly.
@@ -497,7 +497,7 @@
                         Contact us today to verify your Medicaid coverage for TMS therapy.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact-us.php" class="btn bg-white hover:bg-gray-100 font-semibold px-8 py-3" style="color: #572670 !important;">
+                        <a href="/contact-us" class="btn bg-white hover:bg-gray-100 font-semibold px-8 py-3" style="color: #572670 !important;">
                             Verify My Insurance
                         </a>
                     </div>
@@ -515,12 +515,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="is-tms-therapy-covered-by-insurance.php" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Covered By Insurance? (General Guide)</a>
+                                    <a href="/is-tms-therapy-covered-by-insurance" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Covered By Insurance? (General Guide)</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     A broader look at insurance coverage, including private payers and Medicare.
                                 </p>
-                                <a href="is-tms-therapy-covered-by-insurance.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/is-tms-therapy-covered-by-insurance" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -531,12 +531,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="is-tms-therapy-worth-it.php" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Worth It?</a>
+                                    <a href="/is-tms-therapy-worth-it" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Worth It?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     A transparent review of the value of TMS therapy for depression.
                                 </p>
-                                <a href="is-tms-therapy-worth-it.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/is-tms-therapy-worth-it" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -547,12 +547,12 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="can-you-get-disability-for-depression.php" class="block text-black" style="color: #000000 !important;">Can You Get Disability for Depression?</a>
+                                    <a href="/can-you-get-disability-for-depression" class="block text-black" style="color: #000000 !important;">Can You Get Disability for Depression?</a>
                                 </h3>
                                 <p class="text-sm text-gray-600 mb-4 line-clamp-3">
                                     Understanding your rights and benefits for depression-related disability.
                                 </p>
-                                <a href="can-you-get-disability-for-depression.php" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <a href="/can-you-get-disability-for-depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
