@@ -595,7 +595,7 @@
                             </div>
                             <div class="flex items-center gap-2">
                                 <i data-lucide="mail" class="w-4 h-4"></i>
-                                <span>privacy@karmatms.com</span>
+                                <span><!--email_off-->privacy@karmatms.com<!--/email_off--></span>
                             </div>
                         </div>
                     </div>
@@ -616,7 +616,7 @@
                             </div>
                             <div class="flex items-center gap-2">
                                 <i data-lucide="mail" class="w-4 h-4"></i>
-                                <span>OCRComplaint@hhs.gov</span>
+                                <span><!--email_off-->OCRComplaint@hhs.gov<!--/email_off--></span>
                             </div>
                         </div>
                     </div>

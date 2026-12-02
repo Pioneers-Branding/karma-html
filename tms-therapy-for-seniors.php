@@ -33,7 +33,7 @@ $schema = [
             'name' => 'Karma TMS PC',
             'url' => 'https://www.karmatms.com/',
             'telephone' => '+1-760-760-5675',
-            'email' => 'contact@karmatms.com',
+            'email' => '<!--email_off-->contact@karmatms.com<!--/email_off-->',
             'address' => ['@type' => 'PostalAddress', 'streetAddress' => '560 S. Paseo Dorotea, Suite 4-B', 'addressLocality' => 'Palm Springs', 'addressRegion' => 'CA', 'postalCode' => '92264', 'addressCountry' => 'US'],
         ],
         [
