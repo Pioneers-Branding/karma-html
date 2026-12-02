@@ -132,7 +132,7 @@
                             <a href="/tms-therapy-near-me" style="background: #7e22ce; color: white; padding: 0.6rem 1.25rem; border-radius: 9999px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;">
                                 <i data-lucide="map-pin" class="w-4 h-4"></i> TMS Therapy Near Me (Main Hub)
                             </a>
-                            <a href="/tms-clinic-near-me" style="background: white; color: #6b21a8; border: 1px solid #c084fc; padding: 0.6rem 1.25rem; border-radius: 9999px; font-weight: 700; text-decoration: none;">
+                            <a href="/tms-therapy-near-me" style="background: white; color: #6b21a8; border: 1px solid #c084fc; padding: 0.6rem 1.25rem; border-radius: 9999px; font-weight: 700; text-decoration: none;">
                                 TMS Clinic Near Me
                             </a>
                             <a href="/tms-therapy-near-me-coachella-valley" style="background: white; color: #6b21a8; border: 1px solid #c084fc; padding: 0.6rem 1.25rem; border-radius: 9999px; font-weight: 700; text-decoration: none;">
@@ -147,7 +147,7 @@
                             <a href="/tms-therapy-palm-desert" style="background: white; color: #6b21a8; border: 1px solid #c084fc; padding: 0.6rem 1.25rem; border-radius: 9999px; font-weight: 700; text-decoration: none;">
                                 Palm Desert TMS
                             </a>
-                            <a href="/depression-tms-therapy-near-me" style="background: white; color: #6b21a8; border: 1px solid #c084fc; padding: 0.6rem 1.25rem; border-radius: 9999px; font-weight: 700; text-decoration: none;">
+                            <a href="/tms-therapy-near-me" style="background: white; color: #6b21a8; border: 1px solid #c084fc; padding: 0.6rem 1.25rem; border-radius: 9999px; font-weight: 700; text-decoration: none;">
                                 Depression TMS Near Me
                             </a>
                         </div>
@@ -477,22 +477,22 @@
             <div style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid #e5e7eb;">
                 <h4 style="font-size: 0.9rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #4c1d95; margin-bottom: 0.75rem;">Hyperlocal Depression Care by Community</h4>
                 <div style="display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; font-size: 0.85rem;">
-                    <a href="/tms-therapy-for-depression-near-palm-desert" style="color: #6b21a8; text-decoration: none;">&bull; Palm Desert</a>
-                    <a href="/tms-therapy-for-depression-near-cathedral-city" style="color: #6b21a8; text-decoration: none;">&bull; Cathedral City</a>
-                    <a href="/tms-therapy-for-depression-near-la-quinta" style="color: #6b21a8; text-decoration: none;">&bull; La Quinta</a>
-                    <a href="/tms-therapy-for-depression-near-indio" style="color: #6b21a8; text-decoration: none;">&bull; Indio</a>
-                    <a href="/tms-therapy-for-depression-near-desert-hot-springs" style="color: #6b21a8; text-decoration: none;">&bull; Desert Hot Springs</a>
-                    <a href="/tms-therapy-for-depression-near-indian-wells" style="color: #6b21a8; text-decoration: none;">&bull; Indian Wells</a>
-                    <a href="/tms-therapy-for-depression-near-yucca-valley" style="color: #6b21a8; text-decoration: none;">&bull; Yucca Valley</a>
-                    <a href="/tms-therapy-for-depression-near-joshua-tree" style="color: #6b21a8; text-decoration: none;">&bull; Joshua Tree</a>
-                    <a href="/tms-therapy-for-depression-near-twentynine-palms" style="color: #6b21a8; text-decoration: none;">&bull; Twentynine Palms</a>
+                    <a href="/tms-therapy-palm-desert" style="color: #6b21a8; text-decoration: none;">&bull; Palm Desert</a>
+                    <a href="/tms-therapy-cathedral-city" style="color: #6b21a8; text-decoration: none;">&bull; Cathedral City</a>
+                    <a href="/tms-therapy-la-quinta" style="color: #6b21a8; text-decoration: none;">&bull; La Quinta</a>
+                    <a href="/tms-therapy-indio" style="color: #6b21a8; text-decoration: none;">&bull; Indio</a>
+                    <a href="/tms-therapy-desert-hot-springs" style="color: #6b21a8; text-decoration: none;">&bull; Desert Hot Springs</a>
+                    <a href="/tms-therapy-indian-wells" style="color: #6b21a8; text-decoration: none;">&bull; Indian Wells</a>
+                    <a href="/tms-therapy-yucca-valley" style="color: #6b21a8; text-decoration: none;">&bull; Yucca Valley</a>
+                    <a href="/tms-therapy-joshua-tree" style="color: #6b21a8; text-decoration: none;">&bull; Joshua Tree</a>
+                    <a href="/twentynine-palms" style="color: #6b21a8; text-decoration: none;">&bull; Twentynine Palms</a>
                     <a href="/tms-therapy-for-depression-near-mcagcc-29-palms" style="color: #6b21a8; text-decoration: none;">&bull; MCAGCC 29 Palms</a>
-                    <a href="/tms-therapy-for-depression-near-coachella" style="color: #6b21a8; text-decoration: none;">&bull; Coachella</a>
-                    <a href="/tms-therapy-for-depression-near-thousand-palms" style="color: #6b21a8; text-decoration: none;">&bull; Thousand Palms</a>
-                    <a href="/tms-therapy-for-depression-near-morongo-valley" style="color: #6b21a8; text-decoration: none;">&bull; Morongo Valley</a>
-                    <a href="/tms-therapy-for-depression-near-landers" style="color: #6b21a8; text-decoration: none;">&bull; Landers</a>
-                    <a href="/tms-therapy-for-depression-near-banning" style="color: #6b21a8; text-decoration: none;">&bull; Banning</a>
-                    <a href="/tms-therapy-for-depression-near-beaumont" style="color: #6b21a8; text-decoration: none;">&bull; Beaumont</a>
+                    <a href="/tms-therapy-coachella" style="color: #6b21a8; text-decoration: none;">&bull; Coachella</a>
+                    <a href="/tms-therapy-thousand-palms" style="color: #6b21a8; text-decoration: none;">&bull; Thousand Palms</a>
+                    <a href="/tms-therapy-morongo-valley" style="color: #6b21a8; text-decoration: none;">&bull; Morongo Valley</a>
+                    <a href="/tms-therapy-landers" style="color: #6b21a8; text-decoration: none;">&bull; Landers</a>
+                    <a href="/tms-therapy-banning" style="color: #6b21a8; text-decoration: none;">&bull; Banning</a>
+                    <a href="/tms-therapy-beaumont" style="color: #6b21a8; text-decoration: none;">&bull; Beaumont</a>
                 </div>
             </div>
                 </div>

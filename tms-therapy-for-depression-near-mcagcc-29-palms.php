@@ -282,21 +282,21 @@
             <div class="font-bold text-gray-900 uppercase tracking-wider mb-3">Hyperlocal TMS for Depression Directory</div>
             <div class="flex flex-wrap gap-2 text-purple-700">
                 <a href="/tms-therapy-near-me" class="hover:underline font-bold">TMS Near Me (Master)</a> •
-                <a href="/tms-therapy-for-depression-near-palm-desert" class="hover:underline">Palm Desert</a> •
-                <a href="/tms-therapy-for-depression-near-cathedral-city" class="hover:underline">Cathedral City</a> •
-                <a href="/tms-therapy-for-depression-near-la-quinta" class="hover:underline">La Quinta</a> •
-                <a href="/tms-therapy-for-depression-near-indio" class="hover:underline">Indio</a> •
-                <a href="/tms-therapy-for-depression-near-desert-hot-springs" class="hover:underline">Desert Hot Springs</a> •
-                <a href="/tms-therapy-for-depression-near-yucca-valley" class="hover:underline">Yucca Valley</a> •
-                <a href="/tms-therapy-for-depression-near-joshua-tree" class="hover:underline">Joshua Tree</a> •
+                <a href="/tms-therapy-palm-desert" class="hover:underline">Palm Desert</a> •
+                <a href="/tms-therapy-cathedral-city" class="hover:underline">Cathedral City</a> •
+                <a href="/tms-therapy-la-quinta" class="hover:underline">La Quinta</a> •
+                <a href="/tms-therapy-indio" class="hover:underline">Indio</a> •
+                <a href="/tms-therapy-desert-hot-springs" class="hover:underline">Desert Hot Springs</a> •
+                <a href="/tms-therapy-yucca-valley" class="hover:underline">Yucca Valley</a> •
+                <a href="/tms-therapy-joshua-tree" class="hover:underline">Joshua Tree</a> •
                 <a href="/tms-therapy-for-depression-near-mcagcc-29-palms" class="hover:underline">MCAGCC 29 Palms</a> •
-                <a href="/tms-therapy-for-depression-near-indian-wells" class="hover:underline">Indian Wells</a> •
-                <a href="/tms-therapy-for-depression-near-coachella" class="hover:underline">Coachella</a> •
-                <a href="/tms-therapy-for-depression-near-thousand-palms" class="hover:underline">Thousand Palms</a> •
-                <a href="/tms-therapy-for-depression-near-morongo-valley" class="hover:underline">Morongo Valley</a> •
-                <a href="/tms-therapy-for-depression-near-landers" class="hover:underline">Landers</a> •
-                <a href="/tms-therapy-for-depression-near-banning" class="hover:underline">Banning</a> •
-                <a href="/tms-therapy-for-depression-near-beaumont" class="hover:underline">Beaumont</a> •
+                <a href="/tms-therapy-indian-wells" class="hover:underline">Indian Wells</a> •
+                <a href="/tms-therapy-coachella" class="hover:underline">Coachella</a> •
+                <a href="/tms-therapy-thousand-palms" class="hover:underline">Thousand Palms</a> •
+                <a href="/tms-therapy-morongo-valley" class="hover:underline">Morongo Valley</a> •
+                <a href="/tms-therapy-landers" class="hover:underline">Landers</a> •
+                <a href="/tms-therapy-banning" class="hover:underline">Banning</a> •
+                <a href="/tms-therapy-beaumont" class="hover:underline">Beaumont</a> •
                 <a href="/areas-we-serve" class="hover:underline font-bold">All Areas We Serve</a>
             </div>
         </div>

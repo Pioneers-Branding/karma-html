@@ -590,7 +590,7 @@
                             <strong>Improving Brain Wave Coherence:</strong> At Karma TMS, we also utilize <a href="/prtms" class="text-primary hover:underline">Personalized repetitive TMS (PrTMS)</a>, which uses individualized qEEG brain maps to deliver customized frequencies tailored to each patient’s unique brain wave profile.
                         </li>
                         <li>
-                            <strong>Non-Invasive with Zero Cognitive Side Effects:</strong> Unlike Electroconvulsive Therapy (ECT), which induces seizures and carries significant risks of memory amnesia, TMS is completely non-invasive, requires no sedation, and actually improves memory and cognitive clarity. Learn more about the pristine safety record of this treatment in our comprehensive analysis of <a href="/how-safe-is-tms-for-depression-treatment" class="text-primary hover:underline">how safe TMS is for mood and trauma disorders</a>.
+                            <strong>Non-Invasive with Zero Cognitive Side Effects:</strong> Unlike Electroconvulsive Therapy (ECT), which induces seizures and carries significant risks of memory amnesia, TMS is completely non-invasive, requires no sedation, and actually improves memory and cognitive clarity. Learn more about the pristine safety record of this treatment in our comprehensive analysis of <a href="/is-tms-therapy-safe" class="text-primary hover:underline">how safe TMS is for mood and trauma disorders</a>.
                         </li>
                     </ul>
 

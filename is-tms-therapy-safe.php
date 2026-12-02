@@ -294,12 +294,14 @@
                             <nav class="space-y-2" id="toc-nav">
                                 <button class="toc-button" onclick="scrollToSection('intro')">Introduction</button>
                                 <button class="toc-button" onclick="scrollToSection('how-it-works')">How TMS Works</button>
-                                <button class="toc-button" onclick="scrollToSection('fda-approved')">FDA Approval</button>
+                                <button class="toc-button" onclick="scrollToSection('fda-approved')">FDA Clearance</button>
                                 <button class="toc-button" onclick="scrollToSection('is-tms-safe')">Why It's Safe</button>
                                 <button class="toc-button" onclick="scrollToSection('side-effects')">Side Effects</button>
                                 <button class="toc-button" onclick="scrollToSection('risks')">Potential Risks</button>
+                                <button class="toc-button" onclick="scrollToSection('seizure-risk')">Seizure Risk</button>
                                 <button class="toc-button" onclick="scrollToSection('who-is-it-for')">Candidates</button>
                                 <button class="toc-button" onclick="scrollToSection('tms-vs-meds')">TMS vs. Meds</button>
+                                <button class="toc-button" onclick="scrollToSection('safety-protocols')">Safety Protocols</button>
                                 <button class="toc-button" onclick="scrollToSection('faq-safety')">FAQs</button>
                                 <button class="toc-button" onclick="scrollToSection('final-thoughts')">Final Thoughts</button>
                             </nav>
@@ -359,7 +361,7 @@
                         Yes. TMS therapy has been FDA-cleared for the treatment of <a href="/depression" class="text-primary hover:underline">major depressive disorder</a> and other specific conditions. FDA clearance means the therapy has undergone rigorous evaluation for both safety and effectiveness.
                     </p>
                     <p class="mb-6">
-                        Since its approval, TMS has been widely studied and used in clinical settings across the United States.
+                        Since its clearance, TMS has been widely studied and used in clinical settings across the United States.
                     </p>
                 </section>
 
@@ -409,6 +411,42 @@
                 </section>
 
                 <!-- Section: Who May Not Be a Good Candidate for TMS? -->
+                <section id="seizure-risk" class="mb-12 scroll-target">
+                    <h2 class="text-3xl font-bold text-primary mb-6">Rare Risks: The Truth About TMS and Seizures</h2>
+                    <p class="mb-6">
+                        Whenever medical professionals discuss <strong>how safe is TMS for depression treatment</strong>, patient questions regarding serious complications must be answered transparently. The single most serious potential risk associated with Transcranial Magnetic Stimulation is an accidental induced seizure. 
+                    </p>
+                    <p class="mb-6">
+                        However, extensive clinical post-marketing surveillance data covering millions of sessions worldwide shows that the actual incidence of seizures during TMS is extraordinarily low:
+                    </p>
+
+                    <div class="bg-amber-50 border-l-4 border-amber-300 p-6 rounded-r-xl mb-8">
+                        <h3 class="font-bold text-amber-900 text-xl mb-2">The Real Clinical Seizure Statistics</h3>
+                        <p class="text-amber-900 mb-3">
+                            The overall seizure risk during therapeutic repetitive TMS (rTMS) is estimated at <strong>less than 0.1% of patients</strong> (fewer than 1 in 10,000 to 1 in 30,000 individual treatment sessions).
+                        </p>
+                        <p class="text-amber-900 mb-0">
+                            To put this number into perspective, standard oral antidepressants—including selective serotonin reuptake inhibitors (SSRIs), serotonin-norepinephrine reuptake inhibitors (SNRIs), and particularly bupropion (Wellbutrin)—carry a documented seizure induction risk between <strong>0.1% and 0.4%</strong>. Thus, receiving TMS therapy carries a seizure risk that is equal to or lower than taking commonplace oral psychiatric prescriptions.
+                        </p>
+                    </div>
+
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Debunking Common TMS Safety Myths</h3>
+                    <ul class="space-y-4 mb-6">
+                        <li>
+                            <strong>Myth 1: "TMS causes memory loss or cognitive impairment."</strong><br>
+                            <span class="text-gray-600"><strong>The Clinical Fact:</strong> TMS does not impair memory. Patients confused TMS with Electroconvulsive Therapy (ECT). ECT intentionally induces generalized grand mal seizures under general anesthesia, which can lead to retrograde amnesia. In contrast, TMS is highly focused and awake. Clinical neuropsychological testing consistently proves that TMS preserves memory, and many patients report dramatic improvements in concentration, executive function, and memory retention as depressive brain fog lifts.</span>
+                        </li>
+                        <li>
+                            <strong>Myth 2: "TMS changes your core personality."</strong><br>
+                            <span class="text-gray-600"><strong>The Clinical Fact:</strong> TMS cannot alter your personal values, identity, or memories. It merely reactivates underactive neuronal pathways that have been dampened by chronic depressive pathology, allowing your authentic self, emotional range, and energy to re-emerge.</span>
+                        </li>
+                        <li>
+                            <strong>Myth 3: "TMS uses dangerous electrical shock."</strong><br>
+                            <span class="text-gray-600"><strong>The Clinical Fact:</strong> TMS uses magnetic fields, not electrical shocks. No current passes through the skin or scalp. To learn more about this distinction, explore our guide on <a href="/is-tms-shock-therapy" class="text-primary hover:underline">is TMS shock therapy? The truth about TMS vs. ECT</a>.</span>
+                        </li>
+                    </ul>
+                </section>
+
                 <section id="who-is-it-for" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Who May Not Be a Good Candidate for TMS?</h2>
                     <p class="mb-6">
@@ -450,6 +488,48 @@
                 </section>
 
                  <!-- Section: Is TMS Therapy Safe for Long-Term Use? -->
+                <section id="safety-protocols" class="mb-12 scroll-target">
+                    <h2 class="text-3xl font-bold text-primary mb-6">Clinical Safety Protocols: How Patient Safety Is Ensured During Treatment</h2>
+                    <p class="mb-6">
+                        At Karma TMS, patient safety and clinical excellence are our highest priorities. Led by <a href="/about" class="text-primary hover:underline">Dr. Keerthy Sunder</a>, a dual board-certified psychiatrist with extensive neuroscience expertise, our clinics in <a href="/palm-springs" class="text-primary hover:underline">Palm Springs</a> and serving <a href="/rancho-mirage" class="text-primary hover:underline">Rancho Mirage</a> and <a href="/tms-therapy-palm-desert" class="text-primary hover:underline">Palm Desert</a> uphold rigorous medical protocols at every stage of care:
+                    </p>
+
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-xs">
+                            <div class="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-primary font-bold mb-3">1</div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Comprehensive Pre-Screening</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed m-0">
+                                Every prospective patient undergoes a detailed psychiatric and neurological evaluation to review medical history, identify implants, evaluate medication regimens, and confirm clinical eligibility.
+                            </p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-xs">
+                            <div class="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-primary font-bold mb-3">2</div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Precision Brain Mapping</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed m-0">
+                                During your initial session, we conduct precise motor threshold determination and <a href="/brain-mapping" class="text-primary hover:underline">brain mapping</a> to calibrate the exact magnetic energy needed for your unique neuroanatomy.
+                            </p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-xs">
+                            <div class="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-primary font-bold mb-3">3</div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Personalized Low-Energy Protocols</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed m-0">
+                                In addition to standard rTMS, we offer <a href="/prtms" class="text-primary hover:underline">PrTMS (Personalized repetitive TMS)</a>, which uses quantitative EEG brainwave analysis to deliver ultra-gentle, low-amplitude pulses tailored to your brain's intrinsic frequency.
+                            </p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-xs">
+                            <div class="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-primary font-bold mb-3">4</div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Continuous Certified Technician Presence</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed m-0">
+                                A certified TMS technician stays in the treatment room with you throughout every single session, monitoring comfort levels, coil positioning, and vital parameters in real-time.
+                            </p>
+                        </div>
+                    </div>
+
+                    <p class="mb-6">
+                        This meticulous commitment to individualized care ensures that your treatment experience is not only clinically transformative, but also exceptionally comfortable and secure. Discover how our center compares among <a href="/top-tms-clinics-palm-springs" class="text-primary hover:underline">the top TMS clinics in Palm Springs</a>.
+                    </p>
+                </section>
+
                 <section id="long-term" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Is TMS Therapy Safe for Long-Term Use?</h2>
                     <p class="mb-6">

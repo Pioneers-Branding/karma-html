@@ -45,13 +45,20 @@ RewriteRule ^obsessive-compulsive-disorder(\.php|\.html)?/?$ /ocd [R=301,L,NC]
 RewriteRule ^privacy(\.php|\.html)?/?$ /privacy-policy [R=301,L,NC]
 RewriteRule ^the-impact-of-screen-time-on-mental-health(\.php|\.html)?/?$ /screen-time-mental-health [R=301,L,NC]
 RewriteRule ^tech-and-mental-health-the-impact-of-technology-on-mental-health(\.php|\.html)?/?$ /tech-mental-health-impact [R=301,L,NC]
-RewriteRule ^where-does-postpartum-depression-come-from-hint-its-not-your-fault(\.php|\.html)?/?$ /womens-mood [R=301,L,NC]
+RewriteRule ^where-does-postpartum-depression-come-from-hint-its-not-your-fault(\.php|\.html)?/?$ /postpartum-depression-treatment [R=301,L,NC]
 RewriteRule ^exploring-the-multifaceted-dynamics-of-suicide-in-the-elderly-population(\.php|\.html)?/?$ /tms-therapy-for-seniors [R=301,L,NC]
 RewriteRule ^how-tms-is-helping-veterans-address-mental-health-challenges(\.php|\.html)?/?$ /veterans [R=301,L,NC]
 RewriteRule ^mental-health-first-aid-how-to-help-someone-in-crisis(\.php|\.html)?/?$ /mental-health-first-aid [R=301,L,NC]
 RewriteRule ^transforming-lives-the-accessibility-of-tms-therapy-across-the-u-s(\.php|\.html)?/?$ /tms-therapy-near-me [R=301,L,NC]
 RewriteRule ^tms-vs-ect-what-are-the-differences(\.php|\.html)?/?$ /tms-vs-ect [R=301,L,NC]
 RewriteRule ^(tag|author|category)/ /blog [R=301,L,NC]
+
+# Merged duplicate pages (phase 2, Dec 2026): the weaker page 301s to the page that keeps its content
+RewriteRule ^tms-therapy-for-depression-near-(banning|beaumont|cathedral-city|coachella|desert-hot-springs|indian-wells|indio|joshua-tree|la-quinta|landers|morongo-valley|palm-desert|thousand-palms|yucca-valley)(\.php|\.html)?/?$ /tms-therapy-$1 [R=301,L,NC]
+RewriteRule ^tms-therapy-for-depression-near-(palm-springs|rancho-mirage|twentynine-palms)(\.php|\.html)?/?$ /$1 [R=301,L,NC]
+RewriteRule ^(tms-clinic-near-me|depression-tms-therapy-near-me)(\.php|\.html)?/?$ /tms-therapy-near-me [R=301,L,NC]
+RewriteRule ^is-tms-a-hoax(\.php|\.html)?/?$ /is-tms-therapy-legitimate [R=301,L,NC]
+RewriteRule ^how-safe-is-tms-for-depression-treatment(\.php|\.html)?/?$ /is-tms-therapy-safe [R=301,L,NC]
 
 # 4. Permanently redirect /foo.php to extensionless /foo (301)
 RewriteCond %{REQUEST_METHOD} !POST
