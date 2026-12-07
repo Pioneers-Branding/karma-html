@@ -21,6 +21,7 @@
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/does-medicaid-cover-tms-therapy#webpage", "url": "https://www.karmatms.com/does-medicaid-cover-tms-therapy", "name": "Does Medicaid Cover TMS Therapy? 2026 Guide | Karma TMS", "description": "Uncover the truth about Medicaid coverage for TMS therapy. Learn about eligibility, requirements, and how to get approved for treatment in Palm Springs.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Does Medicaid Cover TMS Therapy? 2026 Guide", "item": "https://www.karmatms.com/does-medicaid-cover-tms-therapy"}]}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Does Medicaid Cover TMS Therapy? A Complete Guide 2026", "description": "Navigating mental health coverage can be confusing. Here’s everything you need to know about accessing TMS therapy through Medicaid.", "inLanguage": "en-US", "datePublished": "2026-02-17", "dateModified": "2026-02-17", "mainEntityOfPage": "https://www.karmatms.com/does-medicaid-cover-tms-therapy", "image": "https://www.karmatms.com//assets/images/img-4edeb8afa4c5.png", "author": {"@type": "Organization", "name": "Karma TMS Team"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -515,7 +516,7 @@
                         <!-- Post 1: Insurance General -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col border border-gray-900 animate-fade-in-up" style="animation-delay: 0.1s;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" alt="General Insurance Guide" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img loading="lazy" src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" alt="General Insurance Guide" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -531,7 +532,7 @@
                         <!-- Post 2: Worth It -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col border border-gray-900 animate-fade-in-up" style="animation-delay: 0.2s;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="images/blog/is-tms-therapy-permanent-banner.png" alt="Is TMS Worth It" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img loading="lazy" src="images/blog/is-tms-therapy-permanent-banner.png" alt="Is TMS Worth It" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -547,7 +548,7 @@
                         <!-- Post 3: Disability -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col border border-gray-900 animate-fade-in-up" style="animation-delay: 0.3s;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="images/blog/can-you-get-disability-for-depression-intro.png" alt="Disability for Depression" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img loading="lazy" src="images/blog/can-you-get-disability-for-depression-intro.png" alt="Disability for Depression" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

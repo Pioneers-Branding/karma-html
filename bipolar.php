@@ -124,7 +124,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img src="/assets/images/img-b08def52ece6.webp"
+                    <img loading="lazy" src="/assets/images/img-b08def52ece6.webp"
                         alt="Brain patterns in bipolar disorder" class="rounded-lg shadow-lg">
                     <div class="absolute inset-0 rounded-lg"
                         style="background: linear-gradient(to top, rgba(0, 0, 0, 0.2), transparent);"></div>
@@ -410,7 +410,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img src="/assets/images/img-2ab05ad2ea4f.jpg"
+                    <img loading="lazy" src="/assets/images/img-2ab05ad2ea4f.jpg"
                         alt="Medical monitoring and care" class="rounded-lg shadow-lg" style="max-height: 600px;">
                 </div>
             </div>

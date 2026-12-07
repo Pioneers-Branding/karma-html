@@ -447,55 +447,55 @@
                 </div>
                 <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 260px;" onclick="openLightbox(0)">
-                        <img src="assets/gallery/thumbs/ES6A5252.webp" alt="Karma TMS Palm Springs clinic interior" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5252.webp" alt="Karma TMS Palm Springs clinic interior" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 260px;" onclick="openLightbox(1)">
-                        <img src="assets/gallery/thumbs/ES6A5277.webp" alt="Karma TMS Palm Springs therapy room" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5277.webp" alt="Karma TMS Palm Springs therapy room" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 260px;" onclick="openLightbox(2)">
-                        <img src="assets/gallery/thumbs/ES6A5306.webp" alt="Karma TMS Palm Springs reception area" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5306.webp" alt="Karma TMS Palm Springs reception area" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 260px;" onclick="openLightbox(3)">
-                        <img src="assets/gallery/thumbs/ES6A5323.webp" alt="Karma TMS Palm Springs consultation room" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5323.webp" alt="Karma TMS Palm Springs consultation room" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 260px;" onclick="openLightbox(4)">
-                        <img src="assets/gallery/thumbs/ES6A5332.webp" alt="Karma TMS Palm Springs private treatment space" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5332.webp" alt="Karma TMS Palm Springs private treatment space" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 260px;" onclick="openLightbox(5)">
-                        <img src="assets/gallery/thumbs/ES6A5361.webp" alt="Karma TMS Palm Springs waiting area" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5361.webp" alt="Karma TMS Palm Springs waiting area" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 260px;" onclick="openLightbox(6)">
-                        <img src="assets/gallery/thumbs/ES6A5378.webp" alt="Karma TMS Palm Springs professional staff" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5378.webp" alt="Karma TMS Palm Springs professional staff" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 260px;" onclick="openLightbox(7)">
-                        <img src="assets/gallery/thumbs/ES6A5569.webp" alt="Karma TMS Palm Springs clinic atmosphere" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5569.webp" alt="Karma TMS Palm Springs clinic atmosphere" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer col-span-2 md:col-span-1" style="height: 260px;" onclick="openLightbox(8)">
-                        <img src="assets/gallery/thumbs/karma-tms-building.webp" alt="Karma TMS Palm Springs building exterior" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/karma-tms-building.webp" alt="Karma TMS Palm Springs building exterior" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
@@ -993,7 +993,7 @@
 
                     <!-- Image Side -->
                     <div class="relative" style="min-height: 300px;">
-                        <img src="/assets/images/img-0ab12df02fae.jpg"
+                        <img loading="lazy" src="/assets/images/img-0ab12df02fae.jpg"
                             alt="Karma Doctors & Karma TMS Brain Wellness Center - Palm Springs clinic near Deepwell Estates, Tahquitz Canyon, and Palm Springs International Airport"
                             class="w-full h-full object-cover" style="min-height: 300px;">
                         <div class="absolute top-4 left-4">
@@ -1037,7 +1037,7 @@
         <button class="lb-nav-btn" style="left: 20px;" onclick="lbNavigate(-1)" aria-label="Previous">
             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
         </button>
-        <img id="lbImg" src="" alt="Gallery image">
+        <img loading="lazy" id="lbImg" src="" alt="Gallery image">
         <button class="lb-nav-btn" style="right: 20px;" onclick="lbNavigate(1)" aria-label="Next">
             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
         </button>

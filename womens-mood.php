@@ -13,8 +13,6 @@
 
     <meta property="og:title" content="Women&#x27;s Mood Disorder Treatment, Palm Springs | Karma TMS">
     <meta property="og:description" content="Care for women&#x27;s mood disorders in Palm Springs, including postpartum depression, PMDD and perinatal mood conditions, from the Karma TMS team.">
-    <meta property="og:title" content="Women&#x27;s Mood Disorder Treatment, Palm Springs | Karma TMS">
-    <meta property="og:description" content="Care for women&#x27;s mood disorders in Palm Springs, including postpartum depression, PMDD and perinatal mood conditions, from the Karma TMS team.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.karmatms.com/womens-mood">
     <meta property="og:site_name" content="Karma TMS">
@@ -132,7 +130,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img src="/assets/images/care-team.webp"
+                    <img loading="lazy" src="/assets/images/care-team.webp"
                         alt="Karma TMS care team" class="rounded-lg shadow-lg">
                     <div class="absolute inset-0 rounded-lg"
                         style="background: linear-gradient(to top, rgba(0,0,0,0.2), transparent);"></div>
@@ -388,7 +386,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img src="/assets/gallery/thumbs/ES6A5252.webp"
+                    <img loading="lazy" src="/assets/gallery/thumbs/ES6A5252.webp"
                         alt="Karma TMS team coordinating patient care" class="rounded-lg shadow-lg">
                     <div class="absolute inset-0 rounded-lg"
                         style="background: linear-gradient(to top, rgba(0,0,0,0.1), transparent);"></div>

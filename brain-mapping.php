@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>qEEG Brain Mapping in Palm Springs | Karma TMS</title>
     <meta name="description"
-        content="Advanced Quantitative EEG (qEEG) brain mapping services in Palm Springs. Visualize your brain activity to get personalized insights for effective TMS treatment.">
+        content="Quantitative EEG (qEEG) brain mapping in Palm Springs. See your brain activity and get personalized insights for TMS treatment.">
     <meta name="keywords" content="qEEG brain mapping Palm Springs, brain mapping Coachella Valley, quantitative EEG, Karma TMS">
 
     <link rel="canonical" href="https://www.karmatms.com/brain-mapping">

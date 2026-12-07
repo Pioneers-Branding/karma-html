@@ -133,7 +133,7 @@
                 <div class="bm-benefit-card p-6 hover:shadow-2xl transition-all duration-500">
                     <div class="space-y-4">
                         <div class="relative overflow-hidden rounded-lg">
-                            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=200&h=100&fit=crop"
+                            <img loading="lazy" src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=200&h=100&fit=crop"
                                 alt="UCLA Neuropsychiatric Institute" class="w-full h-32 object-cover">
                         </div>
                         <div>
@@ -183,7 +183,7 @@
                 <div class="bm-benefit-card p-6 hover:shadow-2xl transition-all duration-500">
                     <div class="space-y-4">
                         <div class="relative overflow-hidden rounded-lg">
-                            <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=200&h=100&fit=crop"
+                            <img loading="lazy" src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=200&h=100&fit=crop"
                                 alt="Mayo Clinic" class="w-full h-32 object-cover">
                         </div>
                         <div>
@@ -233,7 +233,7 @@
                 <div class="bm-benefit-card p-6 hover:shadow-2xl transition-all duration-500">
                     <div class="space-y-4">
                         <div class="relative overflow-hidden rounded-lg">
-                            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=200&h=100&fit=crop"
+                            <img loading="lazy" src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=200&h=100&fit=crop"
                                 alt="National Institute of Mental Health" class="w-full h-32 object-cover">
                         </div>
                         <div>
@@ -283,7 +283,7 @@
                 <div class="bm-benefit-card p-6 hover:shadow-2xl transition-all duration-500">
                     <div class="space-y-4">
                         <div class="relative overflow-hidden rounded-lg">
-                            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=200&h=100&fit=crop"
+                            <img loading="lazy" src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=200&h=100&fit=crop"
                                 alt="Johns Hopkins School of Medicine" class="w-full h-32 object-cover">
                         </div>
                         <div>
@@ -333,7 +333,7 @@
                 <div class="bm-benefit-card p-6 hover:shadow-2xl transition-all duration-500">
                     <div class="space-y-4">
                         <div class="relative overflow-hidden rounded-lg">
-                            <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=200&h=100&fit=crop"
+                            <img loading="lazy" src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=200&h=100&fit=crop"
                                 alt="American Psychiatric Association" class="w-full h-32 object-cover">
                         </div>
                         <div>
@@ -403,7 +403,7 @@
                 <!-- Conference 1 -->
                 <div class="bm-benefit-card p-6 hover:shadow-xl transition-all duration-300">
                     <div class="flex items-start gap-4">
-                        <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=120&h=80&fit=crop"
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=120&h=80&fit=crop"
                             alt="American Psychiatric Association Annual Meeting"
                             class="w-16 h-12 object-cover rounded-lg flex-shrink-0">
                         <div class="flex-1">
@@ -425,7 +425,7 @@
                 <!-- Conference 2 -->
                 <div class="bm-benefit-card p-6 hover:shadow-xl transition-all duration-300">
                     <div class="flex items-start gap-4">
-                        <img src="https://images.unsplash.com/photo-1560472355-536de3962603?w=120&h=80&fit=crop"
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1560472355-536de3962603?w=120&h=80&fit=crop"
                             alt="International Society for TMS and TES"
                             class="w-16 h-12 object-cover rounded-lg flex-shrink-0">
                         <div class="flex-1">
@@ -446,7 +446,7 @@
                 <!-- Conference 3 -->
                 <div class="bm-benefit-card p-6 hover:shadow-xl transition-all duration-300">
                     <div class="flex items-start gap-4">
-                        <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=120&h=80&fit=crop"
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=120&h=80&fit=crop"
                             alt="World Congress of Psychiatry" class="w-16 h-12 object-cover rounded-lg flex-shrink-0">
                         <div class="flex-1">
                             <h3 class="font-bold text-gray-900 text-lg mb-1">World Congress of Psychiatry</h3>
@@ -466,7 +466,7 @@
                 <!-- Conference 4 -->
                 <div class="bm-benefit-card p-6 hover:shadow-xl transition-all duration-300">
                     <div class="flex items-start gap-4">
-                        <img src="https://images.unsplash.com/photo-1752080193173-25f318f9cafb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MTg3MTl8MHwxfHNlYXJjaHwxfHxBJTIwY3JvcHBlZCUyMGltYWdlJTIwZnJvbSUyMFVuc3BsYXNoJTIwd2l0aCUyMGElMjB3aWR0aCUyMG9mJTIwMTIwJTIwcGl4ZWxzJTIwYW5kJTIwYSUyMGhlaWdodCUyMG9mJTIwODAlMjBwaXhlbHMufGVufDB8fHx8MTc1NjEyNzI0N3ww&ixlib=rb-4.1.0&q=80&w=200"
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1752080193173-25f318f9cafb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MTg3MTl8MHwxfHNlYXJjaHwxfHxBJTIwY3JvcHBlZCUyMGltYWdlJTIwZnJvbSUyMFVuc3BsYXNoJTIwd2l0aCUyMGElMjB3aWR0aCUyMG9mJTIwMTIwJTIwcGl4ZWxzJTIwYW5kJTIwYSUyMGhlaWdodCUyMG9mJTIwODAlMjBwaXhlbHMufGVufDB8fHx8MTc1NjEyNzI0N3ww&ixlib=rb-4.1.0&q=80&w=200"
                             alt="Society of Biological Psychiatry"
                             class="w-16 h-12 object-cover rounded-lg flex-shrink-0">
                         <div class="flex-1">
@@ -487,7 +487,7 @@
                 <!-- Conference 5 -->
                 <div class="bm-benefit-card p-6 hover:shadow-xl transition-all duration-300">
                     <div class="flex items-start gap-4">
-                        <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=120&h=80&fit=crop"
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=120&h=80&fit=crop"
                             alt="Clinical TMS Society Annual Conference"
                             class="w-16 h-12 object-cover rounded-lg flex-shrink-0">
                         <div class="flex-1">
@@ -508,7 +508,7 @@
                 <!-- Conference 6 -->
                 <div class="bm-benefit-card p-6 hover:shadow-xl transition-all duration-300">
                     <div class="flex items-start gap-4">
-                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=120&h=80&fit=crop"
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=120&h=80&fit=crop"
                             alt="American College of Neuropsychopharmacology"
                             class="w-16 h-12 object-cover rounded-lg flex-shrink-0">
                         <div class="flex-1">

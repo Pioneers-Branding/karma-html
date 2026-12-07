@@ -20,6 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/how-to-avoid-stress-during-holidays">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to Avoid Stress During the Holidays?", "description": "Discover practical strategies to manage holiday stress with 7 actionable tips. Learn how to maintain mental wellness during the holiday season.", "inLanguage": "en-US", "datePublished": "2025-11-22", "dateModified": "2025-11-22", "mainEntityOfPage": "https://www.karmatms.com/how-to-avoid-stress-during-holidays", "image": "https://www.karmatms.com//assets/images/img-4a604bf630c6.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -525,7 +526,7 @@
                 <div class="bg-purple-50 border border-purple-100 rounded-xl p-6 md:p-8 mb-12 flex gap-4 md:gap-8 items-start shadow-sm w-full">
                     <div class="flex-shrink-0">
                         <div class="p-1 rounded-full border-2" style="border-color: rgba(87, 38, 112, 0.3);">
-                            <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg"
+                            <img loading="lazy" src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg"
                                 alt="Dr. Keerthy Sunder"
                                 class="rounded-full object-cover" style="width:140px;height:140px;border-radius:50%">
                         </div>
@@ -626,7 +627,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="images/blog/stress-management-card-individual.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Stress Management">
+                                <img loading="lazy" src="images/blog/stress-management-card-individual.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Stress Management">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -639,7 +640,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="images/blog/mindfulness-card-individual.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Mindfulness">
+                                <img loading="lazy" src="images/blog/mindfulness-card-individual.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Mindfulness">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -652,7 +653,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="images/blog/anxiety-triggers-card-individual.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Anxiety Triggers">
+                                <img loading="lazy" src="images/blog/anxiety-triggers-card-individual.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Anxiety Triggers">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

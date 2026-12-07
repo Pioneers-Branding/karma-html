@@ -11,8 +11,6 @@
 
     <meta property="og:title" content="TMS Insurance &amp; Pricing | Karma TMS Palm Springs">
     <meta property="og:description" content="Karma TMS works with most major plans, including Medicare, Tricare, Aetna, Anthem and Cigna, and offers CareCredit and payment plans. Verify your coverage.">
-    <meta property="og:title" content="TMS Insurance &amp; Pricing | Karma TMS Palm Springs">
-    <meta property="og:description" content="Karma TMS works with most major plans, including Medicare, Tricare, Aetna, Anthem and Cigna, and offers CareCredit and payment plans. Verify your coverage.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.karmatms.com/insurance-pricing">
     <meta property="og:site_name" content="Karma TMS">

@@ -11,8 +11,6 @@
 
     <meta property="og:title" content="Terms &amp; Conditions | Karma TMS Mental Health Center">
     <meta property="og:description" content="The terms and conditions for using the Karma TMS website and services, including our SMS messaging terms. Questions? Call our clinic at 760-760-5675.">
-    <meta property="og:title" content="Terms &amp; Conditions | Karma TMS Mental Health Center">
-    <meta property="og:description" content="The terms and conditions for using the Karma TMS website and services, including our SMS messaging terms. Questions? Call our clinic at 760-760-5675.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.karmatms.com/terms-conditions">
     <meta property="og:site_name" content="Karma TMS">

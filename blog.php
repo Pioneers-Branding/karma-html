@@ -11,8 +11,6 @@
 
     <meta property="og:title" content="TMS &amp; Mental Health Blog | Karma TMS Palm Springs">
     <meta property="og:description" content="Plain-English articles on TMS therapy, depression, anxiety, OCD, PTSD and insurance coverage from Karma TMS in Palm Springs, Rancho Mirage and 29 Palms.">
-    <meta property="og:title" content="TMS &amp; Mental Health Blog | Karma TMS Palm Springs">
-    <meta property="og:description" content="Plain-English articles on TMS therapy, depression, anxiety, OCD, PTSD and insurance coverage from Karma TMS in Palm Springs, Rancho Mirage and 29 Palms.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.karmatms.com/blog">
     <meta property="og:site_name" content="Karma TMS">

@@ -20,6 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/does-tricare-cover-tms-therapy">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Does TRICARE Cover TMS Therapy? Coverage, Costs & Requirements", "description": "Does TRICARE cover TMS therapy? Learn about TRICARE TMS coverage, eligibility requirements, costs, and how to access TMS for depression and OCD in Palm Springs.", "inLanguage": "en-US", "datePublished": "2026-04-14", "dateModified": "2026-04-14", "mainEntityOfPage": "https://www.karmatms.com/does-tricare-cover-tms-therapy", "image": "https://www.karmatms.com/images/blog/does tricare cover tms therapy--.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -586,7 +587,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 shrink-0">
-                                <img src="images/blog/insurance-coverage-card.svg" alt="Is TMS Covered By Insurance?" class="w-full h-full object-cover">
+                                <img loading="lazy" src="images/blog/insurance-coverage-card.svg" alt="Is TMS Covered By Insurance?" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -600,7 +601,7 @@
                         </div>
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 shrink-0">
-                                <img src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" alt="Does Medicaid Cover TMS?" class="w-full h-full object-cover">
+                                <img loading="lazy" src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" alt="Does Medicaid Cover TMS?" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -614,7 +615,7 @@
                         </div>
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 shrink-0">
-                                <img src="/assets/images/img-48f822a9b4fa.png" alt="TMS for Veterans" class="w-full h-full object-cover">
+                                <img loading="lazy" src="/assets/images/img-48f822a9b4fa.png" alt="TMS for Veterans" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -633,7 +634,7 @@
                  <div class="bg-purple-50 border border-purple-100 rounded-xl p-6 md:p-8 mb-12 flex gap-4 md:gap-8 items-start shadow-sm w-full">
                     <div class="flex-shrink-0">
                         <div class="p-1 rounded-full border-2" style="border-color: rgba(87, 38, 112, 0.3);">
-                            <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" 
+                            <img loading="lazy" src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" 
                                 alt="Dr. Keerthy Sunder" 
                                 class="rounded-full object-cover" style="width:140px;height:140px;border-radius:50%">
                         </div>

@@ -4,7 +4,7 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy near French Valley, CA | Karma TMS Rancho Mirage</title>
- <meta name="description" content="French Valley residents can get TMS therapy at Karma TMS in Rancho Mirage: short daily sessions, no sedation, FDA-cleared for depression and OCD. 760-760-5675.">
+ <meta name="description" content="French Valley residents can get TMS therapy at Karma TMS in Rancho Mirage: short daily sessions, no sedation, FDA-cleared for depression and OCD.">
  <meta name="keywords" content="TMS therapy French Valley, depression treatment French Valley, psychiatrist near French Valley, anxiety treatment French Valley, mental health French Valley CA, TMS Rancho Mirage hub, FDA-cleared TMS riverside county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-french-valley">
  <meta property="og:title" content="TMS Therapy near French Valley, CA | Karma TMS Rancho Mirage">

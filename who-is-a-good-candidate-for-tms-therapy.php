@@ -20,6 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/who-is-a-good-candidate-for-tms-therapy">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Who Is a Good Candidate for TMS Therapy? Complete Guide", "description": "Learn who is a good candidate for TMS therapy, eligibility criteria, benefits, risks, and how to know if TMS treatment is right for you.", "inLanguage": "en-US", "datePublished": "2026-01-07", "dateModified": "2026-01-07", "mainEntityOfPage": "https://www.karmatms.com/who-is-a-good-candidate-for-tms-therapy", "image": "https://www.karmatms.com//assets/images/img-858747b3a953.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -574,7 +575,7 @@
                  <div class="bg-purple-50 border border-purple-100 rounded-xl p-6 md:p-8 mb-12 flex gap-4 md:gap-8 items-start shadow-sm w-full">
                     <div class="flex-shrink-0">
                         <div class="p-1 rounded-full border-2" style="border-color: rgba(87, 38, 112, 0.3);">
-                            <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" 
+                            <img loading="lazy" src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" 
                                 alt="Dr. Keerthy Sunder" 
                                 class="rounded-full object-cover" style="width:140px;height:140px;border-radius:50%">
                         </div>
@@ -686,7 +687,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <!-- Post 1 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img src="images/blog/is-tms-therapy-permanent-banner-v3.png"
+                            <img loading="lazy" src="images/blog/is-tms-therapy-permanent-banner-v3.png"
                                 alt="Is TMS Therapy Permanent?" class="w-full h-48 object-cover object-left">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -701,7 +702,7 @@
                         
                         <!-- Post 2 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img src="images/blog/is-tms-therapy-covered-by-insurance-intro.png"
+                            <img loading="lazy" src="images/blog/is-tms-therapy-covered-by-insurance-intro.png"
                                 alt="Insurance Coverage" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -716,7 +717,7 @@
 
                         <!-- Post 3 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img src="/assets/images/img-295dc00c0c2f.png"
+                            <img loading="lazy" src="/assets/images/img-295dc00c0c2f.png"
                                 alt="Why TMS Requires Multiple Sessions" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">

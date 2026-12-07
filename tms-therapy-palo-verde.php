@@ -4,7 +4,7 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy near Palo Verde, CA | Karma TMS Palm Springs</title>
- <meta name="description" content="TMS therapy for Palo Verde, CA patients at our Palm Springs clinic. FDA-cleared for depression and OCD, and we check your insurance for you. Call 760-760-5675.">
+ <meta name="description" content="TMS therapy for Palo Verde, CA patients at our Palm Springs clinic. FDA-cleared for depression and OCD, and we check your insurance for you.">
  <meta name="keywords" content="TMS therapy Palo Verde, depression treatment Palo Verde, anxiety treatment Blythe, mental health Palo Verde CA, TMS therapy California, FDA-cleared TMS">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-palo-verde">
  <meta property="og:title" content="TMS Therapy near Palo Verde, CA | Karma TMS Palm Springs">

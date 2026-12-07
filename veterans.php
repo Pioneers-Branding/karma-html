@@ -12,8 +12,6 @@
 
     <meta property="og:title" content="TMS for Veterans &amp; TRICARE Patients | Karma TMS">
     <meta property="og:description" content="Specialized TMS therapy for veterans and military personnel. PTSD treatment, depression care near Marine Corps Base. TRICARE accepted.">
-    <meta property="og:title" content="TMS for Veterans &amp; TRICARE Patients | Karma TMS">
-    <meta property="og:description" content="Specialized TMS therapy for veterans and military personnel. PTSD treatment, depression care near Marine Corps Base. TRICARE accepted.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.karmatms.com/veterans">
     <meta property="og:site_name" content="Karma TMS">

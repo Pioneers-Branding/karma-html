@@ -19,6 +19,7 @@
     <meta property="og:url" content="https://www.karmatms.com/mental-health-awareness-month">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mental Health Awareness Month: Why It Matters More Than Ever", "description": "Mental Health Awareness Month every May is a reminder that mental health is health. Learn why awareness matters, how to reduce stigma, and what resources are available for those struggling in the Coachella Valley.", "inLanguage": "en-US", "datePublished": "2026-05-05", "dateModified": "2026-05-05", "mainEntityOfPage": "https://www.karmatms.com/mental-health-awareness-month", "image": "https://www.karmatms.com/images/blog/mental-health-awareness-month-thumb.webp", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: Article -->
@@ -528,7 +529,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="images/blog/does-tms-work-anxiety-card.svg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Does TMS therapy work for anxiety">
+                                <img loading="lazy" src="images/blog/does-tms-work-anxiety-card.svg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Does TMS therapy work for anxiety">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -543,7 +544,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="/assets/images/img-bcde2b74767f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Mental Health First Aid">
+                                <img loading="lazy" src="/assets/images/img-bcde2b74767f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Mental Health First Aid">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -558,7 +559,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="images/blog/is-tms-shock-therapy-banner.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is TMS Shock Therapy">
+                                <img loading="lazy" src="images/blog/is-tms-shock-therapy-banner.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is TMS Shock Therapy">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

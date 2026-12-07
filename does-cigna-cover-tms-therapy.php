@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Does Cigna Cover TMS Therapy? Palm Springs | Karma TMS</title>
-    <meta name="description" content="Cigna covers TMS for depression and, with deep TMS, OCD when criteria are met. See what it asks for and how we check your plan. Call Karma TMS: 760-760-5675.">
+    <meta name="description" content="Cigna covers TMS for depression and, with deep TMS, OCD when criteria are met. See what it asks for and how we check your plan.">
     <link rel="canonical" href="https://www.karmatms.com/does-cigna-cover-tms-therapy">
     <meta property="og:title" content="Does Cigna Cover TMS Therapy? Palm Springs | Karma TMS">
     <meta property="og:description" content="Cigna covers TMS for depression and, with deep TMS, OCD when criteria are met. See what it asks for and how we check your plan. Call Karma TMS: 760-760-5675.">

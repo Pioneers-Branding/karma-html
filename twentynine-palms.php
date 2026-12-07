@@ -341,73 +341,73 @@
                 <!-- Gallery Grid -->
                 <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;" onclick="openLightbox(0)">
-                        <img src="assets/gallery/thumbs/ES6A4907.webp" alt="Karma TMS clinic interior" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A4907.webp" alt="Karma TMS clinic interior" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;" onclick="openLightbox(1)">
-                        <img src="assets/gallery/thumbs/ES6A4942.webp" alt="Karma TMS therapy room" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A4942.webp" alt="Karma TMS therapy room" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;" onclick="openLightbox(2)">
-                        <img src="assets/gallery/thumbs/ES6A4971.webp" alt="Karma TMS professional staff" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A4971.webp" alt="Karma TMS professional staff" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;" onclick="openLightbox(3)">
-                        <img src="assets/gallery/thumbs/ES6A4997.webp" alt="Karma TMS reception" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A4997.webp" alt="Karma TMS reception" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;" onclick="openLightbox(4)">
-                        <img src="assets/gallery/thumbs/ES6A5085.webp" alt="Karma TMS waiting area" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5085.webp" alt="Karma TMS waiting area" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;" onclick="openLightbox(5)">
-                        <img src="assets/gallery/thumbs/ES6A5095.webp" alt="Karma TMS consultation room" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5095.webp" alt="Karma TMS consultation room" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;" onclick="openLightbox(6)">
-                        <img src="assets/gallery/thumbs/ES6A5122.webp" alt="Karma TMS advanced equipment" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5122.webp" alt="Karma TMS advanced equipment" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer col-span-2" style="height: 220px;" onclick="openLightbox(7)">
-                        <img src="assets/gallery/thumbs/ES6A5162.webp" alt="Karma TMS clinic atmosphere" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5162.webp" alt="Karma TMS clinic atmosphere" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;" onclick="openLightbox(8)">
-                        <img src="assets/gallery/thumbs/ambience-1.webp" alt="Karma TMS calming ambience" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ambience-1.webp" alt="Karma TMS calming ambience" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;" onclick="openLightbox(9)">
-                        <img src="assets/gallery/thumbs/karma-tms.webp" alt="Karma TMS branding" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/karma-tms.webp" alt="Karma TMS branding" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;" onclick="openLightbox(10)">
-                        <img src="assets/gallery/thumbs/ES6A5175.webp" alt="Karma TMS clinic staff" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5175.webp" alt="Karma TMS clinic staff" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer col-span-2 md:col-span-1" style="height: 220px;" onclick="openLightbox(11)">
-                        <img src="assets/gallery/thumbs/ES6A4915.webp" alt="Karma TMS team" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img loading="lazy" src="assets/gallery/thumbs/ES6A4915.webp" alt="Karma TMS team" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
@@ -604,7 +604,7 @@
 
                     <!-- Image Side -->
                     <div class="relative" style="min-height: 300px;">
-                        <img src="/assets/images/img-7e9504440d1b.png"
+                        <img loading="lazy" src="/assets/images/img-7e9504440d1b.png"
                             alt="Karma TMS Twentynine Palms clinic — near MCAGCC Marine Base, Joshua Tree, and the High Desert"
                             class="w-full h-full object-cover" style="min-height: 300px;">
                         <div class="absolute top-4 left-4">
@@ -947,7 +947,7 @@
         <button class="lb-nav-btn" style="left: 20px;" onclick="lbNavigate(-1)" aria-label="Previous">
             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
         </button>
-        <img id="lbImg" src="" alt="Gallery image">
+        <img loading="lazy" id="lbImg" src="" alt="Gallery image">
         <button class="lb-nav-btn" style="right: 20px;" onclick="lbNavigate(1)" aria-label="Next">
             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
         </button>

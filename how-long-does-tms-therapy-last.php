@@ -661,7 +661,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="/assets/images/img-9c72581f956c.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is TMS Permanent">
+                                <img loading="lazy" src="/assets/images/img-9c72581f956c.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is TMS Permanent">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -674,7 +674,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="images/blog/KARMA TMS_Blog 1.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="How Long Does TMS Take to Work">
+                                <img loading="lazy" src="images/blog/KARMA TMS_Blog 1.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="How Long Does TMS Take to Work">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -687,7 +687,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="/assets/images/img-295dc00c0c2f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Why does TMS Require Multiple Sessions">
+                                <img loading="lazy" src="/assets/images/img-295dc00c0c2f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Why does TMS Require Multiple Sessions">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -705,7 +705,7 @@
                 <div class="bg-purple-50 border border-purple-100 rounded-xl p-6 md:p-8 mb-12 flex gap-4 md:gap-8 items-start shadow-sm w-full">
                     <div class="flex-shrink-0">
                         <div class="p-1 rounded-full border-2" style="border-color: rgba(87, 38, 112, 0.3);">
-                            <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg"
+                            <img loading="lazy" src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg"
                                 alt="Dr. Keerthy Sunder"
                                 class="rounded-full object-cover" style="width:140px;height:140px;border-radius:50%">
                         </div>

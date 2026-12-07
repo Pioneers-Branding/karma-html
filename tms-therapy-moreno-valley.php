@@ -4,7 +4,7 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy near Moreno Valley, CA | Karma TMS Rancho Mirage</title>
- <meta name="description" content="Looking for TMS therapy near Moreno Valley? Karma TMS in Rancho Mirage treats depression and OCD with FDA-cleared TMS. No sedation needed. Call 760-760-5675.">
+ <meta name="description" content="Looking for TMS therapy near Moreno Valley? Karma TMS in Rancho Mirage treats depression and OCD with FDA-cleared TMS. No sedation needed.">
  <meta name="keywords" content="TMS therapy Moreno Valley, depression treatment Moreno Valley, psychiatrist near Moreno Valley, anxiety treatment Moreno Valley, mental health Moreno Valley CA, TMS Rancho Mirage hub, FDA-cleared TMS riverside county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-moreno-valley">
  <meta property="og:title" content="TMS Therapy near Moreno Valley, CA | Karma TMS Rancho Mirage">

@@ -120,7 +120,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-2 gap-12 items-center">
                 <div class="relative order-2 lg:order-1">
-                    <img src="/assets/images/img-ad7ed0b06067.jpg" alt="Exomind TMS Chair" class="rounded-2xl shadow-lg object-cover w-full h-auto">
+                    <img width="3525" height="2700" loading="lazy" src="/assets/images/img-ad7ed0b06067.jpg" alt="Exomind TMS Chair" class="rounded-2xl shadow-lg object-cover w-full h-auto">
                 </div>
                 
                 <div class="order-1 lg:order-2">
@@ -265,7 +265,7 @@
                     </div>
                     
                     <div class="relative h-64 lg:h-auto">
-                        <img src="/assets/images/img-3c6daa8449a3.jpg" alt="Clinic Entrance" class="absolute inset-0 w-full h-full object-cover">
+                        <img loading="lazy" src="/assets/images/img-3c6daa8449a3.jpg" alt="Clinic Entrance" class="absolute inset-0 w-full h-full object-cover">
                     </div>
                 </div>
             </div>

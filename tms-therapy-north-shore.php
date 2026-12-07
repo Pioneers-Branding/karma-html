@@ -4,7 +4,7 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy near North Shore, CA | Karma TMS Palm Springs</title>
- <meta name="description" content="TMS therapy for North Shore, CA patients at our Palm Springs clinic. FDA-cleared for depression and OCD, and we check your insurance for you. Call 760-760-5675.">
+ <meta name="description" content="TMS therapy for North Shore, CA patients at our Palm Springs clinic. FDA-cleared for depression and OCD, and we check your insurance for you.">
  <meta name="keywords" content="TMS therapy North Shore, depression treatment North Shore, psychiatrist near North Shore, anxiety treatment North Shore, mental health North Shore CA, TMS Palm Springs hub, FDA-cleared TMS riverside county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-north-shore">
  <meta property="og:title" content="TMS Therapy near North Shore, CA | Karma TMS Palm Springs">

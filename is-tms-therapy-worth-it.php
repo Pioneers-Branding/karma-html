@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Is TMS Therapy Worth It? A Transparent Review | Karma TMS</title>
     <meta name="description"
-        content="Wondering if TMS therapy is worth it? We provide a transparent, no-hype review of costs, effectiveness, side effects, and long-term results to help you decide.">
+        content="Is TMS therapy worth it? A transparent, no-hype review of costs, effectiveness, side effects and long-term results to help you decide.">
     <meta name="keywords"
         content="is tms therapy worth it, tms therapy effectiveness, cost of tms therapy, tms side effects, tms pros and cons, tms therapy review, depression treatment palm springs">
     <link rel="canonical" href="https://www.karmatms.com/is-tms-therapy-worth-it">
@@ -21,6 +21,7 @@
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/is-tms-therapy-worth-it#webpage", "url": "https://www.karmatms.com/is-tms-therapy-worth-it", "name": "Is TMS Therapy Worth It? A Transparent Review | Karma TMS", "description": "Wondering if TMS therapy is worth it? We provide a transparent, no-hype review of costs, effectiveness, side effects, and long-term results to help you decide.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Is TMS Therapy Worth It? A Transparent Review", "item": "https://www.karmatms.com/is-tms-therapy-worth-it"}]}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is TMS Therapy Actually Worth It? A Transparent Review", "description": "Wondering if TMS therapy is worth it? We provide a transparent, no-hype review of costs, effectiveness, side effects, and long-term results to help you decide.", "inLanguage": "en-US", "datePublished": "2026-02-13", "dateModified": "2026-02-13", "mainEntityOfPage": "https://www.karmatms.com/is-tms-therapy-worth-it", "image": "https://www.karmatms.com//assets/images/img-97a24a70989e.png", "author": {"@type": "Organization", "name": "Karma TMS Team"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -777,7 +778,7 @@
                         <!-- Post 1: Success Rate -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col border border-gray-900 animate-fade-in-up" style="animation-delay: 0.1s;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="images/blog/how-successful-is-tms-treatment-banner.png" alt="Success Rate of TMS" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img loading="lazy" src="images/blog/how-successful-is-tms-treatment-banner.png" alt="Success Rate of TMS" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -793,7 +794,7 @@
                         <!-- Post 2: Insurance -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col border border-gray-900 animate-fade-in-up" style="animation-delay: 0.2s;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" alt="TMS Insurance Coverage" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img loading="lazy" src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" alt="TMS Insurance Coverage" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -809,7 +810,7 @@
                         <!-- Post 3: Multiple Sessions -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col border border-gray-900 animate-fade-in-up" style="animation-delay: 0.3s;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="/assets/images/img-295dc00c0c2f.png" alt="Why Multiple Sessions?" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img loading="lazy" src="/assets/images/img-295dc00c0c2f.png" alt="Why Multiple Sessions?" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

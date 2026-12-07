@@ -11,8 +11,6 @@
 
     <meta property="og:title" content="Research &amp; Publications | Karma TMS Studies">
     <meta property="og:description" content="Peer-reviewed research, clinical publications, honors and humanitarian work led by Dr. Keerthy Sunder, founder of Karma TMS in Palm Springs, California.">
-    <meta property="og:title" content="Research &amp; Publications | Karma TMS Studies">
-    <meta property="og:description" content="Peer-reviewed research, clinical publications, honors and humanitarian work led by Dr. Keerthy Sunder, founder of Karma TMS in Palm Springs, California.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.karmatms.com/research-publications">
     <meta property="og:site_name" content="Karma TMS">
@@ -324,7 +322,7 @@
     <section class="py-0">
         <div class="container mx-auto px-4 py-10">
             <div class="overflow-hidden shadow-xl" style="border-radius: 1.25rem;">
-                <img src="assets/gallery/research/karma-tms-research.webp"
+                <img loading="lazy" src="assets/gallery/research/karma-tms-research.webp"
                     alt="Karma TMS Research — Clinical team and TMS therapy in action"
                     style="width: 100%; height: auto; display: block;">
             </div>
@@ -1047,7 +1045,7 @@
             <div class="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
                 <!-- Ukraine Medical Relief Network -->
                 <div class="rp-mission-card">
-                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80"
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80"
                         alt="Humanitarian medical relief" class="rp-mission-img">
                     <div class="flex items-center gap-2 mb-3">
                         <span class="rp-category-chip">Humanitarian</span>
@@ -1076,7 +1074,7 @@
 
                 <!-- N20 Summit -->
                 <div class="rp-mission-card">
-                    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&q=80"
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&q=80"
                         alt="N20 Neuroscience Summit" class="rp-mission-img">
                     <div class="flex items-center gap-2 mb-3">
                         <span class="rp-category-chip">Policy Summit</span>
@@ -1104,7 +1102,7 @@
                 <div class="grid md:grid-cols-3 gap-8 items-center relative" style="z-index: 1;">
                     <div class="md:col-span-2">
                         <div class="rp-foundation-logo mb-5">
-                            <img src="assets/gallery/lotus-logo.png" class="w-32 h-auto"        
+                            <img width="500" height="500" loading="lazy" src="assets/gallery/lotus-logo.png" class="w-32 h-auto"        
                                 alt="Sunder Foundation">
                         </div>
                         <h3 class="text-2xl lg:text-3xl font-bold mb-3">

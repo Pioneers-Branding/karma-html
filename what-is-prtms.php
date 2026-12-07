@@ -21,6 +21,7 @@
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/what-is-prtms#webpage", "url": "https://www.karmatms.com/what-is-prtms", "name": "What Is PrTMS & How Does It Work? A Complete Guide | Karma TMS", "description": "Discover PrTMS (Personalized rTMS), a non-invasive, drug-free brain stimulation treatment in Palm Springs tailored to your qEEG brain patterns.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "What Is PrTMS & How Does It Work? A Complete Guide", "item": "https://www.karmatms.com/what-is-prtms"}]}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What Is PrTMS & How Does It Work? A Complete Guide by Karma TMS", "description": "Discover PrTMS (Personalized Repetitive Transcranial Magnetic Stimulation), a non-invasive, drug-free mental health treatment in Palm Springs. Learn how it works, what conditions it treats, and how it differs from traditional TMS.", "inLanguage": "en-US", "datePublished": "2026-02-06", "dateModified": "2026-02-06", "mainEntityOfPage": "https://www.karmatms.com/what-is-prtms", "image": "https://www.karmatms.com//assets/images/img-cbff17e75158.jpg", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -703,7 +704,7 @@
                         <!-- Post 1: Permanent -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col border border-gray-900 animate-fade-in-up" style="animation-delay: 0.1s;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="images/blog/is-tms-permanent-hero.png" alt="Is TMS Therapy Permanent" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img loading="lazy" src="images/blog/is-tms-permanent-hero.png" alt="Is TMS Therapy Permanent" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -719,7 +720,7 @@
                         <!-- Post 2: Insurance -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col border border-gray-900 animate-fade-in-up" style="animation-delay: 0.2s;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" alt="Insurance Coverage for TMS" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img loading="lazy" src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" alt="Insurance Coverage for TMS" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -735,7 +736,7 @@
                         <!-- Post 3: Multiple Sessions -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col border border-gray-900 animate-fade-in-up" style="animation-delay: 0.3s;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="/assets/images/img-295dc00c0c2f.png" alt="Why TMS Requires Multiple Sessions" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img loading="lazy" src="/assets/images/img-295dc00c0c2f.png" alt="Why TMS Requires Multiple Sessions" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

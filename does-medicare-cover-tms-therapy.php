@@ -68,6 +68,7 @@ $schema = [
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json"><?= json_encode($schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?></script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Does Medicare Cover TMS Therapy?", "description": "Medicare Part B covers TMS for depression when criteria are met. What you may pay, what Medicare Advantage needs, and how we check your benefits.", "inLanguage": "en-US", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "mainEntityOfPage": "https://www.karmatms.com/does-medicare-cover-tms-therapy", "image": "https://www.karmatms.com/images/blog/is-tms-therapy-covered-by-insurance-intro.png", "author": {"@type": "Organization", "name": "Karma TMS Team"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>

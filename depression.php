@@ -322,7 +322,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img src="/assets/images/img-accb5727f36f.webp"
+                    <img loading="lazy" src="/assets/images/img-accb5727f36f.webp"
                         alt="Brain scan showing depression treatment" class="rounded-lg shadow-lg"
                         style="max-height: 600px;">
                     <div class="absolute inset-0 rounded-lg"
@@ -633,7 +633,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img src="/assets/images/img-87f8f7c34f59.webp"
+                    <img loading="lazy" src="/assets/images/img-87f8f7c34f59.webp"
                         alt="TMS treatment chair" class="rounded-lg shadow-lg"
                         style="max-height: 600px; width: fit-content;">
                 </div>

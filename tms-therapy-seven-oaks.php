@@ -4,7 +4,7 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy near Seven Oaks, CA | Karma TMS Twentynine Palms</title>
- <meta name="description" content="Looking for TMS therapy near Seven Oaks? Karma TMS in Twentynine Palms treats depression and OCD with FDA-cleared TMS. No sedation needed. Call 760-760-5675.">
+ <meta name="description" content="Looking for TMS therapy near Seven Oaks? Karma TMS in Twentynine Palms treats depression and OCD with FDA-cleared TMS. No sedation needed.">
  <meta name="keywords" content="TMS therapy Seven Oaks, depression treatment Seven Oaks, psychiatrist near Seven Oaks, anxiety treatment Seven Oaks, mental health Seven Oaks CA, TMS Twentynine Palms hub, FDA-cleared TMS san bernardino county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-seven-oaks">
  <meta property="og:title" content="TMS Therapy near Seven Oaks, CA | Karma TMS Twentynine Palms">

@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Which Is Worse: Bipolar 1 or Bipolar 2? | Karma TMS</title>
     <meta name="description"
-        content="Which is worse: bipolar 1 or bipolar 2? Compare mania vs. depression severity, hospitalization rates, suicide risk, daily impairment, and proven treatments.">
+        content="Which is worse: bipolar 1 or bipolar 2? Compare mania vs. depression severity, hospitalization, suicide risk, daily impairment and treatments.">
     <meta name="keywords"
         content="which is worse bipolar 1 or bipolar 2, bipolar 1 vs bipolar 2 which is worse, differences between bipolar 1 and bipolar 2, is bipolar 1 more severe than bipolar 2, bipolar depression treatment Palm Springs, TMS therapy for bipolar disorder">
     <link rel="canonical" href="https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2">
@@ -20,6 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Which Is Worse: Bipolar 1 or Bipolar 2? A Psychiatrist Explains", "description": "Which is worse: bipolar 1 or bipolar 2? Compare acute manic emergencies against the chronic burden of bipolar depression, suicide risk, and advanced treatment paths.", "inLanguage": "en-US", "datePublished": "2026-09-12", "dateModified": "2026-09-12", "mainEntityOfPage": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2", "image": "https://www.karmatms.com/images/blog/which-is-worse-bipolar-1-or-bipolar-2-thumb.jpg", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -778,7 +779,7 @@
                 <div class="bg-purple-50 border border-purple-100 rounded-xl p-6 md:p-8 mb-12 flex gap-4 md:gap-8 items-start shadow-sm w-full">
                     <div class="flex-shrink-0">
                         <div class="p-1 rounded-full border-2" style="border-color: rgba(87, 38, 112, 0.3);">
-                            <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg"
+                            <img loading="lazy" src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg"
                                 alt="Dr. Keerthy Sunder"
                                 class="rounded-full object-cover" style="width:140px;height:140px;border-radius:50%">
                         </div>
@@ -918,7 +919,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <!-- Post 1: Bipolar TMS Service Page -->
                         <div class="bg-white border border-purple-200 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img src="/assets/images/img-37e8ac813d37.jpg"
+                            <img loading="lazy" src="/assets/images/img-37e8ac813d37.jpg"
                                 alt="TMS Therapy for Bipolar Depression" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-base mb-2 text-gray-900 transition-colors">
@@ -933,7 +934,7 @@
                         
                         <!-- Post 2: Disability for Depression -->
                         <div class="bg-white border border-purple-200 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                             <img src="images/blog/can-you-get-disability-for-depression-intro.png"
+                             <img loading="lazy" src="images/blog/can-you-get-disability-for-depression-intro.png"
                                 alt="Can You Get Disability for Depression" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-base mb-2 text-gray-900 transition-colors">

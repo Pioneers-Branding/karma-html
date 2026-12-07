@@ -4,7 +4,7 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy near Big Bear City, CA | Karma TMS</title>
- <meta name="description" content="Looking for TMS therapy near Big Bear City? Karma TMS in Twentynine Palms treats depression and OCD with FDA-cleared TMS. No sedation needed. Call 760-760-5675.">
+ <meta name="description" content="Looking for TMS therapy near Big Bear City? Karma TMS in Twentynine Palms treats depression and OCD with FDA-cleared TMS. No sedation needed.">
  <meta name="keywords" content="TMS therapy Big Bear City, depression treatment Big Bear City, psychiatrist near Big Bear City, anxiety treatment Big Bear City, mental health Big Bear City CA, TMS Twentynine Palms hub, FDA-cleared TMS san bernardino county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-big-bear-city">
  <meta property="og:title" content="TMS Therapy near Big Bear City, CA | Karma TMS">

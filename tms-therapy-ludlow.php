@@ -4,7 +4,7 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy near Ludlow, CA | Karma TMS Twentynine Palms</title>
- <meta name="description" content="TMS therapy for Ludlow, CA patients at our Twentynine Palms clinic. FDA-cleared for depression and OCD, and we check your insurance for you. Call 760-760-5675.">
+ <meta name="description" content="TMS therapy for Ludlow, CA patients at our Twentynine Palms clinic. FDA-cleared for depression and OCD, and we check your insurance for you.">
  <meta name="keywords" content="TMS therapy Ludlow, depression treatment Ludlow, psychiatrist near Ludlow, anxiety treatment Ludlow, mental health Ludlow CA, TMS Twentynine Palms hub, FDA-cleared TMS san bernardino county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-ludlow">
  <meta property="og:title" content="TMS Therapy near Ludlow, CA | Karma TMS Twentynine Palms">

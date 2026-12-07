@@ -831,7 +831,7 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
                     <div class="bg-purple-50 border border-purple-100 rounded-2xl p-6 md:p-8 mt-12 flex flex-col md:flex-row gap-6 md:gap-8 items-start shadow-sm w-full">
                         <div class="flex-shrink-0">
                             <div class="p-1 rounded-full border-2" style="border-color: rgba(87, 38, 112, 0.3);">
-                                <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg"
+                                <img loading="lazy" src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg"
                                     alt="Dr. Keerthy Sunder"
                                     class="rounded-full object-cover" style="width:140px;height:140px;border-radius:50%">
                             </div>

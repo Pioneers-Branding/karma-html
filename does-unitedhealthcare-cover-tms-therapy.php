@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Does UnitedHealthcare Cover TMS? Palm Springs | Karma TMS</title>
-    <meta name="description" content="UnitedHealthcare and Optum cover TMS for depression when policy criteria are met. Learn the rules and how we check your plan. Call Karma TMS at 760-760-5675.">
+    <meta name="description" content="UnitedHealthcare and Optum cover TMS for depression when policy criteria are met. Learn the rules and how we check your plan.">
     <link rel="canonical" href="https://www.karmatms.com/does-unitedhealthcare-cover-tms-therapy">
     <meta property="og:title" content="Does UnitedHealthcare Cover TMS? Palm Springs | Karma TMS">
     <meta property="og:description" content="UnitedHealthcare and Optum cover TMS for depression when policy criteria are met. Learn the rules and how we check your plan. Call Karma TMS at 760-760-5675.">

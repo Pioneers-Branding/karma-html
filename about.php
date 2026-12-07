@@ -11,8 +11,6 @@
 
     <meta property="og:title" content="About Karma TMS | TMS &amp; Psychiatry in Palm Springs, CA">
     <meta property="og:description" content="Learn about Karma TMS, our mission, and our dedicated team of mental health professionals providing cutting-edge TMS therapy in Palm Springs, CA.">
-    <meta property="og:title" content="About Karma TMS | TMS &amp; Psychiatry in Palm Springs, CA">
-    <meta property="og:description" content="Learn about Karma TMS, our mission, and our dedicated team of mental health professionals providing cutting-edge TMS therapy in Palm Springs, CA.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.karmatms.com/about">
     <meta property="og:site_name" content="Karma TMS">
@@ -165,7 +163,7 @@
                             </div>
                         </div>
                         <div class="story-image">
-                            <img src="/assets/images/img-0ab12df02fae.jpg"
+                            <img loading="lazy" src="/assets/images/img-0ab12df02fae.jpg"
                                 alt="TMS Treatment Technology">
                         </div>
                     </div>

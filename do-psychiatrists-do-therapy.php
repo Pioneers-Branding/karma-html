@@ -19,6 +19,7 @@
     <meta property="og:url" content="https://www.karmatms.com/do-psychiatrists-do-therapy">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Do Psychiatrists Do Therapy? Understanding Their Role", "description": "Do psychiatrists do therapy? Learn about the role of a psychiatrist, whether they offer talk therapy, and how they differ from psychologists and therapists in California.", "inLanguage": "en-US", "datePublished": "2026-05-11", "dateModified": "2026-05-11", "mainEntityOfPage": "https://www.karmatms.com/do-psychiatrists-do-therapy", "image": "https://www.karmatms.com/images/blog/do-psychiatrists-do-therapy-thumb.webp", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <!-- JSON-LD Schema for Article and FAQs -->
@@ -671,7 +672,7 @@
                         <!-- Post 1: Depression vs Burnout -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="images/blog/Depression vs Burnout How to Tell the Difference.png" alt="Depression vs Burnout" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img loading="lazy" src="images/blog/Depression vs Burnout How to Tell the Difference.png" alt="Depression vs Burnout" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -687,7 +688,7 @@
                         <!-- Post 2: Signs your depression needs treatment -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="images/blog/Karma blog 2.png" alt="Signs Your Depression Needs Professional Treatment" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img loading="lazy" src="images/blog/Karma blog 2.png" alt="Signs Your Depression Needs Professional Treatment" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -703,7 +704,7 @@
                         <!-- Post 3: TMS works when meds don't -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img src="images/blog/why-tms-works-when-antidepressants-dont-banner.png" alt="Why TMS Works When Antidepressants Don't" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img loading="lazy" src="images/blog/why-tms-works-when-antidepressants-dont-banner.png" alt="Why TMS Works When Antidepressants Don't" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

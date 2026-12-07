@@ -789,7 +789,7 @@
                 <div class="bg-purple-50 border border-purple-100 rounded-xl p-6 md:p-8 mb-12 flex gap-4 md:gap-8 items-start shadow-sm w-full">
                     <div class="flex-shrink-0">
                         <div class="p-1 rounded-full border-2" style="border-color: rgba(87, 38, 112, 0.3);">
-                            <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg"
+                            <img loading="lazy" src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg"
                                 alt="Dr. Keerthy Sunder - Board-Certified Psychiatrist at Karma TMS"
                                 class="rounded-full object-cover" style="width:140px;height:140px;border-radius:50%">
                         </div>
@@ -971,7 +971,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #e5e7eb !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="images/blog/does tricare cover tms therapy--.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Does TRICARE Cover TMS Therapy? Coverage, Costs and Requirements">
+                                <img loading="lazy" src="images/blog/does tricare cover tms therapy--.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Does TRICARE Cover TMS Therapy? Coverage, Costs and Requirements">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -984,7 +984,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #e5e7eb !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Does Medicaid Cover TMS Therapy? A Complete Guide 2026">
+                                <img loading="lazy" src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Does Medicaid Cover TMS Therapy? A Complete Guide 2026">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -997,7 +997,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #e5e7eb !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="images/blog/insurance-coverage-card.svg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is TMS Therapy Covered by Insurance? What You Should Know">
+                                <img loading="lazy" src="images/blog/insurance-coverage-card.svg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is TMS Therapy Covered by Insurance? What You Should Know">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

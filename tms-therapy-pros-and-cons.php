@@ -19,6 +19,7 @@
     <meta property="og:url" content="https://www.karmatms.com/tms-therapy-pros-and-cons">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "TMS Therapy Pros and Cons: A Complete Patient Guide", "description": "Discover the comprehensive pros and cons of TMS therapy. Compare benefits, side effects, costs, and commitment to decide if TMS is right for you.", "inLanguage": "en-US", "datePublished": "2026-06-12", "dateModified": "2026-06-12", "mainEntityOfPage": "https://www.karmatms.com/tms-therapy-pros-and-cons", "image": "https://www.karmatms.com/images/blog/tms-therapy-pros-and-cons-thumb.webp", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -603,7 +604,7 @@
                  <div class="bg-purple-50 border border-purple-100 rounded-xl p-6 md:p-8 mb-12 flex gap-4 md:gap-8 items-start shadow-sm w-full">
                     <div class="flex-shrink-0">
                         <div class="p-1 rounded-full border-2" style="border-color: rgba(87, 38, 112, 0.3);">
-                            <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" 
+                            <img loading="lazy" src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" 
                                 alt="Dr. Keerthy Sunder" 
                                 class="rounded-full object-cover" style="width:140px;height:140px;border-radius:50%">
                         </div>

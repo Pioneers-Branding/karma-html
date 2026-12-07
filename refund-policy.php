@@ -11,8 +11,6 @@
 
     <meta property="og:title" content="Refund Policy | KarmaTMS Mental Health Center">
     <meta property="og:description" content="Karma TMS refund policy for consultations, TMS treatment and brain mapping services, and how to request a refund. Questions? Call 760-760-5675.">
-    <meta property="og:title" content="Refund Policy | KarmaTMS Mental Health Center">
-    <meta property="og:description" content="Karma TMS refund policy for consultations, TMS treatment and brain mapping services, and how to request a refund. Questions? Call 760-760-5675.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.karmatms.com/refund-policy">
     <meta property="og:site_name" content="Karma TMS">

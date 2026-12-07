@@ -15,6 +15,7 @@
     <meta property="og:url" content="https://www.karmatms.com/when-anxiety-becomes-a-disorder">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "When Anxiety Becomes a Disorder: Signs, Types & Treatment", "description": "When does everyday anxiety become a clinical disorder? Learn the warning signs, the 6 most common anxiety disorder types, and modern treatments including TMS therapy in Palm Springs.", "inLanguage": "en-US", "datePublished": "2026-03-14", "dateModified": "2026-03-14", "mainEntityOfPage": "https://www.karmatms.com/when-anxiety-becomes-a-disorder", "image": "https://www.karmatms.com/images/blog/When Anxiety Becomes a Disorder.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <script type="application/ld+json">
@@ -560,7 +561,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border:1px solid #000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="images/blog/does-tms-work-anxiety-card.svg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="TMS for Anxiety">
+                                <img loading="lazy" src="images/blog/does-tms-work-anxiety-card.svg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="TMS for Anxiety">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/does-tms-therapy-work-for-anxiety" class="block" style="color:#000 !important;">Does TMS Therapy Work for Anxiety?</a></h3>
@@ -570,7 +571,7 @@
                         </div>
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border:1px solid #000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="/assets/images/img-e38b35992ce9.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Signs Depression Needs Treatment">
+                                <img loading="lazy" src="/assets/images/img-e38b35992ce9.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Signs Depression Needs Treatment">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/signs-your-depression-needs-professional-treatment" class="block" style="color:#000 !important;">Signs Your Depression Needs Professional Treatment</a></h3>
@@ -580,7 +581,7 @@
                         </div>
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border:1px solid #000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="/assets/images/img-5d843761216c.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Depression vs Burnout">
+                                <img loading="lazy" src="/assets/images/img-5d843761216c.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Depression vs Burnout">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/depression-vs-burnout" class="block" style="color:#000 !important;">Depression vs Burnout: How to Tell the Difference</a></h3>
@@ -595,7 +596,7 @@
                 <div class="bg-purple-50 border border-purple-100 rounded-xl p-6 md:p-8 mb-12 flex gap-4 md:gap-8 items-start shadow-sm w-full">
                     <div class="flex-shrink-0">
                         <div class="p-1 rounded-full border-2" style="border-color:rgba(87,38,112,0.3);">
-                            <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" alt="Dr. Keerthy Sunder" class="rounded-full object-cover" style="width:140px;height:140px;border-radius:50%">
+                            <img loading="lazy" src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" alt="Dr. Keerthy Sunder" class="rounded-full object-cover" style="width:140px;height:140px;border-radius:50%">
                         </div>
                     </div>
                     <div class="flex-1 min-w-0 text-left">

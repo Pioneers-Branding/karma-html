@@ -30,8 +30,6 @@
 
     <meta property="og:title" content="Contact Karma TMS | Palm Springs TMS Clinic | 760-760-5675">
     <meta property="og:description" content="Contact Karma TMS to book a TMS or psychiatry consult in Palm Springs, Rancho Mirage or Twentynine Palms. Call 760-760-5675 or send us a message today.">
-    <meta property="og:title" content="Contact Karma TMS | Palm Springs TMS Clinic | 760-760-5675">
-    <meta property="og:description" content="Contact Karma TMS to book a TMS or psychiatry consult in Palm Springs, Rancho Mirage or Twentynine Palms. Call 760-760-5675 or send us a message today.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.karmatms.com/contact-us">
     <meta property="og:site_name" content="Karma TMS">
@@ -456,7 +454,7 @@
                 </div>
                 <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;"
                     onclick="openLightbox(1)">
-                    <img src="assets/gallery/thumbs/ES6A4942.webp" alt="Karma TMS therapy room"
+                    <img loading="lazy" src="assets/gallery/thumbs/ES6A4942.webp" alt="Karma TMS therapy room"
                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                     <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
                         style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
@@ -470,7 +468,7 @@
                 </div>
                 <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;"
                     onclick="openLightbox(2)">
-                    <img src="assets/gallery/thumbs/ES6A4971.webp" alt="Karma TMS professional environment"
+                    <img loading="lazy" src="assets/gallery/thumbs/ES6A4971.webp" alt="Karma TMS professional environment"
                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                     <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
                         style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
@@ -484,7 +482,7 @@
                 </div>
                 <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;"
                     onclick="openLightbox(3)">
-                    <img src="assets/gallery/thumbs/ES6A4997.webp" alt="Karma TMS reception"
+                    <img loading="lazy" src="assets/gallery/thumbs/ES6A4997.webp" alt="Karma TMS reception"
                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                     <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
                         style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
@@ -498,7 +496,7 @@
                 </div>
                 <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;"
                     onclick="openLightbox(4)">
-                    <img src="assets/gallery/thumbs/ES6A5085.webp" alt="Karma TMS waiting area"
+                    <img loading="lazy" src="assets/gallery/thumbs/ES6A5085.webp" alt="Karma TMS waiting area"
                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                     <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
                         style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
@@ -512,7 +510,7 @@
                 </div>
                 <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;"
                     onclick="openLightbox(5)">
-                    <img src="assets/gallery/thumbs/ES6A5095.webp" alt="Karma TMS consultation room"
+                    <img loading="lazy" src="assets/gallery/thumbs/ES6A5095.webp" alt="Karma TMS consultation room"
                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                     <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
                         style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
@@ -526,7 +524,7 @@
                 </div>
                 <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;"
                     onclick="openLightbox(6)">
-                    <img src="assets/gallery/thumbs/ES6A5122.webp" alt="Karma TMS advanced equipment"
+                    <img loading="lazy" src="assets/gallery/thumbs/ES6A5122.webp" alt="Karma TMS advanced equipment"
                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                     <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
                         style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
@@ -540,7 +538,7 @@
                 </div>
                 <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer col-span-2"
                     style="height: 220px;" onclick="openLightbox(7)">
-                    <img src="assets/gallery/thumbs/ES6A5162.webp" alt="Karma TMS clinic atmosphere"
+                    <img loading="lazy" src="assets/gallery/thumbs/ES6A5162.webp" alt="Karma TMS clinic atmosphere"
                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                     <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
                         style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
@@ -554,7 +552,7 @@
                 </div>
                 <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;"
                     onclick="openLightbox(8)">
-                    <img src="assets/gallery/thumbs/ambience-1.webp" alt="Karma TMS calming ambience"
+                    <img loading="lazy" src="assets/gallery/thumbs/ambience-1.webp" alt="Karma TMS calming ambience"
                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                     <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
                         style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
@@ -568,7 +566,7 @@
                 </div>
                 <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;"
                     onclick="openLightbox(9)">
-                    <img src="assets/gallery/thumbs/karma-tms.webp" alt="Karma TMS branding"
+                    <img loading="lazy" src="assets/gallery/thumbs/karma-tms.webp" alt="Karma TMS branding"
                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                     <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
                         style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
@@ -582,7 +580,7 @@
                 </div>
                 <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 220px;"
                     onclick="openLightbox(10)">
-                    <img src="assets/gallery/thumbs/ES6A5175.webp" alt="Karma TMS clinic staff"
+                    <img loading="lazy" src="assets/gallery/thumbs/ES6A5175.webp" alt="Karma TMS clinic staff"
                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                     <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
                         style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
@@ -596,7 +594,7 @@
                 </div>
                 <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer col-span-2 md:col-span-1"
                     style="height: 220px;" onclick="openLightbox(11)">
-                    <img src="assets/gallery/thumbs/ES6A4915.webp" alt="Karma TMS team"
+                    <img loading="lazy" src="assets/gallery/thumbs/ES6A4915.webp" alt="Karma TMS team"
                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                     <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
                         style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
@@ -879,7 +877,7 @@
         </button>
 
         <!-- Image -->
-        <img id="lbImg" src="" alt="Gallery image">
+        <img loading="lazy" id="lbImg" src="" alt="Gallery image">
 
         <!-- Next -->
         <button class="lb-nav-btn" style="right: 20px;" onclick="lbNavigate(1)" aria-label="Next">

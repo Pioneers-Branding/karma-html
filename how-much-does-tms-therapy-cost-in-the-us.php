@@ -17,6 +17,7 @@
     <meta property="og:url" content="https://www.karmatms.com/how-much-does-tms-therapy-cost-in-the-us">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How Much Does TMS Therapy Cost in the US?", "description": "Curious about the cost of TMS therapy? We break down the factors that influence the price, from insurance coverage to treatment protocols, and why it's a valuable investment in your future.", "inLanguage": "en-US", "datePublished": "2026-03-20", "dateModified": "2026-03-20", "mainEntityOfPage": "https://www.karmatms.com/how-much-does-tms-therapy-cost-in-the-us", "image": "https://www.karmatms.com/images/blog/How Much Does TMS Therapy Cost in the US.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD -->
@@ -412,7 +413,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="/assets/images/img-9c72581f956c.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is TMS Permanent">
+                                <img loading="lazy" src="/assets/images/img-9c72581f956c.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is TMS Permanent">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -425,7 +426,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="/assets/images/img-a63632252039.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="TMS for Treatment Resistant Depression">
+                                <img loading="lazy" src="/assets/images/img-a63632252039.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="TMS for Treatment Resistant Depression">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -438,7 +439,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="/assets/images/img-5f2d44271549.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="How Successful Is TMS">
+                                <img loading="lazy" src="/assets/images/img-5f2d44271549.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="How Successful Is TMS">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -456,7 +457,7 @@
                 <div class="bg-purple-50 border border-purple-100 rounded-xl p-6 md:p-8 mb-12 flex gap-4 md:gap-8 items-start shadow-sm w-full">
                     <div class="flex-shrink-0">
                         <div class="p-1 rounded-full border-2" style="border-color: rgba(87, 38, 112, 0.3);">
-                            <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg"
+                            <img loading="lazy" src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg"
                                 alt="Dr. Keerthy Sunder"
                                 class="rounded-full object-cover" style="width:140px;height:140px;border-radius:50%">
                         </div>

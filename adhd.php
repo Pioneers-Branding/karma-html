@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Adult ADHD Testing and Evaluation, Palm Springs | Karma TMS</title>
-    <meta name="description" content="Adult ADHD evaluation and treatment in Palm Springs with a double board-certified psychiatrist. Rating scales, medication care, video visits. Call 760-760-5675.">
+    <meta name="description" content="Adult ADHD evaluation and treatment in Palm Springs with a double board-certified psychiatrist. Rating scales, medication care, video visits.">
     <link rel="canonical" href="https://www.karmatms.com/adhd">
     <meta property="og:title" content="Adult ADHD Testing and Evaluation, Palm Springs | Karma TMS">
     <meta property="og:description" content="Adult ADHD evaluation and treatment in Palm Springs with a double board-certified psychiatrist. Rating scales, medication care, video visits. Call 760-760-5675.">

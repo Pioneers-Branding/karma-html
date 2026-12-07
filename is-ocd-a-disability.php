@@ -20,6 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/is-ocd-a-disability">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is OCD a Disability? ADA Rights, Benefits & Treatment Options", "description": "Is OCD a disability? Learn about OCD disability benefits, ADA coverage, severe OCD symptoms, and treatment options including TMS therapy.", "inLanguage": "en-US", "datePublished": "2026-04-07", "dateModified": "2026-04-07", "mainEntityOfPage": "https://www.karmatms.com/is-ocd-a-disability", "image": "https://www.karmatms.com/images/blog/Is OCD a Disability.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -473,7 +474,7 @@
 
                 <!-- Author -->
                 <div class="bg-purple-50 border border-purple-100 rounded-xl p-8 mb-12 flex gap-8 items-start">
-                    <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" alt="Dr. Keerthy Sunder, Board-Certified Psychiatrist" style="width:120px;height:120px;border-radius:50%" class="object-cover">
+                    <img loading="lazy" src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" alt="Dr. Keerthy Sunder, Board-Certified Psychiatrist" style="width:120px;height:120px;border-radius:50%" class="object-cover">
                     <div>
                         <h4 class="text-2xl font-bold text-primary">Dr. Keerthy Sunder</h4>
                         <p class="text-gray-500 mb-4">Board-Certified Psychiatrist</p>

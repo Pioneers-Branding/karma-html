@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS for Anxiety in Veterans | Karma TMS</title>
     <meta name="description"
-        content="Discover how TMS therapy offers a non-invasive, drug-free solution for veterans struggling with anxiety and PTSD. Learn about its benefits and effectiveness.">
+        content="Discover how TMS therapy offers a non-invasive, drug-free solution for veterans struggling with anxiety and PTSD.">
     <meta name="keywords"
         content="TMS for veterans, anxiety treatment for veterans, PTSD treatment, transcranial magnetic stimulation, Karma TMS, veteran mental health">
     <link rel="canonical" href="https://www.karmatms.com/tms-anxiety-veterans">
@@ -20,6 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/tms-anxiety-veterans">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "TMS for Anxiety in Veterans: A Promising Path Beyond Medication", "description": "Discover how TMS therapy helps veterans manage anxiety through brain regulation, offering hope beyond traditional medications.", "inLanguage": "en-US", "datePublished": "2025-10-27", "dateModified": "2025-10-27", "mainEntityOfPage": "https://www.karmatms.com/tms-anxiety-veterans", "image": "https://www.karmatms.com//assets/images/img-48f822a9b4fa.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -758,7 +759,7 @@
                 <div class="bg-purple-50 rounded-xl p-6 md:p-8 mb-12 flex gap-3 md:gap-6 items-start shadow-sm w-full" style="border: 1px solid rgba(87, 38, 112, 0.2);">
                     <div class="flex-shrink-0">
                         <div class="p-1 rounded-full border-4" style="border-color: #D6BCFA;">
-                            <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" 
+                            <img loading="lazy" src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" 
                                 alt="Dr. Keerthy Sunder" 
                                 class="w-24 h-24 md:w-32 md:h-32 rounded-full object-cover" style="width:120px;height:120px;border-radius:50%">
                         </div>
@@ -863,7 +864,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <!-- Post 1 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img src="/assets/images/img-4a0a0258e707.png"
+                            <img loading="lazy" src="/assets/images/img-4a0a0258e707.png"
                                 alt="Tech And Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -878,7 +879,7 @@
                         
                         <!-- Post 2 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img src="/assets/images/img-ad8e84594761.png"
+                            <img loading="lazy" src="/assets/images/img-ad8e84594761.png"
                                 alt="Social Media and Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -893,7 +894,7 @@
 
                         <!-- Post 3 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img src="/assets/images/img-a979aa9c061f.png"
+                            <img loading="lazy" src="/assets/images/img-a979aa9c061f.png"
                                 alt="Managing Anxiety Triggers" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">

@@ -4,7 +4,7 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy near Diamond Valley, CA | Karma TMS</title>
- <meta name="description" content="Diamond Valley residents can get TMS therapy at Karma TMS in Rancho Mirage: short daily sessions, no sedation, FDA-cleared for depression and OCD. 760-760-5675.">
+ <meta name="description" content="Diamond Valley residents can get TMS therapy at Karma TMS in Rancho Mirage: short daily sessions, no sedation, FDA-cleared for depression and OCD.">
  <meta name="keywords" content="TMS therapy Diamond Valley, depression treatment Diamond Valley, psychiatrist near Diamond Valley, anxiety treatment Diamond Valley, mental health Diamond Valley CA, TMS Rancho Mirage hub, FDA-cleared TMS riverside county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-diamond-valley">
  <meta property="og:title" content="TMS Therapy near Diamond Valley, CA | Karma TMS">

@@ -14,8 +14,6 @@
 
     <meta property="og:title" content="Conditions We Treat with TMS in Palm Springs | Karma TMS">
     <meta property="og:description" content="TMS therapy in Palm Springs for depression and OCD (FDA-cleared uses), plus anxiety and PTSD care, without the systemic side effects of medication.">
-    <meta property="og:title" content="Conditions We Treat with TMS in Palm Springs | Karma TMS">
-    <meta property="og:description" content="TMS therapy in Palm Springs for depression and OCD (FDA-cleared uses), plus anxiety and PTSD care, without the systemic side effects of medication.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.karmatms.com/conditions">
     <meta property="og:site_name" content="Karma TMS">

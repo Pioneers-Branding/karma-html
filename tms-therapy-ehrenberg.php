@@ -4,7 +4,7 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy near Ehrenberg, AZ | Karma TMS Twentynine Palms</title>
- <meta name="description" content="Ehrenberg residents can get TMS therapy at Karma TMS in Twentynine Palms: short daily sessions, no sedation, FDA-cleared for depression and OCD. 760-760-5675.">
+ <meta name="description" content="Ehrenberg residents can get TMS therapy at Karma TMS in Twentynine Palms: short daily sessions, no sedation, FDA-cleared for depression and OCD.">
  <meta name="keywords" content="TMS therapy Ehrenberg, depression treatment Ehrenberg, psychiatrist near Ehrenberg, anxiety treatment Ehrenberg, mental health Ehrenberg AZ, TMS Twentynine Palms hub, FDA-cleared TMS san bernardino county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-ehrenberg">
  <meta property="og:title" content="TMS Therapy near Ehrenberg, AZ | Karma TMS Twentynine Palms">

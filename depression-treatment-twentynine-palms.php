@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Depression Treatment Twentynine Palms | TMS Care | Karma TMS</title>
-    <meta name="description" content="FDA-cleared depression treatment in Twentynine Palms &amp; Morongo Basin. Non-invasive TMS therapy for military personnel, veterans &amp; residents. TRICARE accepted.">
+    <meta name="description" content="FDA-cleared depression treatment in Twentynine Palms &amp; Morongo Basin. Non-invasive TMS therapy for military personnel, veterans &amp; residents.">
     <meta name="keywords" content="depression treatment Twentynine Palms, TMS High Desert, TRICARE depression treatment 29 Palms, military depression therapy Morongo Basin">
     <link rel="canonical" href="https://www.karmatms.com/depression-treatment-twentynine-palms">
     <meta property="og:title" content="Depression Treatment Twentynine Palms | TMS Care | Karma TMS">

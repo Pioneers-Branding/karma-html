@@ -23,7 +23,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy Palm Springs &amp; Rancho Mirage, CA | Karma TMS</title>
     <meta name="description"
-        content="Karma TMS PC offers TMS therapy in Palm Springs, Rancho Mirage and Twentynine Palms. FDA-cleared for depression and OCD. Call 760-760-5675 to book a consult.">
+        content="Karma TMS PC offers TMS therapy in Palm Springs, Rancho Mirage and Twentynine Palms. FDA-cleared for depression and OCD.">
     <meta name="keywords"
         content="TMS therapy California, mental health clinic California, TMS therapy Palm Springs, depression treatment California, TMS clinic Coachella Valley, psychiatrist California, mental health counselors Palm Springs CA, TMS for depression California, anxiety treatment California, Karma TMS PC">
     <link rel="canonical" href="https://www.karmatms.com/">

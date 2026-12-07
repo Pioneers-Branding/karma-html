@@ -11,8 +11,6 @@
 
     <meta property="og:title" content="Medical Disclaimer | KarmaTMS Mental Health Center">
     <meta property="og:description" content="Medical disclaimer for the Karma TMS website. The information here is general education, not medical advice. Call 760-760-5675 to speak with our clinic.">
-    <meta property="og:title" content="Medical Disclaimer | KarmaTMS Mental Health Center">
-    <meta property="og:description" content="Medical disclaimer for the Karma TMS website. The information here is general education, not medical advice. Call 760-760-5675 to speak with our clinic.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.karmatms.com/disclaimer">
     <meta property="og:site_name" content="Karma TMS">

@@ -19,6 +19,7 @@
     <meta property="og:url" content="https://www.karmatms.com/depression-vs-burnout">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Depression vs Burnout: How to Tell the Difference", "description": "Depression and burnout share overlapping symptoms but require very different treatments. Learn how to tell them apart and what to do if you think you have one or both.", "inLanguage": "en-US", "datePublished": "2026-03-10", "dateModified": "2026-03-10", "mainEntityOfPage": "https://www.karmatms.com/depression-vs-burnout", "image": "https://www.karmatms.com/images/blog/Depression vs Burnout How to Tell the Difference.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD -->
@@ -639,7 +640,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="/assets/images/img-bee8ae415c8f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Four A's of Stress">
+                                <img loading="lazy" src="/assets/images/img-bee8ae415c8f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Four A's of Stress">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/four-as-stress-management" class="block" style="color:#000 !important;">The Four A's of Stress Management</a></h3>
@@ -649,7 +650,7 @@
                         </div>
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="/assets/images/img-e38b35992ce9.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Signs Depression Needs Treatment">
+                                <img loading="lazy" src="/assets/images/img-e38b35992ce9.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Signs Depression Needs Treatment">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/signs-your-depression-needs-professional-treatment" class="block" style="color:#000 !important;">Signs Your Depression Needs Professional Treatment</a></h3>
@@ -659,7 +660,7 @@
                         </div>
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="/assets/images/img-a63632252039.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="TMS for Treatment Resistant Depression">
+                                <img loading="lazy" src="/assets/images/img-a63632252039.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="TMS for Treatment Resistant Depression">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/tms-therapy-for-treatment-resistant-depression" class="block" style="color:#000 !important;">TMS for Treatment-Resistant Depression</a></h3>
@@ -674,7 +675,7 @@
                 <div class="bg-purple-50 border border-purple-100 rounded-xl p-6 md:p-8 mb-12 flex gap-4 md:gap-8 items-start shadow-sm w-full">
                     <div class="flex-shrink-0">
                         <div class="p-1 rounded-full border-2" style="border-color: rgba(87,38,112,0.3);">
-                            <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" alt="Dr. Keerthy Sunder" class="rounded-full object-cover" style="width:140px;height:140px;border-radius:50%">
+                            <img loading="lazy" src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" alt="Dr. Keerthy Sunder" class="rounded-full object-cover" style="width:140px;height:140px;border-radius:50%">
                         </div>
                     </div>
                     <div class="flex-1 min-w-0 text-left">

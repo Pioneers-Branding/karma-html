@@ -4,7 +4,7 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy near Homeland, CA | Karma TMS Rancho Mirage</title>
- <meta name="description" content="TMS therapy for Homeland, CA patients at our Rancho Mirage clinic. FDA-cleared for depression and OCD, and we check your insurance for you. Call 760-760-5675.">
+ <meta name="description" content="TMS therapy for Homeland, CA patients at our Rancho Mirage clinic. FDA-cleared for depression and OCD, and we check your insurance for you.">
  <meta name="keywords" content="TMS therapy Homeland, depression treatment Homeland, psychiatrist near Homeland, anxiety treatment Homeland, mental health Homeland CA, TMS Rancho Mirage hub, FDA-cleared TMS riverside county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-homeland">
  <meta property="og:title" content="TMS Therapy near Homeland, CA | Karma TMS Rancho Mirage">

@@ -5,12 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy in Palm Springs &amp; Rancho Mirage | Karma TMS</title>
-    <meta name="description" content="TMS therapy at Karma TMS: FDA-cleared for depression and OCD, with no sedation and short daily sessions. Clinics in Palm Springs, Rancho Mirage and 29 Palms.">
+    <meta name="description" content="TMS therapy at Karma TMS: FDA-cleared for depression and OCD, with no sedation and short daily sessions.">
 
     <link rel="canonical" href="https://www.karmatms.com/tms-therapy">
 
-    <meta property="og:title" content="TMS Therapy in Palm Springs &amp; Rancho Mirage | Karma TMS">
-    <meta property="og:description" content="TMS therapy at Karma TMS: FDA-cleared for depression and OCD, with no sedation and short daily sessions. Clinics in Palm Springs, Rancho Mirage and 29 Palms.">
     <meta property="og:title" content="TMS Therapy in Palm Springs &amp; Rancho Mirage | Karma TMS">
     <meta property="og:description" content="TMS therapy at Karma TMS: FDA-cleared for depression and OCD, with no sedation and short daily sessions. Clinics in Palm Springs, Rancho Mirage and 29 Palms.">
     <meta property="og:type" content="article">

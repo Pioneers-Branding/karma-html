@@ -226,7 +226,7 @@
                     </p>
                 </div>
                 <div class="relative">
-                    <img src="/assets/images/img-143262ccf780.webp"
+                    <img loading="lazy" src="/assets/images/img-143262ccf780.webp"
                         alt="Trauma therapy and healing" class="rounded-lg shadow-lg">
                     <div class="absolute inset-0 rounded-lg"
                         style="background: linear-gradient(to top, rgba(0,0,0,0.2), transparent);"></div>
@@ -535,7 +535,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img src="/assets/gallery/thumbs/ES6A5625.webp"
+                    <img loading="lazy" src="/assets/gallery/thumbs/ES6A5625.webp"
                         alt="Safe and supportive treatment room at Karma TMS" class="rounded-lg shadow-lg">
                     <div class="absolute inset-0 rounded-lg"
                         style="background: linear-gradient(to top, rgba(0,0,0,0.1), transparent);"></div>

@@ -4,7 +4,7 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy near Loma Linda, CA | Karma TMS Rancho Mirage</title>
- <meta name="description" content="TMS therapy for Loma Linda, CA patients at our Rancho Mirage clinic. FDA-cleared for depression and OCD, and we check your insurance for you. Call 760-760-5675.">
+ <meta name="description" content="TMS therapy for Loma Linda, CA patients at our Rancho Mirage clinic. FDA-cleared for depression and OCD, and we check your insurance for you.">
  <meta name="keywords" content="TMS therapy Loma Linda, depression treatment Loma Linda, psychiatrist near Loma Linda, anxiety treatment Loma Linda, mental health Loma Linda CA, TMS Rancho Mirage hub, FDA-cleared TMS san bernardino county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-loma-linda">
  <meta property="og:title" content="TMS Therapy near Loma Linda, CA | Karma TMS Rancho Mirage">

@@ -11,8 +11,6 @@
 
     <meta property="og:title" content="HIPAA Notice of Privacy Practices | KarmaTMS">
     <meta property="og:description" content="Karma TMS Notice of Privacy Practices: how we use and protect your health information, and your rights under HIPAA as a patient at our clinics.">
-    <meta property="og:title" content="HIPAA Notice of Privacy Practices | KarmaTMS">
-    <meta property="og:description" content="Karma TMS Notice of Privacy Practices: how we use and protect your health information, and your rights under HIPAA as a patient at our clinics.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.karmatms.com/hipaa">
     <meta property="og:site_name" content="Karma TMS">

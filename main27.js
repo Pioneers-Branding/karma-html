@@ -1414,19 +1414,6 @@ function initBlogPage() {
         url: "/does-ptsd-cause-memory-loss",
       },
       {
-        id: 65,
-        title: "How Safe Is TMS for Depression Treatment? Risks & Benefits",
-        excerpt:
-          "Learn how safe TMS therapy is for depression, including its benefits, side effects, and potential risks. Discover what to expect at Karma TMS.",
-        category: "tms-therapy",
-        author: "Dr. Keerthy Sunder",
-        date: "October 13, 2026",
-        readTime: "11 min read",
-        image: "images/blog/how-safe-is-tms-for-depression-treatment-thumb.jpg",
-        featured: false,
-        url: "/how-safe-is-tms-for-depression-treatment",
-      },
-      {
         id: 64,
         title: "How Long Does TMS Therapy Last? Treatment Timeline",
         excerpt:
@@ -1747,21 +1734,6 @@ function initBlogPage() {
           "/assets/images/img-95afa2479a54.png",
         featured: false,
         url: "/top-tms-clinics-palm-springs",
-      },
-      {
-        id: 38,
-        title:
-          "Is TMS a Hoax? A Deep Dive Into the Science, Myths, and Real Outcomes",
-        excerpt:
-          "Is TMS a hoax? We dive deep into the science, debunk myths, and explore the real evidence behind Transcranial Magnetic Stimulation therapy.",
-        category: "tms-therapy",
-        author: "Dr. Keerthy Sunder",
-        date: "January 12, 2026",
-        readTime: "9 min read",
-        image:
-          "/assets/images/img-50f1920d630a.png",
-        featured: false,
-        url: "/is-tms-a-hoax",
       },
       {
         id: 37,
@@ -2100,16 +2072,31 @@ function initBlogPage() {
       },
     ];
 
-    // Use local data directly to ensure immediate availability and fast pagination
-    allBlogPosts = localBlogData;
-
-    // Sorting here ensures the initial render and pagination use the sorted order (Newest first)
-    allBlogPosts.sort((a, b) => new Date(b.date) - new Date(a.date));
-
-    renderTabs();
-    updateFilteredPosts();
-    renderCurrentPage();
-    renderPagination();
+    // Render the embedded list at once, then add any newer posts published into blog-posts.json.
+    const show = () => {
+      allBlogPosts = localBlogData;
+      // Newest first
+      allBlogPosts.sort((a, b) => new Date(b.date) - new Date(a.date));
+      renderTabs();
+      updateFilteredPosts();
+      renderCurrentPage();
+      renderPagination();
+    };
+    show();
+    fetch("/blog-posts.json", { cache: "no-cache" })
+      .then((r) => (r.ok ? r.json() : []))
+      .then((extra) => {
+        const have = new Set(localBlogData.map((p) => p.url));
+        let added = false;
+        (Array.isArray(extra) ? extra : []).forEach((p) => {
+          if (p && p.url && !have.has(p.url)) {
+            localBlogData.push(p);
+            added = true;
+          }
+        });
+        if (added) show();
+      })
+      .catch(() => {});
   }
 
   function renderTabs() {

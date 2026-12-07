@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS Therapy in the Inland Empire: Clinics &amp; IEHP | Karma TMS</title>
-    <meta name="description" content="TMS therapy for Inland Empire patients in Riverside and San Bernardino counties. See which Karma TMS clinic fits your drive and if IEHP covers you. Call today.">
+    <meta name="description" content="TMS therapy for Inland Empire patients in Riverside and San Bernardino counties. See which Karma TMS clinic fits your drive and if IEHP covers you.">
     <link rel="canonical" href="https://www.karmatms.com/tms-therapy-inland-empire">
     <meta property="og:title" content="TMS Therapy in the Inland Empire: Clinics &amp; IEHP | Karma TMS">
     <meta property="og:description" content="TMS therapy for Inland Empire patients in Riverside and San Bernardino counties. See which Karma TMS clinic fits your drive and if IEHP covers you. Call today.">

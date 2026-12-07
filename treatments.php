@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TMS and Psychiatry Treatments in Palm Springs | Karma TMS</title>
-    <meta name="description" content="Every treatment at Karma TMS in one place: TMS, PrTMS, brain mapping, psychiatric evaluation, medication and telepsychiatry. Call 760-760-5675 to get started.">
+    <meta name="description" content="Every treatment at Karma TMS in one place: TMS, PrTMS, brain mapping, psychiatric evaluation, medication and telepsychiatry.">
     <link rel="canonical" href="https://www.karmatms.com/treatments">
     <meta property="og:title" content="TMS and Psychiatry Treatments in Palm Springs | Karma TMS">
     <meta property="og:description" content="Every treatment at Karma TMS in one place: TMS, PrTMS, brain mapping, psychiatric evaluation, medication and telepsychiatry. Call 760-760-5675 to get started.">

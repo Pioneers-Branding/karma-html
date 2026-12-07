@@ -22,6 +22,7 @@
     <meta property="og:url" content="https://www.karmatms.com/what-are-the-treatments-for-anxiety-disorders">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What Are the Treatments for Anxiety Disorders? A Complete Guide", "description": "Discover the most effective treatments for anxiety disorders, including cognitive behavioral therapy (CBT), medications, and innovative options like TMS therapy.", "inLanguage": "en-US", "datePublished": "2026-08-14", "dateModified": "2026-08-14", "mainEntityOfPage": "https://www.karmatms.com/what-are-the-treatments-for-anxiety-disorders", "image": "https://www.karmatms.com/images/blog/what-are-the-treatments-for-anxiety-disorders-photo.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -446,7 +447,7 @@
                  <div class="bg-purple-50 border border-purple-100 rounded-xl p-6 md:p-8 mb-12 flex gap-4 md:gap-8 items-start shadow-sm w-full" style="background-color: #faf5ff; border: 1px solid #f3e8ff; border-radius: 0.75rem;">
                     <div class="flex-shrink-0">
                         <div class="p-1 rounded-full border-2" style="border-color: rgba(87, 38, 112, 0.3); border-width: 2px; border-style: solid; border-radius: 50%;">
-                            <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg"
+                            <img loading="lazy" src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg"
                                 alt="Dr. Keerthy Sunder"
                                 class="rounded-full object-cover" style="width:140px;height:140px;border-radius:50%">
                         </div>

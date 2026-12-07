@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Anxiety Treatment Palm Springs CA | Non-Drug TMS | Karma TMS</title>
-    <meta name="description" content="Specialized anxiety treatment in Palm Springs, CA. Non-invasive TMS therapy for generalized anxiety, panic disorder, and chronic stress. Insurance accepted.">
+    <meta name="description" content="Specialized anxiety treatment in Palm Springs, CA. Non-invasive TMS therapy for generalized anxiety, panic disorder, and chronic stress.">
     <meta name="keywords" content="anxiety treatment Palm Springs CA, TMS for anxiety Palm Springs, panic disorder therapy Coachella Valley, anxiety psychiatrist Palm Springs">
     <link rel="canonical" href="https://www.karmatms.com/anxiety-treatment-palm-springs">
     <meta property="og:title" content="Anxiety Treatment Palm Springs CA | Non-Drug TMS | Karma TMS">

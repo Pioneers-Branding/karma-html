@@ -4,7 +4,7 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy near Borrego Springs, CA | Karma TMS</title>
- <meta name="description" content="Borrego Springs residents can get TMS therapy at Karma TMS in Palm Springs: short daily sessions, no sedation, FDA-cleared for depression and OCD. 760-760-5675.">
+ <meta name="description" content="Borrego Springs residents can get TMS therapy at Karma TMS in Palm Springs: short daily sessions, no sedation, FDA-cleared for depression and OCD.">
  <meta name="keywords" content="TMS therapy Borrego Springs, depression treatment Borrego Springs, anxiety treatment San Diego County, mental health Borrego Springs CA, TMS therapy California, FDA-cleared TMS">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-borrego-springs">
  <meta property="og:title" content="TMS Therapy near Borrego Springs, CA | Karma TMS">

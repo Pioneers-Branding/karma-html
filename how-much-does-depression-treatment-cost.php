@@ -29,6 +29,7 @@
     <meta name="twitter:image" content="images/blog/how-much-does-depression-treatment-cost-photo.jpg">
 
     <meta property="og:site_name" content="Karma TMS">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How Much Does Depression Treatment Cost? A Complete 2026 Guide", "description": "Wondering how much depression treatment costs? Explore 2026 prices for psychotherapy, medications, inpatient care, and TMS therapy, plus insurance coverage in Palm Springs, 29 Palms, & Rancho Mirage.", "inLanguage": "en-US", "datePublished": "2026-08-27", "dateModified": "2026-08-27", "mainEntityOfPage": "https://www.karmatms.com/how-much-does-depression-treatment-cost", "image": "https://www.karmatms.com/images/blog/how-much-does-depression-treatment-cost-photo.jpg", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -1111,7 +1112,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <div class="related-card">
                             <div class="related-img-container">
-                                <img src="images/blog/How Much Does TMS Therapy Cost in the US.png" class="related-img" alt="TMS Therapy Cost in US">
+                                <img loading="lazy" src="images/blog/How Much Does TMS Therapy Cost in the US.png" class="related-img" alt="TMS Therapy Cost in US">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/how-much-does-tms-therapy-cost-in-the-us" class="block text-gray-900 hover:text-primary">How Much Does TMS Therapy Cost in the US?</a></h3>
@@ -1122,7 +1123,7 @@
 
                         <div class="related-card">
                             <div class="related-img-container">
-                                <img src="images/blog/why-tms-works-when-antidepressants-dont-banner.svg" class="related-img" alt="Why TMS Works When Antidepressants Fail">
+                                <img loading="lazy" src="images/blog/why-tms-works-when-antidepressants-dont-banner.svg" class="related-img" alt="Why TMS Works When Antidepressants Fail">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/why-tms-works-when-antidepressants-dont" class="block text-gray-900 hover:text-primary">Why TMS Works When Antidepressants Don't</a></h3>
@@ -1133,7 +1134,7 @@
 
                         <div class="related-card">
                             <div class="related-img-container">
-                                <img src="images/blog/does tricare cover tms therapy--.png" class="related-img" alt="TRICARE TMS Coverage">
+                                <img loading="lazy" src="images/blog/does tricare cover tms therapy--.png" class="related-img" alt="TRICARE TMS Coverage">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/does-tricare-cover-tms-therapy" class="block text-gray-900 hover:text-primary">Does TRICARE Cover TMS Therapy?</a></h3>
@@ -1148,7 +1149,7 @@
                 <div class="bg-purple-50 border border-purple-100 rounded-xl p-6 md:p-8 mb-12 flex flex-col sm:flex-row gap-6 items-center sm:items-start shadow-sm w-full not-prose">
                     <div class="flex-shrink-0">
                         <div class="p-1 rounded-full border-2" style="border-color: rgba(87, 38, 112, 0.3);">
-                            <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" alt="Dr. Keerthy Sunder" class="rounded-full object-cover" style="width:130px;height:130px;border-radius:50%">
+                            <img loading="lazy" src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" alt="Dr. Keerthy Sunder" class="rounded-full object-cover" style="width:130px;height:130px;border-radius:50%">
                         </div>
                     </div>
                     <div class="flex-1 min-w-0 text-center sm:text-left">

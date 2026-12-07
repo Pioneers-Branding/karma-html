@@ -4,7 +4,7 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy near Blythe, CA | Karma TMS Twentynine Palms</title>
- <meta name="description" content="TMS therapy for Blythe, CA patients at our Twentynine Palms clinic. FDA-cleared for depression and OCD, and we check your insurance for you. Call 760-760-5675.">
+ <meta name="description" content="TMS therapy for Blythe, CA patients at our Twentynine Palms clinic. FDA-cleared for depression and OCD, and we check your insurance for you.">
  <meta name="keywords" content="TMS therapy Blythe, depression treatment Blythe, psychiatrist near Blythe, anxiety treatment Blythe, mental health Blythe CA, TMS Twentynine Palms hub, FDA-cleared TMS riverside county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-blythe">
  <meta property="og:title" content="TMS Therapy near Blythe, CA | Karma TMS Twentynine Palms">

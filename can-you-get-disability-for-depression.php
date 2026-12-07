@@ -20,6 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/can-you-get-disability-for-depression">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Can You Get Disability for Depression? Understanding Your Rights, Benefits, and Treatment Options", "description": "Complete guide to disability benefits for depression, covering SSDI and SSI eligibility, application process, documentation requirements, and treatment options including TMS therapy.", "inLanguage": "en-US", "datePublished": "2025-12-02", "dateModified": "2025-12-02", "mainEntityOfPage": "https://www.karmatms.com/can-you-get-disability-for-depression", "image": "https://www.karmatms.com//assets/images/img-10ee87c8d2d8.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -748,7 +749,7 @@
                  <div class="bg-purple-50 border border-purple-100 rounded-xl p-6 md:p-8 mb-12 flex gap-4 md:gap-8 items-start shadow-sm w-full">
                     <div class="flex-shrink-0">
                         <div class="p-1 rounded-full border-2" style="border-color: rgba(87, 38, 112, 0.3);">
-                            <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" 
+                            <img loading="lazy" src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" 
                                 alt="Dr. Keerthy Sunder" 
                                 class="rounded-full object-cover" style="width:140px;height:140px;border-radius:50%">
                         </div>
@@ -860,7 +861,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <!-- Post 1: Is Depression a Disability -->
                         <div class="bg-white border border-purple-200 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img src="/assets/images/img-e38b35992ce9.png"
+                            <img loading="lazy" src="/assets/images/img-e38b35992ce9.png"
                                 alt="Is Depression a Disability" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-base mb-2 text-gray-900 transition-colors">
@@ -875,7 +876,7 @@
                         
                         <!-- Post 2: Anxiety -->
                         <div class="bg-white border border-purple-200 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                             <img src="/assets/images/img-48f822a9b4fa.png"
+                             <img loading="lazy" src="/assets/images/img-48f822a9b4fa.png"
                                 alt="TMS for Anxiety" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-base mb-2 text-gray-900 transition-colors">

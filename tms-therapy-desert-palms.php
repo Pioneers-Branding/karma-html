@@ -4,7 +4,7 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy near Desert Palms, CA | Karma TMS Rancho Mirage</title>
- <meta name="description" content="Looking for TMS therapy near Desert Palms? Karma TMS in Rancho Mirage treats depression and OCD with FDA-cleared TMS. No sedation needed. Call 760-760-5675.">
+ <meta name="description" content="Looking for TMS therapy near Desert Palms? Karma TMS in Rancho Mirage treats depression and OCD with FDA-cleared TMS. No sedation needed.">
  <meta name="keywords" content="TMS therapy Desert Palms, depression treatment Desert Palms, psychiatrist near Desert Palms, anxiety treatment Desert Palms, mental health Desert Palms CA, TMS Rancho Mirage hub, FDA-cleared TMS riverside county">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-desert-palms">
  <meta property="og:title" content="TMS Therapy near Desert Palms, CA | Karma TMS Rancho Mirage">

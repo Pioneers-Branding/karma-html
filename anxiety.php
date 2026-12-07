@@ -6,14 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Anxiety Treatment &amp; TMS in Palm Springs, CA | Karma TMS</title>
     <meta name="description"
-        content="Anxiety treatment in Palm Springs, including TMS for anxious depression (an FDA-cleared use) and medication management. Insurance accepted. Call 760-760-5675.">
+        content="Anxiety treatment in Palm Springs, including TMS for anxious depression (an FDA-cleared use) and medication management. Insurance accepted.">
     <meta name="keywords"
         content="TMS anxiety treatment Palm Springs, anxiety treatment Coachella Valley, TMS for anxiety, anxiety treatment without medication, Karma TMS">
 
     <link rel="canonical" href="https://www.karmatms.com/anxiety">
 
-    <meta property="og:title" content="Anxiety Treatment &amp; TMS in Palm Springs, CA | Karma TMS">
-    <meta property="og:description" content="Anxiety treatment in Palm Springs, including TMS for anxious depression (an FDA-cleared use) and medication management. Insurance accepted. Call 760-760-5675.">
     <meta property="og:title" content="Anxiety Treatment &amp; TMS in Palm Springs, CA | Karma TMS">
     <meta property="og:description" content="Anxiety treatment in Palm Springs, including TMS for anxious depression (an FDA-cleared use) and medication management. Insurance accepted. Call 760-760-5675.">
     <meta property="og:type" content="article">
@@ -311,7 +309,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img src="/assets/images/img-8e68640bad3b.webp"
+                    <img loading="lazy" src="/assets/images/img-8e68640bad3b.webp"
                         alt="Brain imaging for anxiety treatment" class="rounded-lg shadow-lg">
                     <div class="absolute inset-0 rounded-lg"
                         style="background: linear-gradient(to top, rgba(0,0,0,0.2), transparent);"></div>
@@ -620,7 +618,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img src="/assets/images/img-c0a903307811.webp"
+                    <img loading="lazy" src="/assets/images/img-c0a903307811.webp"
                         alt="Anxiety treatment session" class="rounded-lg shadow-lg mx-auto" style="max-height: 600px;">
                 </div>
             </div>

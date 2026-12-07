@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>How to Help Veterans with PTSD | Karma TMS Blog</title>
     <meta name="description"
-        content="Learn practical ways to support veterans with PTSD. Discover recognizing symptoms, effective communication strategies, and treatment options like TMS therapy.">
+        content="Practical ways to support veterans with PTSD: recognizing symptoms, communicating well and treatment options like TMS therapy.">
     <meta name="keywords"
         content="veterans PTSD support, help veteran with PTSD, PTSD symptoms in veterans, TMS for PTSD, mental health palm springs, karma tms, veteran mental health">
     <link rel="canonical" href="https://www.karmatms.com/how-to-help-veterans-ptsd">
@@ -20,6 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/how-to-help-veterans-ptsd">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to Help Veterans with PTSD: Therapy, TMS, and Beyond", "description": "Compassionate guide for helping veterans with PTSD, including therapy options, TMS treatment, local resources, and support strategies for families.", "inLanguage": "en-US", "datePublished": "2025-10-13", "dateModified": "2025-10-13", "mainEntityOfPage": "https://www.karmatms.com/how-to-help-veterans-ptsd", "image": "https://www.karmatms.com//assets/images/img-70937b3cbb7f.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -530,7 +531,7 @@
                  <div class="bg-purple-50 border border-purple-100 rounded-xl p-6 md:p-8 mb-12 flex gap-4 md:gap-8 items-start shadow-sm w-full">
                     <div class="flex-shrink-0">
                         <div class="p-1 rounded-full border-2" style="border-color: rgba(87, 38, 112, 0.3);">
-                            <img src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" 
+                            <img loading="lazy" src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg" 
                                 alt="Dr. Keerthy Sunder" 
                                 class="rounded-full object-cover" style="width:140px;height:140px;border-radius:50%">
                         </div>
@@ -642,7 +643,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <!-- Post 1: Disability for Depression -->
                         <div class="bg-white border border-purple-200 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img src="/assets/images/img-10ee87c8d2d8.png"
+                            <img loading="lazy" src="/assets/images/img-10ee87c8d2d8.png"
                                 alt="Disability for Depression" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -657,7 +658,7 @@
                         
                         <!-- Post 2: Anxiety -->
                         <div class="bg-white border border-purple-200 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                             <img src="/assets/images/img-48f822a9b4fa.png"
+                             <img loading="lazy" src="/assets/images/img-48f822a9b4fa.png"
                                 alt="TMS for Anxiety" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">

@@ -6,12 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Our Team | Psychiatrists &amp; TMS Staff | Karma TMS</title>
     <meta name="description"
-        content="Meet our expert team of board-certified psychiatrists, mental health professionals, and support staff dedicated to your mental wellness journey at Karma TMS.">
+        content="Meet the board-certified psychiatrists, mental health professionals and support staff at Karma TMS in Palm Springs.">
 
     <link rel="canonical" href="https://www.karmatms.com/team">
 
-    <meta property="og:title" content="Our Team | Psychiatrists &amp; TMS Staff | Karma TMS">
-    <meta property="og:description" content="Meet our expert team of board-certified psychiatrists, mental health professionals, and support staff dedicated to your mental wellness journey at Karma TMS.">
     <meta property="og:title" content="Our Team | Psychiatrists &amp; TMS Staff | Karma TMS">
     <meta property="og:description" content="Meet our expert team of board-certified psychiatrists, mental health professionals, and support staff dedicated to your mental wellness journey at Karma TMS.">
     <meta property="og:type" content="website">

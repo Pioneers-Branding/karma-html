@@ -11,8 +11,6 @@
 
     <meta property="og:title" content="Research &amp; Evidence | KarmaTMS Scientific Studies">
     <meta property="og:description" content="Research behind TMS therapy: peer-reviewed studies on safety and results, FDA clearances, and clinical evidence, collected by Karma TMS in Palm Springs.">
-    <meta property="og:title" content="Research &amp; Evidence | KarmaTMS Scientific Studies">
-    <meta property="og:description" content="Research behind TMS therapy: peer-reviewed studies on safety and results, FDA clearances, and clinical evidence, collected by Karma TMS in Palm Springs.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.karmatms.com/research">
     <meta property="og:site_name" content="Karma TMS">

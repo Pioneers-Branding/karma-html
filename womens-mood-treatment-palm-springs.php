@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Postpartum &amp; Women&#x27;s Mood Care, Palm Springs | Karma TMS</title>
-    <meta name="description" content="Compassionate women&#039;s mood and postpartum depression treatment in Palm Springs, CA. 100% medication-free, non-invasive TMS therapy safe for nursing mothers.">
+    <meta name="description" content="Women's mood and postpartum depression treatment in Palm Springs, CA with non-invasive, medication-free TMS therapy. Call 760-760-5675.">
     <meta name="keywords" content="womens mood treatment Palm Springs, postpartum depression Palm Springs CA, perinatal anxiety Coachella Valley, PMDD therapy Palm Springs, non drug postpartum relief">
     <link rel="canonical" href="https://www.karmatms.com/womens-mood-treatment-palm-springs">
     <meta property="og:title" content="Postpartum &amp; Women&#x27;s Mood Care, Palm Springs | Karma TMS">

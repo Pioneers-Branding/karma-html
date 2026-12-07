@@ -20,6 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/tech-mental-health-impact">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Tech And Mental Health: The Impact Of Technology On Mental Health", "description": "Explore how technology affects mental health—both positively and negatively. Learn about social media impacts and digital wellbeing strategies.", "inLanguage": "en-US", "datePublished": "2025-01-22", "dateModified": "2025-01-22", "mainEntityOfPage": "https://www.karmatms.com/tech-mental-health-impact", "image": "https://www.karmatms.com//assets/images/img-4a0a0258e707.png", "author": {"@type": "Person", "name": "karmatms", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -846,7 +847,7 @@
                     <!-- Author Image (Left) -->
                     <div class="flex-shrink-0">
                         <div class="p-1 bg-white rounded-full border-2 border-[#F3E8FF]">
-                           <img 
+                           <img loading="lazy" 
                                src="https://www.prtms.com/wp-content/uploads/2023/03/Dr.-Keerthy-Sunder-scaled.jpg"
                                alt="Dr. Keerthy Sunder"
                                class="w-16 h-16 md:w-20 md:h-20 rounded-full object-cover"
@@ -985,7 +986,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <!-- Post 1: Disability for Depression -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img src="/assets/images/img-10ee87c8d2d8.png"
+                            <img loading="lazy" src="/assets/images/img-10ee87c8d2d8.png"
                                 alt="Disability for Depression" class="w-full h-48 object-cover object-top">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -1000,7 +1001,7 @@
                         
                         <!-- Post 2: Anxiety -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img src="/assets/images/img-bbfd41cb5565.png"
+                            <img loading="lazy" src="/assets/images/img-bbfd41cb5565.png"
                                 alt="TMS for Anxiety" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -1015,7 +1016,7 @@
 
                         <!-- Post 3: PTSD -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img src="/assets/images/img-295dc00c0c2f.png"
+                            <img loading="lazy" src="/assets/images/img-295dc00c0c2f.png"
                                 alt="Understanding PTSD" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">

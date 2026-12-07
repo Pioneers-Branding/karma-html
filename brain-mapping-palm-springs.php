@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Brain Mapping Palm Springs CA | qEEG Scan | Karma TMS</title>
-    <meta name="description" content="Comprehensive qEEG brain mapping in Palm Springs, CA. Visualize brainwave activity, identify neurological imbalances, and guide precision treatment. Call today.">
+    <meta name="description" content="Comprehensive qEEG brain mapping in Palm Springs, CA. Visualize brainwave activity, identify neurological imbalances, and guide precision treatment.">
     <meta name="keywords" content="brain mapping Palm Springs CA, qEEG scan Palm Springs, quantitative EEG Coachella Valley, neurological brain evaluation, neurofeedback Palm Springs">
     <link rel="canonical" href="https://www.karmatms.com/brain-mapping-palm-springs">
     <meta property="og:title" content="Brain Mapping Palm Springs CA | qEEG Neurological Scan | Karma TMS">

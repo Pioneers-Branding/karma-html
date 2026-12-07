@@ -20,6 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/screen-time-mental-health">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "The Impact of Screen Time on Mental Health", "description": "Understand how excessive screen time affects mental health and well-being. Learn practical strategies to balance digital life with mental wellness.", "inLanguage": "en-US", "datePublished": "2025-02-04", "dateModified": "2025-02-04", "mainEntityOfPage": "https://www.karmatms.com/screen-time-mental-health", "image": "https://www.karmatms.com//assets/images/img-5d843761216c.png", "author": {"@type": "Person", "name": "karmatms", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -452,7 +453,7 @@
                     <h2 class="text-3xl font-bold text-primary mb-8">Related Articles</h2>
                     <div class="grid md:grid-cols-3 gap-6">
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img src="/assets/images/img-4a0a0258e707.png"
+                            <img loading="lazy" src="/assets/images/img-4a0a0258e707.png"
                                 alt="Tech and Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -466,7 +467,7 @@
                         </div>
 
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img src="/assets/images/img-ad8e84594761.png"
+                            <img loading="lazy" src="/assets/images/img-ad8e84594761.png"
                                 alt="Social Media and Mental Wellbeing" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -480,7 +481,7 @@
                         </div>
 
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img src="/assets/images/img-5f2d44271549.png"
+                            <img loading="lazy" src="/assets/images/img-5f2d44271549.png"
                                 alt="How Successful is TMS Treatment?" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">

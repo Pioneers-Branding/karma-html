@@ -4,7 +4,7 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TMS Therapy near Salton City, CA | Karma TMS Palm Springs</title>
- <meta name="description" content="Salton City residents can get TMS therapy at Karma TMS in Palm Springs: short daily sessions, no sedation, FDA-cleared for depression and OCD. 760-760-5675.">
+ <meta name="description" content="Salton City residents can get TMS therapy at Karma TMS in Palm Springs: short daily sessions, no sedation, FDA-cleared for depression and OCD.">
  <meta name="keywords" content="TMS therapy Salton City, depression treatment Salton City, anxiety treatment Salton Sea, mental health Salton City CA, TMS Imperial County, FDA-cleared TMS Riverside County">
  <link rel="canonical" href="https://www.karmatms.com/tms-therapy-salton-city">
  <meta property="og:title" content="TMS Therapy near Salton City, CA | Karma TMS Palm Springs">

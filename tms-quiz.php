@@ -11,8 +11,6 @@
 
     <meta property="og:title" content="Am I a Candidate for TMS? Pre-Screening Quiz | Karma TMS">
     <meta property="og:description" content="Take our short TMS pre-screening quiz to see whether TMS therapy may suit you. It is not a diagnosis: our team will go over your answers with you.">
-    <meta property="og:title" content="Am I a Candidate for TMS? Pre-Screening Quiz | Karma TMS">
-    <meta property="og:description" content="Take our short TMS pre-screening quiz to see whether TMS therapy may suit you. It is not a diagnosis: our team will go over your answers with you.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.karmatms.com/tms-quiz">
     <meta property="og:site_name" content="Karma TMS">
