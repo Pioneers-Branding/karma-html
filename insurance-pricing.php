@@ -207,6 +207,14 @@
                     <h3 class="text-lg font-bold text-gray-900 mb-1">Does IEHP cover TMS?</h3>
                     <p class="text-gray-600 text-sm">For Inland Empire Health Plan members.</p>
                 </a>
+                <a href="/does-health-net-cover-tms-therapy" class="block bg-white rounded-lg border border-gray-100 p-5 hover:shadow-lg transition-all">
+                    <h3 class="text-lg font-bold text-gray-900 mb-1">Does Health Net cover TMS?</h3>
+                    <p class="text-gray-600 text-sm">Health Net plans, MHN behavioral health and prior authorization.</p>
+                </a>
+                <a href="/does-desert-oasis-healthcare-cover-tms-therapy" class="block bg-white rounded-lg border border-gray-100 p-5 hover:shadow-lg transition-all">
+                    <h3 class="text-lg font-bold text-gray-900 mb-1">Does Desert Oasis Healthcare cover TMS?</h3>
+                    <p class="text-gray-600 text-sm">The usual path from primary care referral to approval.</p>
+                </a>
                 <a href="/does-medicaid-cover-tms-therapy" class="block bg-white rounded-lg border border-gray-100 p-5 hover:shadow-lg transition-all">
                     <h3 class="text-lg font-bold text-gray-900 mb-1">Does Medi-Cal / Medicaid cover TMS?</h3>
                     <p class="text-gray-600 text-sm">How public coverage handles TMS in California.</p>

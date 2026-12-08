@@ -403,7 +403,7 @@
 
                 <section id="more" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Other Plans and Costs</h2>
-                    <p>Not on Anthem? We also work with Medicare, TRICARE, Blue Shield of California, Aetna, Cigna, UnitedHealthcare, Magellan and Optum. See <a href="/does-medicare-cover-tms-therapy" class="text-primary hover:underline">Medicare</a>, <a href="/does-tricare-cover-tms-therapy" class="text-primary hover:underline">TRICARE</a> and <a href="/how-much-does-tms-therapy-cost-in-the-us" class="text-primary hover:underline">what TMS costs without coverage</a>.</p>
+                    <p>Not on Anthem? We also work with Medicare, TRICARE, Blue Shield of California, Aetna, Cigna, UnitedHealthcare, Magellan and Optum. See <a href="/does-medicare-cover-tms-therapy" class="text-primary hover:underline">Medicare</a>, <a href="/does-tricare-cover-tms-therapy" class="text-primary hover:underline">TRICARE</a>, <a href="/does-health-net-cover-tms-therapy" class="text-primary hover:underline">Health Net</a>, <a href="/does-desert-oasis-healthcare-cover-tms-therapy" class="text-primary hover:underline">Desert Oasis Healthcare</a> and <a href="/how-much-does-tms-therapy-cost-in-the-us" class="text-primary hover:underline">what TMS costs without coverage</a>.</p>
                     <p>Your out-of-pocket costs depend on your plan, so we review them with you before you begin. Payment options are on our <a href="/insurance-pricing" class="text-primary hover:underline">insurance and pricing</a> page, or <a href="/contact-us" class="text-primary hover:underline">contact us</a> to start.</p>
                 </section>
 

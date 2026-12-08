@@ -387,6 +387,9 @@
                     <p class="mb-6">
                         Most private insurance plans, including employer sponsored policies, now offer coverage for TMS therapy when medical criteria are met. Medicare also provides coverage for TMS therapy for major depressive disorder. Medicaid coverage varies by state and by individual plan, which means eligibility depends on local regulations and benefit structures.
                     </p>
+                    <p class="mb-6">
+                        For plan-by-plan details, read our guides for <a href="/does-medicare-cover-tms-therapy" class="text-primary hover:underline">Medicare</a>, <a href="/does-tricare-cover-tms-therapy" class="text-primary hover:underline">TRICARE</a>, <a href="/does-aetna-cover-tms-therapy" class="text-primary hover:underline">Aetna</a>, <a href="/does-anthem-blue-cross-cover-tms-therapy" class="text-primary hover:underline">Anthem Blue Cross</a>, <a href="/does-blue-shield-cover-tms-therapy" class="text-primary hover:underline">Blue Shield of California</a>, <a href="/does-cigna-cover-tms-therapy" class="text-primary hover:underline">Cigna</a>, <a href="/does-health-net-cover-tms-therapy" class="text-primary hover:underline">Health Net</a>, <a href="/does-desert-oasis-healthcare-cover-tms-therapy" class="text-primary hover:underline">Desert Oasis Healthcare</a>, <a href="/does-iehp-cover-tms-therapy" class="text-primary hover:underline">IEHP</a> and <a href="/does-medicaid-cover-tms-therapy" class="text-primary hover:underline">Medi-Cal</a>, or see every plan on our <a href="/insurance-pricing#plan-guides" class="text-primary hover:underline">insurance and pricing page</a>.
+                    </p>
                     <div class="bg-yellow-50 border border-yellow-200 rounded-xl p-6">
                         <p class="text-yellow-800 text-sm font-medium">
                             <i data-lucide="alert-circle" class="w-4 h-4 inline mr-1"></i>

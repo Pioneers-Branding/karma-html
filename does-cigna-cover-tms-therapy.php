@@ -407,7 +407,7 @@
                         <li>File an internal appeal within the deadline in the letter.</li>
                         <li>If the appeal fails, ask for an independent external review.</li>
                     </ul>
-                    <p>For general background, see <a href="/is-tms-therapy-covered-by-insurance" class="text-primary hover:underline">is TMS covered by insurance?</a> and <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">TMS for treatment-resistant depression</a>. Other insurer guides: <a href="/does-unitedhealthcare-cover-tms-therapy" class="text-primary hover:underline">UnitedHealthcare</a> and <a href="/does-blue-shield-cover-tms-therapy" class="text-primary hover:underline">Blue Shield of California</a>.</p>
+                    <p>For general background, see <a href="/is-tms-therapy-covered-by-insurance" class="text-primary hover:underline">is TMS covered by insurance?</a> and <a href="/tms-therapy-for-treatment-resistant-depression" class="text-primary hover:underline">TMS for treatment-resistant depression</a>. Other insurer guides: <a href="/does-unitedhealthcare-cover-tms-therapy" class="text-primary hover:underline">UnitedHealthcare</a>, <a href="/does-blue-shield-cover-tms-therapy" class="text-primary hover:underline">Blue Shield of California</a>, <a href="/does-health-net-cover-tms-therapy" class="text-primary hover:underline">Health Net</a> and <a href="/does-desert-oasis-healthcare-cover-tms-therapy" class="text-primary hover:underline">Desert Oasis Healthcare</a>.</p>
                 </section>
 
 

@@ -414,6 +414,8 @@
                         <li><a href="/does-cigna-cover-tms-therapy" class="text-primary hover:underline">Cigna and TMS</a></li>
                         <li><a href="/does-unitedhealthcare-cover-tms-therapy" class="text-primary hover:underline">UnitedHealthcare and Optum and TMS</a></li>
                         <li><a href="/does-iehp-cover-tms-therapy" class="text-primary hover:underline">IEHP and TMS</a></li>
+                        <li><a href="/does-health-net-cover-tms-therapy" class="text-primary hover:underline">Health Net and TMS</a></li>
+                        <li><a href="/does-desert-oasis-healthcare-cover-tms-therapy" class="text-primary hover:underline">Desert Oasis Healthcare and TMS</a></li>
                         <li><a href="/does-medicaid-cover-tms-therapy" class="text-primary hover:underline">Medi-Cal and Medicaid and TMS</a></li>
                     </ul>
                     <p>For out-of-pocket questions, see <a href="/how-much-does-tms-therapy-cost-in-the-us" class="text-primary hover:underline">how much TMS costs</a>. We also offer CareCredit, interest-free payment plans, and accept HSA and FSA cards.</p>

@@ -925,6 +925,12 @@
                         <a href="/does-tricare-cover-tms-therapy" class="tag-pill">
                             # TRICARE Coverage
                         </a>
+                        <a href="/does-health-net-cover-tms-therapy" class="tag-pill">
+                            # Health Net Coverage
+                        </a>
+                        <a href="/does-desert-oasis-healthcare-cover-tms-therapy" class="tag-pill">
+                            # Desert Oasis Healthcare
+                        </a>
                         <a href="/depression" class="tag-pill">
                             # Major Depressive Disorder
                         </a>
