@@ -18,8 +18,8 @@
     <meta property="og:url" content="https://www.karmatms.com/is-tms-therapy-safe">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/is-tms-therapy-safe#webpage", "url": "https://www.karmatms.com/is-tms-therapy-safe", "name": "Is TMS Therapy Safe? What Patients Should Know | Karma TMS", "description": "Is TMS therapy safe? How this FDA-cleared depression treatment works, its usual side effects, who should avoid it, and TMS care in Palm Springs.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Is TMS Therapy Safe? What Patients Should Know", "item": "https://www.karmatms.com/is-tms-therapy-safe"}]}]}</script>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is TMS Therapy Safe? What Patients Should Know Before Starting Treatment", "description": "Is TMS therapy safe? Discover how this FDA-cleared treatment works, its side effects, and why it's a safe option for depression in Palm Springs and Rancho Mirage.", "inLanguage": "en-US", "datePublished": "2026-02-03", "dateModified": "2026-02-03", "mainEntityOfPage": "https://www.karmatms.com/is-tms-therapy-safe", "image": "https://www.karmatms.com//assets/images/img-47a17a2656ac.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/is-tms-therapy-safe#webpage", "url": "https://www.karmatms.com/is-tms-therapy-safe", "name": "Is TMS Therapy Safe? What Patients Should Know | Karma TMS", "description": "Is TMS therapy safe? How this FDA-cleared depression treatment works, its usual side effects, who should avoid it, and TMS care in Palm Springs.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "dateModified": "2026-02-03"}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Is TMS Therapy Safe? What Patients Should Know", "item": "https://www.karmatms.com/is-tms-therapy-safe"}]}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is TMS Therapy Safe? What Patients Should Know Before Starting Treatment", "description": "Is TMS therapy safe? Discover how this FDA-cleared treatment works, its side effects, and why it's a safe option for depression in Palm Springs and Rancho Mirage.", "inLanguage": "en-US", "datePublished": "2026-02-03", "dateModified": "2026-02-03", "mainEntityOfPage": "https://www.karmatms.com/is-tms-therapy-safe", "image": "https://www.karmatms.com//assets/images/img-47a17a2656ac.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -271,6 +271,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     Is TMS Therapy Safe? What Patients Should Know Before Starting Treatment
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Feb 3, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Understand the safety profile, potential side effects, and benefits of Transcranial Magnetic Stimulation.
                 </p>
@@ -320,7 +321,7 @@
             <article class="lg:col-span-3 prose prose-lg max-w-none text-gray-700">
                 <!-- Introduction -->
                 <div class="mb-12" id="intro">
-                    <img src="/assets/images/img-47a17a2656ac.png" 
+                    <img width="1200" height="628" src="/assets/images/img-47a17a2656ac.png" 
                         alt="Is TMS Therapy Safe?"
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
@@ -384,6 +385,14 @@
                 </section>
 
                 <!-- Section: Common Side Effects of TMS Therapy -->
+                <!-- Karma TMS short video -->
+                <figure class="mb-12" style="max-width: 340px; margin-left: auto; margin-right: auto;">
+                    <div class="relative w-full rounded-xl overflow-hidden shadow-lg" style="padding-top: 177.78%;">
+                        <iframe src="https://www.youtube-nocookie.com/embed/h0Ps0SIcFUM?rel=0" title="Is TMS Painful? What Patients Actually Feel | Karma TMS" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 1rem;"></iframe>
+                    </div>
+                    <figcaption class="text-sm text-gray-600" style="text-align: center; margin-top: 0.75rem;">What a TMS session feels like, from the Karma TMS team.</figcaption>
+                </figure>
+
                 <section id="side-effects" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Common Side Effects of TMS Therapy</h2>
                     <p class="mb-6">
@@ -633,6 +642,17 @@
                     </p>
                 </section>
 
+                <p class="text-lg text-gray-700 mb-8"><strong>Related reading:</strong> <a href="/can-tms-therapy-make-depression-worse" class="text-primary hover:underline">Can TMS Therapy Make Depression Worse? What Patients Need to Know</a></p>
+
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Brain Stimulation Therapies</a></li>
+                        <li><a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" rel="noopener" target="_blank" class="text-primary hover:underline">Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)</a></li>
+                    </ul>
+                </section>
+
                 <!-- CTA Section -->
                 <div class="bg-gradient-to-br from-[#572670] to-[#7B3FA0] rounded-xl text-white p-8 text-center mb-12 shadow-lg" style="background-color: #572670">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4">
@@ -656,7 +676,7 @@
                         <!-- Post 1: Four A's -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-bee8ae415c8f.png" alt="The Four A's of Stress Management" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-bee8ae415c8f.png" alt="The Four A's of Stress Management" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -672,7 +692,7 @@
                         <!-- Post 2: Social Media -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-ad8e84594761.png" alt="Social Media and Mental Wellbeing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-ad8e84594761.png" alt="Social Media and Mental Wellbeing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -688,7 +708,7 @@
                         <!-- Post 3: Multiple Sessions -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-295dc00c0c2f.png" alt="Why TMS Requires Multiple Sessions" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-295dc00c0c2f.png" alt="Why TMS Requires Multiple Sessions" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

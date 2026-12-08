@@ -19,7 +19,7 @@
     <meta property="og:url" content="https://www.karmatms.com/your-brain-on-tms">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Your Brain on TMS: What Actually Happens During Those 20 Minutes (Most Clinics Won't Show You This)", "description": "What really happens inside your brain during a TMS session? We break down the neuroscience — from the magnetic pulse to the synaptic change — in plain English.", "inLanguage": "en-US", "datePublished": "2026-04-17", "dateModified": "2026-04-17", "mainEntityOfPage": "https://www.karmatms.com/your-brain-on-tms", "image": "https://www.karmatms.com/images/blog/your-brain-on-tms-banner.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Your Brain on TMS: What Actually Happens During Those 20 Minutes (Most Clinics Won't Show You This)", "description": "What really happens inside your brain during a TMS session? We break down the neuroscience — from the magnetic pulse to the synaptic change — in plain English.", "inLanguage": "en-US", "datePublished": "2026-04-17", "dateModified": "2026-04-17", "mainEntityOfPage": "https://www.karmatms.com/your-brain-on-tms", "image": "https://www.karmatms.com/images/blog/your-brain-on-tms-banner.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -250,7 +250,8 @@
         "affiliation": {
           "@type": "Organization",
           "name": "KarmaTMS"
-        }
+        },
+        "url": "https://www.karmatms.com/about"
       },
       "publisher": {
         "@type": "Organization",
@@ -265,6 +266,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/your-brain-on-tms/"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -323,13 +331,20 @@
       "url": "https://www.karmatms.com/your-brain-on-tms",
       "description": "A board-certified psychiatrist explains exactly what happens in your brain during a 20-minute TMS session — from the magnetic pulse to synaptic change.",
       "inLanguage": "en-US",
-      "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patients"},
-      "about": {"@type": "MedicalTherapy", "name": "Transcranial Magnetic Stimulation (TMS)"},
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patients"
+      },
+      "about": {
+        "@type": "MedicalTherapy",
+        "name": "Transcranial Magnetic Stimulation (TMS)"
+      },
       "reviewedBy": {
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
-        "jobTitle": "Board-Certified Psychiatrist",
-        "url": "https://www.karmatms.com/team"
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       },
       "publisher": {
         "@type": "MedicalOrganization",
@@ -338,8 +353,19 @@
       },
       "speakable": {
         "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", ".text-xl"]
-      }
+        "cssSelector": [
+          "h1",
+          "h2",
+          ".text-xl"
+        ]
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
+      },
+      "dateModified": "2026-04-17"
     }
     </script>
 </head>
@@ -381,6 +407,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     Your Brain on TMS: What Actually Happens During Those 20 Minutes
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Apr 17, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     The coil sits against your scalp. The clicking starts. Twenty minutes later, you walk out and drive yourself to work. But inside your brain, something far more precise just happened.
                 </p>
@@ -648,6 +675,16 @@
                     </p>
                 </section>
 
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Brain Stimulation Therapies</a></li>
+                        <li><a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" rel="noopener" target="_blank" class="text-primary hover:underline">Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)</a></li>
+                        <li><a href="https://www.nimh.nih.gov/health/topics/depression" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Depression</a></li>
+                    </ul>
+                </section>
+
                 <!-- CTA Section -->
                 <div class="bg-gradient-to-br from-[#572670] to-[#7B3FA0] rounded-xl text-white p-8 text-center mb-12 shadow-lg" style="background-color: #572670">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4">
@@ -669,7 +706,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col">
                             <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 shrink-0">
-                                <img loading="lazy" src="images/blog/why-tms-works-when-antidepressants-dont-banner.png" alt="Why TMS Works When Antidepressants Don't" class="w-full h-full object-cover">
+                                <img width="1024" height="983" loading="lazy" src="images/blog/why-tms-works-when-antidepressants-dont-banner.png" alt="Why TMS Works When Antidepressants Don't" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -683,7 +720,7 @@
                         </div>
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col">
                             <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 shrink-0">
-                                <img loading="lazy" src="/assets/images/img-cbff17e75158.jpg" alt="What Is PrTMS?" class="w-full h-full object-cover">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-cbff17e75158.jpg" alt="What Is PrTMS?" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -697,7 +734,7 @@
                         </div>
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col">
                             <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 shrink-0">
-                                <img loading="lazy" src="/assets/images/img-47a17a2656ac.png" alt="Is TMS Therapy Safe?" class="w-full h-full object-cover">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-47a17a2656ac.png" alt="Is TMS Therapy Safe?" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">

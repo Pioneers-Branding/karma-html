@@ -20,7 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/screen-time-mental-health">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "The Impact of Screen Time on Mental Health", "description": "Understand how excessive screen time affects mental health and well-being. Learn practical strategies to balance digital life with mental wellness.", "inLanguage": "en-US", "datePublished": "2025-02-04", "dateModified": "2025-02-04", "mainEntityOfPage": "https://www.karmatms.com/screen-time-mental-health", "image": "https://www.karmatms.com//assets/images/img-5d843761216c.png", "author": {"@type": "Person", "name": "karmatms", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "The Impact of Screen Time on Mental Health", "description": "Understand how excessive screen time affects mental health and well-being. Learn practical strategies to balance digital life with mental wellness.", "inLanguage": "en-US", "datePublished": "2025-02-04", "dateModified": "2025-02-04", "mainEntityOfPage": "https://www.karmatms.com/screen-time-mental-health", "image": "https://www.karmatms.com//assets/images/img-5d843761216c.png", "author": {"@type": "Organization", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -211,6 +211,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/screen-time-mental-health"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -254,6 +261,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     The Impact of Screen Time on Mental Health
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written by Karma TMS Team · Medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Feb 4, 2025</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     How daily screen habits shape sleep, attention, anxiety, and mood — and evidence-based strategies to reclaim digital balance.
                 </p>
@@ -298,7 +306,7 @@
             <article class="lg:col-span-3 prose prose-lg max-w-none text-gray-700">
                 <!-- Introduction -->
                 <div class="mb-12 scroll-target" id="intro">
-                    <img src="/assets/images/img-5d843761216c.png"
+                    <img width="1200" height="628" src="/assets/images/img-5d843761216c.png"
                         alt="The impact of screen time on mental health and emotional wellbeing"
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
@@ -433,6 +441,16 @@
                     </div>
                 </section>
 
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Caring for Your Mental Health</a></li>
+                        <li><a href="https://medlineplus.gov/mentalhealth.html" rel="noopener" target="_blank" class="text-primary hover:underline">MedlinePlus: Mental Health</a></li>
+                        <li><a href="https://medlineplus.gov/healthysleep.html" rel="noopener" target="_blank" class="text-primary hover:underline">MedlinePlus: Healthy Sleep</a></li>
+                    </ul>
+                </section>
+
                 <!-- CTA Section -->
                 <div class="bg-gradient-to-br from-[#572670] to-[#7B3FA0] rounded-xl text-white p-8 text-center mb-12 shadow-lg" style="background-color: #572670">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4">
@@ -453,7 +471,7 @@
                     <h2 class="text-3xl font-bold text-primary mb-8">Related Articles</h2>
                     <div class="grid md:grid-cols-3 gap-6">
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="/assets/images/img-4a0a0258e707.png"
+                            <img width="1200" height="628" loading="lazy" src="/assets/images/img-4a0a0258e707.png"
                                 alt="Tech and Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -467,7 +485,7 @@
                         </div>
 
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="/assets/images/img-ad8e84594761.png"
+                            <img width="1200" height="628" loading="lazy" src="/assets/images/img-ad8e84594761.png"
                                 alt="Social Media and Mental Wellbeing" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -481,7 +499,7 @@
                         </div>
 
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="/assets/images/img-5f2d44271549.png"
+                            <img width="1200" height="628" loading="lazy" src="/assets/images/img-5f2d44271549.png"
                                 alt="How Successful is TMS Treatment?" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">

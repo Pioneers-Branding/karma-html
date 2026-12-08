@@ -145,7 +145,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img src="/assets/images/img-4b398a0e4ebe.jpg"
+                    <img width="1600" height="1067" src="/assets/images/img-4b398a0e4ebe.jpg"
                         alt="Brain imaging for OCD treatment" class="rounded-lg shadow-2xl">
                 </div>
             </div>
@@ -229,7 +229,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img loading="lazy" src="/assets/images/img-bf2e101ea443.webp"
+                    <img width="800" height="1000" loading="lazy" src="/assets/images/img-bf2e101ea443.webp"
                         alt="OCD brain circuit visualization" class="rounded-lg shadow-lg">
                     <div class="absolute inset-0 rounded-lg"
                         style="background: linear-gradient(to top, rgba(0,0,0,0.2), transparent);"></div>
@@ -544,7 +544,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img loading="lazy" src="/assets/images/img-2ab05ad2ea4f.jpg"
+                    <img width="1600" height="1067" loading="lazy" src="/assets/images/img-2ab05ad2ea4f.jpg"
                         alt="Deep TMS treatment for OCD" class="rounded-lg shadow-lg">
                     <div class="absolute inset-0 rounded-lg"
                         style="background: linear-gradient(to top, rgba(0,0,0,0.1), transparent);"></div>

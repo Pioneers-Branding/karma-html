@@ -403,7 +403,7 @@
   <aside class="loc-sidebar reveal">
    <div class="sticky top-24">
     <div class="loc-sidebar-img">
-     <img src="/assets/images/img-59b1cdb9976e.jpg" alt="TMS Therapy Services near Indian Wells, Riverside County" loading="lazy">
+     <img width="909" height="1600" src="/assets/images/img-59b1cdb9976e.jpg" alt="TMS Therapy Services near Indian Wells, Riverside County" loading="lazy">
     </div>
 
     <div class="loc-info-card">

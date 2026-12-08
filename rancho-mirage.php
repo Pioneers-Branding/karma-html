@@ -346,7 +346,7 @@
                 <div class="grid md:grid-cols-2 gap-6 mb-12">
                     <div class="group relative rounded-2xl overflow-hidden shadow-2xl transition-all duration-300 hover:scale-105 scale-in"
                         style="height: 360px;">
-                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5586.webp"
+                        <img width="800" height="532" loading="lazy" src="assets/gallery/thumbs/ES6A5586.webp"
                             alt="Apollo TMS device and treatment chair at Karma TMS Rancho Mirage" class="w-full h-full object-cover">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                             style="background: linear-gradient(to top, rgba(88, 28, 135, 0.8), rgba(88, 28, 135, 0.2), transparent);">
@@ -359,7 +359,7 @@
 
                     <div class="group relative rounded-2xl overflow-hidden shadow-2xl transition-all duration-300 hover:scale-105"
                         style="height: 360px;">
-                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5590.webp"
+                        <img width="800" height="545" loading="lazy" src="assets/gallery/thumbs/ES6A5590.webp"
                             alt="Comfortable reclining TMS chair beside the Apollo TMS system in Rancho Mirage" class="w-full h-full object-cover">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                             style="background: linear-gradient(to top, rgba(88, 28, 135, 0.8), rgba(88, 28, 135, 0.2), transparent);">
@@ -581,49 +581,49 @@
                 <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12 fade-up">Experience Our Rancho Mirage Facility</h2>
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 260px;" onclick="openLightbox(0)">
-                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5586.webp" alt="Karma TMS Rancho Mirage clinic interior" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img width="800" height="532" loading="lazy" src="assets/gallery/thumbs/ES6A5586.webp" alt="Karma TMS Rancho Mirage clinic interior" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 260px;" onclick="openLightbox(1)">
-                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5595.webp" alt="Karma TMS Rancho Mirage therapy room" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img width="533" height="800" loading="lazy" src="assets/gallery/thumbs/ES6A5595.webp" alt="Karma TMS Rancho Mirage therapy room" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 260px;" onclick="openLightbox(2)">
-                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5607.webp" alt="Karma TMS Rancho Mirage private treatment space" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img width="522" height="800" loading="lazy" src="assets/gallery/thumbs/ES6A5607.webp" alt="Karma TMS Rancho Mirage private treatment space" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 260px;" onclick="openLightbox(3)">
-                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5610.webp" alt="Karma TMS Rancho Mirage reception area" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img width="800" height="515" loading="lazy" src="assets/gallery/thumbs/ES6A5610.webp" alt="Karma TMS Rancho Mirage reception area" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 260px;" onclick="openLightbox(4)">
-                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5634.webp" alt="Karma TMS Rancho Mirage treatment chair" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img width="533" height="800" loading="lazy" src="assets/gallery/thumbs/ES6A5634.webp" alt="Karma TMS Rancho Mirage treatment chair" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 260px;" onclick="openLightbox(5)">
-                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5663.webp" alt="Karma TMS Rancho Mirage clinic environment" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img width="800" height="533" loading="lazy" src="assets/gallery/thumbs/ES6A5663.webp" alt="Karma TMS Rancho Mirage clinic environment" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 260px;" onclick="openLightbox(6)">
-                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5665.webp" alt="Karma TMS Rancho Mirage treatment suite" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img width="800" height="517" loading="lazy" src="assets/gallery/thumbs/ES6A5665.webp" alt="Karma TMS Rancho Mirage treatment suite" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>
                     </div>
                     <div class="relative rounded-xl overflow-hidden shadow-md group cursor-pointer" style="height: 260px;" onclick="openLightbox(7)">
-                        <img loading="lazy" src="assets/gallery/thumbs/ES6A5590.webp" alt="Karma TMS Rancho Mirage welcoming space" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <img width="800" height="545" loading="lazy" src="assets/gallery/thumbs/ES6A5590.webp" alt="Karma TMS Rancho Mirage welcoming space" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center" style="background: linear-gradient(to top, rgba(87,38,112,0.6), transparent);">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm4-8h-3m0 0H9m3 0V9m0 3v3"/></svg>
                         </div>

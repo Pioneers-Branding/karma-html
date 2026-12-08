@@ -25,6 +25,7 @@ $schema = [
             ],
             'publisher' => ['@id' => 'https://www.karmatms.com/#organization'],
             'lastReviewed' => '2026-12-03',
+            'reviewedBy' => ['@type' => 'Person', 'name' => 'Dr. Keerthy Sunder', 'honorificSuffix' => 'MD', 'jobTitle' => 'Double Board-Certified Psychiatrist', 'url' => 'https://www.karmatms.com/about'],
         ],
         [
             '@type' => 'MedicalBusiness',
@@ -68,7 +69,7 @@ $schema = [
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json"><?= json_encode($schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?></script>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Does Medicare Cover TMS Therapy?", "description": "Medicare Part B covers TMS for depression when criteria are met. What you may pay, what Medicare Advantage needs, and how we check your benefits.", "inLanguage": "en-US", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "mainEntityOfPage": "https://www.karmatms.com/does-medicare-cover-tms-therapy", "image": "https://www.karmatms.com/images/blog/is-tms-therapy-covered-by-insurance-intro.png", "author": {"@type": "Organization", "name": "Karma TMS Team"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Does Medicare Cover TMS Therapy?", "description": "Medicare Part B covers TMS for depression when criteria are met. What you may pay, what Medicare Advantage needs, and how we check your benefits.", "inLanguage": "en-US", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "mainEntityOfPage": "https://www.karmatms.com/does-medicare-cover-tms-therapy", "image": "https://www.karmatms.com/images/blog/is-tms-therapy-covered-by-insurance-intro.png", "author": {"@type": "Organization", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -336,6 +337,7 @@ $schema = [
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     Does Medicare Cover TMS Therapy?
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written by Karma TMS Team · Medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Dec 3, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Yes, for depression that hasn't improved with standard treatment. Here is what Medicare looks for, what you can expect to pay, and how our team in Palm Springs checks your benefits.
                 </p>
@@ -524,6 +526,16 @@ $schema = [
                         </div>
 <?php endforeach; ?>
                     </div>
+                </section>
+
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Brain Stimulation Therapies</a></li>
+                        <li><a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" rel="noopener" target="_blank" class="text-primary hover:underline">Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)</a></li>
+                        <li><a href="https://medlineplus.gov/medicare.html" rel="noopener" target="_blank" class="text-primary hover:underline">MedlinePlus: Medicare</a></li>
+                    </ul>
                 </section>
 
                 <!-- CTA Section -->

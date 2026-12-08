@@ -20,7 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/is-ocd-a-disability">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is OCD a Disability? ADA Rights, Benefits & Treatment Options", "description": "Is OCD a disability? Learn about OCD disability benefits, ADA coverage, severe OCD symptoms, and treatment options including TMS therapy.", "inLanguage": "en-US", "datePublished": "2026-04-07", "dateModified": "2026-04-07", "mainEntityOfPage": "https://www.karmatms.com/is-ocd-a-disability", "image": "https://www.karmatms.com/images/blog/Is OCD a Disability.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is OCD a Disability? ADA Rights, Benefits & Treatment Options", "description": "Is OCD a disability? Learn about OCD disability benefits, ADA coverage, severe OCD symptoms, and treatment options including TMS therapy.", "inLanguage": "en-US", "datePublished": "2026-04-07", "dateModified": "2026-04-07", "mainEntityOfPage": "https://www.karmatms.com/is-ocd-a-disability", "image": "https://www.karmatms.com/images/blog/Is OCD a Disability.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -234,6 +234,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/is-ocd-a-disability/"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -304,6 +311,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     Is OCD a Disability? Understanding Your Rights and Options
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Apr 7, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Exploring the legal and medical definitions of OCD as a disability, and the support systems available for those affected.
                 </p>
@@ -342,7 +350,7 @@
             <!-- Article Content -->
             <article class="lg:col-span-3 prose prose-lg max-w-none text-gray-700">
                 <div class="mb-12" id="intro">
-                    <img src="images/blog/Is OCD a Disability.png" 
+                    <img width="1200" height="628" src="images/blog/Is OCD a Disability.png" 
                          alt="is ocd a disability"
                          class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
@@ -454,6 +462,16 @@
                     <p class="text-lg mb-8 text-white/90">Contact us to see how our specialized treatments can help you regain control.</p>
                     <a href="/contact-us" class="btn bg-white text-primary font-semibold px-8 py-3">Consult with a Specialist</a>
                 </div>
+
+                 <!-- Sources -->
+                 <section class="mb-12" id="sources">
+                     <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                     <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                         <li><a href="https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Obsessive-Compulsive Disorder</a></li>
+                         <li><a href="https://medlineplus.gov/obsessivecompulsivedisorder.html" rel="noopener" target="_blank" class="text-primary hover:underline">MedlinePlus: Obsessive-Compulsive Disorder</a></li>
+                         <li><a href="https://www.ada.gov/" rel="noopener" target="_blank" class="text-primary hover:underline">ADA.gov: The Americans with Disabilities Act</a></li>
+                     </ul>
+                 </section>
 
                 <!-- Related -->
                  <section class="mb-12">

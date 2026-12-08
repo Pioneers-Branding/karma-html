@@ -1839,7 +1839,7 @@ function initBlogPage() {
         excerpt:
           "Comprehensive guide to TMS therapy as an effective treatment for treatment-resistant depression, including success rates, benefits, and what to expect.",
         category: "tms-therapy",
-        author: "karmatmsdev",
+        author: "Karma TMS Team",
         date: "May 28, 2024",
         readTime: "14 min read",
         image:
@@ -1853,7 +1853,7 @@ function initBlogPage() {
         excerpt:
           "Understanding how social media affects mental health. Learn about negative effects, warning signs, and strategies for healthier social media habits.",
         category: "tms-therapy",
-        author: "karmatmsdev",
+        author: "Karma TMS Team",
         date: "August 16, 2024",
         readTime: "13 min read",
         image:
@@ -1939,7 +1939,7 @@ function initBlogPage() {
         excerpt:
           "Explore the long-term effectiveness of TMS therapy and understand how this innovative treatment can provide lasting relief from depression and other mental health conditions.",
         category: "tms-therapy",
-        author: "KarmatmsAdmin",
+        author: "Karma TMS Team",
         date: "June 24, 2025",
         readTime: "10 min read",
         image:
@@ -1953,7 +1953,7 @@ function initBlogPage() {
         excerpt:
           "Learn about the scientific evidence and FDA approval behind TMS therapy, and discover why it has become a trusted treatment for depression and mental health conditions.",
         category: "tms-therapy",
-        author: "KarmatmsAdmin",
+        author: "Karma TMS Team",
         date: "June 5, 2025",
         readTime: "8 min read",
         image:
@@ -1967,7 +1967,7 @@ function initBlogPage() {
         excerpt:
           "Discover the success rates of TMS treatment based on clinical research and real patient outcomes. Learn what factors contribute to effective TMS therapy results.",
         category: "tms-therapy",
-        author: "KarmatmsAdmin",
+        author: "Karma TMS Team",
         date: "May 28, 2025",
         readTime: "9 min read",
         image:
@@ -1981,7 +1981,7 @@ function initBlogPage() {
         excerpt:
           "Understand how excessive screen time affects mental health and well-being. Learn practical strategies to balance digital life with mental wellness.",
         category: "mental-health",
-        author: "karmatms",
+        author: "Karma TMS Team",
         date: "February 4, 2025",
         readTime: "11 min read",
         image:
@@ -1996,7 +1996,7 @@ function initBlogPage() {
         excerpt:
           "Explore how technology affects mental health—both positively and negatively. Learn about social media impacts and digital wellbeing strategies.",
         category: "mental-health",
-        author: "karmatms",
+        author: "Karma TMS Team",
         date: "January 22, 2025",
         readTime: "13 min read",
         image:
@@ -2010,7 +2010,7 @@ function initBlogPage() {
         excerpt:
           "Learn essential mental health first aid skills. Recognize crisis signs, provide immediate support, and connect people to professional help.",
         category: "mental-health",
-        author: "karmatms",
+        author: "Karma TMS Team",
         date: "January 19, 2025",
         readTime: "15 min read",
         image:

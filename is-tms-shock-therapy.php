@@ -17,7 +17,7 @@
     <meta property="og:url" content="https://www.karmatms.com/is-tms-shock-therapy">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is TMS Shock Therapy? The Truth About TMS vs. ECT", "description": "Does TMS use shock therapy? No — it's a common misconception. Learn the critical differences between TMS and ECT, why the word 'shock' is misleading, and what patients in Palm Springs should know.", "inLanguage": "en-US", "datePublished": "2026-05-02", "dateModified": "2026-05-02", "mainEntityOfPage": "https://www.karmatms.com/is-tms-shock-therapy", "image": "https://www.karmatms.com/images/blog/is-tms-shock-therapy-banner.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is TMS Shock Therapy? The Truth About TMS vs. ECT", "description": "Does TMS use shock therapy? No — it's a common misconception. Learn the critical differences between TMS and ECT, why the word 'shock' is misleading, and what patients in Palm Springs should know.", "inLanguage": "en-US", "datePublished": "2026-05-02", "dateModified": "2026-05-02", "mainEntityOfPage": "https://www.karmatms.com/is-tms-shock-therapy", "image": "https://www.karmatms.com/images/blog/is-tms-shock-therapy-banner.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: Article -->
@@ -58,10 +58,26 @@
         "url": "https://www.karmatms.com/blog"
       },
       "about": [
-        {"@type": "MedicalTherapy", "name": "TMS Therapy"},
-        {"@type": "MedicalCondition", "name": "Depression"},
-        {"@type": "MedicalCondition", "name": "Treatment-Resistant Depression"}
-      ]
+        {
+          "@type": "MedicalTherapy",
+          "name": "TMS Therapy"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Depression"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Treatment-Resistant Depression"
+        }
+      ],
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
+      }
     }
     </script>
 
@@ -238,17 +254,30 @@
       "url": "https://www.karmatms.com/is-tms-shock-therapy",
       "description": "Is TMS shock therapy? Discover the truth about Transcranial Magnetic Stimulation, how it differs from ECT, and why it's a safe, non-invasive treatment for depression.",
       "inLanguage": "en-US",
-      "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patients"},
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patients"
+      },
       "about": [
-        {"@type": "MedicalTherapy", "name": "Transcranial Magnetic Stimulation (TMS)"},
-        {"@type": "MedicalTherapy", "name": "Electroconvulsive Therapy (ECT)"},
-        {"@type": "MedicalCondition", "name": "Major Depressive Disorder"}
+        {
+          "@type": "MedicalTherapy",
+          "name": "Transcranial Magnetic Stimulation (TMS)"
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "Electroconvulsive Therapy (ECT)"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Major Depressive Disorder"
+        }
       ],
       "reviewedBy": {
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
-        "jobTitle": "Board-Certified Psychiatrist",
-        "url": "https://www.karmatms.com/team"
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       },
       "publisher": {
         "@type": "MedicalOrganization",
@@ -257,8 +286,19 @@
       },
       "speakable": {
         "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", ".text-xl"]
-      }
+        "cssSelector": [
+          "h1",
+          "h2",
+          ".text-xl"
+        ]
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
+      },
+      "dateModified": "2026-05-02"
     }
     </script>
     <script type="application/ld+json">
@@ -313,6 +353,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     Is TMS Shock Therapy? The Truth About TMS vs. ECT
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated May 2, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Separating medical fact from patient fear — why the word "shock" has no place in a conversation about TMS.
                 </p>
@@ -616,6 +657,15 @@
                     </p>
                 </section>
 
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Brain Stimulation Therapies</a></li>
+                        <li><a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" rel="noopener" target="_blank" class="text-primary hover:underline">Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)</a></li>
+                    </ul>
+                </section>
+
                 <!-- CTA Section -->
                 <div class="bg-gradient-to-br from-[#572670] to-[#7B3FA0] rounded-xl text-white p-8 text-center mb-12 shadow-lg" style="background-color: #572670">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4">
@@ -641,7 +691,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-bee8ae415c8f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is TMS therapy safe">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-bee8ae415c8f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is TMS therapy safe">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -656,7 +706,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-295dc00c0c2f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Why TMS requires multiple sessions">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-295dc00c0c2f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Why TMS requires multiple sessions">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -671,7 +721,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-d9c218209f19.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Signs depression needs treatment">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-d9c218209f19.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Signs depression needs treatment">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

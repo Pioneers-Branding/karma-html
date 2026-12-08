@@ -26,6 +26,7 @@ $schema = [
             ],
             'publisher' => ['@id' => 'https://www.karmatms.com/#organization'],
             'lastReviewed' => '2026-12-03',
+            'reviewedBy' => ['@type' => 'Person', 'name' => 'Dr. Keerthy Sunder', 'honorificSuffix' => 'MD', 'jobTitle' => 'Double Board-Certified Psychiatrist', 'url' => 'https://www.karmatms.com/about'],
         ],
         [
             '@type' => 'MedicalBusiness',
@@ -69,7 +70,7 @@ $schema = [
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json"><?= json_encode($schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?></script>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "TMS Therapy for Seniors and Older Adults", "description": "Depression is not a normal part of aging. How TMS treats it without new pills or anesthesia, safety checks for older adults, and Medicare.", "inLanguage": "en-US", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "mainEntityOfPage": "https://www.karmatms.com/tms-therapy-for-seniors", "image": "https://www.karmatms.com/assets/images/img-40bc88067423.jpg", "author": {"@type": "Organization", "name": "Karma TMS Team"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "TMS Therapy for Seniors and Older Adults", "description": "Depression is not a normal part of aging. How TMS treats it without new pills or anesthesia, safety checks for older adults, and Medicare.", "inLanguage": "en-US", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "mainEntityOfPage": "https://www.karmatms.com/tms-therapy-for-seniors", "image": "https://www.karmatms.com/assets/images/img-40bc88067423.jpg", "author": {"@type": "Organization", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -337,6 +338,7 @@ $schema = [
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     TMS Therapy for Seniors in the Coachella Valley
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written by Karma TMS Team · Medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Dec 3, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Depression later in life is common, and it is treatable. TMS adds no new medication and needs no anesthesia, and Medicare covers it when criteria are met.
                 </p>
@@ -530,6 +532,17 @@ $schema = [
                         </div>
 <?php endforeach; ?>
                     </div>
+                </section>
+
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Brain Stimulation Therapies</a></li>
+                        <li><a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" rel="noopener" target="_blank" class="text-primary hover:underline">Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)</a></li>
+                        <li><a href="https://www.nimh.nih.gov/health/topics/older-adults-and-mental-health" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Older Adults and Mental Health</a></li>
+                        <li><a href="https://medlineplus.gov/olderadultmentalhealth.html" rel="noopener" target="_blank" class="text-primary hover:underline">MedlinePlus: Older Adult Mental Health</a></li>
+                    </ul>
                 </section>
 
                 <!-- CTA Section -->

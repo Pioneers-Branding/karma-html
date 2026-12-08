@@ -20,7 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/understanding-ptsd-veterans">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Understanding PTSD in Veterans: Signs, Symptoms, and Treatment Paths", "description": "A comprehensive guide to recognizing PTSD in war veterans and Vietnam vets, with modern treatment options including TMS therapy.", "inLanguage": "en-US", "datePublished": "2025-10-20", "dateModified": "2025-10-20", "mainEntityOfPage": "https://www.karmatms.com/understanding-ptsd-veterans", "image": "https://www.karmatms.com/images/blog/understanding-ptsd-veterans-thumb.webp", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Understanding PTSD in Veterans: Signs, Symptoms, and Treatment Paths", "description": "A comprehensive guide to recognizing PTSD in war veterans and Vietnam vets, with modern treatment options including TMS therapy.", "inLanguage": "en-US", "datePublished": "2025-10-20", "dateModified": "2025-10-20", "mainEntityOfPage": "https://www.karmatms.com/understanding-ptsd-veterans", "image": "https://www.karmatms.com/images/blog/understanding-ptsd-veterans-thumb.webp", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -263,6 +263,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/blog/understanding-ptsd-veterans"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -306,6 +313,7 @@
                 <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
                     Understanding PTSD in Veterans: Signs, Symptoms, and Treatment Paths
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Oct 20, 2025</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     A comprehensive guide to recognizing and treating PTSD in war veterans, including breakthrough TMS therapy
                 </p>
@@ -681,6 +689,16 @@
                     </div>
                 </section>
 
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.ptsd.va.gov/" rel="noopener" target="_blank" class="text-primary hover:underline">U.S. Department of Veterans Affairs: National Center for PTSD</a></li>
+                        <li><a href="https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Post-Traumatic Stress Disorder</a></li>
+                        <li><a href="https://www.mentalhealth.va.gov/" rel="noopener" target="_blank" class="text-primary hover:underline">U.S. Department of Veterans Affairs: Mental Health</a></li>
+                    </ul>
+                </section>
+
                 <!-- CTA Section -->
                 <div class="bg-gradient-to-br from-[#572670] to-[#7B3FA0] rounded-xl text-white p-8 text-center mb-12 shadow-lg" style="background-color: #572670">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4">
@@ -702,7 +720,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <!-- Post 1 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="images/blog/is-tms-therapy-permanent-banner-v3.png"
+                            <img width="816" height="427" loading="lazy" src="images/blog/is-tms-therapy-permanent-banner-v3.png"
                                 alt="Is TMS Therapy Permanent?" class="w-full h-48 object-cover object-left">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -717,7 +735,7 @@
                         
                         <!-- Post 2 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="images/blog/is-tms-therapy-covered-by-insurance-intro.png"
+                            <img width="997" height="514" loading="lazy" src="images/blog/is-tms-therapy-covered-by-insurance-intro.png"
                                 alt="Insurance Coverage" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -732,7 +750,7 @@
 
                         <!-- Post 3 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="/assets/images/img-295dc00c0c2f.png"
+                            <img width="1200" height="628" loading="lazy" src="/assets/images/img-295dc00c0c2f.png"
                                 alt="Why TMS Requires Multiple Sessions" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">

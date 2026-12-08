@@ -29,7 +29,7 @@
     <meta name="twitter:image" content="images/blog/how-much-does-depression-treatment-cost-photo.jpg">
 
     <meta property="og:site_name" content="Karma TMS">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How Much Does Depression Treatment Cost? A Complete 2026 Guide", "description": "Wondering how much depression treatment costs? Explore 2026 prices for psychotherapy, medications, inpatient care, and TMS therapy, plus insurance coverage in Palm Springs, 29 Palms, & Rancho Mirage.", "inLanguage": "en-US", "datePublished": "2026-08-27", "dateModified": "2026-08-27", "mainEntityOfPage": "https://www.karmatms.com/how-much-does-depression-treatment-cost", "image": "https://www.karmatms.com/images/blog/how-much-does-depression-treatment-cost-photo.jpg", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How Much Does Depression Treatment Cost? A Complete 2026 Guide", "description": "Wondering how much depression treatment costs? Explore 2026 prices for psychotherapy, medications, inpatient care, and TMS therapy, plus insurance coverage in Palm Springs, 29 Palms, & Rancho Mirage.", "inLanguage": "en-US", "datePublished": "2026-08-27", "dateModified": "2026-08-27", "mainEntityOfPage": "https://www.karmatms.com/how-much-does-depression-treatment-cost", "image": "https://www.karmatms.com/images/blog/how-much-does-depression-treatment-cost-photo.jpg", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -437,7 +437,8 @@
           "@type": "Organization",
           "name": "Karma TMS PC",
           "url": "https://www.karmatms.com"
-        }
+        },
+        "url": "https://www.karmatms.com/about"
       },
       "publisher": {
         "@type": "Organization",
@@ -452,6 +453,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/how-much-does-depression-treatment-cost"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -565,6 +573,7 @@
                 <h1 class="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     How Much Does Depression Treatment Cost? (2026 Complete Guide)
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Aug 27, 2026</p>
                 <p class="text-lg md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     A comprehensive financial breakdown of therapy, psychiatric medications, hospital care, and advanced TMS therapy across Palm Springs, 29 Palms, and Rancho Mirage.
                 </p>
@@ -620,7 +629,7 @@
 
                 <!-- Featured Image -->
                 <div class="mb-12" id="intro">
-                    <img src="images/blog/how-much-does-depression-treatment-cost-photo.jpg"
+                    <img width="1376" height="768" src="images/blog/how-much-does-depression-treatment-cost-photo.jpg"
                         alt="How Much Does Depression Treatment Cost - Person sitting contemplatively considering depression care options"
                         class="w-full h-auto object-cover rounded-2xl mb-8 shadow-md border border-gray-200">
 
@@ -1112,7 +1121,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <div class="related-card">
                             <div class="related-img-container">
-                                <img loading="lazy" src="images/blog/How Much Does TMS Therapy Cost in the US.png" class="related-img" alt="TMS Therapy Cost in US">
+                                <img width="682" height="355" loading="lazy" src="images/blog/How Much Does TMS Therapy Cost in the US.png" class="related-img" alt="TMS Therapy Cost in US">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/how-much-does-tms-therapy-cost-in-the-us" class="block text-gray-900 hover:text-primary">How Much Does TMS Therapy Cost in the US?</a></h3>
@@ -1134,7 +1143,7 @@
 
                         <div class="related-card">
                             <div class="related-img-container">
-                                <img loading="lazy" src="images/blog/does tricare cover tms therapy--.png" class="related-img" alt="TRICARE TMS Coverage">
+                                <img width="1200" height="628" loading="lazy" src="images/blog/does tricare cover tms therapy--.png" class="related-img" alt="TRICARE TMS Coverage">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/does-tricare-cover-tms-therapy" class="block text-gray-900 hover:text-primary">Does TRICARE Cover TMS Therapy?</a></h3>
@@ -1143,6 +1152,16 @@
                             </div>
                         </div>
                     </div>
+                </section>
+
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/depression" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Depression</a></li>
+                        <li><a href="https://www.nimh.nih.gov/health/topics/psychotherapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Psychotherapies</a></li>
+                        <li><a href="https://medlineplus.gov/healthinsurance.html" rel="noopener" target="_blank" class="text-primary hover:underline">MedlinePlus: Health Insurance</a></li>
+                    </ul>
                 </section>
 
                 <!-- Author Bio Box -->

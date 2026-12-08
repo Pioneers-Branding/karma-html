@@ -56,7 +56,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img src="/assets/images/hero-tms-session.webp"
+                    <img width="1900" height="1248" src="/assets/images/hero-tms-session.webp"
                         alt="Woman receiving TMS therapy at Karma TMS" class="rounded-lg shadow-2xl">
                 </div>
             </div>
@@ -130,7 +130,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img loading="lazy" src="/assets/images/care-team.webp"
+                    <img width="1300" height="954" loading="lazy" src="/assets/images/care-team.webp"
                         alt="Karma TMS care team" class="rounded-lg shadow-lg">
                     <div class="absolute inset-0 rounded-lg"
                         style="background: linear-gradient(to top, rgba(0,0,0,0.2), transparent);"></div>
@@ -386,7 +386,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img loading="lazy" src="/assets/gallery/thumbs/ES6A5252.webp"
+                    <img width="800" height="533" loading="lazy" src="/assets/gallery/thumbs/ES6A5252.webp"
                         alt="Karma TMS team coordinating patient care" class="rounded-lg shadow-lg">
                     <div class="absolute inset-0 rounded-lg"
                         style="background: linear-gradient(to top, rgba(0,0,0,0.1), transparent);"></div>

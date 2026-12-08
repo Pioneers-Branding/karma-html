@@ -23,7 +23,7 @@ $pageDescription = "Join us for A Celebration of Cultural Collaboration on Augus
     <meta property="og:url" content="https://www.karmatms.com/cultural-collaboration-event">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "A Celebration of Cultural Collaboration in Joshua Tree", "description": "Indian classical traditions met American jazz in the high desert. A look back at an unforgettable evening of live music and dance by the Sunder Foundation and Karma TMS.", "inLanguage": "en-US", "datePublished": "2026-09-01", "dateModified": "2026-09-01", "mainEntityOfPage": "https://www.karmatms.com/cultural-collaboration-event", "image": "https://www.karmatms.com/images/f30da5d6-629d-4d49-9453-c9de8f87edb6.jpeg", "author": {"@type": "Organization", "name": "Karma TMS Team"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "A Celebration of Cultural Collaboration in Joshua Tree", "description": "Indian classical traditions met American jazz in the high desert. A look back at an unforgettable evening of live music and dance by the Sunder Foundation and Karma TMS.", "inLanguage": "en-US", "datePublished": "2026-09-01", "dateModified": "2026-09-01", "mainEntityOfPage": "https://www.karmatms.com/cultural-collaboration-event", "image": "https://www.karmatms.com/images/f30da5d6-629d-4d49-9453-c9de8f87edb6.jpeg", "author": {"@type": "Organization", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -218,6 +218,7 @@ $pageDescription = "Join us for A Celebration of Cultural Collaboration on Augus
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     A Celebration of Cultural Collaboration in Joshua Tree
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written by Karma TMS Team · Medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Sep 1, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Indian classical traditions met American jazz in the high desert. A look back at an evening of profound musical synergy and community connection.
                 </p>
@@ -258,7 +259,7 @@ $pageDescription = "Join us for A Celebration of Cultural Collaboration on Augus
             <article class="lg:col-span-3 prose prose-lg max-w-none text-gray-700">
                 <!-- Introduction -->
                 <div class="mb-12" id="event-overview">
-                    <img src="images/f30da5d6-629d-4d49-9453-c9de8f87edb6.jpeg"
+                    <img width="1200" height="630" src="images/f30da5d6-629d-4d49-9453-c9de8f87edb6.jpeg"
                         alt="A Celebration of Cultural Collaboration Flyer featuring Indian classical dancer and an American jazz saxophonist"
                         class="w-full rounded-xl mb-8 shadow-md">
 
@@ -301,6 +302,11 @@ $pageDescription = "Join us for A Celebration of Cultural Collaboration on Augus
                 </div>
 
                 <!-- Section: Music & Mental Health -->
+                <!-- Karma TMS video -->
+                <div class="relative w-full rounded-xl overflow-hidden shadow-lg mb-12" style="padding-top: 56.25%;">
+                    <iframe src="https://www.youtube-nocookie.com/embed/KxP-eKwR4N8?rel=0" title="The Neuroscience of Live Music: Dr. Keerthy Sunder with Cem Guler | Karma TMS" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 1rem;"></iframe>
+                </div>
+
                 <section id="power-of-music" class="mb-12 scroll-target bg-blue-50 border border-blue-100 p-8 rounded-2xl shadow-sm">
                     <h2 class="text-3xl font-bold text-primary mb-6 flex items-center">
                         <i data-lucide="heart-pulse" class="w-8 h-8 text-blue-500 mr-3"></i>
@@ -439,6 +445,17 @@ $pageDescription = "Join us for A Celebration of Cultural Collaboration on Augus
                             <p class="text-gray-600 text-sm">The Institute of Mentalphysics provides the perfect serene backdrop, while Mil-Tree fosters community healing through the arts.</p>
                         </div>
                     </div>
+                </section>
+
+                <p class="text-lg text-gray-700 mb-8"><strong>Related reading:</strong> <a href="/classical-indian-music-and-the-brain" class="text-primary hover:underline">Classical Indian Music and the Brain: Exploring Neuroscience, Relaxation & Brain Health</a></p>
+
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nccih.nih.gov/health/music-and-health-what-you-need-to-know" rel="noopener" target="_blank" class="text-primary hover:underline">National Center for Complementary and Integrative Health (NIH): Music and Health</a></li>
+                        <li><a href="https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Caring for Your Mental Health</a></li>
+                    </ul>
                 </section>
 
                 <!-- CTA Section -->

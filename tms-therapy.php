@@ -83,7 +83,7 @@
           "name": "How long does each TMS session take?",
           "acceptedAnswer": {
             "@type": "Answer",
-            “text”: “Standard TMS sessions last between 20 and 40 minutes depending on the protocol used. You remain awake and alert during treatment and can resume normal activities — including driving — immediately afterward.”
+            "text": "Standard TMS sessions last between 20 and 40 minutes depending on the protocol used. You remain awake and alert during treatment and can resume normal activities — including driving — immediately afterward."
           }
         },
         {
@@ -164,7 +164,7 @@
 
                 <div class="lg:w-1/2 fade-in-up" style="animation-delay: 0.2s;">
                     <div class="relative max-w-md mx-auto">
-                        <img src="/assets/gallery/thumbs/ES6A5175.webp"
+                        <img width="534" height="800" src="/assets/gallery/thumbs/ES6A5175.webp"
                             alt="Karma TMS clinic staff" class="w-full h-auto object-cover rounded-2xl shadow-2xl"
                             style="max-width: 300px;">
                     </div>

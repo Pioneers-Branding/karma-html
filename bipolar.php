@@ -124,7 +124,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img loading="lazy" src="/assets/images/img-b08def52ece6.webp"
+                    <img width="800" height="450" loading="lazy" src="/assets/images/img-b08def52ece6.webp"
                         alt="Brain patterns in bipolar disorder" class="rounded-lg shadow-lg">
                     <div class="absolute inset-0 rounded-lg"
                         style="background: linear-gradient(to top, rgba(0, 0, 0, 0.2), transparent);"></div>

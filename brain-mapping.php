@@ -183,7 +183,7 @@
             <div class="bm-gallery-card">
                 <div class="bm-gallery-grid gap-0">
                     <div class="relative h-80 lg:h-auto bg-gray-200">
-                        <img id="heatmap-image"
+                        <img width="496" height="384" id="heatmap-image"
                             src="/assets/images/img-aa9914ad3bdc.webp"
                             alt="Brain Map Example" class="w-full h-full object-cover">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>

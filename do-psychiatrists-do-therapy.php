@@ -19,7 +19,7 @@
     <meta property="og:url" content="https://www.karmatms.com/do-psychiatrists-do-therapy">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Do Psychiatrists Do Therapy? Understanding Their Role", "description": "Do psychiatrists do therapy? Learn about the role of a psychiatrist, whether they offer talk therapy, and how they differ from psychologists and therapists in California.", "inLanguage": "en-US", "datePublished": "2026-05-11", "dateModified": "2026-05-11", "mainEntityOfPage": "https://www.karmatms.com/do-psychiatrists-do-therapy", "image": "https://www.karmatms.com/images/blog/do-psychiatrists-do-therapy-thumb.webp", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Do Psychiatrists Do Therapy? Understanding Their Role", "description": "Do psychiatrists do therapy? Learn about the role of a psychiatrist, whether they offer talk therapy, and how they differ from psychologists and therapists in California.", "inLanguage": "en-US", "datePublished": "2026-05-11", "dateModified": "2026-05-11", "mainEntityOfPage": "https://www.karmatms.com/do-psychiatrists-do-therapy", "image": "https://www.karmatms.com/images/blog/do-psychiatrists-do-therapy-thumb.webp", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <!-- JSON-LD Schema for Article and FAQs -->
@@ -34,7 +34,9 @@
           "image": "https://www.karmatms.com/images/blog/do-psychiatrists-do-therapy-photo.webp",
           "author": {
             "@type": "Person",
-            "name": "Dr. Keerthy Sunder"
+            "name": "Dr. Keerthy Sunder",
+            "jobTitle": "Double Board-Certified Psychiatrist",
+            "url": "https://www.karmatms.com/about"
           },
           "publisher": {
             "@type": "Organization",
@@ -49,6 +51,13 @@
           "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https://www.karmatms.com/do-psychiatrists-do-therapy"
+          },
+          "reviewedBy": {
+            "@type": "Person",
+            "name": "Dr. Keerthy Sunder",
+            "honorificSuffix": "MD",
+            "jobTitle": "Double Board-Certified Psychiatrist",
+            "url": "https://www.karmatms.com/about"
           }
         },
         {
@@ -321,17 +330,30 @@
       "url": "https://www.karmatms.com/do-psychiatrists-do-therapy",
       "description": "Do psychiatrists do therapy? Learn about the role of a psychiatrist, whether they offer talk therapy, and how they differ from psychologists and therapists in California.",
       "inLanguage": "en-US",
-      "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patients"},
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patients"
+      },
       "about": [
-        {"@type": "MedicalSpecialty", "name": "Psychiatry"},
-        {"@type": "MedicalTherapy", "name": "Psychotherapy"},
-        {"@type": "MedicalTherapy", "name": "Medication Management"}
+        {
+          "@type": "MedicalSpecialty",
+          "name": "Psychiatry"
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "Psychotherapy"
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "Medication Management"
+        }
       ],
       "reviewedBy": {
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
-        "jobTitle": "Board-Certified Psychiatrist",
-        "url": "https://www.karmatms.com/team"
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       },
       "publisher": {
         "@type": "MedicalOrganization",
@@ -340,8 +362,19 @@
       },
       "speakable": {
         "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", ".text-xl"]
-      }
+        "cssSelector": [
+          "h1",
+          "h2",
+          ".text-xl"
+        ]
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
+      },
+      "dateModified": "2026-05-11"
     }
     </script>
     <script type="application/ld+json">
@@ -404,6 +437,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     Do Psychiatrists Do Therapy? Understanding Their Role
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated May 11, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Learn about the role of a psychiatrist, whether they offer talk therapy, and how they differ from psychologists and therapists.
                 </p>
@@ -649,6 +683,16 @@
                     </p>
                 </section>
 
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.psychiatry.org/patients-families/what-is-psychiatry" rel="noopener" target="_blank" class="text-primary hover:underline">American Psychiatric Association: What Is Psychiatry?</a></li>
+                        <li><a href="https://www.nimh.nih.gov/health/topics/psychotherapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Psychotherapies</a></li>
+                        <li><a href="https://www.nimh.nih.gov/health/topics/mental-health-medications" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Mental Health Medications</a></li>
+                    </ul>
+                </section>
+
                 <!-- CTA Section -->
                 <div class="bg-gradient-to-br from-[#572670] to-[#7B3FA0] rounded-xl text-white p-8 text-center mb-12 shadow-lg" style="background-color: #572670">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4">
@@ -672,7 +716,7 @@
                         <!-- Post 1: Depression vs Burnout -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="images/blog/Depression vs Burnout How to Tell the Difference.png" alt="Depression vs Burnout" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img width="1409" height="736" loading="lazy" src="images/blog/Depression vs Burnout How to Tell the Difference.png" alt="Depression vs Burnout" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -688,7 +732,7 @@
                         <!-- Post 2: Signs your depression needs treatment -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="images/blog/Karma blog 2.png" alt="Signs Your Depression Needs Professional Treatment" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img width="1200" height="628" loading="lazy" src="images/blog/Karma blog 2.png" alt="Signs Your Depression Needs Professional Treatment" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -704,7 +748,7 @@
                         <!-- Post 3: TMS works when meds don't -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="images/blog/why-tms-works-when-antidepressants-dont-banner.png" alt="Why TMS Works When Antidepressants Don't" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img width="1024" height="983" loading="lazy" src="images/blog/why-tms-works-when-antidepressants-dont-banner.png" alt="Why TMS Works When Antidepressants Don't" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

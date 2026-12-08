@@ -686,7 +686,7 @@
                         <!-- Physician Profile Callout -->
                         <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm">
                             <div class="flex items-center gap-4 mb-4">
-                                <img src="/assets/images/dr-keerthy-sunder.webp" alt="Dr. Keerthy Sunder, MD" class="w-16 h-16 rounded-full object-cover border-2 border-purple-400">
+                                <img width="800" height="708" src="/assets/images/dr-keerthy-sunder.webp" alt="Dr. Keerthy Sunder, MD" class="w-16 h-16 rounded-full object-cover border-2 border-purple-400">
                                 <div>
                                     <h4 class="font-bold text-gray-900">Dr. Keerthy Sunder, MD</h4>
                                     <p class="text-xs text-purple-700 font-semibold">Medical Director, Board-Certified Psychiatrist</p>

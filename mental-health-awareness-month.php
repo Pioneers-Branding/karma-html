@@ -19,7 +19,7 @@
     <meta property="og:url" content="https://www.karmatms.com/mental-health-awareness-month">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mental Health Awareness Month: Why It Matters More Than Ever", "description": "Mental Health Awareness Month every May is a reminder that mental health is health. Learn why awareness matters, how to reduce stigma, and what resources are available for those struggling in the Coachella Valley.", "inLanguage": "en-US", "datePublished": "2026-05-05", "dateModified": "2026-05-05", "mainEntityOfPage": "https://www.karmatms.com/mental-health-awareness-month", "image": "https://www.karmatms.com/images/blog/mental-health-awareness-month-thumb.webp", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mental Health Awareness Month: Why It Matters More Than Ever", "description": "Mental Health Awareness Month every May is a reminder that mental health is health. Learn why awareness matters, how to reduce stigma, and what resources are available for those struggling in the Coachella Valley.", "inLanguage": "en-US", "datePublished": "2026-05-05", "dateModified": "2026-05-05", "mainEntityOfPage": "https://www.karmatms.com/mental-health-awareness-month", "image": "https://www.karmatms.com/images/blog/mental-health-awareness-month-thumb.webp", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD: Article -->
@@ -60,10 +60,26 @@
         "url": "https://www.karmatms.com/blog"
       },
       "about": [
-        {"@type": "MedicalCondition", "name": "Mental Health"},
-        {"@type": "MedicalCondition", "name": "Depression"},
-        {"@type": "MedicalCondition", "name": "Anxiety"}
-      ]
+        {
+          "@type": "MedicalCondition",
+          "name": "Mental Health"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Depression"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Anxiety"
+        }
+      ],
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
+      }
     }
     </script>
 
@@ -224,17 +240,30 @@
       "url": "https://www.karmatms.com/mental-health-awareness-month",
       "description": "Mental Health Awareness Month every May is a reminder that mental health is health. Learn why awareness matters, how to reduce stigma, and what resources are available.",
       "inLanguage": "en-US",
-      "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patients"},
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patients"
+      },
       "about": [
-        {"@type": "MedicalCondition", "name": "Mental Health"},
-        {"@type": "MedicalCondition", "name": "Depression"},
-        {"@type": "MedicalCondition", "name": "Anxiety"}
+        {
+          "@type": "MedicalCondition",
+          "name": "Mental Health"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Depression"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Anxiety"
+        }
       ],
       "reviewedBy": {
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
-        "jobTitle": "Board-Certified Psychiatrist",
-        "url": "https://www.karmatms.com/team"
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       },
       "publisher": {
         "@type": "MedicalOrganization",
@@ -243,8 +272,19 @@
       },
       "speakable": {
         "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", ".text-xl"]
-      }
+        "cssSelector": [
+          "h1",
+          "h2",
+          ".text-xl"
+        ]
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
+      },
+      "dateModified": "2026-05-05"
     }
     </script>
 </head>
@@ -287,6 +327,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     Mental Health Awareness Month: Why It Matters More Than Ever
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated May 5, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Breaking the stigma, understanding the signs, and exploring innovative treatments for lasting mental wellness.
                 </p>
@@ -504,6 +545,16 @@
                     </p>
                 </section>
 
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Caring for Your Mental Health</a></li>
+                        <li><a href="https://www.nimh.nih.gov/health/find-help" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Help for Mental Illnesses</a></li>
+                        <li><a href="https://988lifeline.org/" rel="noopener" target="_blank" class="text-primary hover:underline">988 Suicide & Crisis Lifeline</a></li>
+                    </ul>
+                </section>
+
                 <!-- CTA Section -->
                 <div class="bg-gradient-to-br from-[#572670] to-[#7B3FA0] rounded-xl text-white p-8 text-center mb-12 shadow-lg" style="background-color: #572670">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4">
@@ -544,7 +595,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-bcde2b74767f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Mental Health First Aid">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-bcde2b74767f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Mental Health First Aid">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -559,7 +610,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="images/blog/is-tms-shock-therapy-banner.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is TMS Shock Therapy">
+                                <img width="1024" height="983" loading="lazy" src="images/blog/is-tms-shock-therapy-banner.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is TMS Shock Therapy">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

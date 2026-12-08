@@ -44,7 +44,7 @@
     <!-- Hero Section -->
     <section class="relative min-h-[70vh] flex items-center justify-center overflow-hidden bg-slate-900">
         <div class="absolute inset-0 z-0">
-            <img src="/assets/images/img-c61092bf7776.jpg" alt="ExoMind Background" class="w-full h-full object-cover opacity-40">
+            <img width="1600" height="844" src="/assets/images/img-c61092bf7776.jpg" alt="ExoMind Background" class="w-full h-full object-cover opacity-40">
             <div class="absolute inset-0 bg-brand-900/80 mix-blend-multiply"></div>
         </div>
         
@@ -265,7 +265,7 @@
                     </div>
                     
                     <div class="relative h-64 lg:h-auto">
-                        <img loading="lazy" src="/assets/images/img-3c6daa8449a3.jpg" alt="Clinic Entrance" class="absolute inset-0 w-full h-full object-cover">
+                        <img width="1600" height="1200" loading="lazy" src="/assets/images/img-3c6daa8449a3.jpg" alt="Clinic Entrance" class="absolute inset-0 w-full h-full object-cover">
                     </div>
                 </div>
             </div>

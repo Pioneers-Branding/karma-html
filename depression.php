@@ -168,7 +168,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img src="/assets/gallery/thumbs/ES6A5590.webp"
+                    <img width="800" height="545" src="/assets/gallery/thumbs/ES6A5590.webp"
                         alt="Karma TMS welcoming treatment space for depression care"
                         class="rounded-lg shadow-2xl">
                 </div>
@@ -633,7 +633,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img loading="lazy" src="/assets/images/img-87f8f7c34f59.webp"
+                    <img width="1424" height="949" loading="lazy" src="/assets/images/img-87f8f7c34f59.webp"
                         alt="TMS treatment chair" class="rounded-lg shadow-lg"
                         style="max-height: 600px; width: fit-content;">
                 </div>

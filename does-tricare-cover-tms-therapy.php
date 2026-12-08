@@ -20,7 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/does-tricare-cover-tms-therapy">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Does TRICARE Cover TMS Therapy? Coverage, Costs & Requirements", "description": "Does TRICARE cover TMS therapy? Learn about TRICARE TMS coverage, eligibility requirements, costs, and how to access TMS for depression and OCD in Palm Springs.", "inLanguage": "en-US", "datePublished": "2026-04-14", "dateModified": "2026-04-14", "mainEntityOfPage": "https://www.karmatms.com/does-tricare-cover-tms-therapy", "image": "https://www.karmatms.com/images/blog/does tricare cover tms therapy--.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Does TRICARE Cover TMS Therapy? Coverage, Costs & Requirements", "description": "Does TRICARE cover TMS therapy? Learn about TRICARE TMS coverage, eligibility requirements, costs, and how to access TMS for depression and OCD in Palm Springs.", "inLanguage": "en-US", "datePublished": "2026-04-14", "dateModified": "2026-04-14", "mainEntityOfPage": "https://www.karmatms.com/does-tricare-cover-tms-therapy", "image": "https://www.karmatms.com/images/blog/does tricare cover tms therapy--.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -263,6 +263,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/does-tricare-cover-tms-therapy/"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -340,6 +347,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     Does TRICARE Cover TMS Therapy? Everything You Need to Know
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Apr 14, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Navigating insurance coverage for Transcranial Magnetic Stimulation can be complex. Here is a detailed guide on TRICARE TMS coverage.
                 </p>
@@ -384,7 +392,7 @@
             <article class="lg:col-span-3 prose prose-lg max-w-none text-gray-700">
                 <!-- Introduction -->
                 <div class="mb-12" id="intro">
-                    <img src="images/blog/does tricare cover tms therapy--.png" 
+                    <img width="1200" height="628" src="images/blog/does tricare cover tms therapy--.png" 
                          alt="does tricare cover tms therapy"
                          class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
@@ -566,6 +574,16 @@
                     </p>
                 </section>
 
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Brain Stimulation Therapies</a></li>
+                        <li><a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" rel="noopener" target="_blank" class="text-primary hover:underline">Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)</a></li>
+                        <li><a href="https://medlineplus.gov/veteransandmilitaryhealth.html" rel="noopener" target="_blank" class="text-primary hover:underline">MedlinePlus: Veterans and Military Health</a></li>
+                    </ul>
+                </section>
+
                 <!-- CTA Section -->
                 <div class="bg-gradient-to-br from-[#572670] to-[#7B3FA0] rounded-xl text-white p-8 text-center mb-12 shadow-lg" style="background-color: #572670">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4">
@@ -601,7 +619,7 @@
                         </div>
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 shrink-0">
-                                <img loading="lazy" src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" alt="Does Medicaid Cover TMS?" class="w-full h-full object-cover">
+                                <img width="997" height="514" loading="lazy" src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" alt="Does Medicaid Cover TMS?" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -615,7 +633,7 @@
                         </div>
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 shrink-0">
-                                <img loading="lazy" src="/assets/images/img-48f822a9b4fa.png" alt="TMS for Veterans" class="w-full h-full object-cover">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-48f822a9b4fa.png" alt="TMS for Veterans" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">

@@ -36,7 +36,8 @@
         "affiliation": {
           "@type": "Organization",
           "name": "Karma TMS"
-        }
+        },
+        "url": "https://www.karmatms.com/about"
       },
       "publisher": {
         "@type": "Organization",
@@ -51,6 +52,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/how-long-does-tms-therapy-last"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -227,6 +235,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     How Long Does TMS Therapy Last? Treatment Timeline
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Sep 24, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Learn how long TMS therapy lasts, including treatment sessions, duration, and what to expect from TMS therapy at Karma TMS in Palm Springs.
                 </p>
@@ -274,7 +283,7 @@
 
                 <!-- Hero Image & Introduction -->
                 <div class="mb-12" id="intro">
-                    <img src="images/blog/how-long-does-tms-therapy-last-thumb.jpg"
+                    <img width="1024" height="683" src="images/blog/how-long-does-tms-therapy-last-thumb.jpg"
                         alt="How long does TMS therapy last - Treatment session duration and long-term results at Karma TMS Palm Springs"
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
@@ -639,6 +648,16 @@
                     </div>
                 </section>
 
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Brain Stimulation Therapies</a></li>
+                        <li><a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" rel="noopener" target="_blank" class="text-primary hover:underline">Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)</a></li>
+                        <li><a href="https://www.nimh.nih.gov/health/topics/depression" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Depression</a></li>
+                    </ul>
+                </section>
+
                 <!-- Final CTA Section -->
                 <div class="rounded-xl p-8 text-center mb-12 shadow-lg" style="background: linear-gradient(135deg, #572670 0%, #7B3FA0 100%) !important; background-color: #572670 !important;">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4" style="color: #ffffff !important;">
@@ -661,7 +680,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-9c72581f956c.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is TMS Permanent">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-9c72581f956c.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is TMS Permanent">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -674,7 +693,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img loading="lazy" src="images/blog/KARMA TMS_Blog 1.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="How Long Does TMS Take to Work">
+                                <img width="1200" height="628" loading="lazy" src="images/blog/KARMA TMS_Blog 1.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="How Long Does TMS Take to Work">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -687,7 +706,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-295dc00c0c2f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Why does TMS Require Multiple Sessions">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-295dc00c0c2f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Why does TMS Require Multiple Sessions">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

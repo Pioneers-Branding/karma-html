@@ -19,7 +19,7 @@
     <meta property="og:url" content="https://www.karmatms.com/tms-therapy-pros-and-cons">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "TMS Therapy Pros and Cons: A Complete Patient Guide", "description": "Discover the comprehensive pros and cons of TMS therapy. Compare benefits, side effects, costs, and commitment to decide if TMS is right for you.", "inLanguage": "en-US", "datePublished": "2026-06-12", "dateModified": "2026-06-12", "mainEntityOfPage": "https://www.karmatms.com/tms-therapy-pros-and-cons", "image": "https://www.karmatms.com/images/blog/tms-therapy-pros-and-cons-thumb.webp", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "TMS Therapy Pros and Cons: A Complete Patient Guide", "description": "Discover the comprehensive pros and cons of TMS therapy. Compare benefits, side effects, costs, and commitment to decide if TMS is right for you.", "inLanguage": "en-US", "datePublished": "2026-06-12", "dateModified": "2026-06-12", "mainEntityOfPage": "https://www.karmatms.com/tms-therapy-pros-and-cons", "image": "https://www.karmatms.com/images/blog/tms-therapy-pros-and-cons-thumb.webp", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -291,7 +291,8 @@
         "affiliation": {
           "@type": "Organization",
           "name": "KarmaTMS"
-        }
+        },
+        "url": "https://www.karmatms.com/about"
       },
       "publisher": {
         "@type": "Organization",
@@ -306,6 +307,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/tms-therapy-pros-and-cons"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -349,6 +357,7 @@
                 <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
                     TMS Therapy Pros and Cons: A Complete Patient Guide
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Jun 12, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Making an informed decision about Transcranial Magnetic Stimulation. We break down the benefits, side effects, costs, and timeline.
                 </p>
@@ -678,6 +687,18 @@
                             </div>
                         </div>
                     </div>
+                </section>
+
+                <p class="text-lg text-gray-700 mb-8"><strong>Related reading:</strong> <a href="/can-tms-therapy-make-depression-worse" class="text-primary hover:underline">Can TMS Therapy Make Depression Worse? What Patients Need to Know</a></p>
+
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Brain Stimulation Therapies</a></li>
+                        <li><a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" rel="noopener" target="_blank" class="text-primary hover:underline">Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)</a></li>
+                        <li><a href="https://www.nimh.nih.gov/health/topics/depression" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Depression</a></li>
+                    </ul>
                 </section>
 
                 <!-- CTA Section -->

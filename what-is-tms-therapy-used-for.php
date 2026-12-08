@@ -19,7 +19,7 @@
     <meta property="og:url" content="https://www.karmatms.com/what-is-tms-therapy-used-for">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What Is TMS Therapy Used For? Complete Guide to TMS Applications", "description": "What is TMS therapy used for? Discover FDA-approved and off-label uses of Transcranial Magnetic Stimulation for depression, anxiety, OCD, PTSD, and more.", "inLanguage": "en-US", "datePublished": "2026-07-05", "dateModified": "2026-07-05", "mainEntityOfPage": "https://www.karmatms.com/what-is-tms-therapy-used-for", "image": "https://www.karmatms.com/images/blog/what-is-tms-therapy-used-for-thumb.webp", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What Is TMS Therapy Used For? Complete Guide to TMS Applications", "description": "What is TMS therapy used for? Discover FDA-approved and off-label uses of Transcranial Magnetic Stimulation for depression, anxiety, OCD, PTSD, and more.", "inLanguage": "en-US", "datePublished": "2026-07-05", "dateModified": "2026-07-05", "mainEntityOfPage": "https://www.karmatms.com/what-is-tms-therapy-used-for", "image": "https://www.karmatms.com/images/blog/what-is-tms-therapy-used-for-thumb.webp", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -302,7 +302,8 @@
         "affiliation": {
           "@type": "Organization",
           "name": "KarmaTMS"
-        }
+        },
+        "url": "https://www.karmatms.com/about"
       },
       "publisher": {
         "@type": "Organization",
@@ -317,6 +318,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/what-is-tms-therapy-used-for"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -402,6 +410,7 @@
                 <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
                     What Is TMS Therapy Used For?
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Jul 5, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     A comprehensive guide to the FDA-cleared and emerging applications of Transcranial Magnetic Stimulation therapy.
                 </p>
@@ -827,6 +836,16 @@
                             </div>
                         </div>
                     </div>
+                </section>
+
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Brain Stimulation Therapies</a></li>
+                        <li><a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" rel="noopener" target="_blank" class="text-primary hover:underline">Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)</a></li>
+                        <li><a href="https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Obsessive-Compulsive Disorder</a></li>
+                    </ul>
                 </section>
 
                 <!-- CTA Section -->

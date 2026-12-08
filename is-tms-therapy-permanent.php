@@ -20,7 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/is-tms-therapy-permanent">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is TMS Therapy Permanent?", "description": "Explore the long-term effectiveness of TMS therapy and understand how this innovative treatment can provide lasting relief from depression and other mental health conditions.", "inLanguage": "en-US", "datePublished": "2025-06-24", "dateModified": "2025-06-24", "mainEntityOfPage": "https://www.karmatms.com/is-tms-therapy-permanent", "image": "https://www.karmatms.com//assets/images/img-9c72581f956c.png", "author": {"@type": "Person", "name": "KarmatmsAdmin", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is TMS Therapy Permanent?", "description": "Explore the long-term effectiveness of TMS therapy and understand how this innovative treatment can provide lasting relief from depression and other mental health conditions.", "inLanguage": "en-US", "datePublished": "2025-06-24", "dateModified": "2025-06-24", "mainEntityOfPage": "https://www.karmatms.com/is-tms-therapy-permanent", "image": "https://www.karmatms.com//assets/images/img-9c72581f956c.png", "author": {"@type": "Person", "name": "KarmatmsAdmin", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -240,7 +240,8 @@
         "affiliation": {
           "@type": "Organization",
           "name": "KarmaTMS"
-        }
+        },
+        "url": "https://www.karmatms.com/about"
       },
       "publisher": {
         "@type": "Organization",
@@ -255,6 +256,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/blog/is-tms-therapy-permanent"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -298,6 +306,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     Is TMS Therapy Permanent?<br>Understanding Long-Term Results and Maintenance
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Jun 24, 2025</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Discover how long TMS effects last and what you can do to maintain your mental health improvements
                 </p>
@@ -359,7 +368,7 @@
             <article class="lg:col-span-3 prose prose-lg max-w-none text-gray-700">
                 <!-- Introduction -->
                 <div class="mb-12" id="intro">
-                    <img src="images/blog/is-tms-permanent-hero.png" 
+                    <img width="928" height="473" src="images/blog/is-tms-permanent-hero.png" 
                         alt="Is TMS Therapy Permanent?"
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
@@ -640,6 +649,18 @@
                     </div>
                 </section>
 
+                <p class="text-lg text-gray-700 mb-8"><strong>Related reading:</strong> <a href="/how-long-does-tms-therapy-last" class="text-primary hover:underline">How Long Does TMS Therapy Last? Treatment Timeline</a></p>
+
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Brain Stimulation Therapies</a></li>
+                        <li><a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" rel="noopener" target="_blank" class="text-primary hover:underline">Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)</a></li>
+                        <li><a href="https://www.nimh.nih.gov/health/topics/depression" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Depression</a></li>
+                    </ul>
+                </section>
+
                 <!-- CTA Section -->
                 <div class="bg-gradient-to-br from-[#572670] to-[#7B3FA0] rounded-xl text-white p-8 text-center mb-12 shadow-lg" style="background-color: #572670">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4">
@@ -661,7 +682,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <!-- Post 1 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="/assets/images/img-bee8ae415c8f.png"
+                            <img width="1200" height="628" loading="lazy" src="/assets/images/img-bee8ae415c8f.png"
                                 alt="Four A's of Stress Management" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -676,7 +697,7 @@
                         
                         <!-- Post 2 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="/assets/images/img-ad8e84594761.png"
+                            <img width="1200" height="628" loading="lazy" src="/assets/images/img-ad8e84594761.png"
                                 alt="Social Media and Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -691,7 +712,7 @@
 
                         <!-- Post 3 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="/assets/images/img-295dc00c0c2f.png"
+                            <img width="1200" height="628" loading="lazy" src="/assets/images/img-295dc00c0c2f.png"
                                 alt="Why TMS Requires Multiple Sessions" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">

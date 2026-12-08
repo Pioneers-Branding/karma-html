@@ -403,7 +403,7 @@
   <aside class="loc-sidebar reveal">
    <div class="sticky top-24">
     <div class="loc-sidebar-img">
-     <img src="/assets/images/img-40bc88067423.jpg" alt="TMS Therapy Services near San Bernardino, San Bernardino County" loading="lazy">
+     <img width="1600" height="1143" src="/assets/images/img-40bc88067423.jpg" alt="TMS Therapy Services near San Bernardino, San Bernardino County" loading="lazy">
     </div>
 
     <div class="loc-info-card">

@@ -22,7 +22,7 @@
     <meta property="og:url" content="https://www.karmatms.com/what-are-the-treatments-for-anxiety-disorders">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What Are the Treatments for Anxiety Disorders? A Complete Guide", "description": "Discover the most effective treatments for anxiety disorders, including cognitive behavioral therapy (CBT), medications, and innovative options like TMS therapy.", "inLanguage": "en-US", "datePublished": "2026-08-14", "dateModified": "2026-08-14", "mainEntityOfPage": "https://www.karmatms.com/what-are-the-treatments-for-anxiety-disorders", "image": "https://www.karmatms.com/images/blog/what-are-the-treatments-for-anxiety-disorders-photo.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What Are the Treatments for Anxiety Disorders? A Complete Guide", "description": "Discover the most effective treatments for anxiety disorders, including cognitive behavioral therapy (CBT), medications, and innovative options like TMS therapy.", "inLanguage": "en-US", "datePublished": "2026-08-14", "dateModified": "2026-08-14", "mainEntityOfPage": "https://www.karmatms.com/what-are-the-treatments-for-anxiety-disorders", "image": "https://www.karmatms.com/images/blog/what-are-the-treatments-for-anxiety-disorders-photo.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -175,7 +175,8 @@
         "affiliation": {
           "@type": "Organization",
           "name": "KarmaTMS"
-        }
+        },
+        "url": "https://www.karmatms.com/about"
       },
       "publisher": {
         "@type": "Organization",
@@ -186,6 +187,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/what-are-the-treatments-for-anxiety-disorders"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -271,6 +279,7 @@
                 <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
                     What Are the Treatments for Anxiety Disorders?
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Aug 14, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     From proven psychotherapies and medications to innovative drug-free solutions like TMS, discover the comprehensive guide to overcoming anxiety.
                 </p>
@@ -517,6 +526,16 @@
                             </div>
                         </div>
                     </div>
+                </section>
+
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/anxiety-disorders" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Anxiety Disorders</a></li>
+                        <li><a href="https://medlineplus.gov/anxiety.html" rel="noopener" target="_blank" class="text-primary hover:underline">MedlinePlus: Anxiety</a></li>
+                        <li><a href="https://www.nimh.nih.gov/health/topics/psychotherapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Psychotherapies</a></li>
+                    </ul>
                 </section>
 
                 <!-- CTA Section -->

@@ -57,7 +57,7 @@
             </p>
             <div class="flex justify-center">
                 <div class="max-w-full rounded-2xl overflow-hidden shadow-lg border border-gray-100">
-                    <img src="images/team/team-new.png" alt="Karma TMS Clinical Team"
+                    <img width="1600" height="900" src="images/team/team-new.png" alt="Karma TMS Clinical Team"
                         class="w-full h-auto block object-contain">
                 </div>
             </div>

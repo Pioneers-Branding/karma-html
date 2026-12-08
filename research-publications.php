@@ -240,7 +240,7 @@
 
             <div class="rp-award-hero grid md:grid-cols-2 gap-0 max-w-6xl mx-auto">
                 <div class="p-0">
-                    <img src="assets/gallery/research/Dr_sunder_Award_05.webp"
+                    <img width="791" height="489" src="assets/gallery/research/Dr_sunder_Award_05.webp"
                         alt="Dr. Keerthy Sunder receiving the Golden Axon Leadership Award"
                         class="rp-award-img">
                 </div>
@@ -322,7 +322,7 @@
     <section class="py-0">
         <div class="container mx-auto px-4 py-10">
             <div class="overflow-hidden shadow-xl" style="border-radius: 1.25rem;">
-                <img loading="lazy" src="assets/gallery/research/karma-tms-research.webp"
+                <img width="2400" height="1556" loading="lazy" src="assets/gallery/research/karma-tms-research.webp"
                     alt="Karma TMS Research — Clinical team and TMS therapy in action"
                     style="width: 100%; height: auto; display: block;">
             </div>

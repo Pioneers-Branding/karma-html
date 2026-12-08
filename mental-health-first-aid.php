@@ -20,7 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/mental-health-first-aid">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mental Health First Aid: How to Help Someone in Crisis", "description": "Learn essential mental health first aid skills. Recognize crisis signs, provide immediate support, and connect people to professional help.", "inLanguage": "en-US", "datePublished": "2025-01-19", "dateModified": "2025-01-19", "mainEntityOfPage": "https://www.karmatms.com/mental-health-first-aid", "image": "https://www.karmatms.com//assets/images/img-bcde2b74767f.png", "author": {"@type": "Person", "name": "karmatms", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mental Health First Aid: How to Help Someone in Crisis", "description": "Learn essential mental health first aid skills. Recognize crisis signs, provide immediate support, and connect people to professional help.", "inLanguage": "en-US", "datePublished": "2025-01-19", "dateModified": "2025-01-19", "mainEntityOfPage": "https://www.karmatms.com/mental-health-first-aid", "image": "https://www.karmatms.com//assets/images/img-bcde2b74767f.png", "author": {"@type": "Person", "name": "karmatms", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -244,7 +244,8 @@
         "affiliation": {
           "@type": "Organization",
           "name": "KarmaTMS"
-        }
+        },
+        "url": "https://www.karmatms.com/about"
       },
       "publisher": {
         "@type": "Organization",
@@ -259,6 +260,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/blog/mental-health-first-aid"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -302,6 +310,7 @@
                 <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
                     Mental Health First Aid: How to Support Someone in Crisis
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Jan 19, 2025</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Learn the evidence-based strategies to identify, understand, and respond to signs of mental health and substance use challenges.
                 </p>
@@ -364,7 +373,7 @@
             <article class="lg:col-span-3 prose max-w-none text-gray-700">
                 <!-- Introduction -->
                 <div class="mb-12">
-                     <img src="images/blog/mental-health-first-aid.png"
+                     <img width="920" height="488" src="images/blog/mental-health-first-aid.png"
                         alt="Mental Health First Aid Concept"
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
@@ -861,6 +870,18 @@
                     </div>
                 </section>
 
+                <p class="text-lg text-gray-700 mb-8"><strong>Related reading:</strong> <a href="/mental-health-awareness-month" class="text-primary hover:underline">Mental Health Awareness Month: Why It Matters More Than Ever</a></p>
+
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Caring for Your Mental Health</a></li>
+                        <li><a href="https://www.nimh.nih.gov/health/find-help" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Help for Mental Illnesses</a></li>
+                        <li><a href="https://988lifeline.org/" rel="noopener" target="_blank" class="text-primary hover:underline">988 Suicide & Crisis Lifeline</a></li>
+                    </ul>
+                </section>
+
                 <!-- CTA Section -->
                 <div class="bg-gradient-to-br from-[#572670] to-[#7B3FA0] rounded-xl text-white p-8 text-center mb-12 shadow-lg" style="background-color: #572670">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4">
@@ -882,7 +903,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <!-- Post 1 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="/assets/images/img-4a0a0258e707.png"
+                            <img width="1200" height="628" loading="lazy" src="/assets/images/img-4a0a0258e707.png"
                                 alt="Tech And Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
@@ -897,7 +918,7 @@
                         
                         <!-- Post 2 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="/assets/images/img-ad8e84594761.png"
+                            <img width="1200" height="628" loading="lazy" src="/assets/images/img-ad8e84594761.png"
                                 alt="Social Media and Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
@@ -912,7 +933,7 @@
 
                         <!-- Post 3 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="/assets/images/img-a979aa9c061f.png"
+                            <img width="1200" height="628" loading="lazy" src="/assets/images/img-a979aa9c061f.png"
                                 alt="Managing Anxiety Triggers" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">

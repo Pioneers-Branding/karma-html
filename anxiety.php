@@ -144,7 +144,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img src="/assets/images/img-4b398a0e4ebe.jpg"
+                    <img width="1600" height="1067" src="/assets/images/img-4b398a0e4ebe.jpg"
                         alt="Karma TMS anxiety therapy and treatment with advanced TMS technology"
                         class="rounded-lg shadow-2xl" style="max-height: 400px; width: 100%; object-fit: cover;">
                 </div>
@@ -309,7 +309,7 @@
                     </div>
                 </div>
                 <div class="relative">
-                    <img loading="lazy" src="/assets/images/img-8e68640bad3b.webp"
+                    <img width="800" height="1000" loading="lazy" src="/assets/images/img-8e68640bad3b.webp"
                         alt="Brain imaging for anxiety treatment" class="rounded-lg shadow-lg">
                     <div class="absolute inset-0 rounded-lg"
                         style="background: linear-gradient(to top, rgba(0,0,0,0.2), transparent);"></div>

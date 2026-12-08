@@ -173,6 +173,30 @@
             <div id="blog-no-results" class="text-center py-12 hidden">
                 <p class="text-gray-500 text-lg">No posts found in this category.</p>
             </div>
+
+            <!-- Archive: every article as a plain link, grouped by topic -->
+            <?php
+            $kt_posts = json_decode((string) @file_get_contents(__DIR__ . '/blog-posts.json'), true) ?: [];
+            usort($kt_posts, function ($a, $b) { return strtotime($b['date']) - strtotime($a['date']); });
+            $kt_labels = ['tms-therapy' => 'TMS Therapy', 'depression' => 'Depression', 'mental-health' => 'Mental Health', 'insurance' => 'Insurance &amp; Coverage', 'wellness' => 'Wellness Tips', 'research' => 'Research', 'patient-stories' => 'Patient Stories'];
+            $kt_groups = [];
+            foreach ($kt_posts as $kt_p) { $kt_groups[$kt_p['category'] ?? 'mental-health'][] = $kt_p; }
+            ?>
+            <section aria-labelledby="blog-archive-title" style="margin-top: 3rem; padding-top: 2.5rem; border-top: 1px solid #e5e7eb;">
+                <h2 id="blog-archive-title" class="text-2xl font-bold text-gray-900 mb-6">Browse All Articles by Topic</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem;">
+                    <?php foreach ($kt_labels as $kt_key => $kt_label): if (empty($kt_groups[$kt_key])) continue; ?>
+                    <div>
+                        <h3 class="text-lg font-bold text-primary mb-4"><?= $kt_label ?></h3>
+                        <ul style="list-style: none; padding: 0; margin: 0;">
+                            <?php foreach ($kt_groups[$kt_key] as $kt_p): ?>
+                            <li style="margin-bottom: 0.5rem;"><a href="<?= htmlspecialchars($kt_p['url']) ?>" class="text-gray-700 hover:underline" style="display: inline-block; padding: 0.2rem 0;"><?= htmlspecialchars($kt_p['title']) ?></a></li>
+                            <?php endforeach; ?>
+                        </ul>
+                    </div>
+                    <?php endforeach; ?>
+                </div>
+            </section>
         </div>
     </div>
 

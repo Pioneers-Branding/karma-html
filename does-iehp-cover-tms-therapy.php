@@ -37,7 +37,8 @@
         "affiliation": {
           "@type": "Organization",
           "name": "Karma TMS"
-        }
+        },
+        "url": "https://www.karmatms.com/about"
       },
       "publisher": {
         "@type": "Organization",
@@ -55,7 +56,14 @@
       },
       "keywords": "IEHP TMS coverage, Inland Empire Health Plan TMS therapy, does IEHP cover TMS, TMS therapy insurance, TMS for depression IEHP",
       "articleSection": "Insurance & Coverage",
-      "wordCount": "1800"
+      "wordCount": "1800",
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
+      }
     }
     </script>
 
@@ -323,6 +331,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     Does IEHP Cover TMS Therapy? What Patients Should Know
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Nov 12, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Understand IEHP's coverage for Transcranial Magnetic Stimulation, how to meet prior authorization requirements, and how Karma TMS guides you through every step of the process.
                 </p>
@@ -376,7 +385,7 @@
 
                 <!-- Hero Image & Introduction -->
                 <div class="mb-12" id="intro">
-                                    <img src="images/blog/does-iehp-cover-tms-therapy-thumb.jpg"
+                                    <img width="1376" height="768" src="images/blog/does-iehp-cover-tms-therapy-thumb.jpg"
                         alt="Does IEHP cover TMS therapy - A psychiatrist consulting with a patient about Inland Empire Health Plan insurance coverage for Transcranial Magnetic Stimulation at Karma TMS"
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md"
                         style="aspect-ratio: 16 / 9;"
@@ -952,6 +961,16 @@
                     </div>
                 </div>
 
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Brain Stimulation Therapies</a></li>
+                        <li><a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" rel="noopener" target="_blank" class="text-primary hover:underline">Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)</a></li>
+                        <li><a href="https://medlineplus.gov/healthinsurance.html" rel="noopener" target="_blank" class="text-primary hover:underline">MedlinePlus: Health Insurance</a></li>
+                    </ul>
+                </section>
+
                 <!-- Final CTA Section -->
                 <div class="rounded-xl p-8 text-center mb-12 shadow-lg" style="background: linear-gradient(135deg, #572670 0%, #7B3FA0 100%) !important; background-color: #572670 !important;">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4" style="color: #ffffff !important;">
@@ -977,7 +996,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #e5e7eb !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img loading="lazy" src="images/blog/does tricare cover tms therapy--.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Does TRICARE Cover TMS Therapy? Coverage, Costs and Requirements">
+                                <img width="1200" height="628" loading="lazy" src="images/blog/does tricare cover tms therapy--.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Does TRICARE Cover TMS Therapy? Coverage, Costs and Requirements">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -990,7 +1009,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #e5e7eb !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img loading="lazy" src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Does Medicaid Cover TMS Therapy? A Complete Guide 2026">
+                                <img width="997" height="514" loading="lazy" src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Does Medicaid Cover TMS Therapy? A Complete Guide 2026">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

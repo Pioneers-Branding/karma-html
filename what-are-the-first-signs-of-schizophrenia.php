@@ -20,8 +20,8 @@
     <meta property="og:url" content="https://www.karmatms.com/what-are-the-first-signs-of-schizophrenia">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/what-are-the-first-signs-of-schizophrenia#webpage", "url": "https://www.karmatms.com/what-are-the-first-signs-of-schizophrenia", "name": "First Signs of Schizophrenia: Early Guide | Karma TMS", "description": "Learn the early signs of schizophrenia, from social withdrawal to subtle paranoia, plus prodromal symptoms and treatment options in Palm Springs.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "First Signs of Schizophrenia: Early Guide", "item": "https://www.karmatms.com/what-are-the-first-signs-of-schizophrenia"}]}]}</script>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What Are the First Signs of Schizophrenia?", "description": "Learn the early signs of schizophrenia, from social withdrawal to subtle paranoia. Discover the prodromal phase, risk factors, and treatment options in Palm Springs.", "inLanguage": "en-US", "datePublished": "2026-02-10", "dateModified": "2026-02-10", "mainEntityOfPage": "https://www.karmatms.com/what-are-the-first-signs-of-schizophrenia", "image": "https://www.karmatms.com//assets/images/img-ad8138d19d0e.png", "author": {"@type": "Organization", "name": "Karma TMS Team"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/what-are-the-first-signs-of-schizophrenia#webpage", "url": "https://www.karmatms.com/what-are-the-first-signs-of-schizophrenia", "name": "First Signs of Schizophrenia: Early Guide | Karma TMS", "description": "Learn the early signs of schizophrenia, from social withdrawal to subtle paranoia, plus prodromal symptoms and treatment options in Palm Springs.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "author": {"@type": "Organization", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "dateModified": "2026-02-10"}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "First Signs of Schizophrenia: Early Guide", "item": "https://www.karmatms.com/what-are-the-first-signs-of-schizophrenia"}]}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What Are the First Signs of Schizophrenia?", "description": "Learn the early signs of schizophrenia, from social withdrawal to subtle paranoia. Discover the prodromal phase, risk factors, and treatment options in Palm Springs.", "inLanguage": "en-US", "datePublished": "2026-02-10", "dateModified": "2026-02-10", "mainEntityOfPage": "https://www.karmatms.com/what-are-the-first-signs-of-schizophrenia", "image": "https://www.karmatms.com//assets/images/img-ad8138d19d0e.png", "author": {"@type": "Organization", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -289,6 +289,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     What Are the First Signs of Schizophrenia?
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written by Karma TMS Team · Medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Feb 10, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Understanding the early warning signs, the prodromal phase, and how early intervention can change the trajectory of mental health.
                 </p>
@@ -334,7 +335,7 @@
             <article class="lg:col-span-3 prose prose-lg max-w-none text-gray-700">
                 <!-- Introduction -->
                 <div class="mb-12" id="intro">
-                    <img src="images/blog/mental-health-first-aid.png" 
+                    <img width="920" height="488" src="images/blog/mental-health-first-aid.png" 
                         alt="Early Signs of Schizophrenia"
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
@@ -808,6 +809,15 @@
                     </p>
                 </section>
 
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/schizophrenia" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Schizophrenia</a></li>
+                        <li><a href="https://medlineplus.gov/schizophrenia.html" rel="noopener" target="_blank" class="text-primary hover:underline">MedlinePlus: Schizophrenia</a></li>
+                    </ul>
+                </section>
+
                 <!-- CTA Section -->
                 <div class="bg-gradient-to-br from-[#572670] to-[#7B3FA0] rounded-xl text-white p-8 text-center mb-12 shadow-lg" style="background-color: #572670">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4">
@@ -831,7 +841,7 @@
                         <!-- Post 1: Depression -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col border border-gray-900 animate-fade-in-up" style="animation-delay: 0.1s;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="images/blog/can-you-get-disability-for-depression-intro.png" alt="Depression and Disability" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img width="922" height="484" loading="lazy" src="images/blog/can-you-get-disability-for-depression-intro.png" alt="Depression and Disability" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -847,7 +857,7 @@
                         <!-- Post 2: Anxiety -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col border border-gray-900 animate-fade-in-up" style="animation-delay: 0.2s;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="images/blog/does-tms-therapy-work-for-anxiety-intro.png" alt="TMS for Anxiety" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img width="937" height="493" loading="lazy" src="images/blog/does-tms-therapy-work-for-anxiety-intro.png" alt="TMS for Anxiety" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -863,7 +873,7 @@
                         <!-- Post 3: Bipolar -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col border border-gray-900 animate-fade-in-up" style="animation-delay: 0.3s;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="images/blog/is-tms-permanent-hero.png" alt="Is TMS Therapy Permanent?" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img width="928" height="473" loading="lazy" src="images/blog/is-tms-permanent-hero.png" alt="Is TMS Therapy Permanent?" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

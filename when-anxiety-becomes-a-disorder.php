@@ -15,7 +15,7 @@
     <meta property="og:url" content="https://www.karmatms.com/when-anxiety-becomes-a-disorder">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "When Anxiety Becomes a Disorder: Signs, Types & Treatment", "description": "When does everyday anxiety become a clinical disorder? Learn the warning signs, the 6 most common anxiety disorder types, and modern treatments including TMS therapy in Palm Springs.", "inLanguage": "en-US", "datePublished": "2026-03-14", "dateModified": "2026-03-14", "mainEntityOfPage": "https://www.karmatms.com/when-anxiety-becomes-a-disorder", "image": "https://www.karmatms.com/images/blog/When Anxiety Becomes a Disorder.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "When Anxiety Becomes a Disorder: Signs, Types & Treatment", "description": "When does everyday anxiety become a clinical disorder? Learn the warning signs, the 6 most common anxiety disorder types, and modern treatments including TMS therapy in Palm Springs.", "inLanguage": "en-US", "datePublished": "2026-03-14", "dateModified": "2026-03-14", "mainEntityOfPage": "https://www.karmatms.com/when-anxiety-becomes-a-disorder", "image": "https://www.karmatms.com/images/blog/When Anxiety Becomes a Disorder.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <script type="application/ld+json">
@@ -29,16 +29,33 @@
         "@type": "Person",
         "name": "Dr. Keerthy Sunder",
         "jobTitle": "Board-Certified Psychiatrist",
-        "affiliation": { "@type": "Organization", "name": "KarmaTMS" }
+        "affiliation": {
+          "@type": "Organization",
+          "name": "KarmaTMS"
+        },
+        "url": "https://www.karmatms.com/about"
       },
       "publisher": {
         "@type": "Organization",
         "name": "KarmaTMS",
-        "logo": { "@type": "ImageObject", "url": "/assets/images/img-135947b0fa55.png" }
+        "logo": {
+          "@type": "ImageObject",
+          "url": "/assets/images/img-135947b0fa55.png"
+        }
       },
       "datePublished": "2026-03-14",
       "dateModified": "2026-03-14",
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.karmatms.com/when-anxiety-becomes-a-disorder" }
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.karmatms.com/when-anxiety-becomes-a-disorder"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
+      }
     }
     </script>
 
@@ -164,6 +181,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     When Anxiety Becomes a Disorder: Signs, Types & Treatment
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Mar 14, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Anxiety is a normal human emotion — until it isn't. Learn how to recognize when anxiety has crossed the line into a clinical disorder and what you can do about it.
                 </p>
@@ -206,7 +224,7 @@
             <article class="lg:col-span-3 prose prose-lg max-w-none text-gray-700">
 
                 <div class="mb-12" id="intro">
-                    <img src="images/blog/When Anxiety Becomes a Disorder.png"
+                    <img width="1409" height="736" src="images/blog/When Anxiety Becomes a Disorder.png"
                         alt="When Anxiety Becomes a Disorder"
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
@@ -571,7 +589,7 @@
                         </div>
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border:1px solid #000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-e38b35992ce9.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Signs Depression Needs Treatment">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-e38b35992ce9.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Signs Depression Needs Treatment">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/signs-your-depression-needs-professional-treatment" class="block" style="color:#000 !important;">Signs Your Depression Needs Professional Treatment</a></h3>
@@ -581,7 +599,7 @@
                         </div>
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border:1px solid #000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-5d843761216c.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Depression vs Burnout">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-5d843761216c.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Depression vs Burnout">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/depression-vs-burnout" class="block" style="color:#000 !important;">Depression vs Burnout: How to Tell the Difference</a></h3>

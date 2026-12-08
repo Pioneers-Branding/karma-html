@@ -738,7 +738,7 @@
     <section class="py-16 bg-white border-t border-gray-200">
         <div class="container mx-auto px-4 max-w-4xl">
             <div class="flex flex-col md:flex-row gap-8 items-center bg-gray-50 p-6 md:p-8 rounded-2xl border border-gray-200">
-                <img src="/assets/images/dr-keerthy-sunder.webp" alt="Dr. Keerthy Sunder, MD - Karma TMS Medical Director" class="w-36 h-36 md:w-44 md:h-44 rounded-2xl object-cover shadow-md flex-shrink-0" loading="lazy">
+                <img width="800" height="708" src="/assets/images/dr-keerthy-sunder.webp" alt="Dr. Keerthy Sunder, MD - Karma TMS Medical Director" class="w-36 h-36 md:w-44 md:h-44 rounded-2xl object-cover shadow-md flex-shrink-0" loading="lazy">
                 <div>
                     <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Physician-Led Neuromodulation</span>
                     <h3 class="text-2xl font-bold text-gray-900 mt-1 mb-2">Dr. Keerthy Sunder, MD</h3>

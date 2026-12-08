@@ -90,7 +90,7 @@
 
             <!-- Research Image -->
             <div class="overflow-hidden shadow-xl mb-12" style="border-radius: 1.25rem;">
-                <img src="assets/gallery/research/karma-tms-research.webp"
+                <img width="2400" height="1556" src="assets/gallery/research/karma-tms-research.webp"
                     alt="Karma TMS Research — Clinical team and TMS therapy in action"
                     style="width: 100%; height: auto; display: block;">
             </div>

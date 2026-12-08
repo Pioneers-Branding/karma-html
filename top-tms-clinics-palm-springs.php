@@ -49,7 +49,20 @@
             "logo": "https://www.karmatms.com/images/logo.png"
           },
           "mainEntityOfPage": "https://www.karmatms.com/top-tms-clinics-palm-springs",
-          "keywords": ["TMS therapy", "Palm Springs", "Coachella Valley", "depression treatment", "brain stimulation"]
+          "keywords": [
+            "TMS therapy",
+            "Palm Springs",
+            "Coachella Valley",
+            "depression treatment",
+            "brain stimulation"
+          ],
+          "reviewedBy": {
+            "@type": "Person",
+            "name": "Dr. Keerthy Sunder",
+            "honorificSuffix": "MD",
+            "jobTitle": "Double Board-Certified Psychiatrist",
+            "url": "https://www.karmatms.com/about"
+          }
         },
         {
           "@type": "LocalBusiness",
@@ -85,18 +98,39 @@
           "openingHoursSpecification": [
             {
               "@type": "OpeningHoursSpecification",
-              "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+              ],
               "opens": "09:00",
               "closes": "17:00"
             }
           ],
           "medicalSpecialty": "Psychiatry",
           "availableService": [
-            {"@type": "MedicalProcedure", "name": "TMS Therapy"},
-            {"@type": "MedicalProcedure", "name": "Transcranial Magnetic Stimulation"},
-            {"@type": "MedicalProcedure", "name": "Brain Mapping (qEEG)"},
-            {"@type": "MedicalProcedure", "name": "Medication Management"},
-            {"@type": "MedicalProcedure", "name": "prTMS"}
+            {
+              "@type": "MedicalProcedure",
+              "name": "TMS Therapy"
+            },
+            {
+              "@type": "MedicalProcedure",
+              "name": "Transcranial Magnetic Stimulation"
+            },
+            {
+              "@type": "MedicalProcedure",
+              "name": "Brain Mapping (qEEG)"
+            },
+            {
+              "@type": "MedicalProcedure",
+              "name": "Medication Management"
+            },
+            {
+              "@type": "MedicalProcedure",
+              "name": "prTMS"
+            }
           ],
           "hasMap": "https://maps.app.goo.gl/karmatms",
           "sameAs": [
@@ -170,7 +204,7 @@
 
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Top 5 TMS Therapy Clinics in Palm Springs, CA", "description": "Comparing the best TMS providers in Palm Springs. We review the top 5 clinics to help you find the right treatment for depression.", "inLanguage": "en-US", "datePublished": "2026-01-24", "dateModified": "2026-01-24", "mainEntityOfPage": "https://www.karmatms.com/top-tms-clinics-palm-springs", "image": "https://www.karmatms.com//assets/images/img-95afa2479a54.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Top 5 TMS Therapy Clinics in Palm Springs, CA", "description": "Comparing the best TMS providers in Palm Springs. We review the top 5 clinics to help you find the right treatment for depression.", "inLanguage": "en-US", "datePublished": "2026-01-24", "dateModified": "2026-01-24", "mainEntityOfPage": "https://www.karmatms.com/top-tms-clinics-palm-springs", "image": "https://www.karmatms.com//assets/images/img-95afa2479a54.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -386,6 +420,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     Top 5 TMS Therapy Clinics in Palm Springs, CA
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Mar 16, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     A comprehensive guide to the best TMS providers in the Coachella Valley for treating depression and mood disorders.
                 </p>
@@ -424,7 +459,7 @@
             <article class="lg:col-span-3 prose prose-lg max-w-none text-gray-700">
                 <!-- Introduction -->
                 <div class="mb-12" id="intro">
-                    <img src="/assets/images/img-95afa2479a54.png" 
+                    <img width="1200" height="628" src="/assets/images/img-95afa2479a54.png" 
                          alt="Top TMS Clinics in Palm Springs"
                          class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
@@ -729,6 +764,15 @@
                     </div>
                 </div>
 
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Brain Stimulation Therapies</a></li>
+                        <li><a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" rel="noopener" target="_blank" class="text-primary hover:underline">Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)</a></li>
+                    </ul>
+                </section>
+
                 <!-- Related Posts -->
                  <section class="mb-12">
                     <h2 class="text-3xl font-bold text-primary mb-8">Related Articles</h2>
@@ -737,7 +781,7 @@
                         <!-- Post 1: Four A's -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-bee8ae415c8f.png" alt="The Four A's of Stress Management" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-bee8ae415c8f.png" alt="The Four A's of Stress Management" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -753,7 +797,7 @@
                         <!-- Post 2: Social Media -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-ad8e84594761.png" alt="Social Media and Mental Wellbeing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-ad8e84594761.png" alt="Social Media and Mental Wellbeing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -769,7 +813,7 @@
                         <!-- Post 3: Multiple Sessions -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-295dc00c0c2f.png" alt="Why TMS Requires Multiple Sessions" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-295dc00c0c2f.png" alt="Why TMS Requires Multiple Sessions" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

@@ -20,8 +20,8 @@
     <meta property="og:url" content="https://www.karmatms.com/does-medicaid-cover-tms-therapy">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/does-medicaid-cover-tms-therapy#webpage", "url": "https://www.karmatms.com/does-medicaid-cover-tms-therapy", "name": "Does Medi-Cal or Medicaid Cover TMS Therapy? | Karma TMS", "description": "Does Medi-Cal cover TMS? See how Medi-Cal and Medicaid cover TMS for depression, and how to start with IEHP at Karma TMS in Palm Springs. Call 760-760-5675.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Does Medicaid Cover TMS Therapy? 2026 Guide", "item": "https://www.karmatms.com/does-medicaid-cover-tms-therapy"}]}]}</script>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Does Medi-Cal or Medicaid Cover TMS Therapy? A 2026 Guide", "description": "Navigating mental health coverage can be confusing. Here’s everything you need to know about accessing TMS therapy through Medicaid.", "inLanguage": "en-US", "datePublished": "2026-02-17", "dateModified": "2026-02-17", "mainEntityOfPage": "https://www.karmatms.com/does-medicaid-cover-tms-therapy", "image": "https://www.karmatms.com//assets/images/img-4edeb8afa4c5.png", "author": {"@type": "Organization", "name": "Karma TMS Team"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/does-medicaid-cover-tms-therapy#webpage", "url": "https://www.karmatms.com/does-medicaid-cover-tms-therapy", "name": "Does Medi-Cal or Medicaid Cover TMS Therapy? | Karma TMS", "description": "Does Medi-Cal cover TMS? See how Medi-Cal and Medicaid cover TMS for depression, and how to start with IEHP at Karma TMS in Palm Springs. Call 760-760-5675.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "author": {"@type": "Organization", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "dateModified": "2026-02-17"}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Does Medicaid Cover TMS Therapy? 2026 Guide", "item": "https://www.karmatms.com/does-medicaid-cover-tms-therapy"}]}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Does Medi-Cal or Medicaid Cover TMS Therapy? A 2026 Guide", "description": "Navigating mental health coverage can be confusing. Here’s everything you need to know about accessing TMS therapy through Medicaid.", "inLanguage": "en-US", "datePublished": "2026-02-17", "dateModified": "2026-02-17", "mainEntityOfPage": "https://www.karmatms.com/does-medicaid-cover-tms-therapy", "image": "https://www.karmatms.com//assets/images/img-4edeb8afa4c5.png", "author": {"@type": "Organization", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -289,6 +289,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     Does Medi-Cal or Medicaid Cover TMS Therapy? A 2026 Guide
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written by Karma TMS Team · Medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Feb 17, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Navigating mental health coverage can be confusing. Here’s everything you need to know about accessing TMS therapy through Medicaid.
                 </p>
@@ -330,7 +331,7 @@
             <article class="lg:col-span-3 prose prose-lg max-w-none text-gray-700">
                 <!-- Introduction -->
                 <div class="mb-12" id="intro">
-                    <img src="/assets/images/img-4edeb8afa4c5.png" 
+                    <img width="1200" height="628" src="/assets/images/img-4edeb8afa4c5.png" 
                         alt="Medicaid coverage for TMS Therapy"
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
@@ -496,6 +497,16 @@
                     </p>
                 </section>
 
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Brain Stimulation Therapies</a></li>
+                        <li><a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" rel="noopener" target="_blank" class="text-primary hover:underline">Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)</a></li>
+                        <li><a href="https://medlineplus.gov/healthinsurance.html" rel="noopener" target="_blank" class="text-primary hover:underline">MedlinePlus: Health Insurance</a></li>
+                    </ul>
+                </section>
+
                 <!-- CTA Section -->
                 <div class="bg-gradient-to-br from-[#572670] to-[#7B3FA0] rounded-xl text-white p-8 text-center mb-12 shadow-lg" style="background-color: #572670">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4">
@@ -519,7 +530,7 @@
                         <!-- Post 1: Insurance General -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col border border-gray-900 animate-fade-in-up" style="animation-delay: 0.1s;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" alt="General Insurance Guide" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img width="997" height="514" loading="lazy" src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" alt="General Insurance Guide" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -535,7 +546,7 @@
                         <!-- Post 2: Worth It -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col border border-gray-900 animate-fade-in-up" style="animation-delay: 0.2s;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="images/blog/is-tms-therapy-permanent-banner.png" alt="Is TMS Worth It" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img width="980" height="468" loading="lazy" src="images/blog/is-tms-therapy-permanent-banner.png" alt="Is TMS Worth It" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -551,7 +562,7 @@
                         <!-- Post 3: Disability -->
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col border border-gray-900 animate-fade-in-up" style="animation-delay: 0.3s;">
                              <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-500 overflow-hidden">
-                                <img loading="lazy" src="images/blog/can-you-get-disability-for-depression-intro.png" alt="Disability for Depression" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img width="922" height="484" loading="lazy" src="images/blog/can-you-get-disability-for-depression-intro.png" alt="Disability for Depression" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

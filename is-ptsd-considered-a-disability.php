@@ -71,6 +71,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/is-ptsd-considered-a-disability"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -304,6 +311,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     Is PTSD Considered a Disability? What You Need to Know
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Nov 16, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     How Social Security, the VA, and the ADA recognize PTSD, what evidence strengthens your claim, and how expert psychiatric care supports both recovery and documentation.
                 </p>
@@ -808,7 +816,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #e5e7eb !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="images/blog/does-ptsd-cause-memory-loss-thumb.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Does PTSD cause memory loss" loading="lazy">
+                                <img width="1376" height="768" src="images/blog/does-ptsd-cause-memory-loss-thumb.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Does PTSD cause memory loss" loading="lazy">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -821,7 +829,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #e5e7eb !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="images/blog/is-depression-a-disability-intro.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is depression a disability" loading="lazy">
+                                <img width="978" height="516" src="images/blog/is-depression-a-disability-intro.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is depression a disability" loading="lazy">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -834,7 +842,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #e5e7eb !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img src="images/blog/understanding-ptsd-veterans-photo.webp" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Understanding PTSD in veterans" loading="lazy">
+                                <img width="1600" height="667" src="images/blog/understanding-ptsd-veterans-photo.webp" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Understanding PTSD in veterans" loading="lazy">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

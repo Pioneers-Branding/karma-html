@@ -20,7 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/how-successful-is-tms-treatment">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How Successful is TMS Treatment?", "description": "Discover the success rates of TMS treatment based on clinical research and real patient outcomes. Learn what factors contribute to effective TMS therapy results.", "inLanguage": "en-US", "datePublished": "2025-05-28", "dateModified": "2025-05-28", "mainEntityOfPage": "https://www.karmatms.com/how-successful-is-tms-treatment", "image": "https://www.karmatms.com//assets/images/img-5f2d44271549.png", "author": {"@type": "Person", "name": "KarmatmsAdmin", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How Successful is TMS Treatment?", "description": "Discover the success rates of TMS treatment based on clinical research and real patient outcomes. Learn what factors contribute to effective TMS therapy results.", "inLanguage": "en-US", "datePublished": "2025-05-28", "dateModified": "2025-05-28", "mainEntityOfPage": "https://www.karmatms.com/how-successful-is-tms-treatment", "image": "https://www.karmatms.com//assets/images/img-5f2d44271549.png", "author": {"@type": "Organization", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -260,6 +260,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/blog/how-successful-tms-treatment"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -297,12 +304,13 @@
                     </span>
                     <span class="flex items-center gap-1 bg-white-10 px-3 py-1 rounded-full backdrop-blur-sm">
                         <i data-lucide="user" class="w-4 h-4"></i>
-                        KarmatmsAdmin
+                        Karma TMS Team
                     </span>
                 </div>
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     How Successful is TMS Treatment? Success Rates, Statistics & Real-World Outcomes
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written by Karma TMS Team · Medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated May 28, 2025</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Dive deeper into the clinical outcomes, understanding response vs. remission, and what to expect from your TMS journey.
                 </p>
@@ -351,7 +359,7 @@
                                 <a href="/contact-us" class="btn w-full bg-primary text-white hover:opacity-90 justify-center mb-6">
                                     Book Consultation
                                 </a>
-                                <img src="images/blog/how-successful-sidebar.png" alt="How Successful is TMS?" class="w-full rounded-xl shadow-sm">
+                                <img width="823" height="431" src="images/blog/how-successful-sidebar.png" alt="How Successful is TMS?" class="w-full rounded-xl shadow-sm">
                             </div>
                         </div>
                     </div>
@@ -691,6 +699,16 @@
                     </div>
                 </section>
 
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Brain Stimulation Therapies</a></li>
+                        <li><a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" rel="noopener" target="_blank" class="text-primary hover:underline">Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)</a></li>
+                        <li><a href="https://www.nimh.nih.gov/health/topics/depression" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Depression</a></li>
+                    </ul>
+                </section>
+
                 <!-- CTA Section -->
                 <div class="bg-gradient-to-br from-[#572670] to-[#7B3FA0] rounded-xl text-white p-8 text-center mb-12 shadow-lg" style="background-color: #572670">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4">
@@ -712,7 +730,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <!-- Post 1 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="images/blog/is-tms-therapy-permanent-banner-v3.png"
+                            <img width="816" height="427" loading="lazy" src="images/blog/is-tms-therapy-permanent-banner-v3.png"
                                 alt="Is TMS Therapy Permanent?" class="w-full h-48 object-cover object-left">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -727,7 +745,7 @@
                         
                         <!-- Post 2 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="/assets/images/img-bbfd41cb5565.png"
+                            <img width="1200" height="628" loading="lazy" src="/assets/images/img-bbfd41cb5565.png"
                                 alt="Is TMS Therapy Legitimate?" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -742,7 +760,7 @@
 
                         <!-- Post 3 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="/assets/images/img-295dc00c0c2f.png"
+                            <img width="1200" height="628" loading="lazy" src="/assets/images/img-295dc00c0c2f.png"
                                 alt="Why TMS Requires Multiple Sessions" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">

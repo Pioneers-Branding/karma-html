@@ -187,7 +187,7 @@
                         </div>
                     </div>
                     <div class="relative h-96 rounded-lg overflow-hidden shadow-xl">
-                        <img src="/assets/images/img-2161715beff6.webp"
+                        <img width="459" height="462" src="/assets/images/img-2161715beff6.webp"
                             alt="TMS Treatment Chair" class="w-full h-full object-cover">
                     </div>
                 </div>

@@ -19,7 +19,7 @@
     <meta property="og:url" content="https://www.karmatms.com/how-long-does-tms-take-to-work-for-depression">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How Long Does TMS Therapy Take to Work for Depression?", "description": "Wondering how long TMS therapy takes to work for depression? Get a week-by-week breakdown, learn what to expect, and find out what factors affect your response speed.", "inLanguage": "en-US", "datePublished": "2026-03-03", "dateModified": "2026-03-03", "mainEntityOfPage": "https://www.karmatms.com/how-long-does-tms-take-to-work-for-depression", "image": "https://www.karmatms.com/images/blog/KARMA TMS_Blog 1.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How Long Does TMS Therapy Take to Work for Depression?", "description": "Wondering how long TMS therapy takes to work for depression? Get a week-by-week breakdown, learn what to expect, and find out what factors affect your response speed.", "inLanguage": "en-US", "datePublished": "2026-03-03", "dateModified": "2026-03-03", "mainEntityOfPage": "https://www.karmatms.com/how-long-does-tms-take-to-work-for-depression", "image": "https://www.karmatms.com/images/blog/KARMA TMS_Blog 1.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <!-- Schema.org JSON-LD -->
@@ -37,7 +37,8 @@
         "affiliation": {
           "@type": "Organization",
           "name": "KarmaTMS"
-        }
+        },
+        "url": "https://www.karmatms.com/about"
       },
       "publisher": {
         "@type": "Organization",
@@ -52,6 +53,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/how-long-does-tms-take-to-work-for-depression"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -212,6 +220,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     How Long Does TMS Therapy Take to Work for Depression?
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Mar 3, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     A week-by-week breakdown of what to expect during TMS treatment — and why patience pays off.
                 </p>
@@ -258,7 +267,7 @@
 
                 <!-- Introduction -->
                 <div class="mb-12" id="intro">
-                    <img src="images/blog/KARMA TMS_Blog 1.png"
+                    <img width="1200" height="628" src="images/blog/KARMA TMS_Blog 1.png"
                         alt="How long does TMS therapy take to work for depression"
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
@@ -603,7 +612,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-9c72581f956c.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is TMS Permanent">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-9c72581f956c.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is TMS Permanent">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -616,7 +625,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-a63632252039.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="TMS for Treatment Resistant Depression">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-a63632252039.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="TMS for Treatment Resistant Depression">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -629,7 +638,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-5f2d44271549.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="How Successful Is TMS">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-5f2d44271549.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="How Successful Is TMS">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

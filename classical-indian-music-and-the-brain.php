@@ -240,7 +240,8 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
               "@type": "MedicalOrganization",
               "name": "Karma TMS PC",
               "url": "https://www.karmatms.com/"
-            }
+            },
+            "url": "https://www.karmatms.com/about"
           },
           "publisher": {
             "@type": "MedicalOrganization",
@@ -256,13 +257,35 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
             "name": "Sunder Foundation"
           },
           "about": [
-            { "@type": "Thing", "name": "Neuroscience of Music" },
-            { "@type": "Thing", "name": "Alpha Brain Waves" },
-            { "@type": "Thing", "name": "Classical Indian Music" },
-            { "@type": "MedicalDevice", "name": "EEG Brain Mapping" },
-            { "@type": "MedicalTherapy", "name": "TMS Therapy" }
+            {
+              "@type": "Thing",
+              "name": "Neuroscience of Music"
+            },
+            {
+              "@type": "Thing",
+              "name": "Alpha Brain Waves"
+            },
+            {
+              "@type": "Thing",
+              "name": "Classical Indian Music"
+            },
+            {
+              "@type": "MedicalDevice",
+              "name": "EEG Brain Mapping"
+            },
+            {
+              "@type": "MedicalTherapy",
+              "name": "TMS Therapy"
+            }
           ],
-          "mainEntityOfPage": "https://www.karmatms.com/classical-indian-music-and-the-brain"
+          "mainEntityOfPage": "https://www.karmatms.com/classical-indian-music-and-the-brain",
+          "reviewedBy": {
+            "@type": "Person",
+            "name": "Dr. Keerthy Sunder",
+            "honorificSuffix": "MD",
+            "jobTitle": "Double Board-Certified Psychiatrist",
+            "url": "https://www.karmatms.com/about"
+          }
         },
         {
           "@type": "FAQPage",
@@ -351,6 +374,7 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
                 <h1 class="text-3xl md:text-5xl font-extrabold text-white mb-6 leading-tight">
                     Classical Indian Music and the Brain: Exploring the Neuroscience of Music, Relaxation and Brain Health
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Sep 19, 2026</p>
                 <p class="text-lg md:text-xl text-purple-100 mb-8 max-w-3xl mx-auto leading-relaxed">
                     Karma TMS and the Sunder Foundation explore what happens inside the brain when centuries-old Indian musical traditions meet modern neuroscience.
                 </p>
@@ -413,7 +437,7 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
 
                     <!-- Featured Hero Image Display -->
                     <div class="mb-10 rounded-2xl overflow-hidden shadow-lg border border-gray-100">
-                        <img src="images/blog/classical-indian-music-and-the-brain-hero.jpg" 
+                        <img width="1376" height="768" src="images/blog/classical-indian-music-and-the-brain-hero.jpg" 
                              alt="Classical Indian Music and Neuroscience Brain Mapping - Sitar Tabla EEG waves" 
                              class="w-full h-auto object-cover max-h-[480px]">
                         <div class="bg-gray-900 text-gray-300 text-xs px-4 py-2.5 flex items-center justify-between">
@@ -478,6 +502,11 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
                     <div class="mb-10"></div>
 
                     <!-- Section 3: Live EEG Demonstration -->
+                    <!-- Karma TMS video -->
+                    <div class="relative w-full rounded-xl overflow-hidden shadow-lg mb-10" style="padding-top: 56.25%;">
+                        <iframe src="https://www.youtube-nocookie.com/embed/BZmDMnnvXLE?rel=0" title="What Classical Indian Music Does to Your Brain | Karma TMS" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 1rem;"></iframe>
+                    </div>
+
                     <div id="eeg-demonstration" class="scroll-mt-32">
                         <h2 class="text-2xl font-bold text-gray-900 mb-4">Measuring the Brain During a Live Indian Classical Music Performance</h2>
                         <p>
@@ -826,6 +855,17 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
                             </div>
                         </div>
                     </div>
+
+                    <p class="text-lg text-gray-700 mb-8"><strong>Related reading:</strong> <a href="/cultural-collaboration-event" class="text-primary hover:underline">A Celebration of Cultural Collaboration in Joshua Tree</a></p>
+
+                    <!-- Sources -->
+                    <section class="mb-12" id="sources">
+                        <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                        <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                            <li><a href="https://www.nccih.nih.gov/health/music-and-health-what-you-need-to-know" rel="noopener" target="_blank" class="text-primary hover:underline">National Center for Complementary and Integrative Health (NIH): Music and Health</a></li>
+                            <li><a href="https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Caring for Your Mental Health</a></li>
+                        </ul>
+                    </section>
 
                     <!-- Author Box -->
                     <div class="bg-purple-50 border border-purple-100 rounded-2xl p-6 md:p-8 mt-12 flex flex-col md:flex-row gap-6 md:gap-8 items-start shadow-sm w-full">

@@ -20,7 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Which Is Worse: Bipolar 1 or Bipolar 2? A Psychiatrist Explains", "description": "Which is worse: bipolar 1 or bipolar 2? Compare acute manic emergencies against the chronic burden of bipolar depression, suicide risk, and advanced treatment paths.", "inLanguage": "en-US", "datePublished": "2026-09-12", "dateModified": "2026-09-12", "mainEntityOfPage": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2", "image": "https://www.karmatms.com/images/blog/which-is-worse-bipolar-1-or-bipolar-2-thumb.jpg", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Which Is Worse: Bipolar 1 or Bipolar 2? A Psychiatrist Explains", "description": "Which is worse: bipolar 1 or bipolar 2? Compare acute manic emergencies against the chronic burden of bipolar depression, suicide risk, and advanced treatment paths.", "inLanguage": "en-US", "datePublished": "2026-09-12", "dateModified": "2026-09-12", "mainEntityOfPage": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2", "image": "https://www.karmatms.com/images/blog/which-is-worse-bipolar-1-or-bipolar-2-thumb.jpg", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -268,7 +268,8 @@
               "@type": "MedicalOrganization",
               "name": "Karma TMS PC",
               "url": "https://www.karmatms.com/"
-            }
+            },
+            "url": "https://www.karmatms.com/about"
           },
           "publisher": {
             "@type": "MedicalOrganization",
@@ -293,7 +294,14 @@
               "@type": "MedicalTherapy",
               "name": "Transcranial Magnetic Stimulation"
             }
-          ]
+          ],
+          "reviewedBy": {
+            "@type": "Person",
+            "name": "Dr. Keerthy Sunder",
+            "honorificSuffix": "MD",
+            "jobTitle": "Double Board-Certified Psychiatrist",
+            "url": "https://www.karmatms.com/about"
+          }
         },
         {
           "@type": "FAQPage",
@@ -424,6 +432,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     Which Is Worse: Bipolar 1 or Bipolar 2? A Psychiatrist Explains
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Sep 12, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Comparing acute manic emergencies against the relentless, chronic burden of bipolar depression to evaluate real-world functional impairment.
                 </p>
@@ -472,7 +481,7 @@
             <article class="lg:col-span-3 prose prose-lg max-w-none text-gray-700">
                 <!-- Introduction & Quick Answer Capsule -->
                 <div class="mb-12" id="intro">
-                    <img src="images/blog/which-is-worse-bipolar-1-or-bipolar-2-thumb.jpg" 
+                    <img width="1376" height="768" src="images/blog/which-is-worse-bipolar-1-or-bipolar-2-thumb.jpg" 
                         alt="Patient contemplating the clinical differences between bipolar 1 and bipolar 2 disorder"
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md"
                         loading="eager">
@@ -912,6 +921,15 @@
                     </div>
                 </div>
 
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/bipolar-disorder" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Bipolar Disorder</a></li>
+                        <li><a href="https://medlineplus.gov/bipolardisorder.html" rel="noopener" target="_blank" class="text-primary hover:underline">MedlinePlus: Bipolar Disorder</a></li>
+                    </ul>
+                </section>
+
                 <!-- Related Articles Section -->
                 <section class="mb-12">
                     <h2 class="text-2xl font-bold text-primary mb-6 border-l-4 border-primary pl-4">Related Clinical Articles</h2>
@@ -919,7 +937,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <!-- Post 1: Bipolar TMS Service Page -->
                         <div class="bg-white border border-purple-200 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="/assets/images/img-37e8ac813d37.jpg"
+                            <img width="1600" height="1067" loading="lazy" src="/assets/images/img-37e8ac813d37.jpg"
                                 alt="TMS Therapy for Bipolar Depression" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-base mb-2 text-gray-900 transition-colors">
@@ -934,7 +952,7 @@
                         
                         <!-- Post 2: Disability for Depression -->
                         <div class="bg-white border border-purple-200 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                             <img loading="lazy" src="images/blog/can-you-get-disability-for-depression-intro.png"
+                             <img width="922" height="484" loading="lazy" src="images/blog/can-you-get-disability-for-depression-intro.png"
                                 alt="Can You Get Disability for Depression" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-base mb-2 text-gray-900 transition-colors">
@@ -949,7 +967,7 @@
 
                         <!-- Post 3: Treatment-Resistant Depression -->
                         <div class="bg-white border border-purple-200 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img src="/assets/images/img-48f822a9b4fa.png"
+                            <img width="1200" height="628" src="/assets/images/img-48f822a9b4fa.png"
                                 alt="TMS for Treatment Resistant Depression" class="w-full h-48 object-cover" loading="lazy">
                             <div class="p-6">
                                 <h3 class="font-bold text-base mb-2 text-gray-900 transition-colors">

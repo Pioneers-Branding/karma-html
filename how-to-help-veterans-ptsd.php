@@ -20,7 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/how-to-help-veterans-ptsd">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to Help Veterans with PTSD: Therapy, TMS, and Beyond", "description": "Compassionate guide for helping veterans with PTSD, including therapy options, TMS treatment, local resources, and support strategies for families.", "inLanguage": "en-US", "datePublished": "2025-10-13", "dateModified": "2025-10-13", "mainEntityOfPage": "https://www.karmatms.com/how-to-help-veterans-ptsd", "image": "https://www.karmatms.com//assets/images/img-70937b3cbb7f.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to Help Veterans with PTSD: Therapy, TMS, and Beyond", "description": "Compassionate guide for helping veterans with PTSD, including therapy options, TMS treatment, local resources, and support strategies for families.", "inLanguage": "en-US", "datePublished": "2025-10-13", "dateModified": "2025-10-13", "mainEntityOfPage": "https://www.karmatms.com/how-to-help-veterans-ptsd", "image": "https://www.karmatms.com//assets/images/img-70937b3cbb7f.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -279,6 +279,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/blog/how-to-help-veterans-ptsd"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -322,6 +329,7 @@
                 <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
                     How to Help Veterans with PTSD: Therapy, TMS, and Beyond
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Oct 13, 2025</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     A comprehensive guide to understanding, supporting, and empowering veterans living with Post-Traumatic Stress Disorder.
                 </p>
@@ -367,7 +375,7 @@
             <article class="lg:col-span-3 prose prose-lg max-w-none text-gray-700">
                 <!-- Introduction -->
                 <div class="mb-12" id="intro">
-                    <img src="/assets/images/img-70937b3cbb7f.png" 
+                    <img width="1200" height="628" src="/assets/images/img-70937b3cbb7f.png" 
                         alt="Veteran Support"
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
@@ -621,6 +629,16 @@
                     </div>
                 </section>
 
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.ptsd.va.gov/" rel="noopener" target="_blank" class="text-primary hover:underline">U.S. Department of Veterans Affairs: National Center for PTSD</a></li>
+                        <li><a href="https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Post-Traumatic Stress Disorder</a></li>
+                        <li><a href="https://www.mentalhealth.va.gov/" rel="noopener" target="_blank" class="text-primary hover:underline">U.S. Department of Veterans Affairs: Mental Health</a></li>
+                    </ul>
+                </section>
+
                 <!-- CTA Section -->
                 <div class="bg-gradient-to-br from-[#572670] to-[#7B3FA0] rounded-xl text-white p-8 text-center mb-12 shadow-lg" style="background-color: #572670">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4 text-white" style="color: #ffffff !important;">
@@ -643,7 +661,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <!-- Post 1: Disability for Depression -->
                         <div class="bg-white border border-purple-200 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="/assets/images/img-10ee87c8d2d8.png"
+                            <img width="1200" height="628" loading="lazy" src="/assets/images/img-10ee87c8d2d8.png"
                                 alt="Disability for Depression" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -658,7 +676,7 @@
                         
                         <!-- Post 2: Anxiety -->
                         <div class="bg-white border border-purple-200 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                             <img loading="lazy" src="/assets/images/img-48f822a9b4fa.png"
+                             <img width="1200" height="628" loading="lazy" src="/assets/images/img-48f822a9b4fa.png"
                                 alt="TMS for Anxiety" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -673,7 +691,7 @@
 
                         <!-- Post 3: Understanding PTSD -->
                         <div class="bg-white border border-purple-200 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img src="images/blog/understanding-ptsd-veterans-thumb.webp"
+                            <img width="1200" height="629" src="images/blog/understanding-ptsd-veterans-thumb.webp"
                                 alt="Understanding PTSD" class="w-full h-48 object-cover" loading="lazy">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">

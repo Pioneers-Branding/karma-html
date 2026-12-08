@@ -20,7 +20,7 @@
     <meta property="og:url" content="https://www.karmatms.com/is-tms-therapy-covered-by-insurance">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is TMS Therapy Covered by Insurance? What You Should Know", "description": "Is TMS therapy covered by insurance? Learn eligibility, approval criteria, costs, and coverage details to access effective TMS treatment.", "inLanguage": "en-US", "datePublished": "2026-01-01", "dateModified": "2026-01-01", "mainEntityOfPage": "https://www.karmatms.com/is-tms-therapy-covered-by-insurance", "image": "https://www.karmatms.com/images/blog/insurance-coverage-card.svg", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is TMS Therapy Covered by Insurance? What You Should Know", "description": "Is TMS therapy covered by insurance? Learn eligibility, approval criteria, costs, and coverage details to access effective TMS treatment.", "inLanguage": "en-US", "datePublished": "2026-01-01", "dateModified": "2026-01-01", "mainEntityOfPage": "https://www.karmatms.com/is-tms-therapy-covered-by-insurance", "image": "https://www.karmatms.com/images/blog/insurance-coverage-card.svg", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -248,7 +248,8 @@
         "affiliation": {
           "@type": "Organization",
           "name": "Karma TMS"
-        }
+        },
+        "url": "https://www.karmatms.com/about"
       },
       "publisher": {
         "@type": "Organization",
@@ -263,6 +264,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/is-tms-therapy-covered-by-insurance"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -307,6 +315,7 @@
                 <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
                     Is TMS Therapy Covered by Insurance? A Complete Coverage Guide
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Jan 1, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Is TMS therapy covered by insurance? Learn eligibility, approval criteria, costs, and coverage details to access effective TMS treatment.
                 </p>
@@ -355,7 +364,7 @@
             <article class="lg:col-span-3 prose prose-lg max-w-none text-gray-700">
                 <!-- Introduction -->
                 <div class="mb-12" id="intro">
-                    <img src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" 
+                    <img width="997" height="514" src="images/blog/is-tms-therapy-covered-by-insurance-intro.png" 
                         alt="Is TMS Therapy Covered by Insurance? Claim form on clipboard"
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
@@ -399,6 +408,14 @@
                 </section>
 
                 <!-- Section: Does Insurance Cover for Depression -->
+                <!-- Karma TMS short video -->
+                <figure class="mb-12" style="max-width: 340px; margin-left: auto; margin-right: auto;">
+                    <div class="relative w-full rounded-xl overflow-hidden shadow-lg" style="padding-top: 177.78%;">
+                        <iframe src="https://www.youtube-nocookie.com/embed/Z1PStaClAXA?rel=0" title="Is TMS Therapy Covered by My Insurance? | Karma TMS" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 1rem;"></iframe>
+                    </div>
+                    <figcaption class="text-sm text-gray-600" style="text-align: center; margin-top: 0.75rem;">Karma TMS on which insurance plans cover TMS therapy.</figcaption>
+                </figure>
+
                 <section id="insurance-depression" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Does Insurance Cover TMS Therapy for Depression</h2>
                     <p class="mb-6">
@@ -642,6 +659,19 @@
                     </div>
                 </section>
 
+                <p class="text-lg text-gray-700 mb-8"><strong>Related reading:</strong> <a href="/how-much-does-depression-treatment-cost" class="text-primary hover:underline">How Much Does Depression Treatment Cost? A Complete 2026 Guide</a></p>
+
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Brain Stimulation Therapies</a></li>
+                        <li><a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" rel="noopener" target="_blank" class="text-primary hover:underline">Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)</a></li>
+                        <li><a href="https://medlineplus.gov/healthinsurance.html" rel="noopener" target="_blank" class="text-primary hover:underline">MedlinePlus: Health Insurance</a></li>
+                        <li><a href="https://medlineplus.gov/medicare.html" rel="noopener" target="_blank" class="text-primary hover:underline">MedlinePlus: Medicare</a></li>
+                    </ul>
+                </section>
+
                 <!-- CTA Section -->
                 <div class="bg-gradient-to-br from-[#572670] to-[#7B3FA0] rounded-xl text-white p-8 text-center mb-12 shadow-lg" style="background-color: #572670">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4">
@@ -663,7 +693,7 @@
                     <div class="grid md:grid-cols-3 gap-6">
                         <!-- Post 1 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="images/blog/is-tms-therapy-permanent-banner-v3.png"
+                            <img width="816" height="427" loading="lazy" src="images/blog/is-tms-therapy-permanent-banner-v3.png"
                                 alt="Is TMS Therapy Permanent?" class="w-full h-48 object-cover object-left">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -678,7 +708,7 @@
                         
                         <!-- Post 2 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="/assets/images/img-5f2d44271549.png"
+                            <img width="1200" height="628" loading="lazy" src="/assets/images/img-5f2d44271549.png"
                                 alt="How Successful is TMS Treatment?" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
@@ -693,7 +723,7 @@
 
                         <!-- Post 3 -->
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group">
-                            <img loading="lazy" src="/assets/images/img-295dc00c0c2f.png"
+                            <img width="1200" height="628" loading="lazy" src="/assets/images/img-295dc00c0c2f.png"
                                 alt="Why TMS Requires Multiple Sessions" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">

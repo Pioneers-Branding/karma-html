@@ -96,7 +96,7 @@
 
                 <div class="about-hero-image">
                     <div class="about-hero-img-wrapper">
-                        <img src="/assets/images/hero-tms-session.webp"
+                        <img width="1900" height="1248" src="/assets/images/hero-tms-session.webp"
                             alt="Patient receiving TMS therapy at Karma TMS">
                     </div>
 
@@ -163,7 +163,7 @@
                             </div>
                         </div>
                         <div class="story-image">
-                            <img loading="lazy" src="/assets/images/img-0ab12df02fae.jpg"
+                            <img width="1600" height="1200" loading="lazy" src="/assets/images/img-0ab12df02fae.jpg"
                                 alt="TMS Treatment Technology">
                         </div>
                     </div>
@@ -258,6 +258,21 @@
                             <a href="/brain-mapping" class="btn btn-outline">Brain Mapping Info</a>
                         </div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video: Dr. Sunder on Karma TMS -->
+    <section class="bg-white" style="padding: 4rem 0;">
+        <div class="container">
+            <div class="text-center mb-12">
+                <span class="badge badge-purple mb-4">Watch</span>
+                <h2 class="section-title">Dr. Sunder Explains <span class="text-primary">TMS Therapy</span></h2>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="relative w-full rounded-xl overflow-hidden shadow-lg" style="padding-top: 56.25%;">
+                    <iframe src="https://www.youtube-nocookie.com/embed/xewffol4oOQ?rel=0" title="Sandie Newton Explores Karma TMS in Palm Springs With Dr. Sunder" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 1rem;"></iframe>
                 </div>
             </div>
         </div>

@@ -36,7 +36,8 @@
         "affiliation": {
           "@type": "Organization",
           "name": "Karma TMS"
-        }
+        },
+        "url": "https://www.karmatms.com/about"
       },
       "publisher": {
         "@type": "Organization",
@@ -51,6 +52,13 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.karmatms.com/does-ptsd-cause-memory-loss"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Keerthy Sunder",
+        "honorificSuffix": "MD",
+        "jobTitle": "Double Board-Certified Psychiatrist",
+        "url": "https://www.karmatms.com/about"
       }
     }
     </script>
@@ -258,6 +266,7 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     Does PTSD Cause Memory Loss? What to Know
                 </h1>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Oct 19, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Understand the neurobiological link between trauma and memory impairment, why short-term memory suffers, and how advanced neuromodulation restores cognitive clarity.
                 </p>
@@ -307,7 +316,7 @@
 
                 <!-- Hero Image & Introduction -->
                 <div class="mb-12" id="intro">
-                    <img src="images/blog/does-ptsd-cause-memory-loss-thumb.jpg"
+                    <img width="1376" height="768" src="images/blog/does-ptsd-cause-memory-loss-thumb.jpg"
                         alt="Does PTSD cause memory loss - Compassionate psychiatric consultation discussing trauma-induced memory impairment and TMS therapy at Karma TMS"
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
 
@@ -793,6 +802,18 @@
                     </div>
                 </section>
 
+                <p class="text-lg text-gray-700 mb-8"><strong>Related reading:</strong> <a href="/is-ptsd-considered-a-disability" class="text-primary hover:underline">Is PTSD Considered a Disability? What You Need to Know</a></p>
+
+                <!-- Sources -->
+                <section class="mb-12" id="sources">
+                    <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
+                    <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Post-Traumatic Stress Disorder</a></li>
+                        <li><a href="https://www.ptsd.va.gov/" rel="noopener" target="_blank" class="text-primary hover:underline">U.S. Department of Veterans Affairs: National Center for PTSD</a></li>
+                        <li><a href="https://medlineplus.gov/posttraumaticstressdisorder.html" rel="noopener" target="_blank" class="text-primary hover:underline">MedlinePlus: Post-Traumatic Stress Disorder</a></li>
+                    </ul>
+                </section>
+
                 <!-- Final CTA Section -->
                 <div class="rounded-xl p-8 text-center mb-12 shadow-lg" style="background: linear-gradient(135deg, #572670 0%, #7B3FA0 100%) !important; background-color: #572670 !important;">
                     <h3 class="text-2xl md:text-3xl font-bold mb-4" style="color: #ffffff !important;">
@@ -818,7 +839,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #e5e7eb !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img loading="lazy" src="images/blog/understanding-ptsd-veterans-photo.webp" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Understanding PTSD in Veterans">
+                                <img width="1600" height="667" loading="lazy" src="images/blog/understanding-ptsd-veterans-photo.webp" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Understanding PTSD in Veterans">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -831,7 +852,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #e5e7eb !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img loading="lazy" src="/assets/images/img-70937b3cbb7f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="How to Help Veterans with PTSD">
+                                <img width="1200" height="628" loading="lazy" src="/assets/images/img-70937b3cbb7f.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="How to Help Veterans with PTSD">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
@@ -844,7 +865,7 @@
 
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #e5e7eb !important;">
                             <div class="w-full h-48 bg-gray-200 overflow-hidden">
-                                <img loading="lazy" src="images/blog/tms-anxiety-veterans.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="TMS for Anxiety and PTSD in Veterans">
+                                <img width="986" height="462" loading="lazy" src="images/blog/tms-anxiety-veterans.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="TMS for Anxiety and PTSD in Veterans">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">

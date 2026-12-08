@@ -402,7 +402,7 @@
   <aside class="loc-sidebar reveal">
    <div class="sticky top-24">
     <div class="loc-sidebar-img">
-     <img src="images/How%20Long%20Does%20TMS%20Therapy%20Last.png" alt="TMS Therapy Services near Flamingo Heights, San Bernardino County" loading="lazy">
+     <img width="983" height="789" src="images/How%20Long%20Does%20TMS%20Therapy%20Last.png" alt="TMS Therapy Services near Flamingo Heights, San Bernardino County" loading="lazy">
     </div>
 
     <div class="loc-info-card">
