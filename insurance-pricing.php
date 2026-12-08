@@ -163,6 +163,106 @@
                         </div>
                     </div>
                 </div>
+
+                <!-- TRICARE -->
+                <div
+                    class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-8 bg-gray-100 rounded flex items-center justify-center overflow-hidden">
+                            <img src="/images/insurances/tricare.webp" width="1513" height="756" loading="lazy"
+                                alt="TRICARE" class="w-full h-full object-contain">
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">TRICARE</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-2">
+                            <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5"
+                                style="color: #572670;"></i>
+                            <span class="text-gray-600">Prime and Select, with prior authorization</span>
+                        </div>
+                        <a href="/does-tricare-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- IEHP -->
+                <div
+                    class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-8 bg-gray-100 rounded flex items-center justify-center overflow-hidden">
+                            <img src="/images/insurances/iehp.png" width="128" height="128" loading="lazy"
+                                alt="IEHP" class="w-full h-full object-contain">
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">IEHP</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-2">
+                            <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5"
+                                style="color: #572670;"></i>
+                            <span class="text-gray-600">Medi-Cal members through IEHP</span>
+                        </div>
+                        <a href="/does-iehp-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Blue Shield of California -->
+                <div
+                    class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-8 bg-gray-100 rounded flex items-center justify-center overflow-hidden">
+                            <img src="/images/insurances/blue-california.webp" width="104" height="104" loading="lazy"
+                                alt="Blue Shield of California" class="w-full h-full object-contain">
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Blue Shield of California</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-2">
+                            <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5"
+                                style="color: #572670;"></i>
+                            <span class="text-gray-600">TMS with prior authorization</span>
+                        </div>
+                        <a href="/does-blue-shield-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Health Net -->
+                <div
+                    class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-8 bg-gray-100 rounded flex items-center justify-center overflow-hidden">
+                            <img src="/images/insurances/health-net.png" width="458" height="218" loading="lazy"
+                                alt="Health Net" class="w-full h-full object-contain">
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Health Net</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-2">
+                            <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5"
+                                style="color: #572670;"></i>
+                            <span class="text-gray-600">Including plans managed by MHN</span>
+                        </div>
+                        <a href="/does-health-net-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Desert Oasis Healthcare -->
+                <div
+                    class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-8 bg-gray-100 rounded flex items-center justify-center overflow-hidden">
+                            <img src="/images/insurances/desert-oasis-logo.webp" width="200" height="112" loading="lazy"
+                                alt="Desert Oasis Healthcare" class="w-full h-full object-contain">
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Desert Oasis Healthcare</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-2">
+                            <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5"
+                                style="color: #572670;"></i>
+                            <span class="text-gray-600">Referral from your primary care doctor</span>
+                        </div>
+                        <a href="/does-desert-oasis-healthcare-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -201,7 +301,7 @@
                 </a>
                 <a href="/does-unitedhealthcare-cover-tms-therapy" class="block bg-white rounded-lg border border-gray-100 p-5 hover:shadow-lg transition-all">
                     <h3 class="text-lg font-bold text-gray-900 mb-1">Does UnitedHealthcare / Optum cover TMS?</h3>
-                    <p class="text-gray-600 text-sm">Optum's behavioral health criteria for TMS.</p>
+                    <p class="text-gray-600 text-sm">How Optum reviews TMS. Karma TMS does not currently accept these plans.</p>
                 </a>
                 <a href="/does-iehp-cover-tms-therapy" class="block bg-white rounded-lg border border-gray-100 p-5 hover:shadow-lg transition-all">
                     <h3 class="text-lg font-bold text-gray-900 mb-1">Does IEHP cover TMS?</h3>

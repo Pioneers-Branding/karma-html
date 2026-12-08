@@ -862,7 +862,7 @@
                             Is Treatment Covered for Palm Springs Residents?
                         </h2>
                         <p class="text-purple-200 text-sm md:text-base leading-relaxed mb-6">
-                            Yes. FDA-cleared TMS therapy is in-network and covered by virtually all major insurance plans, including <strong>Medicare, TRICARE (Prime &amp; Select), Anthem Blue Cross, Blue Shield of California, Aetna, Cigna, UnitedHealthcare, Magellan, and Optum</strong>. Our intake team handles the entire pre-authorization process on your behalf at no charge.
+                            Yes. FDA-cleared TMS therapy is in-network and covered by virtually all major insurance plans, including <strong>Medicare, TRICARE (Prime &amp; Select), Anthem Blue Cross, Blue Shield of California, Aetna, Cigna, Health Net and Magellan</strong>. Our intake team handles the entire pre-authorization process on your behalf at no charge.
                         </p>
                         <div class="flex flex-wrap gap-2 text-xs font-semibold text-purple-200">
                             <span class="px-3 py-1.5 bg-white/10 rounded-lg border border-purple-400/20">Medicare Accepted</span>
