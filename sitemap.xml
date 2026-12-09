@@ -107,6 +107,62 @@
     <priority>0.7</priority>
   </url>
 
+  <!-- ===== Insurance Coverage Pages ===== -->
+  <url>
+    <loc>https://www.karmatms.com/medicare-tms-therapy-coverage</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.karmatms.com/iehp-tms-therapy-coverage</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.karmatms.com/tricare-tms-therapy-coverage</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.karmatms.com/blue-shield-tms-therapy-coverage</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.karmatms.com/anthem-blue-cross-tms-coverage</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.karmatms.com/aetna-tms-therapy-coverage</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.karmatms.com/cigna-tms-therapy-coverage</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.karmatms.com/health-net-mhn-tms-coverage</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.karmatms.com/desert-oasis-healthcare-tms</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
   <!-- ===== Condition Pages ===== -->
   <url>
     <loc>https://www.karmatms.com/conditions</loc>

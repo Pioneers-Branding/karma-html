@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -65,96 +65,190 @@
 
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                 <!-- Aetna -->
-                <div
-                    class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100">
-                    <div class="flex items-center gap-4 mb-4">
-                        <!-- Placeholder for logo if needed, or just text title nicely styled -->
-                        <div class="w-16 h-8 bg-gray-100 rounded flex items-center justify-center overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=80&h=40&fit=crop"
-                                alt="Aetna" class="w-full h-full object-cover">
+                <div class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="/images/insurances/aetna.webp" alt="Aetna" class="h-8 w-auto object-contain">
+                            <h3 class="text-xl font-bold text-gray-900">Aetna</h3>
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900">Aetna</h3>
-                    </div>
-                    <div class="space-y-3">
-                        <div class="flex items-start gap-2">
-                            <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5"
-                                style="color: #572670;"></i>
-                            <span class="text-gray-600">Most TMS treatments</span>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <i data-lucide="dollar-sign" class="w-4 h-4" style="color: #572670;"></i>
-                            <span class="text-sm text-gray-600">Typical copay: $20-50</span>
+                        <div class="space-y-3 mb-5">
+                            <div class="flex items-start gap-2">
+                                <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5" style="color: #572670;"></i>
+                                <span class="text-gray-600 text-sm">Most TMS treatments</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i data-lucide="dollar-sign" class="w-4 h-4" style="color: #572670;"></i>
+                                <span class="text-sm text-gray-600">Typical copay: $20-50</span>
+                            </div>
                         </div>
                     </div>
+                    <a href="/aetna-tms-therapy-coverage" class="text-sm font-bold inline-flex items-center gap-1" style="color: #572670; text-decoration: none;">
+                        Coverage guide <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
                 </div>
 
-                <!-- Anthem Blue Cross -->
-                <div
-                    class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100">
-                    <div class="flex items-center gap-4 mb-4">
-                        <div class="w-16 h-8 bg-gray-100 rounded flex items-center justify-center overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1559526324-593bc073d938?w=80&h=40&fit=crop"
-                                alt="Anthem" class="w-full h-full object-cover">
+                <!-- Anthem -->
+                <div class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="/images/insurances/anthem.webp" alt="Anthem" class="h-8 w-auto object-contain">
+                            <h3 class="text-xl font-bold text-gray-900">Anthem</h3>
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900">Anthem</h3>
-                    </div>
-                    <div class="space-y-3">
-                        <div class="flex items-start gap-2">
-                            <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5"
-                                style="color: #572670;"></i>
-                            <span class="text-gray-600">Comprehensive TMS coverage</span>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <i data-lucide="dollar-sign" class="w-4 h-4" style="color: #572670;"></i>
-                            <span class="text-sm text-gray-600">Typical copay: $25-75</span>
+                        <div class="space-y-3 mb-5">
+                            <div class="flex items-start gap-2">
+                                <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5" style="color: #572670;"></i>
+                                <span class="text-gray-600 text-sm">Comprehensive TMS coverage</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i data-lucide="dollar-sign" class="w-4 h-4" style="color: #572670;"></i>
+                                <span class="text-sm text-gray-600">Typical copay: $25-75</span>
+                            </div>
                         </div>
                     </div>
+                    <a href="/anthem-blue-cross-tms-coverage" class="text-sm font-bold inline-flex items-center gap-1" style="color: #572670; text-decoration: none;">
+                        Coverage guide <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
                 </div>
 
                 <!-- Cigna -->
-                <div
-                    class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100">
-                    <div class="flex items-center gap-4 mb-4">
-                        <div class="w-16 h-8 bg-gray-100 rounded flex items-center justify-center overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=80&h=40&fit=crop"
-                                alt="Cigna" class="w-full h-full object-cover">
+                <div class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="/images/insurances/cigna.webp" alt="Cigna" class="h-8 w-auto object-contain">
+                            <h3 class="text-xl font-bold text-gray-900">Cigna</h3>
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900">Cigna</h3>
-                    </div>
-                    <div class="space-y-3">
-                        <div class="flex items-start gap-2">
-                            <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5"
-                                style="color: #572670;"></i>
-                            <span class="text-gray-600">TMS with pre-authorization</span>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <i data-lucide="dollar-sign" class="w-4 h-4" style="color: #572670;"></i>
-                            <span class="text-sm text-gray-600">Typical copay: $30-60</span>
+                        <div class="space-y-3 mb-5">
+                            <div class="flex items-start gap-2">
+                                <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5" style="color: #572670;"></i>
+                                <span class="text-gray-600 text-sm">TMS with pre-authorization</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i data-lucide="dollar-sign" class="w-4 h-4" style="color: #572670;"></i>
+                                <span class="text-sm text-gray-600">Typical copay: $30-60</span>
+                            </div>
                         </div>
                     </div>
+                    <a href="/cigna-tms-therapy-coverage" class="text-sm font-bold inline-flex items-center gap-1" style="color: #572670; text-decoration: none;">
+                        Coverage guide <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
                 </div>
 
                 <!-- Medicare -->
-                <div
-                    class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100">
-                    <div class="flex items-center gap-4 mb-4">
-                        <div class="w-16 h-8 bg-gray-100 rounded flex items-center justify-center overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=80&h=40&fit=crop"
-                                alt="Medicare" class="w-full h-full object-cover">
+                <div class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="/images/insurances/medicare.webp" alt="Medicare" class="h-8 w-auto object-contain">
+                            <h3 class="text-xl font-bold text-gray-900">Medicare</h3>
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900">Medicare</h3>
-                    </div>
-                    <div class="space-y-3">
-                        <div class="flex items-start gap-2">
-                            <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5"
-                                style="color: #572670;"></i>
-                            <span class="text-gray-600">TMS for qualifying conditions</span>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <i data-lucide="dollar-sign" class="w-4 h-4" style="color: #572670;"></i>
-                            <span class="text-sm text-gray-600">Typical copay: 20% coinsurance</span>
+                        <div class="space-y-3 mb-5">
+                            <div class="flex items-start gap-2">
+                                <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5" style="color: #572670;"></i>
+                                <span class="text-gray-600 text-sm">TMS for qualifying conditions</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i data-lucide="dollar-sign" class="w-4 h-4" style="color: #572670;"></i>
+                                <span class="text-sm text-gray-600">Typical copay: 20% coinsurance</span>
+                            </div>
                         </div>
                     </div>
+                    <a href="/medicare-tms-therapy-coverage" class="text-sm font-bold inline-flex items-center gap-1" style="color: #572670; text-decoration: none;">
+                        Coverage guide <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <!-- TRICARE -->
+                <div class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="/images/insurances/tricare.webp" alt="TRICARE" class="h-8 w-auto object-contain">
+                            <h3 class="text-xl font-bold text-gray-900">TRICARE</h3>
+                        </div>
+                        <div class="space-y-3 mb-5">
+                            <div class="flex items-start gap-2">
+                                <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5" style="color: #572670;"></i>
+                                <span class="text-gray-600 text-sm">Prime and Select, with prior authorization</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="/tricare-tms-therapy-coverage" class="text-sm font-bold inline-flex items-center gap-1" style="color: #572670; text-decoration: none;">
+                        Coverage guide <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <!-- IEHP -->
+                <div class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="/images/insurances/iehp.png" alt="IEHP" class="h-8 w-auto object-contain">
+                            <h3 class="text-xl font-bold text-gray-900">IEHP</h3>
+                        </div>
+                        <div class="space-y-3 mb-5">
+                            <div class="flex items-start gap-2">
+                                <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5" style="color: #572670;"></i>
+                                <span class="text-gray-600 text-sm">Medi-Cal members through IEHP</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="/iehp-tms-therapy-coverage" class="text-sm font-bold inline-flex items-center gap-1" style="color: #572670; text-decoration: none;">
+                        Coverage guide <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <!-- Blue Shield of California -->
+                <div class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="/images/insurances/blue-california.webp" alt="Blue Shield of California" class="h-9 w-auto object-contain">
+                            <h3 class="text-xl font-bold text-gray-900">Blue Shield of California</h3>
+                        </div>
+                        <div class="space-y-3 mb-5">
+                            <div class="flex items-start gap-2">
+                                <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5" style="color: #572670;"></i>
+                                <span class="text-gray-600 text-sm">TMS with prior authorization</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="/blue-shield-tms-therapy-coverage" class="text-sm font-bold inline-flex items-center gap-1" style="color: #572670; text-decoration: none;">
+                        Coverage guide <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <!-- Health Net -->
+                <div class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="/images/insurances/health-net.png" alt="Health Net" class="h-8 w-auto object-contain">
+                            <h3 class="text-xl font-bold text-gray-900">Health Net</h3>
+                        </div>
+                        <div class="space-y-3 mb-5">
+                            <div class="flex items-start gap-2">
+                                <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5" style="color: #572670;"></i>
+                                <span class="text-gray-600 text-sm">Including plans managed by MHN</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="/health-net-mhn-tms-coverage" class="text-sm font-bold inline-flex items-center gap-1" style="color: #572670; text-decoration: none;">
+                        Coverage guide <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <!-- Desert Oasis Healthcare -->
+                <div class="bm-benefit-card p-6 hover:shadow-xl transition-all h-full bg-white rounded-lg border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="/images/insurances/desert-oasis-logo.webp" alt="Desert Oasis Healthcare" class="h-8 w-auto object-contain">
+                            <h3 class="text-xl font-bold text-gray-900">Desert Oasis Healthcare</h3>
+                        </div>
+                        <div class="space-y-3 mb-5">
+                            <div class="flex items-start gap-2">
+                                <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0 mt-0.5" style="color: #572670;"></i>
+                                <span class="text-gray-600 text-sm">Referral from your primary care doctor</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="/desert-oasis-healthcare-tms" class="text-sm font-bold inline-flex items-center gap-1" style="color: #572670; text-decoration: none;">
+                        Coverage guide <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
                 </div>
             </div>
         </div>

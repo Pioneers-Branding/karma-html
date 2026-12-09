@@ -104,32 +104,71 @@
                     </div>
                 </div>
 
-                <!-- Resources Dropdown -->
+                <!-- Patient Resources Dropdown -->
                 <div class="dropdown">
                     <button class="nav-btn dropdown-toggle">
-                        Resources <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                        Patient Resources <i data-lucide="chevron-down" class="w-4 h-4"></i>
                     </button>
-                    <div class="dropdown-menu">
-                        <a href="testimonials.php" class="dropdown-item">
-                            <i data-lucide="users" class="w-4 h-4"></i> Testimonials
+                    <div class="dropdown-menu" style="min-width: 17rem; max-height: calc(100vh - 90px); overflow-y: auto; padding: 0.5rem; border-radius: 0.75rem;">
+                        <a href="/insurance-pricing" class="dropdown-item" style="padding: 0.55rem 0.85rem; font-weight: 600; font-size: 0.92rem;">
+                            Insurance &amp; Rates
                         </a>
-                        <a href="research.php" class="dropdown-item">
-                            <i data-lucide="book-open" class="w-4 h-4"></i> Research
+                        <a href="/medicare-tms-therapy-coverage" class="dropdown-item" style="padding: 0.55rem 0.85rem; font-weight: 600; font-size: 0.92rem;">
+                            Medicare Patients
                         </a>
-                        <a href="research-publications.php" class="dropdown-item">
-                            <i data-lucide="microscope" class="w-4 h-4"></i> Research &amp; Publications
+                        <a href="/tricare-tms-therapy-coverage" class="dropdown-item" style="padding: 0.55rem 0.85rem; font-weight: 600; font-size: 0.92rem;">
+                            Tricare &amp; TriWest
                         </a>
-                        <a href="blog.php" class="dropdown-item">
-                            <i data-lucide="file-text" class="w-4 h-4"></i> Blog
+                        <a href="/iehp-tms-therapy-coverage" class="dropdown-item" style="padding: 0.55rem 0.85rem; font-weight: 600; font-size: 0.92rem;">
+                            IEHP &amp; Medi-Cal
                         </a>
-                        <a href="faqs.php" class="dropdown-item">
-                            <i data-lucide="help-circle" class="w-4 h-4"></i> FAQs
+                        <a href="/anthem-blue-cross-tms-coverage" class="dropdown-item" style="padding: 0.55rem 0.85rem; font-weight: 600; font-size: 0.92rem;">
+                            Anthem Blue Cross
                         </a>
-                        <a href="tms-quiz.php" class="dropdown-item">
-                            <i data-lucide="award" class="w-4 h-4"></i> Take Quiz
+                        <a href="/blue-shield-tms-therapy-coverage" class="dropdown-item" style="padding: 0.55rem 0.85rem; font-weight: 600; font-size: 0.92rem;">
+                            Blue Shield of California
                         </a>
-                        <a href="https://sunderfoundation.org/" target="_blank" rel="noopener" class="dropdown-item">
-                            <i data-lucide="heart-handshake" class="w-4 h-4"></i> Foundation
+                        <a href="/aetna-tms-therapy-coverage" class="dropdown-item" style="padding: 0.55rem 0.85rem; font-weight: 600; font-size: 0.92rem;">
+                            Aetna
+                        </a>
+                        <a href="/cigna-tms-therapy-coverage" class="dropdown-item" style="padding: 0.55rem 0.85rem; font-weight: 600; font-size: 0.92rem;">
+                            Cigna &amp; Evernorth
+                        </a>
+                        <a href="/health-net-mhn-tms-coverage" class="dropdown-item" style="padding: 0.55rem 0.85rem; font-weight: 600; font-size: 0.92rem;">
+                            Health Net &amp; MHN
+                        </a>
+                        <a href="/desert-oasis-healthcare-tms" class="dropdown-item" style="padding: 0.55rem 0.85rem; font-weight: 600; font-size: 0.92rem;">
+                            Desert Oasis Healthcare
+                        </a>
+                        <div style="height: 1px; background: #f3f4f6; margin: 0.35rem 0.5rem;"></div>
+                        <a href="/faqs" class="dropdown-item" style="padding: 0.55rem 0.85rem; font-weight: 600; font-size: 0.92rem;">
+                            FAQ
+                        </a>
+                        <a href="/testimonials" class="dropdown-item" style="padding: 0.55rem 0.85rem; font-weight: 600; font-size: 0.92rem;">
+                            Testimonials
+                        </a>
+                        <a href="/research" class="dropdown-item" style="padding: 0.55rem 0.85rem; font-weight: 600; font-size: 0.92rem;">
+                            Research
+                        </a>
+                        <a href="/research-publications" class="dropdown-item" style="padding: 0.55rem 0.85rem; font-weight: 600; font-size: 0.92rem;">
+                            Research &amp; Publications
+                        </a>
+                        <a href="/tms-quiz" class="dropdown-item" style="padding: 0.55rem 0.85rem; font-weight: 600; font-size: 0.92rem;">
+                            Take Quiz
+                        </a>
+                        <a href="/blog" class="dropdown-item" style="padding: 0.55rem 0.85rem; font-weight: 600; font-size: 0.92rem;">
+                            Blogs
+                        </a>
+                        <div style="height: 1px; background: #e5e7eb; margin: 0.45rem 0.5rem;"></div>
+                        <a href="https://sunderfoundation.org/" target="_blank" rel="noopener" class="dropdown-item" style="padding: 0.65rem 0.85rem; flex-direction: column; align-items: flex-start; gap: 0.2rem;">
+                            <span style="display: flex; align-items: center; justify-content: space-between; width: 100%; font-weight: 700; font-size: 0.95rem; color: #1f2937;">
+                                <span style="display: inline-flex; align-items: center; gap: 0.45rem;">
+                                    <i data-lucide="heart" style="width: 15px; height: 15px; color: #f59e0b; fill: #f59e0b;"></i>
+                                    Foundation
+                                </span>
+                                <i data-lucide="external-link" style="width: 14px; height: 14px; color: #9ca3af;"></i>
+                            </span>
+                            <span style="font-size: 0.76rem; color: #6b7280; font-weight: 400;">Research, Arts &amp; Mental Health</span>
                         </a>
                     </div>
                 </div>
@@ -289,33 +328,73 @@
 
         <div class="mobile-divider"></div>
 
-        <!-- RESOURCES -->
+        <!-- PATIENT RESOURCES -->
         <div class="mobile-section">
-            <h3 class="mobile-section-title">RESOURCES</h3>
+            <h3 class="mobile-section-title">PATIENT RESOURCES</h3>
             <div class="mobile-nav-group">
-                <a href="testimonials.php" class="mobile-nav-item">
+                <a href="/insurance-pricing" class="mobile-nav-item">
+                    <i data-lucide="shield" class="w-5 h-5"></i>
+                    <span>Insurance &amp; Rates</span>
+                </a>
+                <a href="/medicare-tms-therapy-coverage" class="mobile-nav-item">
+                    <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    <span>Medicare Patients</span>
+                </a>
+                <a href="/tricare-tms-therapy-coverage" class="mobile-nav-item">
+                    <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    <span>Tricare &amp; TriWest</span>
+                </a>
+                <a href="/iehp-tms-therapy-coverage" class="mobile-nav-item">
+                    <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    <span>IEHP &amp; Medi-Cal</span>
+                </a>
+                <a href="/anthem-blue-cross-tms-coverage" class="mobile-nav-item">
+                    <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    <span>Anthem Blue Cross</span>
+                </a>
+                <a href="/blue-shield-tms-therapy-coverage" class="mobile-nav-item">
+                    <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    <span>Blue Shield of California</span>
+                </a>
+                <a href="/aetna-tms-therapy-coverage" class="mobile-nav-item">
+                    <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    <span>Aetna</span>
+                </a>
+                <a href="/cigna-tms-therapy-coverage" class="mobile-nav-item">
+                    <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    <span>Cigna &amp; Evernorth</span>
+                </a>
+                <a href="/health-net-mhn-tms-coverage" class="mobile-nav-item">
+                    <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    <span>Health Net &amp; MHN</span>
+                </a>
+                <a href="/desert-oasis-healthcare-tms" class="mobile-nav-item">
+                    <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    <span>Desert Oasis Healthcare</span>
+                </a>
+                <a href="/faqs" class="mobile-nav-item">
+                    <i data-lucide="help-circle" class="w-5 h-5"></i>
+                    <span>FAQ</span>
+                </a>
+                <a href="/testimonials" class="mobile-nav-item">
                     <i data-lucide="users" class="w-5 h-5"></i>
                     <span>Testimonials</span>
                 </a>
-                <a href="research.php" class="mobile-nav-item">
+                <a href="/research" class="mobile-nav-item">
                     <i data-lucide="book-open" class="w-5 h-5"></i>
                     <span>Research</span>
                 </a>
-                <a href="research-publications.php" class="mobile-nav-item">
+                <a href="/research-publications" class="mobile-nav-item">
                     <i data-lucide="microscope" class="w-5 h-5"></i>
                     <span>Research &amp; Publications</span>
                 </a>
-                <a href="blog.php" class="mobile-nav-item">
-                    <i data-lucide="file-text" class="w-5 h-5"></i>
-                    <span>Blog</span>
-                </a>
-                <a href="faqs.php" class="mobile-nav-item">
-                    <i data-lucide="help-circle" class="w-5 h-5"></i>
-                    <span>FAQs</span>
-                </a>
-                <a href="tms-quiz.php" class="mobile-nav-item">
+                <a href="/tms-quiz" class="mobile-nav-item">
                     <i data-lucide="award" class="w-5 h-5"></i>
                     <span>Take Quiz</span>
+                </a>
+                <a href="/blog" class="mobile-nav-item">
+                    <i data-lucide="file-text" class="w-5 h-5"></i>
+                    <span>Blogs</span>
                 </a>
                 <a href="https://sunderfoundation.org/" target="_blank" rel="noopener" class="mobile-nav-item">
                     <i data-lucide="heart-handshake" class="w-5 h-5"></i>

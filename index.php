@@ -482,8 +482,8 @@
 
             <div class="grid md:grid-cols-3 gap-6 mb-8">
                 <!-- Medicare -->
-                <div
-                    class="bm-benefit-card p-6 text-center border-2 border-purple-200 hover:border-purple-400 transition-colors">
+                <a href="/medicare-tms-therapy-coverage"
+                    class="bm-benefit-card p-6 text-center border-2 border-purple-200 hover:border-purple-400 transition-colors block" style="text-decoration: none;">
                     <div class="w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-4"
                         style="background-color: #572670;">
                         <i data-lucide="shield-check" class="w-7 h-7 text-white"></i>
@@ -492,12 +492,12 @@
                     <p class="text-gray-700 text-sm mb-3">Medicare Part B covers FDA-cleared TMS therapy for
                         treatment-resistant depression at our Palm Springs clinic.</p>
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold"
-                        style="background-color: #f3e8ff; color: #572670;">Accepted at all 3 locations</span>
-                </div>
+                        style="background-color: #f3e8ff; color: #572670;">View Medicare Coverage →</span>
+                </a>
 
                 <!-- IEHP -->
-                <div class="bm-benefit-card p-6 text-center border-2 border-purple-200 hover:border-purple-400 transition-colors"
-                    style="background: linear-gradient(135deg, #faf5ff, #f3e8ff);">
+                <a href="/iehp-tms-therapy-coverage" class="bm-benefit-card p-6 text-center border-2 border-purple-200 hover:border-purple-400 transition-colors block"
+                    style="background: linear-gradient(135deg, #faf5ff, #f3e8ff); text-decoration: none;">
                     <div class="absolute -top-3 -right-3 w-8 h-8 rounded-full flex items-center justify-center"
                         style="background-color: #a855f7;">
                         <i data-lucide="star" class="w-4 h-4 text-white"></i>
@@ -510,12 +510,12 @@
                     <p class="text-gray-700 text-sm mb-3">IEHP (Inland Empire Health Plan) members in the Coachella
                         Valley can access TMS therapy at our Palm Springs and Twentynine Palms locations.</p>
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold"
-                        style="background-color: #f3e8ff; color: #572670;">IEHP Members Welcome</span>
-                </div>
+                        style="background-color: #f3e8ff; color: #572670;">View IEHP Coverage →</span>
+                </a>
 
                 <!-- Tricare -->
-                <div
-                    class="bm-benefit-card p-6 text-center border-2 border-purple-200 hover:border-purple-400 transition-colors">
+                <a href="/tricare-tms-therapy-coverage"
+                    class="bm-benefit-card p-6 text-center border-2 border-purple-200 hover:border-purple-400 transition-colors block" style="text-decoration: none;">
                     <div class="w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-4"
                         style="background-color: #572670;">
                         <i data-lucide="users" class="w-7 h-7 text-white"></i>
@@ -524,8 +524,8 @@
                     <p class="text-gray-700 text-sm mb-3">Active-duty military and veterans covered by Tricare can
                         receive TMS at our Twentynine Palms location — minutes from the Marine base.</p>
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold"
-                        style="background-color: #f3e8ff; color: #572670;">Veterans & Military</span>
-                </div>
+                        style="background-color: #f3e8ff; color: #572670;">View TRICARE Coverage →</span>
+                </a>
             </div>
 
             <style>
@@ -550,19 +550,19 @@
                 }
             </style>
             <div class="insurance-logos-container mb-12">
-                <img src="images/insurances/anthem.webp" alt="Anthem" class="insurance-logo-item" width="204" height="68" loading="lazy">
-                <img src="images/insurances/blue-california.webp" alt="Blue Shield of California" class="insurance-logo-item" width="104" height="104" loading="lazy" style="height: 55px; max-width: 160px;">
-                <img src="images/insurances/cigna.webp" alt="Cigna" class="insurance-logo-item" width="139" height="78" loading="lazy">
-                <img src="images/insurances/desert-oasis-logo.webp" alt="Desert Oasis Healthcare" class="insurance-logo-item" width="200" height="112" loading="lazy" style="height: 55px; max-width: 160px;">
-                <img src="images/insurances/evernorth.png" alt="Evernorth" class="insurance-logo-item" width="128" height="128" loading="lazy">
-                <img src="images/insurances/health-net.png" alt="Health Net" class="insurance-logo-item" width="458" height="218" loading="lazy">
-                <img src="images/insurances/iehp.png" alt="IEHP" class="insurance-logo-item" width="128" height="128" loading="lazy">
-                <img src="images/insurances/medicare.webp" alt="Medicare" class="insurance-logo-item" width="167" height="96" loading="lazy">
+                <a href="/anthem-blue-cross-tms-coverage" title="Anthem Blue Cross TMS Coverage"><img src="images/insurances/anthem.webp" alt="Anthem" class="insurance-logo-item" width="204" height="68" loading="lazy"></a>
+                <a href="/blue-shield-tms-therapy-coverage" title="Blue Shield of California TMS Coverage"><img src="images/insurances/blue-california.webp" alt="Blue Shield of California" class="insurance-logo-item" width="104" height="104" loading="lazy" style="height: 55px; max-width: 160px;"></a>
+                <a href="/cigna-tms-therapy-coverage" title="Cigna TMS Coverage"><img src="images/insurances/cigna.webp" alt="Cigna" class="insurance-logo-item" width="139" height="78" loading="lazy"></a>
+                <a href="/desert-oasis-healthcare-tms" title="Desert Oasis Healthcare TMS Coverage"><img src="images/insurances/desert-oasis-logo.webp" alt="Desert Oasis Healthcare" class="insurance-logo-item" width="200" height="112" loading="lazy" style="height: 55px; max-width: 160px;"></a>
+                <a href="/cigna-tms-therapy-coverage" title="Evernorth Behavioral Health TMS Coverage"><img src="images/insurances/evernorth.png" alt="Evernorth" class="insurance-logo-item" width="128" height="128" loading="lazy"></a>
+                <a href="/health-net-mhn-tms-coverage" title="Health Net TMS Coverage"><img src="images/insurances/health-net.png" alt="Health Net" class="insurance-logo-item" width="458" height="218" loading="lazy"></a>
+                <a href="/iehp-tms-therapy-coverage" title="IEHP TMS Coverage"><img src="images/insurances/iehp.png" alt="IEHP" class="insurance-logo-item" width="128" height="128" loading="lazy"></a>
+                <a href="/medicare-tms-therapy-coverage" title="Medicare TMS Coverage"><img src="images/insurances/medicare.webp" alt="Medicare" class="insurance-logo-item" width="167" height="96" loading="lazy"></a>
                 <img src="images/insurances/megallan-health-logo.png" alt="Magellan Health" class="insurance-logo-item" width="418" height="142" loading="lazy">
-                <img src="images/insurances/mhn.webp" alt="MHN" class="insurance-logo-item" width="328" height="89" loading="lazy">
-                <img src="images/insurances/tricare.webp" alt="Tricare" class="insurance-logo-item" width="400" height="200" loading="lazy">
-                <img src="images/insurances/triwest.png" alt="TriWest" class="insurance-logo-item" width="400" height="150" loading="lazy">
-                <img src="images/insurances/aetna.webp" alt="Aetna" class="insurance-logo-item" width="127" height="68" loading="lazy" style="height: 75px; max-width: 210px;">
+                <a href="/health-net-mhn-tms-coverage" title="MHN Behavioral Health TMS Coverage"><img src="images/insurances/mhn.webp" alt="MHN" class="insurance-logo-item" width="328" height="89" loading="lazy"></a>
+                <a href="/tricare-tms-therapy-coverage" title="TRICARE TMS Coverage"><img src="images/insurances/tricare.webp" alt="Tricare" class="insurance-logo-item" width="400" height="200" loading="lazy"></a>
+                <a href="/tricare-tms-therapy-coverage" title="TriWest Healthcare Alliance TMS Coverage"><img src="images/insurances/triwest.png" alt="TriWest" class="insurance-logo-item" width="400" height="150" loading="lazy"></a>
+                <a href="/aetna-tms-therapy-coverage" title="Aetna TMS Coverage"><img src="images/insurances/aetna.webp" alt="Aetna" class="insurance-logo-item" width="127" height="68" loading="lazy" style="height: 75px; max-width: 210px;"></a>
             </div>
 
             <div class="text-center">
