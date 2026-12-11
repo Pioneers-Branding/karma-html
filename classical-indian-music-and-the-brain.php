@@ -967,6 +967,7 @@ $pageDescription = "Karma TMS and the Sunder Foundation explore what happens ins
         window.addEventListener('scroll', updateTOCHighlight);
         setTimeout(updateTOCHighlight, 200);
     </script>
+<script src="https://mykohi.com/site-capture.js" data-token="cmwmlsrvh0025ojgq41oy90zb" data-forms="off" async></script><!-- bp-site-capture -->
 </body>
 
 </html>

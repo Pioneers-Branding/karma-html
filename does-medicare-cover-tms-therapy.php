@@ -611,5 +611,6 @@ $schema = [
             }
         }
     </script>
+<script src="https://mykohi.com/site-capture.js" data-token="cmwmlsrvh0025ojgq41oy90zb" data-forms="off" async></script><!-- bp-site-capture -->
 </body>
 </html>
