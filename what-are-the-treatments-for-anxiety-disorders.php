@@ -657,6 +657,6 @@
     </script>
     
     <?php include 'includes/footer.php'; ?>
-<script src="https://mykohi.com/site-capture.js" data-token="cmwmlsrvh0025ojgq41oy90zb" data-forms="off" async></script><!-- bp-site-capture -->
+<script src="https://mykohi.com/site-capture.js" data-token="cmwmlsrvh0025ojgq41oy90zb" data-forms="direct" data-cc="1" async></script><!-- bp-site-capture -->
 </body>
 </html>
