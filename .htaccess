@@ -60,6 +60,14 @@ RewriteRule ^(tms-clinic-near-me|depression-tms-therapy-near-me)(\.php|\.html)?/
 RewriteRule ^is-tms-a-hoax(\.php|\.html)?/?$ /is-tms-therapy-legitimate [R=301,L,NC]
 RewriteRule ^how-safe-is-tms-for-depression-treatment(\.php|\.html)?/?$ /is-tms-therapy-safe [R=301,L,NC]
 
+# Insurance plan pages: public URL /insurance-pricing/<plan>, files in /insurance/<plan>.php.
+# (The folder can't be named insurance-pricing/ because insurance-pricing.php already uses that URL.)
+# Direct requests for /insurance/... go to the public URL; the bare folder goes to the pricing hub.
+RewriteRule ^insurance/?$ /insurance-pricing [R=301,L,NC]
+RewriteCond %{THE_REQUEST} \s/+insurance/([a-z0-9-]+?)(\.php)?/?[\s?] [NC]
+RewriteRule ^ /insurance-pricing/%1 [R=301,L,NE]
+RewriteRule ^insurance-pricing/([a-z0-9-]+)/?$ insurance/$1.php [L,NC]
+
 # 4. Permanently redirect /foo.php to extensionless /foo (301)
 RewriteCond %{REQUEST_METHOD} !POST
 RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s([^.]+)\.php[\s?] [NC]
