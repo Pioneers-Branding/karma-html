@@ -10,7 +10,7 @@
 <script src="https://unpkg.com/lucide@1.86.0/dist/umd/lucide.min.js" defer></script>
 
 <!-- Stylesheets -->
-<link rel="stylesheet" href="style9.css">
+<link rel="stylesheet" href="/style9.css">
 <script src="/main27.js?v=20261208" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-11034311341"></script>

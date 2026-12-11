@@ -80,7 +80,7 @@
                             <img src="/images/insurances/aetna.webp" width="127" height="68" loading="lazy"
                                 alt="Aetna" class="w-full h-full object-contain">
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900">Aetna</h3>
+                        <h3 class="text-xl font-bold text-gray-900"><a href="/insurance-pricing/aetna-tms-therapy" class="hover:underline" style="color: inherit;">Aetna</a></h3>
                     </div>
                     <div class="space-y-3">
                         <div class="flex items-start gap-2">
@@ -92,6 +92,7 @@
                             <i data-lucide="dollar-sign" class="w-4 h-4" style="color: #572670;"></i>
                             <span class="text-sm text-gray-600">Typical copay: $20-50</span>
                         </div>
+                        <div class="flex flex-wrap gap-x-4 gap-y-1"><a href="/insurance-pricing/aetna-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Plan details &rarr;</a> <a href="/does-aetna-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a></div>
                     </div>
                 </div>
 
@@ -103,7 +104,7 @@
                             <img src="/images/insurances/anthem.webp" width="204" height="68" loading="lazy"
                                 alt="Anthem" class="w-full h-full object-contain">
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900">Anthem</h3>
+                        <h3 class="text-xl font-bold text-gray-900"><a href="/insurance-pricing/anthem-blue-cross-tms-therapy" class="hover:underline" style="color: inherit;">Anthem</a></h3>
                     </div>
                     <div class="space-y-3">
                         <div class="flex items-start gap-2">
@@ -115,6 +116,7 @@
                             <i data-lucide="dollar-sign" class="w-4 h-4" style="color: #572670;"></i>
                             <span class="text-sm text-gray-600">Typical copay: $25-75</span>
                         </div>
+                        <div class="flex flex-wrap gap-x-4 gap-y-1"><a href="/insurance-pricing/anthem-blue-cross-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Plan details &rarr;</a> <a href="/does-anthem-blue-cross-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a></div>
                     </div>
                 </div>
 
@@ -126,7 +128,7 @@
                             <img src="/images/insurances/cigna.webp" width="139" height="78" loading="lazy"
                                 alt="Cigna" class="w-full h-full object-contain">
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900">Cigna</h3>
+                        <h3 class="text-xl font-bold text-gray-900"><a href="/insurance-pricing/cigna-tms-therapy" class="hover:underline" style="color: inherit;">Cigna</a></h3>
                     </div>
                     <div class="space-y-3">
                         <div class="flex items-start gap-2">
@@ -138,6 +140,7 @@
                             <i data-lucide="dollar-sign" class="w-4 h-4" style="color: #572670;"></i>
                             <span class="text-sm text-gray-600">Typical copay: $30-60</span>
                         </div>
+                        <div class="flex flex-wrap gap-x-4 gap-y-1"><a href="/insurance-pricing/cigna-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Plan details &rarr;</a> <a href="/does-cigna-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a></div>
                     </div>
                 </div>
 
@@ -149,7 +152,7 @@
                             <img src="/images/insurances/medicare.webp" width="167" height="96" loading="lazy"
                                 alt="Medicare" class="w-full h-full object-contain">
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900">Medicare</h3>
+                        <h3 class="text-xl font-bold text-gray-900"><a href="/insurance-pricing/medicare-tms-therapy" class="hover:underline" style="color: inherit;">Medicare</a></h3>
                     </div>
                     <div class="space-y-3">
                         <div class="flex items-start gap-2">
@@ -161,6 +164,7 @@
                             <i data-lucide="dollar-sign" class="w-4 h-4" style="color: #572670;"></i>
                             <span class="text-sm text-gray-600">Typical copay: 20% coinsurance</span>
                         </div>
+                        <div class="flex flex-wrap gap-x-4 gap-y-1"><a href="/insurance-pricing/medicare-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Plan details &rarr;</a> <a href="/does-medicare-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a></div>
                     </div>
                 </div>
 
@@ -172,7 +176,7 @@
                             <img src="/images/insurances/tricare.webp" width="1513" height="756" loading="lazy"
                                 alt="TRICARE" class="w-full h-full object-contain">
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900">TRICARE</h3>
+                        <h3 class="text-xl font-bold text-gray-900"><a href="/insurance-pricing/tricare-tms-therapy" class="hover:underline" style="color: inherit;">TRICARE</a></h3>
                     </div>
                     <div class="space-y-3">
                         <div class="flex items-start gap-2">
@@ -180,7 +184,7 @@
                                 style="color: #572670;"></i>
                             <span class="text-gray-600">Prime and Select, with prior authorization</span>
                         </div>
-                        <a href="/does-tricare-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a>
+                        <div class="flex flex-wrap gap-x-4 gap-y-1"><a href="/insurance-pricing/tricare-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Plan details &rarr;</a> <a href="/does-tricare-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a></div>
                     </div>
                 </div>
 
@@ -192,7 +196,7 @@
                             <img src="/images/insurances/iehp.png" width="128" height="128" loading="lazy"
                                 alt="IEHP" class="w-full h-full object-contain">
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900">IEHP</h3>
+                        <h3 class="text-xl font-bold text-gray-900"><a href="/insurance-pricing/iehp-tms-therapy" class="hover:underline" style="color: inherit;">IEHP</a></h3>
                     </div>
                     <div class="space-y-3">
                         <div class="flex items-start gap-2">
@@ -200,7 +204,7 @@
                                 style="color: #572670;"></i>
                             <span class="text-gray-600">Medi-Cal members through IEHP</span>
                         </div>
-                        <a href="/does-iehp-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a>
+                        <div class="flex flex-wrap gap-x-4 gap-y-1"><a href="/insurance-pricing/iehp-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Plan details &rarr;</a> <a href="/does-iehp-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a></div>
                     </div>
                 </div>
 
@@ -212,7 +216,7 @@
                             <img src="/images/insurances/blue-california.webp" width="104" height="104" loading="lazy"
                                 alt="Blue Shield of California" class="w-full h-full object-contain">
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900">Blue Shield of California</h3>
+                        <h3 class="text-xl font-bold text-gray-900"><a href="/insurance-pricing/blue-shield-of-california-tms-therapy" class="hover:underline" style="color: inherit;">Blue Shield of California</a></h3>
                     </div>
                     <div class="space-y-3">
                         <div class="flex items-start gap-2">
@@ -220,7 +224,7 @@
                                 style="color: #572670;"></i>
                             <span class="text-gray-600">TMS with prior authorization</span>
                         </div>
-                        <a href="/does-blue-shield-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a>
+                        <div class="flex flex-wrap gap-x-4 gap-y-1"><a href="/insurance-pricing/blue-shield-of-california-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Plan details &rarr;</a> <a href="/does-blue-shield-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a></div>
                     </div>
                 </div>
 
@@ -232,7 +236,7 @@
                             <img src="/images/insurances/health-net.png" width="458" height="218" loading="lazy"
                                 alt="Health Net" class="w-full h-full object-contain">
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900">Health Net</h3>
+                        <h3 class="text-xl font-bold text-gray-900"><a href="/insurance-pricing/health-net-tms-therapy" class="hover:underline" style="color: inherit;">Health Net</a></h3>
                     </div>
                     <div class="space-y-3">
                         <div class="flex items-start gap-2">
@@ -240,7 +244,7 @@
                                 style="color: #572670;"></i>
                             <span class="text-gray-600">Including plans managed by MHN</span>
                         </div>
-                        <a href="/does-health-net-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a>
+                        <div class="flex flex-wrap gap-x-4 gap-y-1"><a href="/insurance-pricing/health-net-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Plan details &rarr;</a> <a href="/does-health-net-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a></div>
                     </div>
                 </div>
 
@@ -252,7 +256,7 @@
                             <img src="/images/insurances/desert-oasis-logo.webp" width="200" height="112" loading="lazy"
                                 alt="Desert Oasis Healthcare" class="w-full h-full object-contain">
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900">Desert Oasis Healthcare</h3>
+                        <h3 class="text-xl font-bold text-gray-900"><a href="/insurance-pricing/desert-oasis-healthcare-tms-therapy" class="hover:underline" style="color: inherit;">Desert Oasis Healthcare</a></h3>
                     </div>
                     <div class="space-y-3">
                         <div class="flex items-start gap-2">
@@ -260,7 +264,7 @@
                                 style="color: #572670;"></i>
                             <span class="text-gray-600">Referral from your primary care doctor</span>
                         </div>
-                        <a href="/does-desert-oasis-healthcare-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a>
+                        <div class="flex flex-wrap gap-x-4 gap-y-1"><a href="/insurance-pricing/desert-oasis-healthcare-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Plan details &rarr;</a> <a href="/does-desert-oasis-healthcare-cover-tms-therapy" class="text-sm font-semibold hover:underline" style="color: #572670;">Coverage guide &rarr;</a></div>
                     </div>
                 </div>
             </div>
@@ -429,6 +433,13 @@
                 <li><a href="/does-tricare-cover-tms-therapy" style="color:#572670;text-decoration:underline">Does TRICARE cover TMS therapy?</a></li>
                 <li><a href="/does-iehp-cover-tms-therapy" style="color:#572670;text-decoration:underline">Does IEHP cover TMS therapy?</a></li>
                 <li><a href="/does-medicaid-cover-tms-therapy" style="color:#572670;text-decoration:underline">Does Medicaid (Medi-Cal) cover TMS?</a></li>
+                <li><a href="/does-aetna-cover-tms-therapy" style="color:#572670;text-decoration:underline">Does Aetna cover TMS therapy?</a></li>
+                <li><a href="/does-anthem-blue-cross-cover-tms-therapy" style="color:#572670;text-decoration:underline">Does Anthem Blue Cross cover TMS therapy?</a></li>
+                <li><a href="/does-blue-shield-cover-tms-therapy" style="color:#572670;text-decoration:underline">Does Blue Shield of California cover TMS therapy?</a></li>
+                <li><a href="/does-cigna-cover-tms-therapy" style="color:#572670;text-decoration:underline">Does Cigna / Evernorth cover TMS therapy?</a></li>
+                <li><a href="/does-unitedhealthcare-cover-tms-therapy" style="color:#572670;text-decoration:underline">Does UnitedHealthcare / Optum cover TMS therapy?</a></li>
+                <li><a href="/does-health-net-cover-tms-therapy" style="color:#572670;text-decoration:underline">Does Health Net cover TMS therapy?</a></li>
+                <li><a href="/does-desert-oasis-healthcare-cover-tms-therapy" style="color:#572670;text-decoration:underline">Does Desert Oasis Healthcare cover TMS therapy?</a></li>
                 <li><a href="/is-tms-therapy-covered-by-insurance" style="color:#572670;text-decoration:underline">Is TMS therapy covered by insurance?</a></li>
                 <li><a href="/how-much-does-tms-therapy-cost-in-the-us" style="color:#572670;text-decoration:underline">How much does TMS therapy cost?</a></li>
             </ul>

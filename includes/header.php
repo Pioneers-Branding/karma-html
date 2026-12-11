@@ -130,7 +130,22 @@
                     <button class="nav-btn dropdown-toggle">
                         Resources <i data-lucide="chevron-down" class="w-4 h-4"></i>
                     </button>
-                    <div class="dropdown-menu">
+                    <div class="dropdown-menu dropdown-menu-wide">
+                      <div class="dropdown-col">
+                        <a href="/insurance-pricing" class="dropdown-item dropdown-item-compact dropdown-item-strong dropdown-heading-link">
+                            <i data-lucide="shield-check" class="w-4 h-4"></i> Insurance &amp; Pricing
+                        </a>
+                        <a href="/insurance-pricing/medicare-tms-therapy" class="dropdown-item dropdown-item-compact">Medicare Patients</a>
+                        <a href="/insurance-pricing/tricare-tms-therapy" class="dropdown-item dropdown-item-compact">Tricare &amp; TriWest</a>
+                        <a href="/insurance-pricing/iehp-tms-therapy" class="dropdown-item dropdown-item-compact">IEHP &amp; Medi-Cal</a>
+                        <a href="/insurance-pricing/anthem-blue-cross-tms-therapy" class="dropdown-item dropdown-item-compact">Anthem Blue Cross</a>
+                        <a href="/insurance-pricing/blue-shield-of-california-tms-therapy" class="dropdown-item dropdown-item-compact">Blue Shield of California</a>
+                        <a href="/insurance-pricing/aetna-tms-therapy" class="dropdown-item dropdown-item-compact">Aetna</a>
+                        <a href="/insurance-pricing/cigna-tms-therapy" class="dropdown-item dropdown-item-compact">Cigna &amp; Evernorth</a>
+                        <a href="/insurance-pricing/health-net-tms-therapy" class="dropdown-item dropdown-item-compact">Health Net &amp; MHN</a>
+                        <a href="/insurance-pricing/desert-oasis-healthcare-tms-therapy" class="dropdown-item dropdown-item-compact">Desert Oasis Healthcare</a>
+                      </div>
+                      <div class="dropdown-col">
                         <a href="/testimonials" class="dropdown-item">
                             <i data-lucide="users" class="w-4 h-4"></i> Testimonials
                         </a>
@@ -152,6 +167,7 @@
                         <a href="https://sunderfoundation.org/" target="_blank" rel="noopener" class="dropdown-item">
                             <i data-lucide="heart-handshake" class="w-4 h-4"></i> Foundation
                         </a>
+                      </div>
                     </div>
                 </div>
 
@@ -333,6 +349,28 @@
                     <i data-lucide="compass" class="w-5 h-5"></i>
                     <span>Areas We Serve</span>
                 </a>
+            </div>
+        </div>
+
+        <div class="mobile-divider"></div>
+
+        <!-- INSURANCE -->
+        <div class="mobile-section">
+            <h3 class="mobile-section-title">INSURANCE &amp; PRICING</h3>
+            <div class="mobile-nav-group">
+                <a href="/insurance-pricing" class="mobile-nav-item">
+                    <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    <span>Insurance &amp; Pricing</span>
+                </a>
+                <a href="/insurance-pricing/medicare-tms-therapy" class="mobile-nav-item mobile-nav-sub"><span>Medicare Patients</span></a>
+                <a href="/insurance-pricing/tricare-tms-therapy" class="mobile-nav-item mobile-nav-sub"><span>Tricare &amp; TriWest</span></a>
+                <a href="/insurance-pricing/iehp-tms-therapy" class="mobile-nav-item mobile-nav-sub"><span>IEHP &amp; Medi-Cal</span></a>
+                <a href="/insurance-pricing/anthem-blue-cross-tms-therapy" class="mobile-nav-item mobile-nav-sub"><span>Anthem Blue Cross</span></a>
+                <a href="/insurance-pricing/blue-shield-of-california-tms-therapy" class="mobile-nav-item mobile-nav-sub"><span>Blue Shield of California</span></a>
+                <a href="/insurance-pricing/aetna-tms-therapy" class="mobile-nav-item mobile-nav-sub"><span>Aetna</span></a>
+                <a href="/insurance-pricing/cigna-tms-therapy" class="mobile-nav-item mobile-nav-sub"><span>Cigna &amp; Evernorth</span></a>
+                <a href="/insurance-pricing/health-net-tms-therapy" class="mobile-nav-item mobile-nav-sub"><span>Health Net &amp; MHN</span></a>
+                <a href="/insurance-pricing/desert-oasis-healthcare-tms-therapy" class="mobile-nav-item mobile-nav-sub"><span>Desert Oasis Healthcare</span></a>
             </div>
         </div>
 
