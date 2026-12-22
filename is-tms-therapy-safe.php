@@ -20,6 +20,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/is-tms-therapy-safe#webpage", "url": "https://www.karmatms.com/is-tms-therapy-safe", "name": "Is TMS Therapy Safe? What Patients Should Know | Karma TMS", "description": "Is TMS therapy safe? How this FDA-cleared depression treatment works, its usual side effects, who should avoid it, and TMS care in Palm Springs.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "dateModified": "2026-02-03"}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Is TMS Therapy Safe? What Patients Should Know", "item": "https://www.karmatms.com/is-tms-therapy-safe"}]}]}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is TMS Therapy Safe? What Patients Should Know Before Starting Treatment", "description": "Is TMS therapy safe? Discover how this FDA-cleared treatment works, its side effects, and why it's a safe option for depression in Palm Springs and Rancho Mirage.", "inLanguage": "en-US", "datePublished": "2026-02-03", "dateModified": "2026-02-03", "mainEntityOfPage": "https://www.karmatms.com/is-tms-therapy-safe", "image": "https://www.karmatms.com//assets/images/img-47a17a2656ac.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://www.karmatms.com/is-tms-therapy-safe#faq", "mainEntity": [{"@type": "Question", "name": "What are the warning signs to report during TMS?", "acceptedAnswer": {"@type": "Answer", "text": "Report a severe or lasting headache, hearing changes, confusion, fainting or a drop in mood on the same day. Call 911 for a seizure. If you have thoughts of suicide, call or text 988 at any time."}}, {"@type": "Question", "name": "Is TMS therapy painful?", "acceptedAnswer": {"@type": "Answer", "text": "Most patients describe the sensation as uncomfortable at first but not painful. Discomfort usually lessens over time."}}, {"@type": "Question", "name": "Can I drive after a TMS session?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. TMS does not impair alertness or coordination, so patients can drive and return to daily activities immediately."}}, {"@type": "Question", "name": "Does TMS cause memory loss?", "acceptedAnswer": {"@type": "Answer", "text": "No. Unlike some other brain stimulation therapies, TMS does not cause memory impairment."}}, {"@type": "Question", "name": "How soon do side effects appear?", "acceptedAnswer": {"@type": "Answer", "text": "If side effects occur, they typically happen during or shortly after a session and are temporary."}}, {"@type": "Question", "name": "Is TMS safe for older adults?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Age alone does not disqualify someone from TMS, and many older adults tolerate it well."}}]}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -320,6 +321,7 @@
             <!-- Article Content -->
             <article class="lg:col-span-3 prose prose-lg max-w-none text-gray-700">
                 <!-- Introduction -->
+<div style="background:#faf5ff;border:1px solid #e9d5ff;border-left:4px solid #572670;border-radius:.75rem;padding:1.5rem;margin-bottom:2rem"><p style="margin:0;color:#374151;line-height:1.75"><strong>Quick answer:</strong> For most people who pass a medical screening, yes. TMS is FDA-cleared, needs no anesthesia, and its usual side effects are scalp discomfort and mild headache. Seizures are very rare. It may not be safe if you have metal or an electronic implant in or near your head. See <a href="/tms-therapy-contraindications" class="text-primary hover:underline">who should avoid TMS</a>.</p></div>
                 <div class="mb-12" id="intro">
                     <img width="1200" height="628" src="/assets/images/img-47a17a2656ac.png" 
                         alt="Is TMS Therapy Safe?"
@@ -556,6 +558,18 @@
                     <div class="space-y-4">
                         
                         <!-- Q1 -->
+                        <div class="accordion-item" data-state="closed">
+                            <button class="accordion-trigger" onclick="toggleBlogFAQ(this)">
+                                <span>What are the warning signs to report during TMS?</span>
+                                <i data-lucide="chevron-down" class="accordion-icon w-5 h-5"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <div class="accordion-inner">
+                                    Report a severe or lasting headache, hearing changes, confusion, fainting or a drop in mood on the same day. Call 911 for a seizure. If you have thoughts of suicide, call or text 988 at any time.
+                                </div>
+                            </div>
+                        </div>
+
                         <div class="accordion-item" data-state="closed">
                             <button class="accordion-trigger" onclick="toggleBlogFAQ(this)">
                                 <span>Is TMS therapy painful?</span>

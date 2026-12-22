@@ -4,14 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Psychiatric Medication Management, Palm Springs | Karma TMS</title>
+    <title>Psychiatric Medication Management in Palm Springs, CA</title>
     <meta name="description"
         content="Expert psychiatric medication management in Palm Springs. Get personalized treatment plans to ensure safe, effective, and balanced mental health care.">
     <meta name="keywords" content="medication management Palm Springs, psychiatric medication management Coachella Valley, psychiatric care, Karma TMS">
 
     <link rel="canonical" href="https://www.karmatms.com/medication-management">
 
-    <meta property="og:title" content="Psychiatric Medication Management, Palm Springs | Karma TMS">
+    <meta property="og:title" content="Psychiatric Medication Management in Palm Springs, CA">
     <meta property="og:description" content="Expert psychiatric medication management in Palm Springs. Get personalized treatment plans to ensure safe, effective, and balanced mental health care.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.karmatms.com/medication-management">
@@ -19,6 +19,7 @@
     <meta property="og:image" content="https://www.karmatms.com/assets/images/og-karma-tms-clinic.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/medication-management#webpage", "url": "https://www.karmatms.com/medication-management", "name": "Psychiatric Medication Management in Palm Springs | Karma TMS", "description": "Expert psychiatric medication management in Palm Springs. Get personalized treatment plans to ensure safe, effective, and balanced mental health care.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Psychiatric Medication Management in Palm Springs", "item": "https://www.karmatms.com/medication-management"}]}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://www.karmatms.com/medication-management#faq", "mainEntity": [{"@type": "Question", "name": "What happens at a medication management visit?", "acceptedAnswer": {"@type": "Answer", "text": "We ask how you have been feeling, what has changed, and whether you have side effects. We review every medicine and supplement you take, then agree with you to keep, adjust, switch or slowly reduce a medication."}}, {"@type": "Question", "name": "Can I stop my medication if I feel better?", "acceptedAnswer": {"@type": "Answer", "text": "Do not stop on your own. Stopping some psychiatric medicines suddenly can cause withdrawal symptoms or bring symptoms back. If you want to come off a medicine, we can plan a gradual, supervised taper."}}, {"@type": "Question", "name": "How long do antidepressants take to work?", "acceptedAnswer": {"@type": "Answer", "text": "Antidepressants often take four to eight weeks to work. Sleep, appetite and concentration may improve before mood does. Call us if you feel worse or have side effects that worry you."}}, {"@type": "Question", "name": "Can I have medication visits by video?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Karma TMS offers secure video appointments for patients in California. Some treatments, such as TMS, still need a clinic visit."}}, {"@type": "Question", "name": "What if I am in crisis?", "acceptedAnswer": {"@type": "Answer", "text": "Call or text 988 at any time to reach the Suicide and Crisis Lifeline. Call 911 if anyone is in immediate danger. Do not wait for an appointment."}}]}</script>
     <?php include 'includes/header-links.php'; ?>
 </head>
 
@@ -54,6 +55,12 @@
     </section>
 
     <!-- Philosophy Section -->
+    <section class="px-4" style="padding-top:3rem">
+        <div class="max-w-4xl mx-auto">
+<div style="background:#faf5ff;border:1px solid #e9d5ff;border-left:4px solid #572670;border-radius:.75rem;padding:1.5rem;margin-bottom:2rem"><p style="margin:0;color:#374151;line-height:1.75"><strong>What is medication management?</strong> It is ongoing care from a psychiatrist who confirms your diagnosis, chooses medication with you, checks for side effects and adjusts the plan over time. At Karma TMS, care is led by Dr. Keerthy Sunder, MD, in Palm Springs, Rancho Mirage and Twentynine Palms, or by <a href="/telepsychiatry" class="text-primary hover:underline">secure video</a> across California. New patients start with a <a href="/psychiatric-evaluation" class="text-primary hover:underline">psychiatric evaluation</a>.</p></div>
+        </div>
+    </section>
+
     <section class="py-16 px-4">
         <div class="max-w-6xl mx-auto">
             <div class="text-center mb-16">
@@ -336,6 +343,19 @@
                     </div>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-16 px-4" id="faq">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 text-gray-900">Medication Management FAQs</h2>
+            <details style="border:1px solid #e5e7eb;border-radius:.5rem;padding:1rem 1.25rem;margin-bottom:.75rem;background:#fff"><summary style="cursor:pointer;font-weight:700;color:#1f2937">What happens at a medication management visit?</summary><p style="margin-top:.75rem;color:#374151;line-height:1.7">We ask how you have been feeling, what has changed, and whether you have side effects. We review every medicine and supplement you take, then agree with you to keep, adjust, switch or slowly reduce a medication.</p></details>
+            <details style="border:1px solid #e5e7eb;border-radius:.5rem;padding:1rem 1.25rem;margin-bottom:.75rem;background:#fff"><summary style="cursor:pointer;font-weight:700;color:#1f2937">Can I stop my medication if I feel better?</summary><p style="margin-top:.75rem;color:#374151;line-height:1.7">Do not stop on your own. Stopping some psychiatric medicines suddenly can cause withdrawal symptoms or bring symptoms back. If you want to come off a medicine, we can plan a gradual, supervised taper.</p></details>
+            <details style="border:1px solid #e5e7eb;border-radius:.5rem;padding:1rem 1.25rem;margin-bottom:.75rem;background:#fff"><summary style="cursor:pointer;font-weight:700;color:#1f2937">How long do antidepressants take to work?</summary><p style="margin-top:.75rem;color:#374151;line-height:1.7">Antidepressants often take four to eight weeks to work. Sleep, appetite and concentration may improve before mood does. Call us if you feel worse or have side effects that worry you.</p></details>
+            <details style="border:1px solid #e5e7eb;border-radius:.5rem;padding:1rem 1.25rem;margin-bottom:.75rem;background:#fff"><summary style="cursor:pointer;font-weight:700;color:#1f2937">Can I have medication visits by video?</summary><p style="margin-top:.75rem;color:#374151;line-height:1.7">Yes. Karma TMS offers secure video appointments for patients in California. Some treatments, such as TMS, still need a clinic visit.</p></details>
+            <details style="border:1px solid #e5e7eb;border-radius:.5rem;padding:1rem 1.25rem;margin-bottom:.75rem;background:#fff"><summary style="cursor:pointer;font-weight:700;color:#1f2937">What if I am in crisis?</summary><p style="margin-top:.75rem;color:#374151;line-height:1.7">Call or text 988 at any time to reach the Suicide and Crisis Lifeline. Call 911 if anyone is in immediate danger. Do not wait for an appointment.</p></details>
+            <p style="margin-top:1.5rem;color:#4b5563;line-height:1.7">Some patients also ask about <a href="/pharmacogenomic-testing" class="text-primary hover:underline">pharmacogenomic testing</a>, which looks at how your genes may affect some medicines. You can read more about psychiatric medicines from the <a href="https://www.nimh.nih.gov/health/topics/mental-health-medications" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health</a>.</p>
         </div>
     </section>
 

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Who Is a Good Candidate for TMS Therapy? | Karma TMS Blog</title>
+    <title>Who Is a Good Candidate for TMS Therapy? | Karma TMS</title>
     <meta name="description"
         content="Wondering if TMS therapy is right for you? Learn the key signs of a good candidate, including treatment-resistant depression and medication side effects.">
     <meta name="keywords"
@@ -21,6 +21,7 @@
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Who Is a Good Candidate for TMS Therapy? Complete Guide", "description": "Learn who is a good candidate for TMS therapy, eligibility criteria, benefits, risks, and how to know if TMS treatment is right for you.", "inLanguage": "en-US", "datePublished": "2026-01-07", "dateModified": "2026-01-07", "mainEntityOfPage": "https://www.karmatms.com/who-is-a-good-candidate-for-tms-therapy", "image": "https://www.karmatms.com//assets/images/img-858747b3a953.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://www.karmatms.com/who-is-a-good-candidate-for-tms-therapy#faq", "mainEntity": [{"@type": "Question", "name": "How do I find out if I qualify for TMS?", "acceptedAnswer": {"@type": "Answer", "text": "Book a psychiatric evaluation. We confirm your diagnosis, review the medicines you have tried and screen for implants and seizure risk. Then our intake team checks what your insurance plan needs before approval."}}, {"@type": "Question", "name": "Do I have to stop taking my medication?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. Many patients continue their medication during TMS. Your psychiatrist will determine the best plan. Some patients are able to reduce or taper off medications after achieving remission with TMS."}}, {"@type": "Question", "name": "I have dental fillings. Am I a candidate?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Standard dental fillings, braces, and retainers are generally safe and do not prevent you from receiving TMS therapy, as they are not ferromagnetic or are far enough from the magnetic coil."}}, {"@type": "Question", "name": "Is TMS safe if I am pregnant?", "acceptedAnswer": {"@type": "Answer", "text": "TMS is often considered a safer alternative to medications during pregnancy because it is non-systemic (doesn't enter the bloodstream). However, you should always consult with your OB-GYN and psychiatrist to weigh the benefits and risks."}}]}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -358,6 +359,7 @@
             <!-- Article Content -->
             <article class="lg:col-span-3 prose prose-lg max-w-none text-gray-700">
                 <!-- Introduction -->
+<div style="background:#faf5ff;border:1px solid #e9d5ff;border-left:4px solid #572670;border-radius:.75rem;padding:1.5rem;margin-bottom:2rem"><p style="margin:0;color:#374151;line-height:1.75"><strong>Quick answer:</strong> You may be a candidate for TMS if you are an adult with depression that has not improved enough with antidepressants, or if you cannot tolerate them. TMS is also cleared for OCD. You may not be a candidate if you have metal or an electronic implant in or near your head, or a history of seizures. A <a href="/psychiatric-evaluation" class="text-primary hover:underline">psychiatric evaluation</a> decides.</p></div>
                 <div class="mb-12" id="intro">
                     <img width="986" height="510" src="images/blog/who-is-a-good-candidate-for-tms-therapy-intro.png" 
                         alt="Who is a good candidate for TMS Therapy?"
@@ -607,6 +609,18 @@
                     <div class="space-y-4">
                         
                         <!-- Q1 -->
+                        <div class="accordion-item" data-state="closed">
+                            <button class="accordion-trigger" onclick="toggleBlogFAQ(this)">
+                                <span>How do I find out if I qualify for TMS?</span>
+                                <i data-lucide="chevron-down" class="accordion-icon w-5 h-5"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <div class="accordion-inner">
+                                    Book a psychiatric evaluation. We confirm your diagnosis, review the medicines you have tried and screen for implants and seizure risk. Then our intake team checks what your insurance plan needs before approval.
+                                </div>
+                            </div>
+                        </div>
+
                         <div class="accordion-item" data-state="closed">
                             <button class="accordion-trigger" onclick="toggleBlogFAQ(this)">
                                 <span>Can I have TMS if I have anxiety?</span>
