@@ -41,5 +41,7 @@
 </script>
 <!-- End Meta Pixel Code -->
 
+<?php if (in_array(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH), ['/', '/index.php'], true)): /* DearDoc chat: home page only, 2 minutes after the page opens, because it slows loading */ ?>
 <!-- DearDoc widget -->
-<script type="text/javascript" src="https://firebasestorage.googleapis.com/v0/b/deardoc-embed-codes.appspot.com/o/Karma%20TMS%20PC%2FKarma%20TMS%20PC%20-%20Keerthy%20Sunder%2Fcode.js?alt=media&token=06ea55d3-277e-4450-b36e-34bdc5dbfe29"></script>
+<script>setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://firebasestorage.googleapis.com/v0/b/deardoc-embed-codes.appspot.com/o/Karma%20TMS%20PC%2FKarma%20TMS%20PC%20-%20Keerthy%20Sunder%2Fcode.js?alt=media&token=06ea55d3-277e-4450-b36e-34bdc5dbfe29';document.head.appendChild(s);},120000);</script>
+<?php endif; ?>
