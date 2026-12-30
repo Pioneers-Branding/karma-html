@@ -220,6 +220,7 @@ $schema = ['@context' => 'https://schema.org', '@graph' => [
   <?php foreach ($faqs as $f): ?>
   <details class="faq-item"><summary><?php echo $f[0]; ?></summary><p><?php echo $f[1]; ?></p></details>
   <?php endforeach; ?>
+  <nav class="loc-near" aria-label="Conditions"><a href="/depression">Depression</a><a href="/tms-for-anxious-depression">Depression with anxiety</a><a href="/postpartum-depression-treatment">Postpartum depression</a><a href="/perimenopause-depression-treatment">Perimenopause depression</a><a href="/ptsd">PTSD</a><a href="/adhd">Adult ADHD testing</a><a href="/conditions">All conditions</a></nav>
   <nav class="loc-near" aria-label="Nearby areas"><?php foreach ($t['near'] as $n): ?><a href="/tms-therapy-<?php echo $n; ?>"><?php echo $towns[$n]['name']; ?></a><?php endforeach; ?><a href="/areas-we-serve">All areas</a></nav>
  </div>
 </section>
