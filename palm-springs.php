@@ -266,7 +266,7 @@
                             </div>
                             <div class="flex items-center gap-2 fade-up">
                                 <i data-lucide="star" class="w-5 h-5 text-purple-600 float-anim"></i>
-                                <span class="font-medium">80%+ Success Rate</span>
+                                <span class="font-medium">FDA-cleared for depression</span>
                             </div>
                             <div class="flex items-center gap-2 fade-up">
                                 <i data-lucide="check-circle" class="w-5 h-5 text-purple-600 float-anim"></i>
@@ -358,8 +358,8 @@
                     </div>
                     <div class="text-center p-6 rounded-xl scale-in" style="background-color: #fff; border: 1px solid #e9d5ff;">
                         <i data-lucide="check-circle" class="w-10 h-10 mx-auto mb-4" style="color: #7e22ce;"></i>
-                        <h3 class="text-lg font-bold mb-2">80%+ See Improvement</h3>
-                        <p class="text-gray-600 text-sm">Most patients experience meaningful symptom reduction within 4-6 weeks of treatment at our Palm Springs clinic.</p>
+                        <h3 class="text-lg font-bold mb-2">Weekday sessions</h3>
+                        <p class="text-gray-600 text-sm">A course is usually 20 to 36 sessions over four to six weeks. Results vary from person to person.</p>
                     </div>
                 </div>
                 <div class="text-center">
@@ -556,10 +556,9 @@
                     <div class="flex gap-4">
                         <i data-lucide="star" class="w-8 h-8 text-purple-600 flex-shrink-0 mt-1"></i>
                         <div>
-                            <h3 class="text-xl font-bold mb-2">Proven Results</h3>
+                            <h3 class="text-xl font-bold mb-2">Checked by a psychiatrist</h3>
                             <p class="text-gray-700">
-                                Over 80% of our patients experience significant improvement in depression symptoms with
-                                TMS therapy.
+                                A psychiatrist checks that TMS is safe for you before you start. Results vary from person to person.
                             </p>
                         </div>
                     </div>

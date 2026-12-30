@@ -920,9 +920,7 @@
                                 style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
                                 <div style="padding-bottom: 1rem; padding-top: 0; text-align: left;">
                                     <p style="color: #6b7280; line-height: 1.75; text-align: left;">
-                                        TMS therapy has an 80%+ success rate for treatment-resistant depression. Many
-                                        patients experience significant improvement or complete remission of symptoms.
-                                        Results are long-lasting with proper maintenance.
+                                        TMS is FDA-cleared for major depression that has not improved enough with medicine. Results vary from person to person. Your psychiatrist will explain what to expect in your case.
                                     </p>
                                 </div>
                             </div>

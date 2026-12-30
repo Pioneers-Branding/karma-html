@@ -725,8 +725,6 @@
                 <div class="ins-badge">Blue Shield of CA</div>
                 <div class="ins-badge">Aetna PPO</div>
                 <div class="ins-badge">Cigna Healthcare</div>
-                <div class="ins-badge">UnitedHealthcare</div>
-                <div class="ins-badge">Optum Behavioral</div>
                 <div class="ins-badge">Magellan Health</div>
                 <div class="ins-badge">VA Community Care</div>
             </div>

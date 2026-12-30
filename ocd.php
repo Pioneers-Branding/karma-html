@@ -83,7 +83,7 @@
           "name": "Is TMS for OCD covered by insurance?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, essentially all major insurance payers cover Deep TMS for OCD, usually requiring that the patient has tried medication and/or therapy (ERP) without sufficient success."
+            "text": "Some insurance plans cover Deep TMS for OCD and others do not. Plans that do usually require that the patient has tried medication and/or therapy (ERP) without sufficient success."
           }
         },
         {
@@ -644,7 +644,7 @@
                     <div class="accordion-content">
                         <div class="accordion-content-inner">
                             <p class="answer-text">
-                                Yes, essentially all major insurance payers cover Deep TMS for OCD, usually requiring that the patient has tried medication and/or therapy (ERP) without sufficient success.
+                                Some insurance plans cover Deep TMS for OCD and others do not. Plans that do usually require that the patient has tried medication and/or therapy (ERP) without sufficient success.
                             </p>
                         </div>
                     </div>

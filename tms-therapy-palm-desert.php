@@ -296,8 +296,8 @@
                 </div>
                 <div class="flex flex-wrap justify-center gap-3 mt-8 text-sm">
                     <span class="flex items-center gap-1 bg-white-10 px-4 py-1.5 rounded-full backdrop-blur-sm"><i data-lucide="check-circle" class="w-4 h-4"></i>FDA-cleared Since 2008</span>
-                    <span class="flex items-center gap-1 bg-white-10 px-4 py-1.5 rounded-full backdrop-blur-sm"><i data-lucide="trending-up" class="w-4 h-4"></i>80%+ Patient Success Rate</span>
-                    <span class="flex items-center gap-1 bg-white-10 px-4 py-1.5 rounded-full backdrop-blur-sm"><i data-lucide="shield-check" class="w-4 h-4"></i>All Major Insurance Accepted</span>
+                    <span class="flex items-center gap-1 bg-white-10 px-4 py-1.5 rounded-full backdrop-blur-sm"><i data-lucide="trending-up" class="w-4 h-4"></i>Weekday sessions</span>
+                    <span class="flex items-center gap-1 bg-white-10 px-4 py-1.5 rounded-full backdrop-blur-sm"><i data-lucide="shield-check" class="w-4 h-4"></i>Medicare, TRICARE, IEHP and many PPO plans</span>
                     <span class="flex items-center gap-1 bg-white-10 px-4 py-1.5 rounded-full backdrop-blur-sm"><i data-lucide="award" class="w-4 h-4"></i>Board-Certified Psychiatrists</span>
                     <span class="flex items-center gap-1 bg-white-10 px-4 py-1.5 rounded-full backdrop-blur-sm"><i data-lucide="calendar-check" class="w-4 h-4"></i>Free Consultation</span>
                 </div>
