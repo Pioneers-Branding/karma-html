@@ -113,20 +113,20 @@
                 <div class="text-center mb-16">
                     <h2 class="text-3xl lg:text-4xl font-bold mb-6">Serving the Community</h2>
                     <p class="text-xl text-gray-700 max-w-3xl mx-auto">
-                        Karma TMS is proud to be a regional leader in mental health, accepting patients from cities, towns, and communities across the Coachella Valley, High Desert, mountain communities, and Inland Empire. Every patient is seen at one of our three clinics.
+                        We see patients from the Coachella Valley, the High Desert, the mountain communities and the Inland Empire. Every patient is seen at one of our three clinics.
                     </p>
                 </div>
 
                 <!-- Near Me Intent Feature Card -->
                 <div class="region-card" style="background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%); border: 2px solid #c084fc; margin-bottom: 2.5rem;">
                     <div>
-                        <span class="city-badge" style="background: #9333ea; color: white;">Fast Proximity Routing</span>
+                        <span class="city-badge" style="background: #9333ea; color: white;">Find your clinic</span>
                         <h2 class="region-title" style="margin-bottom: 0.75rem;">
                             <i data-lucide="navigation" class="w-8 h-8 text-purple-600"></i>
                             <span>Looking for TMS Therapy</span> Near You?
                         </h2>
                         <p class="text-gray-700 max-w-2xl text-base leading-relaxed mb-4">
-                            Use our regional proximity directory to instantly discover which Karma TMS clinical center is closest to your home or office, along with exact mileage, estimated drive times, and accepted insurance plans.
+                            Find the clinic closest to you, with the distance, a typical drive time and the insurance we accept.
                         </p>
                         <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; font-size: 0.9rem;">
                             <a href="/tms-therapy-near-me" style="background: #7e22ce; color: white; padding: 0.6rem 1.25rem; border-radius: 9999px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;">
@@ -190,7 +190,6 @@
                     <p class="text-gray-600 mb-4">Patients from these communities are usually closest to our Palm Springs clinic at 560 S. Paseo Dorotea, Suite 4-B, Palm Springs, CA 92264. Distances are typical drive distances and times to that clinic. Each town page compares all three clinics.</p>
                     <div class="location-grid">
                         <a href="/tms-therapy-desert-hot-springs" class="location-item" style="text-decoration: none; display: block;">Desert Hot Springs<span class="location-dist">~11 mi &middot; 20 min</span></a>
-                        <a href="/tms-therapy-desert-edge" class="location-item" style="text-decoration: none; display: block;">Desert Edge<span class="location-dist">~12 mi &middot; 20 min</span></a>
                         <a href="/tms-therapy-whitewater" class="location-item" style="text-decoration: none; display: block;">Whitewater<span class="location-dist">~18 mi &middot; 25 min</span></a>
                         <a href="/tms-therapy-cabazon" class="location-item" style="text-decoration: none; display: block;">Cabazon<span class="location-dist">~23 mi &middot; 30 min</span></a>
                         <a href="/tms-therapy-sky-valley" class="location-item" style="text-decoration: none; display: block;">Sky Valley<span class="location-dist">~18 mi &middot; 30 min</span></a>
@@ -201,59 +200,30 @@
                         <a href="/tms-therapy-calimesa" class="location-item" style="text-decoration: none; display: block;">Calimesa<span class="location-dist">~40 mi &middot; 50 min</span></a>
                         <a href="/tms-therapy-yucaipa" class="location-item" style="text-decoration: none; display: block;">Yucaipa<span class="location-dist">~45 mi &middot; 55 min</span></a>
                         <a href="/tms-therapy-san-jacinto" class="location-item" style="text-decoration: none; display: block;">San Jacinto<span class="location-dist">~45 mi &middot; 55 min</span></a>
-                        <a href="/tms-therapy-oak-glen" class="location-item" style="text-decoration: none; display: block;">Oak Glen<span class="location-dist">~45 mi &middot; 55 min</span></a>
                         <a href="/tms-therapy-redlands" class="location-item" style="text-decoration: none; display: block;">Redlands<span class="location-dist">~50 mi &middot; 1 hr</span></a>
                         <a href="/tms-therapy-hemet" class="location-item" style="text-decoration: none; display: block;">Hemet<span class="location-dist">~50 mi &middot; 1 hr</span></a>
-                        <a href="/tms-therapy-mentone" class="location-item" style="text-decoration: none; display: block;">Mentone<span class="location-dist">~50 mi &middot; 1 hr</span></a>
                         <a href="/tms-therapy-moreno-valley" class="location-item" style="text-decoration: none; display: block;">Moreno Valley<span class="location-dist">~50 mi &middot; 1 hr</span></a>
-                        <a href="/tms-therapy-east-hemet" class="location-item" style="text-decoration: none; display: block;">East Hemet<span class="location-dist">~50 mi &middot; 1 hr 5 min</span></a>
-                        <a href="/tms-therapy-pine-cove" class="location-item" style="text-decoration: none; display: block;">Pine Cove<span class="location-dist">~50 mi &middot; 1 hr 5 min</span></a>
                         <a href="/tms-therapy-nuevo" class="location-item" style="text-decoration: none; display: block;">Nuevo<span class="location-dist">~50 mi &middot; 1 hr 5 min</span></a>
                         <a href="/tms-therapy-loma-linda" class="location-item" style="text-decoration: none; display: block;">Loma Linda<span class="location-dist">~55 mi &middot; 1 hr 5 min</span></a>
                         <a href="/tms-therapy-highland" class="location-item" style="text-decoration: none; display: block;">Highland<span class="location-dist">~55 mi &middot; 1 hr 5 min</span></a>
-                        <a href="/tms-therapy-valley-vista" class="location-item" style="text-decoration: none; display: block;">Valley Vista<span class="location-dist">~50 mi &middot; 1 hr 5 min</span></a>
-                        <a href="/tms-therapy-homeland" class="location-item" style="text-decoration: none; display: block;">Homeland<span class="location-dist">~55 mi &middot; 1 hr 5 min</span></a>
                         <a href="/tms-therapy-colton" class="location-item" style="text-decoration: none; display: block;">Colton<span class="location-dist">~60 mi &middot; 1 hr 5 min</span></a>
                         <a href="/tms-therapy-winchester" class="location-item" style="text-decoration: none; display: block;">Winchester<span class="location-dist">~55 mi &middot; 1 hr 10 min</span></a>
-                        <a href="/tms-therapy-grand-terrace" class="location-item" style="text-decoration: none; display: block;">Grand Terrace<span class="location-dist">~60 mi &middot; 1 hr 10 min</span></a>
                         <a href="/tms-therapy-march-arb" class="location-item" style="text-decoration: none; display: block;">March ARB<span class="location-dist">~55 mi &middot; 1 hr 10 min</span></a>
                         <a href="/tms-therapy-san-bernardino" class="location-item" style="text-decoration: none; display: block;">San Bernardino<span class="location-dist">~60 mi &middot; 1 hr 10 min</span></a>
                         <a href="/tms-therapy-riverside" class="location-item" style="text-decoration: none; display: block;">Riverside<span class="location-dist">~60 mi &middot; 1 hr 10 min</span></a>
-                        <a href="/tms-therapy-romoland" class="location-item" style="text-decoration: none; display: block;">Romoland<span class="location-dist">~60 mi &middot; 1 hr 15 min</span></a>
-                        <a href="/tms-therapy-forest-falls" class="location-item" style="text-decoration: none; display: block;">Forest Falls<span class="location-dist">~55 mi &middot; 1 hr 15 min</span></a>
                         <a href="/tms-therapy-perris" class="location-item" style="text-decoration: none; display: block;">Perris<span class="location-dist">~60 mi &middot; 1 hr 15 min</span></a>
-                        <a href="/tms-therapy-mead-valley" class="location-item" style="text-decoration: none; display: block;">Mead Valley<span class="location-dist">~60 mi &middot; 1 hr 15 min</span></a>
                         <a href="/tms-therapy-rialto" class="location-item" style="text-decoration: none; display: block;">Rialto<span class="location-dist">~65 mi &middot; 1 hr 15 min</span></a>
-                        <a href="/tms-therapy-angelus-oaks" class="location-item" style="text-decoration: none; display: block;">Angelus Oaks<span class="location-dist">~60 mi &middot; 1 hr 15 min</span></a>
                         <a href="/tms-therapy-french-valley" class="location-item" style="text-decoration: none; display: block;">French Valley<span class="location-dist">~60 mi &middot; 1 hr 15 min</span></a>
                         <a href="/tms-therapy-fontana" class="location-item" style="text-decoration: none; display: block;">Fontana<span class="location-dist">~65 mi &middot; 1 hr 15 min</span></a>
                         <a href="/tms-therapy-menifee" class="location-item" style="text-decoration: none; display: block;">Menifee<span class="location-dist">~60 mi &middot; 1 hr 15 min</span></a>
-                        <a href="/tms-therapy-woodcrest" class="location-item" style="text-decoration: none; display: block;">Woodcrest<span class="location-dist">~60 mi &middot; 1 hr 20 min</span></a>
-                        <a href="/tms-therapy-good-hope" class="location-item" style="text-decoration: none; display: block;">Good Hope<span class="location-dist">~60 mi &middot; 1 hr 20 min</span></a>
-                        <a href="/tms-therapy-sun-city" class="location-item" style="text-decoration: none; display: block;">Sun City<span class="location-dist">~60 mi &middot; 1 hr 20 min</span></a>
-                        <a href="/tms-therapy-quail-valley" class="location-item" style="text-decoration: none; display: block;">Quail Valley<span class="location-dist">~65 mi &middot; 1 hr 25 min</span></a>
                         <a href="/tms-therapy-canyon-lake" class="location-item" style="text-decoration: none; display: block;">Canyon Lake<span class="location-dist">~65 mi &middot; 1 hr 25 min</span></a>
-                        <a href="/tms-therapy-valley-of-enchantment" class="location-item" style="text-decoration: none; display: block;">Valley of Enchantment<span class="location-dist">~75 mi &middot; 1 hr 30 min</span></a>
                         <a href="/tms-therapy-murrieta" class="location-item" style="text-decoration: none; display: block;">Murrieta<span class="location-dist">~70 mi &middot; 1 hr 30 min</span></a>
                         <a href="/tms-therapy-lake-elsinore" class="location-item" style="text-decoration: none; display: block;">Lake Elsinore<span class="location-dist">~70 mi &middot; 1 hr 30 min</span></a>
                         <a href="/tms-therapy-temecula" class="location-item" style="text-decoration: none; display: block;">Temecula<span class="location-dist">~70 mi &middot; 1 hr 30 min</span></a>
-                        <a href="/tms-therapy-seven-oaks" class="location-item" style="text-decoration: none; display: block;">Seven Oaks<span class="location-dist">~70 mi &middot; 1 hr 30 min</span></a>
                         <a href="/tms-therapy-wildomar" class="location-item" style="text-decoration: none; display: block;">Wildomar<span class="location-dist">~70 mi &middot; 1 hr 30 min</span></a>
-                        <a href="/tms-therapy-crestline" class="location-item" style="text-decoration: none; display: block;">Crestline<span class="location-dist">~75 mi &middot; 1 hr 30 min</span></a>
-                        <a href="/tms-therapy-twin-peaks" class="location-item" style="text-decoration: none; display: block;">Twin Peaks<span class="location-dist">~75 mi &middot; 1 hr 30 min</span></a>
-                        <a href="/tms-therapy-rimforest" class="location-item" style="text-decoration: none; display: block;">Rimforest<span class="location-dist">~75 mi &middot; 1 hr 30 min</span></a>
-                        <a href="/tms-therapy-cedarpines-park" class="location-item" style="text-decoration: none; display: block;">Cedarpines Park<span class="location-dist">~75 mi &middot; 1 hr 35 min</span></a>
-                        <a href="/tms-therapy-arrowbear-lake" class="location-item" style="text-decoration: none; display: block;">Arrowbear Lake<span class="location-dist">~70 mi &middot; 1 hr 35 min</span></a>
-                        <a href="/tms-therapy-running-springs" class="location-item" style="text-decoration: none; display: block;">Running Springs<span class="location-dist">~70 mi &middot; 1 hr 35 min</span></a>
-                        <a href="/tms-therapy-diamond-valley" class="location-item" style="text-decoration: none; display: block;">Diamond Valley<span class="location-dist">~60 mi &middot; 1 hr 35 min</span></a>
-                        <a href="/tms-therapy-blue-jay" class="location-item" style="text-decoration: none; display: block;">Blue Jay<span class="location-dist">~80 mi &middot; 1 hr 35 min</span></a>
                         <a href="/tms-therapy-lake-arrowhead" class="location-item" style="text-decoration: none; display: block;">Lake Arrowhead<span class="location-dist">~80 mi &middot; 1 hr 40 min</span></a>
-                        <a href="/tms-therapy-green-valley-lake" class="location-item" style="text-decoration: none; display: block;">Green Valley Lake<span class="location-dist">~75 mi &middot; 1 hr 45 min</span></a>
-                        <a href="/tms-therapy-phelan" class="location-item" style="text-decoration: none; display: block;">Phelan<span class="location-dist">~90 mi &middot; 1 hr 45 min</span></a>
-                        <a href="/tms-therapy-pinon-hills" class="location-item" style="text-decoration: none; display: block;">Pinon Hills<span class="location-dist">~90 mi &middot; 1 hr 50 min</span></a>
                         <a href="/tms-therapy-hesperia" class="location-item" style="text-decoration: none; display: block;">Hesperia<span class="location-dist">~95 mi &middot; 1 hr 50 min</span></a>
                         <a href="/tms-therapy-victorville" class="location-item" style="text-decoration: none; display: block;">Victorville<span class="location-dist">~100 mi &middot; 1 hr 55 min</span></a>
-                        <a href="/tms-therapy-adelanto" class="location-item" style="text-decoration: none; display: block;">Adelanto<span class="location-dist">~100 mi &middot; 2 hr</span></a>
                     </div>
                 </div>
 
@@ -269,33 +239,18 @@
                         <a href="/tms-therapy-cathedral-city" class="location-item" style="text-decoration: none; display: block;">Cathedral City<span class="location-dist">~4 mi &middot; 8 min</span></a>
                         <a href="/tms-therapy-indian-wells" class="location-item" style="text-decoration: none; display: block;">Indian Wells<span class="location-dist">~6 mi &middot; 11 min</span></a>
                         <a href="/tms-therapy-bermuda-dunes" class="location-item" style="text-decoration: none; display: block;">Bermuda Dunes<span class="location-dist">~8 mi &middot; 15 min</span></a>
-                        <a href="/tms-therapy-desert-palms" class="location-item" style="text-decoration: none; display: block;">Desert Palms<span class="location-dist">~8 mi &middot; 15 min</span></a>
                         <a href="/tms-therapy-sun-city-palm-desert" class="location-item" style="text-decoration: none; display: block;">Sun City Palm Desert<span class="location-dist">~8 mi &middot; 15 min</span></a>
                         <a href="/tms-therapy-thousand-palms" class="location-item" style="text-decoration: none; display: block;">Thousand Palms<span class="location-dist">~8 mi &middot; 15 min</span></a>
                         <a href="/tms-therapy-la-quinta" class="location-item" style="text-decoration: none; display: block;">La Quinta<span class="location-dist">~11 mi &middot; 20 min</span></a>
                         <a href="/tms-therapy-indio" class="location-item" style="text-decoration: none; display: block;">Indio<span class="location-dist">~12 mi &middot; 20 min</span></a>
                         <a href="/tms-therapy-coachella" class="location-item" style="text-decoration: none; display: block;">Coachella<span class="location-dist">~16 mi &middot; 25 min</span></a>
                         <a href="/tms-therapy-thermal" class="location-item" style="text-decoration: none; display: block;">Thermal<span class="location-dist">~22 mi &middot; 30 min</span></a>
-                        <a href="/tms-therapy-vista-santa-rosa" class="location-item" style="text-decoration: none; display: block;">Vista Santa Rosa<span class="location-dist">~19 mi &middot; 35 min</span></a>
                         <a href="/tms-therapy-mecca" class="location-item" style="text-decoration: none; display: block;">Mecca<span class="location-dist">~30 mi &middot; 40 min</span></a>
-                        <a href="/tms-therapy-oasis" class="location-item" style="text-decoration: none; display: block;">Oasis<span class="location-dist">~30 mi &middot; 45 min</span></a>
-                        <a href="/tms-therapy-desert-shores" class="location-item" style="text-decoration: none; display: block;">Desert Shores<span class="location-dist">~40 mi &middot; 50 min</span></a>
                         <a href="/tms-therapy-anza" class="location-item" style="text-decoration: none; display: block;">Anza<span class="location-dist">~35 mi &middot; 55 min</span></a>
-                        <a href="/tms-therapy-north-shore" class="location-item" style="text-decoration: none; display: block;">North Shore<span class="location-dist">~40 mi &middot; 55 min</span></a>
-                        <a href="/tms-therapy-mountain-center" class="location-item" style="text-decoration: none; display: block;">Mountain Center<span class="location-dist">~40 mi &middot; 1 hr</span></a>
                         <a href="/tms-therapy-idyllwild" class="location-item" style="text-decoration: none; display: block;">Idyllwild<span class="location-dist">~45 mi &middot; 1 hr 5 min</span></a>
                         <a href="/tms-therapy-salton-city" class="location-item" style="text-decoration: none; display: block;">Salton City<span class="location-dist">~50 mi &middot; 1 hr 5 min</span></a>
-                        <a href="/tms-therapy-aguanga" class="location-item" style="text-decoration: none; display: block;">Aguanga<span class="location-dist">~45 mi &middot; 1 hr 5 min</span></a>
-                        <a href="/tms-therapy-bombay-beach" class="location-item" style="text-decoration: none; display: block;">Bombay Beach<span class="location-dist">~55 mi &middot; 1 hr 20 min</span></a>
                         <a href="/tms-therapy-borrego-springs" class="location-item" style="text-decoration: none; display: block;">Borrego Springs<span class="location-dist">~75 mi &middot; 1 hr 35 min</span></a>
                         <a href="/tms-therapy-warner-springs" class="location-item" style="text-decoration: none; display: block;">Warner Springs<span class="location-dist">~70 mi &middot; 1 hr 40 min</span></a>
-                        <a href="/tms-therapy-niland" class="location-item" style="text-decoration: none; display: block;">Niland<span class="location-dist">~70 mi &middot; 1 hr 40 min</span></a>
-                        <a href="/tms-therapy-calipatria" class="location-item" style="text-decoration: none; display: block;">Calipatria<span class="location-dist">~80 mi &middot; 1 hr 50 min</span></a>
-                        <a href="/tms-therapy-ranchita" class="location-item" style="text-decoration: none; display: block;">Ranchita<span class="location-dist">~80 mi &middot; 1 hr 55 min</span></a>
-                        <a href="/tms-therapy-blythe" class="location-item" style="text-decoration: none; display: block;">Blythe<span class="location-dist">~110 mi &middot; 2 hr 5 min</span></a>
-                        <a href="/tms-therapy-ehrenberg" class="location-item" style="text-decoration: none; display: block;">Ehrenberg<span class="location-dist">~115 mi &middot; 2 hr 10 min</span></a>
-                        <a href="/tms-therapy-palo-verde" class="location-item" style="text-decoration: none; display: block;">Palo Verde<span class="location-dist">~120 mi &middot; 2 hr 20 min</span></a>
-                        <a href="/tms-therapy-quartzsite" class="location-item" style="text-decoration: none; display: block;">Quartzsite<span class="location-dist">~130 mi &middot; 2 hr 25 min</span></a>
                     </div>
                 </div>
 
@@ -310,31 +265,9 @@
                         <a href="/tms-therapy-wonder-valley" class="location-item" style="text-decoration: none; display: block;">Wonder Valley<span class="location-dist">~11 mi &middot; 20 min</span></a>
                         <a href="/tms-therapy-joshua-tree" class="location-item" style="text-decoration: none; display: block;">Joshua Tree<span class="location-dist">~16 mi &middot; 20 min</span></a>
                         <a href="/tms-therapy-yucca-valley" class="location-item" style="text-decoration: none; display: block;">Yucca Valley<span class="location-dist">~21 mi &middot; 30 min</span></a>
-                        <a href="/tms-therapy-yucca-mesa" class="location-item" style="text-decoration: none; display: block;">Yucca Mesa<span class="location-dist">~25 mi &middot; 35 min</span></a>
-                        <a href="/tms-therapy-flamingo-heights" class="location-item" style="text-decoration: none; display: block;">Flamingo Heights<span class="location-dist">~30 mi &middot; 40 min</span></a>
                         <a href="/tms-therapy-landers" class="location-item" style="text-decoration: none; display: block;">Landers<span class="location-dist">~30 mi &middot; 45 min</span></a>
-                        <a href="/tms-therapy-homestead-valley" class="location-item" style="text-decoration: none; display: block;">Homestead Valley<span class="location-dist">~30 mi &middot; 45 min</span></a>
                         <a href="/tms-therapy-pioneertown" class="location-item" style="text-decoration: none; display: block;">Pioneertown<span class="location-dist">~30 mi &middot; 50 min</span></a>
-                        <a href="/tms-therapy-johnson-valley" class="location-item" style="text-decoration: none; display: block;">Johnson Valley<span class="location-dist">~40 mi &middot; 50 min</span></a>
-                        <a href="/tms-therapy-amboy" class="location-item" style="text-decoration: none; display: block;">Amboy<span class="location-dist">~50 mi &middot; 1 hr 10 min</span></a>
-                        <a href="/tms-therapy-lucerne-valley" class="location-item" style="text-decoration: none; display: block;">Lucerne Valley<span class="location-dist">~60 mi &middot; 1 hr 25 min</span></a>
-                        <a href="/tms-therapy-rice" class="location-item" style="text-decoration: none; display: block;">Rice<span class="location-dist">~75 mi &middot; 1 hr 25 min</span></a>
-                        <a href="/tms-therapy-apple-valley" class="location-item" style="text-decoration: none; display: block;">Apple Valley<span class="location-dist">~80 mi &middot; 1 hr 45 min</span></a>
-                        <a href="/tms-therapy-sugarloaf" class="location-item" style="text-decoration: none; display: block;">Sugarloaf<span class="location-dist">~80 mi &middot; 1 hr 50 min</span></a>
                         <a href="/tms-therapy-big-bear-lake" class="location-item" style="text-decoration: none; display: block;">Big Bear Lake<span class="location-dist">~80 mi &middot; 1 hr 55 min</span></a>
-                        <a href="/tms-therapy-ludlow" class="location-item" style="text-decoration: none; display: block;">Ludlow<span class="location-dist">~75 mi &middot; 1 hr 55 min</span></a>
-                        <a href="/tms-therapy-big-bear-city" class="location-item" style="text-decoration: none; display: block;">Big Bear City<span class="location-dist">~80 mi &middot; 1 hr 55 min</span></a>
-                        <a href="/tms-therapy-fawnskin" class="location-item" style="text-decoration: none; display: block;">Fawnskin<span class="location-dist">~85 mi &middot; 1 hr 55 min</span></a>
-                        <a href="/tms-therapy-vidal" class="location-item" style="text-decoration: none; display: block;">Vidal<span class="location-dist">~100 mi &middot; 1 hr 55 min</span></a>
-                        <a href="/tms-therapy-barstow" class="location-item" style="text-decoration: none; display: block;">Barstow<span class="location-dist">~100 mi &middot; 2 hr 10 min</span></a>
-                        <a href="/tms-therapy-grandview" class="location-item" style="text-decoration: none; display: block;">Grandview<span class="location-dist">~100 mi &middot; 2 hr 10 min</span></a>
-                        <a href="/tms-therapy-big-river" class="location-item" style="text-decoration: none; display: block;">Big River<span class="location-dist">~105 mi &middot; 2 hr 15 min</span></a>
-                        <a href="/tms-therapy-parker" class="location-item" style="text-decoration: none; display: block;">Parker<span class="location-dist">~110 mi &middot; 2 hr 15 min</span></a>
-                        <a href="/tms-therapy-lenwood" class="location-item" style="text-decoration: none; display: block;">Lenwood<span class="location-dist">~105 mi &middot; 2 hr 20 min</span></a>
-                        <a href="/tms-therapy-yermo" class="location-item" style="text-decoration: none; display: block;">Yermo<span class="location-dist">~110 mi &middot; 2 hr 25 min</span></a>
-                        <a href="/tms-therapy-daggett" class="location-item" style="text-decoration: none; display: block;">Daggett<span class="location-dist">~110 mi &middot; 2 hr 25 min</span></a>
-                        <a href="/tms-therapy-newberry-springs" class="location-item" style="text-decoration: none; display: block;">Newberry Springs<span class="location-dist">~110 mi &middot; 2 hr 40 min</span></a>
-                        <a href="/tms-therapy-needles" class="location-item" style="text-decoration: none; display: block;">Needles<span class="location-dist">~130 mi &middot; 2 hr 45 min</span></a>
                     </div>
                 </div>
             </div>
@@ -500,7 +433,7 @@
     <!-- Final CTA Section -->
     <section class="py-20 text-white" style="background: linear-gradient(to bottom right, #581c87, #6b21a8, #7e22ce);">
         <div class="container mx-auto px-4 text-center">
-            <h2 class="text-3xl lg:text-4xl font-bold mb-6">Access World-Class Care Near You</h2>
+            <h2 class="text-3xl lg:text-4xl font-bold mb-6">Find care near you</h2>
             <p class="text-xl mb-10 max-w-2xl mx-auto" style="color: rgba(216, 180, 254, 1);">
                 No matter your location in the High Desert or Coachella Valley, Karma TMS is your partner in mental wellness. Take the first step today.
             </p>

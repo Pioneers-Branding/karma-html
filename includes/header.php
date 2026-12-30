@@ -137,7 +137,7 @@
                         </a>
                         <a href="/insurance-pricing/medicare-tms-therapy" class="dropdown-item dropdown-item-compact">Medicare Patients</a>
                         <a href="/insurance-pricing/tricare-tms-therapy" class="dropdown-item dropdown-item-compact">Tricare &amp; TriWest</a>
-                        <a href="/insurance-pricing/iehp-tms-therapy" class="dropdown-item dropdown-item-compact">IEHP &amp; Medi-Cal</a>
+                        <a href="/insurance-pricing/iehp-tms-therapy" class="dropdown-item dropdown-item-compact">IEHP</a>
                         <a href="/insurance-pricing/anthem-blue-cross-tms-therapy" class="dropdown-item dropdown-item-compact">Anthem Blue Cross</a>
                         <a href="/insurance-pricing/blue-shield-of-california-tms-therapy" class="dropdown-item dropdown-item-compact">Blue Shield of California</a>
                         <a href="/insurance-pricing/aetna-tms-therapy" class="dropdown-item dropdown-item-compact">Aetna</a>
@@ -364,7 +364,7 @@
                 </a>
                 <a href="/insurance-pricing/medicare-tms-therapy" class="mobile-nav-item mobile-nav-sub"><span>Medicare Patients</span></a>
                 <a href="/insurance-pricing/tricare-tms-therapy" class="mobile-nav-item mobile-nav-sub"><span>Tricare &amp; TriWest</span></a>
-                <a href="/insurance-pricing/iehp-tms-therapy" class="mobile-nav-item mobile-nav-sub"><span>IEHP &amp; Medi-Cal</span></a>
+                <a href="/insurance-pricing/iehp-tms-therapy" class="mobile-nav-item mobile-nav-sub"><span>IEHP</span></a>
                 <a href="/insurance-pricing/anthem-blue-cross-tms-therapy" class="mobile-nav-item mobile-nav-sub"><span>Anthem Blue Cross</span></a>
                 <a href="/insurance-pricing/blue-shield-of-california-tms-therapy" class="mobile-nav-item mobile-nav-sub"><span>Blue Shield of California</span></a>
                 <a href="/insurance-pricing/aetna-tms-therapy" class="mobile-nav-item mobile-nav-sub"><span>Aetna</span></a>

@@ -53,6 +53,28 @@ RewriteRule ^transforming-lives-the-accessibility-of-tms-therapy-across-the-u-s(
 RewriteRule ^tms-vs-ect-what-are-the-differences(\.php|\.html)?/?$ /tms-vs-ect [R=301,L,NC]
 RewriteRule ^(tag|author|category)/ /blog [R=301,L,NC]
 
+# Merged town pages (30 Dec 2026): towns with no traffic 301 to the nearest page that covers them. Remove a town here to bring its page back.
+RewriteRule ^tms-therapy-(adelanto|amboy|apple-valley|barstow|big-river|daggett|grandview|lenwood|lucerne-valley|ludlow|needles|newberry-springs|phelan|pinon-hills|rice|vidal|yermo)(\.php|\.html)?/?$ /tms-therapy-near-me-high-desert [R=301,L,NC]
+RewriteRule ^tms-therapy-(blythe|calipatria|ehrenberg|niland|palo-verde|parker|quartzsite|ranchita)(\.php|\.html)?/?$ /areas-we-serve [R=301,L,NC]
+RewriteRule ^tms-therapy-(quail-valley|romoland|sun-city)(\.php|\.html)?/?$ /tms-therapy-menifee [R=301,L,NC]
+RewriteRule ^tms-therapy-(mountain-center|pine-cove)(\.php|\.html)?/?$ /tms-therapy-idyllwild [R=301,L,NC]
+RewriteRule ^tms-therapy-(desert-palms)(\.php|\.html)?/?$ /tms-therapy-sun-city-palm-desert [R=301,L,NC]
+RewriteRule ^tms-therapy-(arrowbear-lake|blue-jay|cedarpines-park|crestline|green-valley-lake|rimforest|running-springs|twin-peaks|valley-of-enchantment)(\.php|\.html)?/?$ /tms-therapy-lake-arrowhead [R=301,L,NC]
+RewriteRule ^tms-therapy-(big-bear-city|fawnskin|sugarloaf)(\.php|\.html)?/?$ /tms-therapy-big-bear-lake [R=301,L,NC]
+RewriteRule ^tms-therapy-(diamond-valley|east-hemet|homeland|valley-vista)(\.php|\.html)?/?$ /tms-therapy-hemet [R=301,L,NC]
+RewriteRule ^tms-therapy-(flamingo-heights|homestead-valley|johnson-valley)(\.php|\.html)?/?$ /tms-therapy-landers [R=301,L,NC]
+RewriteRule ^tms-therapy-(yucca-mesa)(\.php|\.html)?/?$ /tms-therapy-yucca-valley [R=301,L,NC]
+RewriteRule ^tms-therapy-(angelus-oaks|forest-falls|oak-glen|seven-oaks)(\.php|\.html)?/?$ /tms-therapy-yucaipa [R=301,L,NC]
+RewriteRule ^tms-therapy-(good-hope|mead-valley)(\.php|\.html)?/?$ /tms-therapy-perris [R=301,L,NC]
+RewriteRule ^tms-therapy-(bombay-beach|north-shore|oasis)(\.php|\.html)?/?$ /tms-therapy-mecca [R=301,L,NC]
+RewriteRule ^tms-therapy-(desert-shores)(\.php|\.html)?/?$ /tms-therapy-salton-city [R=301,L,NC]
+RewriteRule ^tms-therapy-(desert-edge)(\.php|\.html)?/?$ /tms-therapy-desert-hot-springs [R=301,L,NC]
+RewriteRule ^tms-therapy-(vista-santa-rosa)(\.php|\.html)?/?$ /tms-therapy-thermal [R=301,L,NC]
+RewriteRule ^tms-therapy-(aguanga)(\.php|\.html)?/?$ /tms-therapy-temecula [R=301,L,NC]
+RewriteRule ^tms-therapy-(woodcrest)(\.php|\.html)?/?$ /tms-therapy-riverside [R=301,L,NC]
+RewriteRule ^tms-therapy-(grand-terrace)(\.php|\.html)?/?$ /tms-therapy-colton [R=301,L,NC]
+RewriteRule ^tms-therapy-(mentone)(\.php|\.html)?/?$ /tms-therapy-redlands [R=301,L,NC]
+
 # Merged duplicate pages (phase 2, Dec 2026): the weaker page 301s to the page that keeps its content
 RewriteRule ^tms-therapy-for-depression-near-(banning|beaumont|cathedral-city|coachella|desert-hot-springs|indian-wells|indio|joshua-tree|la-quinta|landers|morongo-valley|palm-desert|thousand-palms|yucca-valley)(\.php|\.html)?/?$ /tms-therapy-$1 [R=301,L,NC]
 RewriteRule ^tms-therapy-for-depression-near-(palm-springs|rancho-mirage|twentynine-palms)(\.php|\.html)?/?$ /$1 [R=301,L,NC]
