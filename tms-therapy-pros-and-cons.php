@@ -444,7 +444,7 @@
                             <div class="flex-shrink-0 w-10 h-10 rounded-full bg-green-500 text-white flex items-center justify-center font-bold text-lg shadow-sm">✓</div>
                             <div>
                                 <h3 class="font-bold text-xl text-gray-900 mb-2">Promotes Long-Term Brain Healing</h3>
-                                <p class="text-gray-600">By utilizing magnetic pulses to stimulate brain tissue, TMS promotes <a href="https://en.wikipedia.org/wiki/Neuroplasticity" target="_blank" rel="nofollow noopener noreferrer" class="text-primary hover:underline">neuroplasticity</a>—the brain's natural ability to grow new neural pathways and rewire itself for healthy emotional processing. Many patients enjoy durable results that can be sustained long-term, which we discuss in <a href="/is-tms-therapy-permanent" class="text-primary hover:underline">Is TMS Therapy Permanent?</a>.</p>
+                                <p class="text-gray-600">By utilizing magnetic pulses to stimulate brain tissue, TMS promotes <a href="https://en.wikipedia.org/wiki/Neuroplasticity" target="_blank" rel="nofollow noopener noreferrer" class="text-primary hover:underline">neuroplasticity</a>—the brain's natural ability to grow new neural pathways and rewire itself for healthy emotional processing. Many patients enjoy durable results that can be sustained long-term, which we discuss in <a href="/how-long-does-tms-therapy-last" class="text-primary hover:underline">How Long Does TMS Therapy Last?</a>.</p>
                             </div>
                         </div>
 
@@ -486,7 +486,7 @@
                             <div class="flex-shrink-0 w-10 h-10 rounded-full bg-red-500 text-white flex items-center justify-center font-bold text-lg shadow-sm">✗</div>
                             <div>
                                 <h3 class="font-bold text-xl text-gray-900 mb-2">Significant Time Commitment</h3>
-                                <p class="text-gray-600">A typical TMS treatment course requires daily sessions (5 days a week) for 6 to 8 weeks. Commuting to a clinic every weekday represents a major scheduling challenge. Understanding this requirement is crucial, and we discuss the science behind why it is necessary in <a href="/why-tms-requires-multiple-sessions" class="text-primary hover:underline">Why TMS Requires Multiple Sessions</a>.</p>
+                                <p class="text-gray-600">A typical TMS treatment course requires daily sessions (5 days a week) for 6 to 8 weeks. Commuting to a clinic every weekday represents a major scheduling challenge. Understanding this requirement is crucial, and we discuss the science behind why it is necessary in <a href="/how-long-does-tms-therapy-last" class="text-primary hover:underline">How Long Does TMS Therapy Last?</a>.</p>
                             </div>
                         </div>
 
@@ -515,6 +515,18 @@
                         </div>
                     </div>
                 </section>
+
+<section id="is-tms-worth-it" class="mb-12 scroll-target">
+<h2 class="text-3xl font-bold text-primary mb-6">Is TMS therapy worth it?</h2>
+<p class="mb-6">It depends on what you have already tried and what the visits would cost you in time and money. TMS tends to make more sense if:</p>
+<ul class="list-disc pl-6 space-y-2 mb-6">
+<li>Two or more antidepressants have not helped enough</li>
+<li>Side effects made you stop a medicine</li>
+<li>You can come in on weekdays for about six weeks</li>
+<li>Your insurance covers it, or you know the full price before you start</li>
+</ul>
+<p class="mb-6">It may not suit you if you need fast relief, have metal in or near your head, or cannot make daily visits. Check <a href="/how-much-does-tms-therapy-cost-in-the-us" class="text-primary hover:underline">what TMS costs</a> first, then ask for a written estimate.</p>
+</section>
 
                 <!-- Section: TMS vs Antidepressants -->
                 <section id="tms-vs-antidepressants" class="mb-12 scroll-target">
@@ -603,9 +615,6 @@
 
                     <p class="mb-6">
                         For those looking for a highly customized treatment experience, we also offer <a href="/prtms" class="text-primary hover:underline">personalized TMS (prTMS)</a>, which uses weekly EEG scans to map your natural brainwave frequency and adjust the stimulation coordinates. You can read more about how it works on our <a href="/what-is-prtms" class="text-primary hover:underline">What is prTMS?</a> guide.
-                    </p>
-                    <p class="mb-6">
-                        Before initiating treatment, it is important to review details on <a href="/is-tms-therapy-worth-it" class="text-primary hover:underline">is TMS therapy worth it</a> to make sure it aligns with your expectations.
                     </p>
                 </section>
 
@@ -725,10 +734,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 0% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="/is-tms-therapy-worth-it" class="block text-black" style="color: black !important;">Is TMS Therapy Worth It?</a>
+                                    <a href="/signs-your-depression-needs-professional-treatment" class="block text-black" style="color: black !important;">Signs Your Depression Needs Treatment</a>
                                 </h3>
-                                <p class="text-gray-600 text-sm mb-4">Read a transparent, evidence-based assessment of the real worth, success rates, and costs of TMS.</p>
-                                <a href="/is-tms-therapy-worth-it" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <p class="text-gray-600 text-sm mb-4">When low mood is more than a bad week, and what to do next.</p>
+                                <a href="/signs-your-depression-needs-professional-treatment" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

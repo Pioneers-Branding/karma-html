@@ -491,7 +491,7 @@
                 <section id="after-tms" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">How Long Do TMS Results Last After Treatment?</h2>
                     <p class="mb-6">
-                        One of the most frequently asked follow-up questions is: <em>once TMS works, how long will it last?</em> According to the research on <a href="/is-tms-therapy-permanent" class="text-primary hover:underline">TMS therapy's long-term effectiveness</a>, the majority of responders maintain their improvement for at least 6–12 months following a completed treatment course. Many sustain benefits for significantly longer.
+                        One of the most frequently asked follow-up questions is: <em>once TMS works, how long will it last?</em> According to the research on <a href="/how-long-does-tms-therapy-last" class="text-primary hover:underline">TMS therapy's long-term effectiveness</a>, the majority of responders maintain their improvement for at least 6–12 months following a completed treatment course. Many sustain benefits for significantly longer.
                     </p>
                     <p class="mb-6">
                         Factors that influence the duration of TMS remission include:
@@ -616,10 +616,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="/is-tms-therapy-permanent" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Permanent?</a>
+                                    <a href="/how-long-does-tms-therapy-last" class="block text-black" style="color: #000000 !important;">How Long Does TMS Therapy Last?</a>
                                 </h3>
-                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">Explore the long-term effectiveness of TMS and what to expect after completing treatment.</p>
-                                <a href="/is-tms-therapy-permanent" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">Session length, the usual course, and how long results tend to last.</p>
+                                <a href="/how-long-does-tms-therapy-last" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 

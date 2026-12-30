@@ -409,6 +409,14 @@
                     <p class="mb-6">
                         These effects usually decrease as the body adjusts to treatment and often resolve shortly after sessions.
                     </p>
+                <h3 class="text-2xl font-bold text-primary mb-4">What each side effect feels like</h3>
+<ul class="list-disc pl-6 space-y-2 mb-6">
+<li><strong>Scalp discomfort:</strong> a tapping or tingling feeling under the coil. It is the most common one.</li>
+<li><strong>Headache:</strong> usually mild. Ask your care team which pain reliever is safe for you.</li>
+<li><strong>Twitching in the face or jaw:</strong> it stops when the pulse stops.</li>
+<li><strong>Feeling lightheaded:</strong> brief and less common. Sit for a few minutes before you stand.</li>
+</ul>
+<p class="mb-6">Tell the team at the next visit if anything bothers you, because the coil position or strength can often be adjusted. Get emergency help for a seizure or fainting.</p>
                 </section>
 
                  <!-- Section: Are There Serious Risks With TMS Therapy? -->
@@ -726,12 +734,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="/why-tms-requires-multiple-sessions" class="block text-black" style="color: #000000 !important;">Why TMS Requires Multiple Sessions</a>
+                                    <a href="/how-long-does-tms-therapy-last" class="block text-black" style="color: #000000 !important;">How Long Does TMS Therapy Last?</a>
                                 </h3>
-                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">
-                                    Understand the science of neuroplasticity and why a full course of treatment is key.
-                                </p>
-                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">Session length, the usual course, and how long results tend to last.</p>
+                                <a href="/how-long-does-tms-therapy-last" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                     </div>

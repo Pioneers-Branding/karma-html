@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>How Long Does TMS Therapy Last? Treatment Timeline</title>
+    <title>How Long Does TMS Last? Sessions, Course and Results</title>
     <meta name="description"
         content="Learn how long TMS therapy lasts, including treatment sessions, duration, and what to expect from TMS therapy at Karma TMS in Palm Springs.">
     <meta name="keywords"
@@ -419,7 +419,7 @@
                         <div class="timeline-content">
                             <h4 class="text-xl font-bold text-gray-900 mb-2">Week 7 (Sessions 31–36): Tapering Phase</h4>
                             <p class="text-gray-700 mb-2">The final 6 sessions are stepped down gradually (e.g., 3 sessions in week 6/7, 2 sessions the next week, and 1 final session). This taper ensures your brain smoothly transitions into maintaining its newly established neural pathways without abrupt cessation.</p>
-                            <p class="text-gray-700"><strong>What to expect:</strong> Consolidation of long-term gains and personalized discharge planning for ongoing mental wellness. Learn more about <a href="/why-tms-requires-multiple-sessions" class="text-primary hover:underline">why TMS requires multiple sessions</a>.</p>
+                            <p class="text-gray-700"><strong>What to expect:</strong> Consolidation of long-term gains and personalized discharge planning for ongoing mental wellness.</p>
                         </div>
                     </div>
                 </section>
@@ -443,6 +443,12 @@
                 </div>
 
                 <!-- Section 3: Longevity of Results -->
+<section id="why-many-sessions" class="mb-12 scroll-target">
+<h2 class="text-3xl font-bold text-primary mb-6">Why does TMS take so many sessions?</h2>
+<p class="mb-6">One session does very little by itself. Each one makes a group of brain cells fire, and repeating that day after day strengthens the links between them. Doctors call this neuroplasticity. It works a little like exercise, where one trip to the gym changes nothing and six weeks of steady training does.</p>
+<p class="mb-6">That is also why missed days matter. If you know you will be away, tell the team early so they can plan around it.</p>
+</section>
+
                 <section id="results-longevity" class="mb-12 scroll-target" style="margin-top: 2rem;">
                     <h2 class="text-3xl font-bold text-primary mb-6" style="margin-top: 1rem;">How Long Do TMS Therapy Results & Remission Last?</h2>
                     <p class="mb-6">
@@ -474,7 +480,7 @@
                         Unlike prescription medications—where stopping the pill often causes rapid symptom rebound—TMS changes the underlying physical brain architecture. Because neuroplastic pathways are reinforced over 6 weeks of daily firing, the brain learns to maintain healthy serotonin and dopamine signaling naturally.
                     </p>
                     <p class="mb-6">
-                        For a deeper exploration into whether results can be permanent, read our comprehensive article on <a href="/is-tms-therapy-permanent" class="text-primary hover:underline">Is TMS Therapy Permanent?</a>.
+                        <strong>Is TMS permanent?</strong> No one can promise that. Some people stay well for years. Others find that symptoms return and need a few more sessions.
                     </p>
                 </section>
 
@@ -496,7 +502,7 @@
                     </div>
 
                     <p class="mb-6">
-                        To review the full clinical safety profile and compare benefits versus risks, visit our guide on <a href="/tms-therapy-pros-and-cons" class="text-primary hover:underline">TMS Therapy Pros and Cons</a> and <a href="/tms-therapy-side-effects" class="text-primary hover:underline">TMS Therapy Side Effects</a>.
+                        To review the full clinical safety profile and compare benefits versus risks, visit our guide on <a href="/tms-therapy-pros-and-cons" class="text-primary hover:underline">TMS Therapy Pros and Cons</a> and <a href="/is-tms-therapy-safe" class="text-primary hover:underline">TMS Therapy Side Effects</a>.
                     </p>
                 </section>
 
@@ -546,10 +552,10 @@
                         If depressive symptoms begin to return months or years after your primary course, you do not have to start from square one. At <a href="/palm-springs" class="text-primary hover:underline">Karma TMS Palm Springs</a>, we offer personalized <strong>maintenance TMS</strong> and periodic booster sessions designed to protect your hard-won remission.
                     </p>
                     <p class="mb-6">
-                        Maintenance TMS can involve periodic single sessions (e.g., once or twice a month) or a brief 5-to-10 session booster course if early signs of low mood emerge. Research shows that booster sessions rapidly restore full therapeutic benefits in over 80% of prior TMS responders.
+                        Maintenance TMS can involve periodic single sessions (e.g., once or twice a month) or a brief 5-to-10 session booster course if early signs of low mood emerge. People who did well the first time often do well again, but results vary.
                     </p>
                     <p class="mb-6">
-                        Furthermore, most major insurance providers—including Medicare, Tricare, and commercial plans—cover re-treatment or booster TMS for patients who previously responded to care. Learn more on our <a href="/is-tms-therapy-covered-by-insurance" class="text-primary hover:underline">TMS Insurance Coverage</a> and <a href="/how-much-does-tms-therapy-cost-in-the-us" class="text-primary hover:underline">TMS Therapy Costs</a> pages.
+                        Furthermore, most major insurance providers—including Medicare, Tricare, and commercial plans—may cover another course if the first one helped. Each plan has its own rules. Learn more on our <a href="/is-tms-therapy-covered-by-insurance" class="text-primary hover:underline">TMS Insurance Coverage</a> and <a href="/how-much-does-tms-therapy-cost-in-the-us" class="text-primary hover:underline">TMS Therapy Costs</a> pages.
                     </p>
                 </section>
 
@@ -684,10 +690,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="/is-tms-therapy-permanent" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Permanent?</a>
+                                    <a href="/signs-your-depression-needs-professional-treatment" class="block text-black" style="color: #000000 !important;">Signs Your Depression Needs Treatment</a>
                                 </h3>
-                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">Explore the long-term effectiveness of TMS and what to expect after completing treatment.</p>
-                                <a href="/is-tms-therapy-permanent" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">When low mood is more than a bad week, and what to do next.</p>
+                                <a href="/signs-your-depression-needs-professional-treatment" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -710,10 +716,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="/why-tms-requires-multiple-sessions" class="block text-black" style="color: #000000 !important;">Why Does TMS Require Multiple Sessions?</a>
+                                    <a href="/how-much-does-tms-therapy-cost-in-the-us" class="block text-black" style="color: #000000 !important;">How Much Does TMS Therapy Cost?</a>
                                 </h3>
-                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">Understand why repetitive sessions are required for neuroplasticity and lasting depression relief.</p>
-                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">What shapes the price, and how insurance changes it.</p>
+                                <a href="/how-much-does-tms-therapy-cost-in-the-us" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 

@@ -550,12 +550,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="/is-tms-therapy-worth-it" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Worth It?</a>
+                                    <a href="/tms-therapy-pros-and-cons" class="block text-black" style="color: #000000 !important;">TMS Therapy Pros and Cons</a>
                                 </h3>
-                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">
-                                    A transparent review of the value of TMS therapy for depression.
-                                </p>
-                                <a href="/is-tms-therapy-worth-it" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">What TMS offers, what it asks of you, and how to decide.</p>
+                                <a href="/tms-therapy-pros-and-cons" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 

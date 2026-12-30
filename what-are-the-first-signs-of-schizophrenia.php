@@ -861,12 +861,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="/does-tms-therapy-work-for-anxiety" class="block text-black" style="color: #000000 !important;">Does TMS Therapy Work for Anxiety?</a>
+                                    <a href="/tms-for-anxious-depression" class="block text-black" style="color: #000000 !important;">TMS for Anxiety and Anxious Depression</a>
                                 </h3>
-                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">
-                                    Explore how TMS can help alleviate anxiety symptoms.
-                                </p>
-                                <a href="/does-tms-therapy-work-for-anxiety" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">What TMS is cleared for, and what is still off-label.</p>
+                                <a href="/tms-for-anxious-depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -877,12 +875,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="/is-tms-therapy-permanent" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Permanent?</a>
+                                    <a href="/how-long-does-tms-therapy-last" class="block text-black" style="color: #000000 !important;">How Long Does TMS Therapy Last?</a>
                                 </h3>
-                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">
-                                    Learn about the longevity of TMS treatment results.
-                                </p>
-                                <a href="/is-tms-therapy-permanent" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">Session length, the usual course, and how long results tend to last.</p>
+                                <a href="/how-long-does-tms-therapy-last" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                     </div>

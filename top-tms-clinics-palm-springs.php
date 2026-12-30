@@ -680,7 +680,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    <p>Many patients experience lasting relief after completing a full TMS treatment course. Research shows that over <strong>60% of remitters maintain their improvement at 12-month follow-up</strong>. Some patients benefit from periodic maintenance sessions to sustain results long term. Read more about <a href="/is-tms-therapy-permanent" class="text-primary hover:underline">whether TMS results are permanent</a>.</p>
+                                    <p>Many patients experience lasting relief after completing a full TMS treatment course. Research shows that over <strong>60% of remitters maintain their improvement at 12-month follow-up</strong>. Some patients benefit from periodic maintenance sessions to sustain results long term. Read more about <a href="/how-long-does-tms-therapy-last" class="text-primary hover:underline">whether TMS results are permanent</a>.</p>
                                 </div>
                             </div>
                         </div>
@@ -817,12 +817,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="/why-tms-requires-multiple-sessions" class="block text-black" style="color: #000000 !important;">Why TMS Requires Multiple Sessions</a>
+                                    <a href="/how-long-does-tms-therapy-last" class="block text-black" style="color: #000000 !important;">How Long Does TMS Therapy Last?</a>
                                 </h3>
-                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">
-                                    Understand the science of neuroplasticity and why a full course of treatment is key.
-                                </p>
-                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">Session length, the usual course, and how long results tend to last.</p>
+                                <a href="/how-long-does-tms-therapy-last" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                     </div>

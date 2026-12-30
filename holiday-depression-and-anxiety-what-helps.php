@@ -345,7 +345,14 @@
 <p class="mb-6">Protect your sleep first. Keep a regular bedtime and wake time as best you can, and limit alcohol in the evening. Next, say no to one thing. You do not have to attend every event, and you can leave early.</p>
 <p class="mb-6">Move your body for 20 minutes most days. A walk in daylight counts. Eat real meals, even small ones, because skipped meals worsen mood and irritability.</p>
 <p class="mb-6">Plan one thing that is purely for you, and tell one person how you are really doing. That person can be a friend, a relative you trust or your doctor.</p>
-<p class="mb-6">Our guide on <a href="/how-to-avoid-stress-during-holidays" class="text-primary hover:underline">how to avoid stress during the holidays</a> has more practical steps.</p>
+<h3 class="text-2xl font-bold text-primary mb-4">How to avoid stress during the holidays</h3>
+<ul class="list-disc pl-6 space-y-2 mb-6">
+<li>Set a spending limit before you shop, and tell family what it is</li>
+<li>Write every event on one calendar, then cross out the ones you can skip</li>
+<li>Share the work. Ask each guest to bring one dish</li>
+<li>Decide ahead what you will say if a hard topic comes up</li>
+<li>Keep one evening a week with nothing planned</li>
+</ul>
                 </section>
                 <section id="holiday-blues-or-depression" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Holiday blues or depression?</h2>

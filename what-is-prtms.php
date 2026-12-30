@@ -583,7 +583,7 @@
                     <p class="mb-4">You may be a <a href="/who-is-a-good-candidate-for-tms-therapy" class="text-primary hover:underline">candidate</a> if medications haven't worked, you experience side effects, you prefer drug-free options, or you want a personalized approach.</p>
                     
                     <h3 class="text-2xl font-bold text-gray-900 mb-4 mt-8">How Long Do Results Last?</h3>
-                    <p class="mb-4">Because PrTMS supports <a href="/why-tms-requires-multiple-sessions" class="text-primary hover:underline">neuroplasticity</a>, it helps the brain form healthier patterns rather than temporarily masking symptoms. Many patients experience sustained improvement, though some may benefit from maintenance sessions.</p>
+                    <p class="mb-4">Because PrTMS supports <a href="/how-long-does-tms-therapy-last" class="text-primary hover:underline">neuroplasticity</a>, it helps the brain form healthier patterns rather than temporarily masking symptoms. Many patients experience sustained improvement, though some may benefit from maintenance sessions.</p>
                 </section>
 
                 <!-- FAQ Section -->
@@ -718,12 +718,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="/is-tms-therapy-permanent" class="block text-black" style="color: #000000 !important;">Is TMS Therapy Permanent?</a>
+                                    <a href="/how-long-does-tms-therapy-last" class="block text-black" style="color: #000000 !important;">How Long Does TMS Therapy Last?</a>
                                 </h3>
-                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">
-                                    Discover the long-term effectiveness of TMS and what to expect.
-                                </p>
-                                <a href="/is-tms-therapy-permanent" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">Session length, the usual course, and how long results tend to last.</p>
+                                <a href="/how-long-does-tms-therapy-last" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 
@@ -750,12 +748,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="/why-tms-requires-multiple-sessions" class="block text-black" style="color: #000000 !important;">Why TMS Requires Multiple Sessions</a>
+                                    <a href="/signs-your-depression-needs-professional-treatment" class="block text-black" style="color: #000000 !important;">Signs Your Depression Needs Treatment</a>
                                 </h3>
-                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">
-                                    Understand the protocol and why neuroplasticity takes time.
-                                </p>
-                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">When low mood is more than a bad week, and what to do next.</p>
+                                <a href="/signs-your-depression-needs-professional-treatment" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                     </div>

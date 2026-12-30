@@ -347,13 +347,13 @@
                     <h2 class="text-3xl font-bold text-primary mb-6">Sessions, Schedule and Recovery</h2>
                     <p>A standard TMS course is five days a week, with sessions of about 20 to 40 minutes, for roughly 6 to 8 weeks. That is around 36 sessions in total. There is no anesthesia, so you drive yourself, and most people go straight back to work or errands.</p>
                     <p>ECT is usually given two or three times a week, often for 6 to 12 treatments, though the number varies. Each visit involves fasting beforehand, an IV, anesthesia, and time in a recovery area. Most people feel groggy or confused for a while afterward. You need someone to drive you home, and programs typically ask you not to drive at all during the treatment course.</p>
-                    <p>The daily TMS schedule surprises some people. We explain the reasons in <a href="/why-tms-requires-multiple-sessions" class="text-primary hover:underline">why TMS requires multiple sessions</a>, and our page on <a href="/how-long-does-tms-take-to-work-for-depression" class="text-primary hover:underline">how long TMS takes to work</a> covers when changes tend to show up.</p>
+                    <p>The daily TMS schedule surprises some people. We explain the reasons in <a href="/how-long-does-tms-therapy-last" class="text-primary hover:underline">why TMS requires multiple sessions</a>, and our page on <a href="/how-long-does-tms-take-to-work-for-depression" class="text-primary hover:underline">how long TMS takes to work</a> covers when changes tend to show up.</p>
                 </section>
 
                 <section id="memory" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Memory and Side Effects</h2>
                     <p>Memory is the biggest practical difference. ECT can cause short-term memory problems, especially trouble recalling events from the weeks around the treatment course. For most people this improves in the weeks to months after ECT ends, but some are left with lasting gaps for that period. Other common effects include headache, jaw pain, muscle aches, nausea and confusion right after a treatment, plus the usual risks of anesthesia.</p>
-                    <p>TMS is not associated with memory loss or confusion. The common side effects are scalp discomfort at the coil site and headache, which usually ease after the first week. The most serious risk is a seizure, which is rare. Our guide to <a href="/tms-therapy-side-effects" class="text-primary hover:underline">TMS side effects</a> goes into more detail.</p>
+                    <p>TMS is not associated with memory loss or confusion. The common side effects are scalp discomfort at the coil site and headache, which usually ease after the first week. The most serious risk is a seizure, which is rare. Our guide to <a href="/is-tms-therapy-safe" class="text-primary hover:underline">TMS side effects</a> goes into more detail.</p>
                 </section>
 
                 <section id="who-suits" class="mb-12 scroll-target">

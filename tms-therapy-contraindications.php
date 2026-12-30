@@ -579,7 +579,7 @@
                     </div>
 
                     <p class="mb-6">
-                        Because a full TMS course requires daily attendance for several weeks, understanding the schedule is critical. You can read more about why this frequency is required in our article, <a href="/why-tms-requires-multiple-sessions" class="text-primary hover:underline">Why TMS Requires Multiple Sessions</a>.
+                        Because a full TMS course requires daily attendance for several weeks, understanding the schedule is critical. You can read more about why this frequency is required in our article, <a href="/how-long-does-tms-therapy-last" class="text-primary hover:underline">How Long Does TMS Therapy Last?</a>.
                     </p>
                 </section>
 

@@ -896,7 +896,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    Yes. Both Bipolar 1 and Bipolar 2 qualify as disabling conditions under Section 12.04 of the Social Security Administration's Blue Book if you document marked functional limitations in workplace tasks, social interactions, or stress tolerance. Learn more in our guide on <a href="/is-depression-a-disability" class="text-primary hover:underline">mental health disability benefits</a>.
+                                    Yes. Both Bipolar 1 and Bipolar 2 qualify as disabling conditions under Section 12.04 of the Social Security Administration's Blue Book if you document marked functional limitations in workplace tasks, social interactions, or stress tolerance. Learn more in our guide on <a href="/can-you-get-disability-for-depression" class="text-primary hover:underline">mental health disability benefits</a>.
                                 </div>
                             </div>
                         </div>

@@ -382,14 +382,14 @@
 
                 <section id="weekly-rhythm" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">6. The Weekly Rhythm and Taper</h2>
-                    <p>A standard course is five sessions a week, Monday to Friday, for roughly 6 to 8 weeks. That is around 36 sessions. Near the end, sessions are usually spaced out in a taper rather than stopping all at once. If you wonder why it takes so many visits, read <a href="/why-tms-requires-multiple-sessions" class="text-primary hover:underline">why TMS requires multiple sessions</a>.</p>
+                    <p>A standard course is five sessions a week, Monday to Friday, for roughly 6 to 8 weeks. That is around 36 sessions. Near the end, sessions are usually spaced out in a taper rather than stopping all at once. If you wonder why it takes so many visits, read <a href="/how-long-does-tms-therapy-last" class="text-primary hover:underline">why TMS requires multiple sessions</a>.</p>
                     <p>Changes usually build gradually rather than all at once. Our page on <a href="/how-long-does-tms-take-to-work-for-depression" class="text-primary hover:underline">how long TMS takes to work</a> covers typical timing.</p>
                 </section>
 
                 <section id="side-effects" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">7. Side Effects and Risks</h2>
                     <p>The most common side effects are scalp discomfort where the coil sits and mild headache. Both usually ease after the first week, and the clinician can adjust the coil if something bothers you. Some people feel facial muscles twitch during pulses.</p>
-                    <p>The most serious risk is a seizure, which is rare. Screening helps keep that risk low. TMS is not associated with memory problems. See <a href="/tms-therapy-side-effects" class="text-primary hover:underline">TMS therapy side effects</a> for the full list.</p>
+                    <p>The most serious risk is a seizure, which is rare. Screening helps keep that risk low. TMS is not associated with memory problems. See <a href="/is-tms-therapy-safe" class="text-primary hover:underline">TMS therapy side effects</a> for the full list.</p>
                 </section>
 
                 <section id="progress" class="mb-12 scroll-target">

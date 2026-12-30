@@ -633,6 +633,19 @@
                     </div>
                 </section>
 
+                <section id="screen-time" class="mb-12 scroll-target">
+<h2 class="text-3xl font-bold text-primary mb-6">Screen time and mental health</h2>
+<p class="mb-6">Social media is one part of it. Total screen time matters too, mostly because of sleep. Bright screens and upsetting news late in the evening make it harder to fall asleep, and poor sleep makes a low mood worse.</p>
+<ul class="list-disc pl-6 space-y-2 mb-6">
+<li>Put screens away an hour before bed</li>
+<li>Charge your phone outside the bedroom</li>
+<li>Turn off alerts you do not need</li>
+<li>Keep meals phone-free</li>
+<li>Swap one scroll a day for a short walk</li>
+</ul>
+<p class="mb-6">If you cut back and still feel low or anxious for two weeks or more, read <a href="/signs-your-depression-needs-professional-treatment" class="text-primary hover:underline">the signs that depression needs treatment</a>.</p>
+</section>
+
                 <!-- Author Box -->
                 <div class="bg-white rounded-xl p-6 md:p-8 mb-12 flex gap-4 md:gap-8 items-start shadow-sm w-full" style="border: 1px solid rgba(87, 38, 112, 0.2);">
                     <div class="flex-shrink-0">
@@ -747,10 +760,10 @@
                                 alt="The Impact of Screen Time on Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
-                                    <a href="/screen-time-mental-health" class="block">The Impact of Screen Time on Mental Health</a>
+                                    <a href="/signs-your-depression-needs-professional-treatment" class="block">Signs Your Depression Needs Treatment</a>
                                 </h3>
-                                <p class="text-gray-600 text-sm mb-4">Understand how excessive screen time affects mental wellness and strategies to find balance.</p>
-                                <a href="/screen-time-mental-health" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
+                                <p class="text-gray-600 text-sm mb-4">When low mood is more than a bad week, and what to do next.</p>
+                                <a href="/signs-your-depression-needs-professional-treatment" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-3 h-3 ml-1"></i>
                                 </a>
                             </div>
@@ -762,10 +775,10 @@
                                 alt="Tech And Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
-                                    <a href="/tech-mental-health-impact" class="block">Tech And Mental Health: The Impact Of Technology</a>
+                                    <a href="/how-much-does-tms-therapy-cost-in-the-us" class="block">How Much Does TMS Therapy Cost?</a>
                                 </h3>
-                                <p class="text-gray-600 text-sm mb-4">Explore both positive and negative effects of technology on mental health.</p>
-                                <a href="/tech-mental-health-impact" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
+                                <p class="text-gray-600 text-sm mb-4">What shapes the price, and how insurance changes it.</p>
+                                <a href="/how-much-does-tms-therapy-cost-in-the-us" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-3 h-3 ml-1"></i>
                                 </a>
                             </div>

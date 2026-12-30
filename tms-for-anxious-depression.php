@@ -361,7 +361,8 @@
                         <h3 class="font-bold text-blue-900 mb-2">Being precise about the label</h3>
                         <p class="text-blue-900">The clearance covers anxiety symptoms that come with major depression. Using TMS for generalized anxiety disorder, panic disorder or social anxiety on their own is off-label. Clearances are also device-specific, so not every TMS system carries this one.</p>
                     </div>
-                    <p>Researchers are studying TMS for anxiety disorders without depression, and our article <a href="/does-tms-therapy-work-for-anxiety" class="text-primary hover:underline">does TMS therapy work for anxiety?</a> walks through what is known. If anxiety is your main problem, see our <a href="/anxiety" class="text-primary hover:underline">anxiety treatment</a> page for the full range of options.</p>
+                    <h3 class="text-2xl font-bold text-primary mb-4">Does TMS work for anxiety without depression?</h3>
+                    <p>It might help some people, but the evidence is still thin. Studies so far are small, and insurance usually does not pay for this use. Therapy and medicine have far more research behind them, so most people start there. If anxiety is your main problem, see our <a href="/anxiety" class="text-primary hover:underline">anxiety treatment</a> page for the full range of options.</p>
                 </section>
 
                 <section id="treatment" class="mb-12 scroll-target">

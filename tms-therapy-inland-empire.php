@@ -360,7 +360,7 @@
                 </section>
                 <section id="planning" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Planning a Daily TMS Course When You Live Farther Away</h2>
-                    <p>A standard TMS course is around 36 sessions, five days a week, over roughly 6 to 8 weeks. Each session takes about 20 to 40 minutes. The schedule matters because the effect builds with repeated sessions close together, which is why <a href="/why-tms-requires-multiple-sessions" class="text-primary hover:underline">TMS requires multiple sessions</a> rather than a single visit.</p>
+                    <p>A standard TMS course is around 36 sessions, five days a week, over roughly 6 to 8 weeks. Each session takes about 20 to 40 minutes. The schedule matters because the effect builds with repeated sessions close together, which is why <a href="/how-long-does-tms-therapy-last" class="text-primary hover:underline">TMS requires multiple sessions</a> rather than a single visit.</p>
                     <p>Plan for the whole stretch before you start:</p>
                     <ul class="list-disc pl-6 space-y-2 text-gray-700 mb-6">
                         <li><strong>Pick one fixed time.</strong> Our clinics are open Monday to Friday, 9 AM to 5 PM. A set slot each day is easier to keep than a different time every day.</li>

@@ -444,7 +444,7 @@
                             <h3 class="font-bold text-gray-900 text-lg mb-3 flex items-center gap-2">
                                 <i data-lucide="zap" class="w-5 h-5 text-primary"></i> TMS Therapy
                             </h3>
-                            <p class="text-gray-700">For anxiety that hasn't adequately responded to medication and therapy, <a href="/does-tms-therapy-work-for-anxiety" class="text-primary hover:underline">TMS therapy for anxiety</a> is an increasingly studied and used option, particularly for anxiety co-occurring with depression. TMS for OCD has received FDA clearance. See the dedicated section below for more detail.</p>
+                            <p class="text-gray-700">For anxiety that hasn't adequately responded to medication and therapy, <a href="/tms-for-anxious-depression" class="text-primary hover:underline">TMS therapy for anxiety</a> is an increasingly studied and used option, particularly for anxiety co-occurring with depression. TMS for OCD has received FDA clearance. See the dedicated section below for more detail.</p>
                         </div>
                     </div>
                 </section>
@@ -582,9 +582,9 @@
                                 <img loading="lazy" src="images/blog/does-tms-work-anxiety-card.svg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="TMS for Anxiety">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
-                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/does-tms-therapy-work-for-anxiety" class="block" style="color:#000 !important;">Does TMS Therapy Work for Anxiety?</a></h3>
-                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">Discover how TMS therapy effectively treats anxiety disorders with clinical evidence.</p>
-                                <a href="/does-tms-therapy-work-for-anxiety" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/tms-for-anxious-depression" class="block" style="color:#000 !important;">TMS for Anxiety and Anxious Depression</a></h3>
+                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">What TMS is cleared for, and what is still off-label.</p>
+                                <a href="/tms-for-anxious-depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border:1px solid #000 !important;">

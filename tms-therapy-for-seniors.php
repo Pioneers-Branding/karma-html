@@ -427,7 +427,7 @@ $schema = [
                         <li><strong>No reported memory effects</strong> like those linked to ECT.</li>
                     </ul>
                     <p class="mb-4">
-                        The most common side effects are scalp discomfort and headache, mostly in the first sessions, and they usually ease as treatment goes on. Our page on <a href="/tms-therapy-side-effects" class="text-primary hover:underline">TMS therapy side effects</a> has the full list.
+                        The most common side effects are scalp discomfort and headache, mostly in the first sessions, and they usually ease as treatment goes on. Our page on <a href="/is-tms-therapy-safe" class="text-primary hover:underline">TMS therapy side effects</a> has the full list.
                     </p>
                     <p class="mb-6">
                         TMS can be given alongside your current medication, so you don't have to stop what is already helping. And despite what some people assume, <a href="/is-tms-shock-therapy" class="text-primary hover:underline">TMS is not shock therapy</a>.

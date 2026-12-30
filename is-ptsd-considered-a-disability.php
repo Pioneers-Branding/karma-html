@@ -472,7 +472,7 @@
                         </table>
                     </div>
                     <p class="mb-6">
-                        The process is similar for other mental health conditions. For comparison, see our guides on <a href="/is-depression-a-disability" class="text-primary hover:underline">whether depression is a disability</a> and <a href="/is-ocd-a-disability" class="text-primary hover:underline">whether OCD is a disability</a>.
+                        The process is similar for other mental health conditions. For comparison, see our guides on <a href="/can-you-get-disability-for-depression" class="text-primary hover:underline">whether depression is a disability</a> and <a href="/is-ocd-a-disability" class="text-primary hover:underline">whether OCD is a disability</a>.
                     </p>
                 </section>
 
@@ -833,10 +833,10 @@
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <h3 class="font-bold text-lg mb-2 text-black leading-tight">
-                                    <a href="/is-depression-a-disability" class="block text-black hover:text-primary transition-colors">Is Depression a Disability?</a>
+                                    <a href="/can-you-get-disability-for-depression" class="block text-black hover:text-primary transition-colors">Can You Get Disability for Depression?</a>
                                 </h3>
-                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">Understand how depression is evaluated for disability benefits and workplace protections, and what treatment options can help.</p>
-                                <a href="/is-depression-a-disability" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">Your rights at work and how SSDI and SSI work.</p>
+                                <a href="/can-you-get-disability-for-depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
 

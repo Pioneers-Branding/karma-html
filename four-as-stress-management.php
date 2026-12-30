@@ -470,7 +470,7 @@
                     </p>
                 </section>
 
-                <p class="text-lg text-gray-700 mb-8"><strong>Related reading:</strong> <a href="/how-to-avoid-stress-during-holidays" class="text-primary hover:underline">How to Avoid Stress During the Holidays?</a></p>
+                <p class="text-lg text-gray-700 mb-8"><strong>Related reading:</strong> <a href="/holiday-depression-and-anxiety-what-helps" class="text-primary hover:underline">Holiday Depression and Anxiety: What Helps</a></p>
 
                 <!-- Sources -->
                 <section class="mb-12" id="sources">
@@ -555,10 +555,10 @@
                                 alt="Why TMS Requires Multiple Sessions" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-primary transition-colors">
-                                    <a href="/why-tms-requires-multiple-sessions" class="block">Why TMS Requires Multiple Sessions</a>
+                                    <a href="/how-long-does-tms-therapy-last" class="block">How Long Does TMS Therapy Last?</a>
                                 </h3>
-                                <p class="text-gray-600 text-sm mb-4">Understand the science of neuroplasticity and why a full course of treatment is key.</p>
-                                <a href="/why-tms-requires-multiple-sessions" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline">
+                                <p class="text-gray-600 text-sm mb-4">Session length, the usual course, and how long results tend to last.</p>
+                                <a href="/how-long-does-tms-therapy-last" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                 </a>
                             </div>

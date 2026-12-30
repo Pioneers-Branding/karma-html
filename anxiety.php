@@ -993,7 +993,7 @@
             <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Anxiety and TMS: further reading</h2>
             <ul class="list-disc pl-6 space-y-2 text-gray-700">
                 <li><a href="/tms-for-anxious-depression" style="color:#572670;text-decoration:underline">TMS for anxious depression, an FDA-cleared use</a></li>
-                <li><a href="/does-tms-therapy-work-for-anxiety" style="color:#572670;text-decoration:underline">Does TMS therapy work for anxiety?</a></li>
+                <li><a href="/tms-for-anxious-depression" style="color:#572670;text-decoration:underline">TMS for anxiety and anxious depression</a></li>
                 <li><a href="/when-anxiety-becomes-a-disorder" style="color:#572670;text-decoration:underline">When anxiety becomes a disorder</a></li>
                 <li><a href="/what-are-the-treatments-for-anxiety-disorders" style="color:#572670;text-decoration:underline">Treatments for anxiety disorders</a></li>
             </ul>

@@ -888,10 +888,10 @@
                                 alt="Tech And Mental Health" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="/tech-mental-health-impact" class="block text-black" style="color: black !important;">Tech And Mental Health</a>
+                                    <a href="/signs-your-depression-needs-professional-treatment" class="block text-black" style="color: black !important;">Signs Your Depression Needs Treatment</a>
                                 </h3>
-                                <p class="text-gray-600 text-sm mb-4">Understanding the impact of technology on mental wellbeing.</p>
-                                <a href="/tech-mental-health-impact" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
+                                <p class="text-gray-600 text-sm mb-4">When low mood is more than a bad week, and what to do next.</p>
+                                <a href="/signs-your-depression-needs-professional-treatment" class="text-primary font-medium text-sm inline-flex items-center whitespace-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-3 h-3 ml-1"></i>
                                 </a>
                             </div>

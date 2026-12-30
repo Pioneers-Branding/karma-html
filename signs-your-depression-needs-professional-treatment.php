@@ -632,9 +632,9 @@
                                 <img width="1200" height="628" loading="lazy" src="/assets/images/img-e38b35992ce9.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Is Depression a Disability">
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
-                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/is-depression-a-disability" class="block text-black" style="color:#000 !important;">Is Depression a Disability?</a></h3>
-                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">Understanding legal rights, treatment options, and support resources for depression.</p>
-                                <a href="/is-depression-a-disability" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                                <h3 class="font-bold text-lg mb-2 leading-tight"><a href="/can-you-get-disability-for-depression" class="block text-black" style="color:#000 !important;">Can You Get Disability for Depression?</a></h3>
+                                <p class="text-sm text-gray-600 mb-4 line-clamp-3">Your rights at work and how SSDI and SSI work.</p>
+                                <a href="/can-you-get-disability-for-depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline mt-auto">Read More <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                             </div>
                         </div>
                         <div class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-all group h-full flex flex-col" style="border: 1px solid #000000 !important;">

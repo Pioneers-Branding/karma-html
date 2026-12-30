@@ -428,6 +428,19 @@
                         </p>
                     </div>
                 </section>
+
+                <section id="is-depression-a-disability" class="mb-12 scroll-target">
+<h2 class="text-3xl font-bold text-primary mb-6">Is depression a disability?</h2>
+<p class="mb-6">It can be. Under the Americans with Disabilities Act (ADA), depression counts when it seriously limits daily life, such as sleeping, thinking or working. The law covers employers with 15 or more workers.</p>
+<p class="mb-6">You do not have to tell an employer about your depression when you apply for a job. If you want a change at work, you will need to say that you have a condition. Common requests are:</p>
+<ul class="list-disc pl-6 space-y-2 mb-6">
+<li>Time off for treatment visits</li>
+<li>A later start or a flexible schedule</li>
+<li>A quieter place to work</li>
+<li>Written instructions</li>
+</ul>
+<p class="mb-6">ADA rights and disability payments are separate. You can have one without the other.</p>
+</section>
                 
                 <!-- Section: SSDI vs SSI -->
                 <section id="ssdi-vs-ssi" class="mb-12 scroll-target">
@@ -883,10 +896,10 @@
                                 alt="Is Depression a Disability" class="w-full h-48 object-cover">
                             <div class="p-6">
                                 <h3 class="font-bold text-base mb-2 text-gray-900 transition-colors">
-                                    <a href="/is-depression-a-disability" class="block text-black" style="color: black !important;">Is Depression a Disability?</a>
+                                    <a href="/signs-your-depression-needs-professional-treatment" class="block text-black" style="color: black !important;">Signs Your Depression Needs Treatment</a>
                                 </h3>
-                                <p class="text-gray-600 text-xs mb-4">Comprehensive guide on depression as a disability, including legal rights and support resources.</p>
-                                <a href="/is-depression-a-disability" class="text-primary font-medium text-xs inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <p class="text-gray-600 text-xs mb-4">When low mood is more than a bad week, and what to do next.</p>
+                                <a href="/signs-your-depression-needs-professional-treatment" class="text-primary font-medium text-xs inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

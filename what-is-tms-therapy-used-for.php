@@ -545,7 +545,7 @@
 
                         <li>
                             <h3 class="font-bold text-xl text-gray-900 mb-2">Durable Results</h3>
-                            <p>Benefits can last 6-12 months or longer. Many patients maintain improvements with occasional maintenance sessions. <a href="/is-tms-therapy-permanent" class="text-primary hover:underline">Learn about TMS longevity</a>.</p>
+                            <p>Benefits can last 6-12 months or longer. Many patients maintain improvements with occasional maintenance sessions. <a href="/how-long-does-tms-therapy-last" class="text-primary hover:underline">Learn about TMS longevity</a>.</p>
                         </li>
                     </ul>
 
@@ -657,7 +657,7 @@
                 <section class="mb-12">
                     <h2 class="text-3xl font-bold text-primary mb-6">TMS for Anxiety Disorders</h2>
                     <p class="mb-6">
-                        <a href="/does-tms-therapy-work-for-anxiety" class="text-primary hover:underline">TMS therapy for anxiety</a> is one of the most researched off-label applications. Generalized Anxiety Disorder (GAD), social anxiety, and panic disorder have all shown responsiveness to TMS treatment.
+                        <a href="/tms-for-anxious-depression" class="text-primary hover:underline">TMS therapy for anxiety</a> is one of the most researched off-label applications. Generalized Anxiety Disorder (GAD), social anxiety, and panic disorder have all shown responsiveness to TMS treatment.
                     </p>
 
                     <ul class="list-disc pl-6 space-y-6 mb-8 marker:text-primary text-gray-600">
@@ -872,10 +872,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 0% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="/does-tms-therapy-work-for-anxiety" class="block text-black" style="color: black !important;">Does TMS Work for Anxiety?</a>
+                                    <a href="/tms-for-anxious-depression" class="block text-black" style="color: black !important;">TMS for Anxiety and Anxious Depression</a>
                                 </h3>
-                                <p class="text-gray-600 text-sm mb-4">Discover how TMS therapy effectively treats anxiety disorders and what success rates look like.</p>
-                                <a href="/does-tms-therapy-work-for-anxiety" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
+                                <p class="text-gray-600 text-sm mb-4">What TMS is cleared for, and what is still off-label.</p>
+                                <a href="/tms-for-anxious-depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

@@ -1678,20 +1678,6 @@ function initBlogPage() {
         url: "/what-are-the-first-signs-of-schizophrenia",
       },
       {
-        id: 42,
-        title: "Is TMS Therapy Actually Worth It? A Transparent Review",
-        excerpt:
-          "Wondering if TMS therapy is worth it? We provide a transparent, no-hype review of costs, effectiveness, side effects, and long-term results to help you decide.",
-        category: "tms-therapy",
-        author: "Karma TMS Team",
-        date: "February 13, 2026",
-        readTime: "8 min read",
-        image:
-          "/assets/images/img-97a24a70989e.png",
-        featured: false,
-        url: "/is-tms-therapy-worth-it",
-      },
-      {
         id: 41,
         title:
           "What Is PrTMS & How Does It Work? A Complete Guide by Karma TMS",
@@ -1776,48 +1762,6 @@ function initBlogPage() {
           "/assets/images/img-10ee87c8d2d8.png",
         featured: false,
         url: "/can-you-get-disability-for-depression",
-      },
-      {
-        id: 34,
-        title:
-          "Is Depression a Disability? Understanding Rights, Treatment, and Support Options",
-        excerpt:
-          "Comprehensive guide on depression as a disability, including legal rights, workplace accommodations, treatment options like TMS therapy, and support resources.",
-        category: "mental-health",
-        author: "Dr. Keerthy Sunder",
-        date: "December 1, 2025",
-        readTime: "15 min read",
-        image:
-          "/assets/images/img-e38b35992ce9.png",
-        featured: false,
-        url: "/is-depression-a-disability",
-      },
-      {
-        id: 33,
-        title: "Does TMS Therapy Work for Anxiety?",
-        excerpt:
-          "Discover how TMS therapy effectively treats anxiety disorders. Learn about success rates, benefits, treatment process, and what to expect from TMS for anxiety relief.",
-        category: "tms-therapy",
-        author: "Dr. Keerthy Sunder",
-        date: "November 28, 2025",
-        readTime: "14 min read",
-        image: "images/blog/does-tms-work-anxiety-card.svg",
-        featured: false,
-        url: "/does-tms-therapy-work-for-anxiety",
-      },
-      {
-        id: 32,
-        title: "How to Avoid Stress During the Holidays?",
-        excerpt:
-          "Discover practical strategies to manage holiday stress with 7 actionable tips. Learn how to maintain mental wellness during the holiday season.",
-        category: "wellness",
-        author: "Dr. Keerthy Sunder",
-        date: "November 22, 2025",
-        readTime: "10 min read",
-        image:
-          "/assets/images/img-4a604bf630c6.png",
-        featured: false,
-        url: "/how-to-avoid-stress-during-holidays",
       },
       {
         id: 31,
@@ -1906,20 +1850,6 @@ function initBlogPage() {
         url: "/tms-anxiety-veterans",
       },
       {
-        id: 10,
-        title: "Why does TMS Require Multiple Sessions?",
-        excerpt:
-          "Understand why TMS therapy requires multiple sessions for lasting results. Learn about neuroplasticity, treatment protocols, and what to expect during your TMS journey.",
-        category: "tms-therapy",
-        author: "Dr. Keerthy Sunder",
-        date: "July 22, 2025",
-        readTime: "10 min read",
-        image:
-          "/assets/images/img-295dc00c0c2f.png",
-        featured: false,
-        url: "/why-tms-requires-multiple-sessions",
-      },
-      {
         id: 11,
         title: "What are the 4 A's of Stress Management?",
         excerpt:
@@ -1932,20 +1862,6 @@ function initBlogPage() {
           "/assets/images/img-bee8ae415c8f.png",
         featured: false,
         url: "/four-as-stress-management",
-      },
-      {
-        id: 12,
-        title: "Is TMS Therapy Permanent?",
-        excerpt:
-          "Explore the long-term effectiveness of TMS therapy and understand how this innovative treatment can provide lasting relief from depression and other mental health conditions.",
-        category: "tms-therapy",
-        author: "Karma TMS Team",
-        date: "June 24, 2025",
-        readTime: "10 min read",
-        image:
-          "/assets/images/img-9c72581f956c.png",
-        featured: false,
-        url: "/is-tms-therapy-permanent",
       },
       {
         id: 13,
@@ -1974,35 +1890,6 @@ function initBlogPage() {
           "/assets/images/img-5f2d44271549.png",
         featured: false,
         url: "/how-successful-is-tms-treatment",
-      },
-      {
-        id: 15,
-        title: "The Impact of Screen Time on Mental Health",
-        excerpt:
-          "Understand how excessive screen time affects mental health and well-being. Learn practical strategies to balance digital life with mental wellness.",
-        category: "mental-health",
-        author: "Karma TMS Team",
-        date: "February 4, 2025",
-        readTime: "11 min read",
-        image:
-          "/assets/images/img-5d843761216c.png",
-        featured: false,
-        url: "/screen-time-mental-health",
-      },
-      {
-        id: 17,
-        title:
-          "Tech And Mental Health: The Impact Of Technology On Mental Health",
-        excerpt:
-          "Explore how technology affects mental health—both positively and negatively. Learn about social media impacts and digital wellbeing strategies.",
-        category: "mental-health",
-        author: "Karma TMS Team",
-        date: "January 22, 2025",
-        readTime: "13 min read",
-        image:
-          "/assets/images/img-4a0a0258e707.png",
-        featured: false,
-        url: "/tech-mental-health-impact",
       },
       {
         id: 18,

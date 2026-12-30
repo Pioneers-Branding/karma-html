@@ -513,7 +513,7 @@
                         When the DLPFC is stimulated repeatedly at the right frequency, the synaptic connections between its neurons — and between the DLPFC and deeper mood-regulating structures like the amygdala, hippocampus, and anterior cingulate cortex — become stronger and more efficient. The brain literally rewires itself. Circuits that were chronically underactive in <a href="/depression" class="text-primary hover:underline">depression</a> begin to fire more readily. Over time, that new activity pattern becomes the brain's new default.
                     </p>
                     <p>
-                        This is why TMS works better across a full course rather than as a one-off treatment, and why <a href="/is-tms-therapy-permanent" class="text-primary hover:underline">the effects can last months to years after the final session</a> — the brain has been structurally changed, not just temporarily medicated. For most patients, <a href="/how-long-does-tms-take-to-work-for-depression" class="text-primary hover:underline">noticeable improvement begins within a few weeks</a> of consistent treatment.
+                        This is why TMS works better across a full course rather than as a one-off treatment, and why <a href="/how-long-does-tms-therapy-last" class="text-primary hover:underline">the effects can last months to years after the final session</a> — the brain has been structurally changed, not just temporarily medicated. For most patients, <a href="/how-long-does-tms-take-to-work-for-depression" class="text-primary hover:underline">noticeable improvement begins within a few weeks</a> of consistent treatment.
                     </p>
                 </section>
 

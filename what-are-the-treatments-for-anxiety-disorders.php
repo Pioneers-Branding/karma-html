@@ -403,7 +403,7 @@
                     
                     <h3 class="text-2xl font-bold text-gray-800 mb-4">How TMS Works for Anxiety</h3>
                     <p class="mb-6">
-                        TMS is an FDA-cleared, non-invasive treatment that uses magnetic fields to stimulate nerve cells in the brain. While originally cleared for treatment-resistant depression, TMS has shown encouraging results in treating <a href="/does-tms-therapy-work-for-anxiety" class="text-primary hover:underline" style="color: #572670;">anxiety symptoms</a>, particularly when depression and anxiety occur together (anxious depression).
+                        TMS is an FDA-cleared, non-invasive treatment that uses magnetic fields to stimulate nerve cells in the brain. While originally cleared for treatment-resistant depression, TMS has shown encouraging results in treating <a href="/tms-for-anxious-depression" class="text-primary hover:underline" style="color: #572670;">anxiety symptoms</a>, particularly when depression and anxiety occur together (anxious depression).
                     </p>
                     <p class="mb-6">
                         Anxiety is often linked to hyperactivity in the brain's amygdala (the fear center) and dysfunction in the prefrontal cortex. TMS precisely targets these specific brain regions, essentially "re-wiring" and calming the overactive neural pathways responsible for anxiety symptoms.
@@ -561,10 +561,10 @@
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 0% 0;"></div>
                             <div class="p-6">
                                 <h3 class="font-bold text-lg mb-2 text-gray-900 transition-colors">
-                                    <a href="/does-tms-therapy-work-for-anxiety" class="block text-black" style="color: black !important;">Does TMS Therapy Work for Anxiety?</a>
+                                    <a href="/tms-for-anxious-depression" class="block text-black" style="color: black !important;">TMS for Anxiety and Anxious Depression</a>
                                 </h3>
-                                <p class="text-gray-600 text-sm mb-4">Discover how TMS therapy effectively treats anxiety disorders and learn about success rates.</p>
-                                <a href="/does-tms-therapy-work-for-anxiety" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap" style="color: #572670;">
+                                <p class="text-gray-600 text-sm mb-4">What TMS is cleared for, and what is still off-label.</p>
+                                <a href="/tms-for-anxious-depression" class="text-primary font-medium text-sm inline-flex items-center gap-1 hover:underline whitespace-nowrap flex-nowrap" style="color: #572670;">
                                     Read More <i data-lucide="arrow-right" class="w-4 h-4 flex-shrink-0 mt-[1px]"></i>
                                 </a>
                             </div>

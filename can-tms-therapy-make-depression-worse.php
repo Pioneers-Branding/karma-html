@@ -655,7 +655,7 @@
 
                         <li>
                             <h3 class="font-bold text-xl text-gray-900 mb-2">Post-Treatment: Maintenance</h3>
-                            <p>Results can last 6-12 months or longer. Some patients benefit from occasional maintenance sessions. <a href="/is-tms-therapy-permanent" class="text-primary hover:underline">Learn more about TMS durability</a>.</p>
+                            <p>Results can last 6-12 months or longer. Some patients benefit from occasional maintenance sessions. <a href="/how-long-does-tms-therapy-last" class="text-primary hover:underline">Learn more about TMS durability</a>.</p>
                         </li>
                     </ul>
 

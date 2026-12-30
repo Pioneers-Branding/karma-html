@@ -1091,7 +1091,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    Yes. Under the Americans with Disabilities Act (ADA) and Social Security Administration (SSDI/SSI), severe Major Depressive Disorder that substantially limits daily activities or employment can qualify as a protected disability. Read our comprehensive guide on <a href="/is-depression-a-disability" class="text-primary hover:underline">is depression a disability</a> for legal rights and accommodation details.
+                                    Yes. Under the Americans with Disabilities Act (ADA) and Social Security Administration (SSDI/SSI), severe Major Depressive Disorder that substantially limits daily activities or employment can qualify as a protected disability. Read our comprehensive guide on <a href="/can-you-get-disability-for-depression" class="text-primary hover:underline">is depression a disability</a> for legal rights and accommodation details.
                                 </div>
                             </div>
                         </div>
