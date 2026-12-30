@@ -11,6 +11,7 @@
 
 <!-- Stylesheets -->
 <link rel="stylesheet" href="/style9.css">
+<style>/* wide tables scroll inside the text column on phones instead of stretching it */@media(max-width:1023px){main,article{min-width:0}}</style>
 <script src="/main27.js?v=20261231" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-11034311341"></script>
