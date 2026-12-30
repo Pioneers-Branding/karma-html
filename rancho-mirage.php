@@ -120,7 +120,7 @@
           "name": "Do you accept Medicare and private insurance in Rancho Mirage?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes! We accept Medicare, most major insurance plans including Blue Cross Blue Shield, Aetna, Cigna, United Healthcare, and many others. Our staff will verify your coverage and handle all pre-authorization."
+            "text": "Yes! We accept Medicare, IEHP, TRICARE and many PPO plans, including Blue Cross Blue Shield, Aetna and Cigna. Our staff will verify your coverage and handle all pre-authorization."
           }
         },
         {
@@ -899,8 +899,7 @@
                                 style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
                                 <div style="padding-bottom: 1rem; padding-top: 0; text-align: left;">
                                     <p style="color: #6b7280; line-height: 1.75; text-align: left;">
-                                        Yes! We accept Medicare, most major insurance plans including Blue Cross Blue
-                                        Shield, Aetna, Cigna, United Healthcare, and many others. Our staff will verify
+                                        Yes! We accept Medicare, IEHP, TRICARE and many PPO plans, including Blue Cross Blue Shield, Aetna and Cigna. Our staff will verify
                                         your coverage and handle all pre-authorization.
                                     </p>
                                 </div>

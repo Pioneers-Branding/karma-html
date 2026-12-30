@@ -391,7 +391,7 @@
                     <h3 class="text-2xl font-bold text-gray-900 mb-4 mt-8">Medicare</h3>
                     <p>Many Palm Desert patients are on Medicare. Medicare can cover TMS for depression when medical necessity criteria are met, usually including a record of antidepressants already tried. With Original Medicare, the typical patient share is 20% coinsurance, and a supplemental (Medigap) plan may pick up some or all of that. Medicare Advantage plans set their own rules and usually need prior authorization.</p>
                     <h3 class="text-2xl font-bold text-gray-900 mb-4 mt-8">Commercial plans and TRICARE</h3>
-                    <p>Karma TMS also works with Anthem Blue Cross, Blue Shield of California, Aetna, Cigna, UnitedHealthcare, Magellan, Optum, IEHP and TRICARE. Military families and retirees can read <a href="/does-tricare-cover-tms-therapy" class="text-primary hover:underline">whether TRICARE covers TMS therapy</a>.</p>
+                    <p>Karma TMS also works with Anthem Blue Cross, Blue Shield of California, Aetna, Cigna, Magellan, IEHP and TRICARE. Military families and retirees can read <a href="/does-tricare-cover-tms-therapy" class="text-primary hover:underline">whether TRICARE covers TMS therapy</a>.</p>
                     <p>Our intake team verifies your benefits and handles prior authorization. For self-pay, CareCredit, interest-free in-house payment plans and HSA/FSA cards are options. See <a href="/insurance-pricing" class="text-primary hover:underline">insurance and pricing</a> and <a href="/is-tms-therapy-covered-by-insurance" class="text-primary hover:underline">is TMS therapy covered by insurance</a> for more.</p>
                 </section>
 
