@@ -371,7 +371,7 @@
                 </section>
                 <section id="insurance" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">IEHP, Medicare, TRICARE and Other Insurance</h2>
-                    <p>Karma TMS works with most major plans, including IEHP, Medicare, TRICARE, Anthem Blue Cross, Blue Shield of California, Aetna, Cigna, UnitedHealthcare, Magellan and Optum. Our intake team verifies your benefits and handles prior authorization.</p>
+                    <p>Karma TMS works with most major plans, including IEHP, Medicare, TRICARE, Anthem Blue Cross, Blue Shield of California, Aetna, Cigna and Magellan. Our intake team verifies your benefits and handles prior authorization.</p>
                     <h3 class="text-2xl font-bold text-gray-900 mb-4 mt-8">IEHP and Medi-Cal</h3>
                     <p>IEHP is a Medi-Cal managed care plan serving Riverside and San Bernardino counties. Like most plans, it usually asks for prior authorization showing a diagnosis of major depression and a record of antidepressants you have already tried. Read <a href="/does-iehp-cover-tms-therapy" class="text-primary hover:underline">whether IEHP covers TMS therapy</a> for the details. If you have a different Medi-Cal plan, see <a href="/does-medicaid-cover-tms-therapy" class="text-primary hover:underline">how Medi-Cal and Medicaid cover TMS</a> and call us to check.</p>
                     <h3 class="text-2xl font-bold text-gray-900 mb-4 mt-8">Medicare</h3>

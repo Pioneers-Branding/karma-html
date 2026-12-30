@@ -392,7 +392,7 @@
                 <section id="insurance" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Insurance for Anxious Depression</h2>
                     <p>Insurance coverage usually follows the depression diagnosis. If you have major depression and meet your plan's criteria, which often include several antidepressant trials, TMS is commonly covered. Plans rarely cover TMS for an anxiety disorder alone, because that use is off-label.</p>
-                    <p>Karma TMS works with most major plans, including Medicare, TRICARE, IEHP, Anthem Blue Cross, Blue Shield of California, Aetna, Cigna, UnitedHealthcare, Magellan and Optum. Our intake team checks your benefits and handles prior authorization. You can <a href="/contact-us" class="text-primary hover:underline">contact our team</a> to start that check.</p>
+                    <p>Karma TMS works with most major plans, including Medicare, TRICARE, IEHP, Anthem Blue Cross, Blue Shield of California, Aetna, Cigna and Magellan. Our intake team checks your benefits and handles prior authorization. You can <a href="/contact-us" class="text-primary hover:underline">contact our team</a> to start that check.</p>
                 </section>
 
 

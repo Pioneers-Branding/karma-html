@@ -376,7 +376,7 @@
                 <section id="insurance" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Insurance Coverage</h2>
                     <p>Both treatments are commonly covered when medical necessity criteria are met. For TMS, most plans want a diagnosis of major depression and a record of antidepressant trials that did not work, and they require prior authorization before treatment starts.</p>
-                    <p>Karma TMS works with most major plans, including Medicare, TRICARE, IEHP, Anthem Blue Cross, Blue Shield of California, Aetna, Cigna, UnitedHealthcare, Magellan and Optum. Our intake team verifies your benefits and handles the prior authorization. See <a href="/insurance-pricing" class="text-primary hover:underline">insurance and pricing</a> or read <a href="/is-tms-therapy-covered-by-insurance" class="text-primary hover:underline">is TMS covered by insurance?</a></p>
+                    <p>Karma TMS works with most major plans, including Medicare, TRICARE, IEHP, Anthem Blue Cross, Blue Shield of California, Aetna, Cigna and Magellan. Our intake team verifies your benefits and handles the prior authorization. See <a href="/insurance-pricing" class="text-primary hover:underline">insurance and pricing</a> or read <a href="/is-tms-therapy-covered-by-insurance" class="text-primary hover:underline">is TMS covered by insurance?</a></p>
                 </section>
 
                 <section id="table" class="mb-12 scroll-target">
