@@ -171,7 +171,7 @@
             "name": "Is TMS therapy for depression covered by insurance in Palm Springs?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. TMS is FDA-cleared and covered by virtually all major health insurance providers in Palm Springs, including Medicare, Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare, and TRICARE, typically for patients who have tried at least two antidepressant medications without adequate relief."
+                "text": "Yes. TMS is FDA-cleared and covered by many health plans, including Medicare, Blue Cross Blue Shield, Aetna, Cigna and TRICARE, typically for patients who have tried at least two antidepressant medications without adequate relief."
             }
         },
         {
@@ -932,7 +932,7 @@
                                 <i data-lucide="chevron-down" class="loc-faq-chevron" style="width: 18px; height: 18px;"></i>
                             </button>
                             <div class="loc-faq-content">
-                                <p>Yes. TMS is FDA-cleared and covered by virtually all major health insurance providers in Palm Springs, including Medicare, Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare, and TRICARE, typically for patients who have tried at least two antidepressant medications without adequate relief.</p>
+                                <p>Yes. TMS is FDA-cleared and covered by many health plans, including Medicare, Blue Cross Blue Shield, Aetna, Cigna and TRICARE, typically for patients who have tried at least two antidepressant medications without adequate relief.</p>
                             </div>
                         </div>
                                                 <div class="loc-faq-item " id="faq-1">
