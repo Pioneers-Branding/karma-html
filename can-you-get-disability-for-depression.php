@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Can You Get Disability for Depression? 2027 Rules | Karma TMS</title>
+    <title>Can You Get Disability for Depression? 2027 Rules | Karma</title>
     <meta name="description"
         content="Yes, if depression stops you working for 12 months or more. The 2027 income limits, the symptoms Social Security looks for, and how to apply.">
     <meta name="keywords"

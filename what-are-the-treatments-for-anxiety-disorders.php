@@ -178,6 +178,12 @@
         .bg-purple-50 { background-color: #faf5ff; }
         .border-purple-100 { border-color: #f3e8ff; }
         .text-purple-900 { color: #581c87; }
+    
+        @media (min-width: 1024px) {
+            .lg\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+            .lg\:col-span-1 { grid-column: span 1 / span 1; }
+            .lg\:col-span-3 { grid-column: span 3 / span 3; }
+        }
     </style>
 
     <!-- Schema.org JSON-LD -->
@@ -302,9 +308,9 @@
 
     <!-- Main Content -->
     <div class="container mx-auto px-4 py-20">
-        <div class="grid lg:grid-cols-4 gap-8" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));">
+        <div class="grid lg:grid-cols-4 gap-8">
             <!-- Table of Contents -->
-            <aside class="lg:col-span-1" style="grid-column: span 1 / span 1;">
+            <aside class="lg:col-span-1">
                 <div class="sticky-toc">
                     <div class="bg-white rounded-xl border border-primary/20 shadow-sm overflow-hidden" style="border-radius: 0.75rem; border: 1px solid rgba(87, 38, 112, 0.2);">
                         <div class="p-6">
@@ -358,7 +364,7 @@
                 <!-- Section: first choice by type -->
                 <section id="which-treatment" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6" style="color: #572670;">Anxiety treatments side by side</h2>
-                    <div style="overflow-x:auto;margin-bottom:1.5rem"><table style="width:100%;min-width:560px;border-collapse:collapse;font-size:1rem"><thead><tr style="background:#572670;color:#fff;text-align:left"><th scope="col" style="padding:.7rem .8rem">Treatment</th><th scope="col" style="padding:.7rem .8rem">What it does</th><th scope="col" style="padding:.7rem .8rem">Good to know</th></tr></thead><tbody><tr style="border-bottom:1px solid #e5e7eb;vertical-align:top"><td style="padding:.7rem .8rem"><strong>CBT</strong></td><td style="padding:.7rem .8rem">Teaches new ways to think and act when fear comes up. It can include facing the fear in small steps.</td><td style="padding:.7rem .8rem">Needs practice between sessions</td></tr><tr style="border-bottom:1px solid #e5e7eb;vertical-align:top"><td style="padding:.7rem .8rem"><strong>ACT</strong></td><td style="padding:.7rem .8rem">Uses mindfulness and goals, so worry takes up less of your day.</td><td style="padding:.7rem .8rem">Helps with some anxiety disorders</td></tr><tr style="border-bottom:1px solid #e5e7eb;vertical-align:top"><td style="padding:.7rem .8rem"><strong>SSRI or SNRI</strong></td><td style="padding:.7rem .8rem">Antidepressants that also ease anxiety.</td><td style="padding:.7rem .8rem">Can cause headache, nausea or poor sleep at first. Do not stop suddenly</td></tr><tr style="border-bottom:1px solid #e5e7eb;vertical-align:top"><td style="padding:.7rem .8rem"><strong>Buspirone</strong></td><td style="padding:.7rem .8rem">An anxiety medicine that is not a sedative.</td><td style="padding:.7rem .8rem">Less likely to be habit-forming</td></tr><tr style="border-bottom:1px solid #e5e7eb;vertical-align:top"><td style="padding:.7rem .8rem"><strong>Benzodiazepine</strong></td><td style="padding:.7rem .8rem">Calms severe anxiety fast.</td><td style="padding:.7rem .8rem">People can come to depend on it, so it is for short periods</td></tr></tbody></table></div>
+                    <div style="overflow-x:auto;margin-bottom:1.5rem"><table style="width:100%;border-collapse:collapse;font-size:.95rem"><thead><tr style="background:#572670;color:#fff;text-align:left"><th scope="col" style="padding:.7rem .8rem">Treatment</th><th scope="col" style="padding:.7rem .8rem">What it does</th><th scope="col" style="padding:.7rem .8rem">Good to know</th></tr></thead><tbody><tr style="border-bottom:1px solid #e5e7eb;vertical-align:top"><td style="padding:.7rem .8rem"><strong>CBT</strong></td><td style="padding:.7rem .8rem">Teaches new ways to think and act when fear comes up. It can include facing the fear in small steps.</td><td style="padding:.7rem .8rem">Needs practice between sessions</td></tr><tr style="border-bottom:1px solid #e5e7eb;vertical-align:top"><td style="padding:.7rem .8rem"><strong>ACT</strong></td><td style="padding:.7rem .8rem">Uses mindfulness and goals, so worry takes up less of your day.</td><td style="padding:.7rem .8rem">Helps with some anxiety disorders</td></tr><tr style="border-bottom:1px solid #e5e7eb;vertical-align:top"><td style="padding:.7rem .8rem"><strong>SSRI or SNRI</strong></td><td style="padding:.7rem .8rem">Antidepressants that also ease anxiety.</td><td style="padding:.7rem .8rem">Can cause headache, nausea or poor sleep at first. Do not stop suddenly</td></tr><tr style="border-bottom:1px solid #e5e7eb;vertical-align:top"><td style="padding:.7rem .8rem"><strong>Buspirone</strong></td><td style="padding:.7rem .8rem">An anxiety medicine that is not a sedative.</td><td style="padding:.7rem .8rem">Less likely to be habit-forming</td></tr><tr style="border-bottom:1px solid #e5e7eb;vertical-align:top"><td style="padding:.7rem .8rem"><strong>Benzodiazepine</strong></td><td style="padding:.7rem .8rem">Calms severe anxiety fast.</td><td style="padding:.7rem .8rem">People can come to depend on it, so it is for short periods</td></tr></tbody></table></div>
                     <p class="mb-6">Less caffeine, regular sleep and exercise also help, but they do not replace treatment. If anxiety comes with depression, read about <a href="/tms-for-anxious-depression" class="text-primary hover:underline">TMS for anxious depression</a>. To talk through medicine choices, see <a href="/medication-management" class="text-primary hover:underline">medication management</a> or <a href="/anxiety" class="text-primary hover:underline">anxiety care at Karma TMS</a>.</p>
                 </section>
                 <!-- Section: Types of Anxiety -->
@@ -581,7 +587,7 @@
                 <!-- Related Posts -->
                  <section class="mb-12">
                     <h2 class="text-3xl font-bold text-primary mb-8" style="color: #572670;">Related Articles</h2>
-                    <div class="grid md:grid-cols-3 gap-6" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem;">
+                    <div class="grid md:grid-cols-3 gap-6" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.5rem;">
                         <div class="bg-white border border-[#572670]/20 rounded-xl overflow-hidden hover:shadow-lg transition-all group" style="border: 1px solid rgba(87,38,112,0.2); border-radius: 0.75rem;">
                             <div class="w-full h-48 bg-no-repeat bg-top" style="background-image: url('images/blog/related-bg-v2.png'); background-size: 300% auto; background-position: 0% 0;"></div>
                             <div class="p-6">
