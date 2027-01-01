@@ -20,7 +20,27 @@
     <meta property="og:url" content="https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Which Is Worse: Bipolar 1 or Bipolar 2? A Psychiatrist Explains", "description": "Which is worse: bipolar 1 or bipolar 2? Compare acute manic emergencies against the chronic burden of bipolar depression, suicide risk, and advanced treatment paths.", "inLanguage": "en-US", "datePublished": "2026-09-12", "dateModified": "2026-09-12", "mainEntityOfPage": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2", "image": "https://www.karmatms.com/images/blog/which-is-worse-bipolar-1-or-bipolar-2-thumb.jpg", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Which Is Worse: Bipolar 1 or Bipolar 2?",
+ "description": "Which is worse: bipolar 1 or bipolar 2? Compare acute manic emergencies against the chronic burden of bipolar depression, suicide risk, and advanced treatment paths.",
+ "inLanguage": "en-US",
+ "datePublished": "2026-09-12",
+ "dateModified": "2027-01-02",
+ "mainEntityOfPage": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2",
+ "image": "https://www.karmatms.com/images/blog/which-is-worse-bipolar-1-or-bipolar-2-thumb.jpg",
+ "author": {
+  "@type": "Organization",
+  "@id": "https://www.karmatms.com/#organization",
+  "name": "Karma TMS"
+ },
+ "publisher": {
+  "@id": "https://www.karmatms.com/#organization"
+ }
+}
+</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -245,153 +265,140 @@
 
     <!-- Schema.org JSON-LD: Article, FAQPage, and BreadcrumbList -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Article",
-          "@id": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2#article",
-          "isPartOf": {
-            "@type": "WebPage",
-            "@id": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2"
-          },
-          "headline": "Which Is Worse: Bipolar 1 or Bipolar 2? A Clinical Comparison",
-          "description": "Examine whether Bipolar 1 or Bipolar 2 carries greater severity. Understand acute mania versus chronic depression, hospitalization rates, suicide risks, and modern psychiatric treatments.",
-          "image": "https://www.karmatms.com/images/blog/which-is-worse-bipolar-1-or-bipolar-2-thumb.jpg",
-          "datePublished": "2026-09-12T08:00:00-07:00",
-          "dateModified": "2026-09-12T08:00:00-07:00",
-          "author": {
-            "@type": "Person",
-            "name": "Dr. Keerthy Sunder",
-            "jobTitle": "Board-Certified Psychiatrist",
-            "worksFor": {
-              "@type": "MedicalOrganization",
-              "name": "Karma TMS PC",
-              "url": "https://www.karmatms.com/"
-            },
-            "url": "https://www.karmatms.com/about"
-          },
-          "publisher": {
-            "@type": "MedicalOrganization",
-            "name": "Karma TMS PC",
-            "url": "https://www.karmatms.com/",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://www.karmatms.com/assets/images/img-135947b0fa55.png"
-            }
-          },
-          "mainEntityOfPage": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2",
-          "about": [
-            {
-              "@type": "MedicalCondition",
-              "name": "Bipolar I Disorder"
-            },
-            {
-              "@type": "MedicalCondition",
-              "name": "Bipolar II Disorder"
-            },
-            {
-              "@type": "MedicalTherapy",
-              "name": "Transcranial Magnetic Stimulation"
-            }
-          ],
-          "reviewedBy": {
-            "@type": "Person",
-            "name": "Dr. Keerthy Sunder",
-            "honorificSuffix": "MD",
-            "jobTitle": "Double Board-Certified Psychiatrist",
-            "url": "https://www.karmatms.com/about"
-          }
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Which is worse, Bipolar 1 or Bipolar 2?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Neither condition is objectively worse in every metric. Bipolar 1 presents greater acute danger during full manic episodes, which frequently involve psychosis, reckless behavior, and emergency hospitalization. However, Bipolar 2 causes greater chronic disability over a lifetime because individuals spend up to 40-50% of their lives enduring long, treatment-resistant depressive episodes with equivalent or higher rates of suicide attempts."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can Bipolar 2 turn into Bipolar 1?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. If an individual diagnosed with Bipolar 2 experiences even a single lifetime episode of full mania (lasting 7 days, or requiring hospitalization, or involving psychosis), their clinical diagnosis is permanently updated to Bipolar 1. Research suggests roughly 5% to 15% of patients originally diagnosed with Bipolar 2 will experience a manic transition over time."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Why is Bipolar 2 often misdiagnosed as Major Depressive Disorder?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Patients with Bipolar 2 rarely seek clinical help during hypomanic episodes because they feel energized, productive, and confident. They typically only consult healthcare providers during debilitating depressive crashes. Without a comprehensive psychiatric assessment to detect past hypomania, providers frequently misdiagnose them with unipolar depression and prescribe antidepressants alone, which can worsen mood instability."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Does Bipolar 1 or Bipolar 2 have a higher suicide risk?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Both conditions carry tragically elevated suicide risks (15 to 20 times greater than the general population). However, multiple clinical cohort studies show that individuals with Bipolar 2 disorder report equal or slightly higher lifetime suicide attempt rates due to the sheer duration and severity of their recurrent depressive phases and mixed affective states."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is TMS therapy safe and effective for Bipolar Depression?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, Transcranial Magnetic Stimulation (TMS) is an effective, non-invasive neuromodulation option for bipolar depression when administered alongside mood stabilizers. Because standard antidepressant medications carry a high risk of triggering manic or hypomanic switching, TMS offers a targeted neural stimulation alternative with very low rates of affective switching under expert psychiatric supervision."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can you get disability benefits for Bipolar Disorder?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Both Bipolar 1 and Bipolar 2 qualify as disabling conditions under Section 12.04 of the Social Security Administration (SSA) Blue Book. Qualification requires extensive medical documentation demonstrating marked functional limitations in maintaining employment, concentrating, interacting socially, or adapting to everyday stress."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the primary difference between mania and hypomania?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Full mania (Bipolar 1) lasts at least 7 days (or any duration if hospitalization occurs), causes severe disruption in occupational and social functioning, and may include psychotic features such as delusions or hallucinations. Hypomania (Bipolar 2) lasts at least 4 consecutive days, represents a noticeable elevation in energy and mood, does not cause severe social or occupational destruction, and never contains psychotic features."
-              }
-            }
-          ]
-        },
-        {
-          "@type": "BreadcrumbList",
-          "@id": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://www.karmatms.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Blog",
-              "item": "https://www.karmatms.com/blog"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Which Is Worse: Bipolar 1 or Bipolar 2?",
-              "item": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2"
-            }
-          ]
-        }
-      ]
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2#article",
+   "isPartOf": {
+    "@type": "WebPage",
+    "@id": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2"
+   },
+   "headline": "Which Is Worse: Bipolar 1 or Bipolar 2? A Clinical Comparison",
+   "description": "Examine whether Bipolar 1 or Bipolar 2 carries greater severity. Understand acute mania versus chronic depression, hospitalization rates, suicide risks, and modern psychiatric treatments.",
+   "image": "https://www.karmatms.com/images/blog/which-is-worse-bipolar-1-or-bipolar-2-thumb.jpg",
+   "datePublished": "2026-09-12T08:00:00-07:00",
+   "dateModified": "2027-01-02",
+   "author": {
+    "@type": "Organization",
+    "@id": "https://www.karmatms.com/#organization",
+    "name": "Karma TMS"
+   },
+   "publisher": {
+    "@type": "MedicalOrganization",
+    "name": "Karma TMS PC",
+    "url": "https://www.karmatms.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://www.karmatms.com/assets/images/img-135947b0fa55.png"
     }
-    </script>
+   },
+   "mainEntityOfPage": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2",
+   "about": [
+    {
+     "@type": "MedicalCondition",
+     "name": "Bipolar I Disorder"
+    },
+    {
+     "@type": "MedicalCondition",
+     "name": "Bipolar II Disorder"
+    },
+    {
+     "@type": "MedicalTherapy",
+     "name": "Transcranial Magnetic Stimulation"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Which is worse, Bipolar 1 or Bipolar 2?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Neither condition is objectively worse in every metric. Bipolar 1 presents greater acute danger during full manic episodes, which frequently involve psychosis, reckless behavior, and emergency hospitalization. However, Bipolar 2 causes greater chronic disability over a lifetime because individuals spend up to 40-50% of their lives enduring long, treatment-resistant depressive episodes with equivalent or higher rates of suicide attempts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can Bipolar 2 turn into Bipolar 1?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. If an individual diagnosed with Bipolar 2 experiences even a single lifetime episode of full mania (lasting 7 days, or requiring hospitalization, or involving psychosis), their clinical diagnosis is permanently updated to Bipolar 1. Research suggests roughly 5% to 15% of patients originally diagnosed with Bipolar 2 will experience a manic transition over time."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why is Bipolar 2 often misdiagnosed as Major Depressive Disorder?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Patients with Bipolar 2 rarely seek clinical help during hypomanic episodes because they feel energized, productive, and confident. They typically only consult healthcare providers during debilitating depressive crashes. Without a comprehensive psychiatric assessment to detect past hypomania, providers frequently misdiagnose them with unipolar depression and prescribe antidepressants alone, which can worsen mood instability."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Bipolar 1 or Bipolar 2 have a higher suicide risk?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Both conditions carry tragically elevated suicide risks (15 to 20 times greater than the general population). However, multiple clinical cohort studies show that individuals with Bipolar 2 disorder report equal or slightly higher lifetime suicide attempt rates due to the sheer duration and severity of their recurrent depressive phases and mixed affective states."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is TMS therapy safe and effective for Bipolar Depression?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, Transcranial Magnetic Stimulation (TMS) is an effective, non-invasive neuromodulation option for bipolar depression when administered alongside mood stabilizers. Because standard antidepressant medications carry a high risk of triggering manic or hypomanic switching, TMS offers a targeted neural stimulation alternative with very low rates of affective switching under expert psychiatric supervision."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you get disability benefits for Bipolar Disorder?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Both Bipolar 1 and Bipolar 2 qualify as disabling conditions under Section 12.04 of the Social Security Administration (SSA) Blue Book. Qualification requires extensive medical documentation demonstrating marked functional limitations in maintaining employment, concentrating, interacting socially, or adapting to everyday stress."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the primary difference between mania and hypomania?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Full mania (Bipolar 1) lasts at least 7 days (or any duration if hospitalization occurs), causes severe disruption in occupational and social functioning, and may include psychotic features such as delusions or hallucinations. Hypomania (Bipolar 2) lasts at least 4 consecutive days, represents a noticeable elevation in energy and mood, does not cause severe social or occupational destruction, and never contains psychotic features."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.karmatms.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://www.karmatms.com/blog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Which Is Worse: Bipolar 1 or Bipolar 2?",
+     "item": "https://www.karmatms.com/which-is-worse-bipolar-1-or-bipolar-2"
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 
 <body>
@@ -426,13 +433,13 @@
                     </span>
                     <span class="flex items-center gap-1 bg-white-10 px-4 py-1.5 rounded-full backdrop-blur-sm">
                         <i data-lucide="user" class="w-4 h-4"></i>
-                        Dr. Keerthy Sunder
+                        Karma TMS team
                     </span>
                 </div>
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-                    Which Is Worse: Bipolar 1 or Bipolar 2? A Psychiatrist Explains
+                    Which Is Worse: Bipolar 1 or Bipolar 2?
                 </h1>
-                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Sep 12, 2026</p>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">By the Karma TMS team · Updated Jan 2, 2027</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Comparing acute manic emergencies against the relentless, chronic burden of bipolar depression to evaluate real-world functional impairment.
                 </p>
@@ -485,14 +492,12 @@
                         alt="Patient contemplating the clinical differences between bipolar 1 and bipolar 2 disorder"
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md"
                         loading="eager">
-
-                    <!-- Answer-First / Direct Answer Capsule for AEO / Featured Snippets -->
                     <div class="bg-purple-50 border-l-4 border-purple-500 p-6 mb-8 rounded-r-xl shadow-sm">
-                        <h2 class="text-xl font-bold text-primary mb-2 mt-0">Quick Clinical Answer: Which Is Worse, Bipolar 1 or Bipolar 2?</h2>
-                        <p class="text-gray-800 mb-0 leading-relaxed">
-                            Clinically speaking, <strong>neither disorder is universally "worse" than the other</strong>—they present distinct types of suffering and impairment. <strong>Bipolar 1</strong> creates catastrophic, acute emergencies during severe mania involving psychosis, total loss of judgment, and involuntary hospitalization. In contrast, <strong>Bipolar 2</strong> inflicts a heavier chronic burden, with patients spending up to 40–50% of their adult lives trapped in debilitating <a href="/depression" class="text-primary hover:underline font-semibold">depressive episodes</a> with equal or higher rates of suicide attempts. Deciding which is worse depends on whether you measure <em>acute crisis intensity</em> (Bipolar 1) or <em>cumulative lifelong disability</em> (Bipolar 2).
-                        </p>
+                        <h2 class="text-xl font-bold text-primary mb-2 mt-0">Which is worse, bipolar 1 or bipolar 2?</h2>
+                        <p class="text-gray-800 mb-4 leading-relaxed"><strong>Neither one is always worse.</strong> Bipolar 1 has the more severe highs. Full mania lasts at least 7 days or needs hospital care. Bipolar 2 has milder highs, called hypomania, but people often spend more time depressed.</p><p class="text-gray-800 mb-4 leading-relaxed">So bipolar 1 tends to be worse in a crisis, and bipolar 2 can be harder over the years. Both need treatment, and both can carry a risk of suicide.</p><p class="text-gray-800 mb-0 leading-relaxed"><strong>In danger now?</strong> Call or text <a href="https://988lifeline.org/" class="text-primary hover:underline" target="_blank" rel="noopener">988</a> in the US, or call 911.</p>
                     </div>
+
+                    <figure style="max-width:560px;margin:2rem auto"><img src="/images/blog/bipolar-1-vs-bipolar-2-weeks-with-symptoms.webp" alt="Chart to scale: people with bipolar 1 were depressed about 32 in 100 weeks, high 9 and mixed 6. With bipolar 2 they were depressed about 50 in 100 weeks, high 1 and mixed 2." width="1080" height="980" loading="lazy" style="display:block;width:100%;height:auto;border-radius:12px"><figcaption style="font-size:.9rem;line-height:1.5;color:#4b5563;margin-top:.6rem">Over about 13 years, people with bipolar 1 had symptoms in 47% of weeks and people with bipolar 2 in 54%. Most of that time was low mood in both. Sources: <a href="https://pubmed.ncbi.nlm.nih.gov/12044195/" class="text-primary hover:underline" target="_blank" rel="noopener">Judd 2002</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/12622659/" class="text-primary hover:underline" target="_blank" rel="noopener">Judd 2003</a>.</figcaption></figure>
 
                     <p class="text-xl leading-relaxed text-gray-700">
                         When people first receive a diagnosis on the <a href="https://en.wikipedia.org/wiki/Bipolar_disorder" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline font-semibold">bipolar disorder spectrum</a>, one of the most common questions they ask their psychiatrist is: <em>"Which is worse: bipolar 1 or bipolar 2?"</em> The numerical naming convention often misleads individuals into assuming that Bipolar 1 is the severe form and Bipolar 2 is merely a "mild" variation.
@@ -589,7 +594,7 @@
                                 <tr>
                                     <td><strong>First-Line Interventions</strong></td>
                                     <td>Lithium, mood stabilizers, atypical antipsychotics</td>
-                                    <td>Mood stabilizers, therapy, neuromodulation like <a href="/bipolar" class="text-primary hover:underline font-semibold">TMS therapy</a></td>
+                                    <td>Mood stabilizers, certain antipsychotics, talk therapy</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -730,7 +735,7 @@
                         Treating bipolar depression with traditional pharmaceuticals carries a documented risk of manic switching. To overcome this limitation, advanced centers use <strong><a href="/tms-therapy" class="text-primary hover:underline font-semibold">Transcranial Magnetic Stimulation (TMS)</a></strong>.
                     </p>
                     <p>
-                        TMS is an FDA-cleared, non-systemic therapy using targeted magnetic pulses to stimulate underactive neural circuits in the prefrontal cortex. Key benefits for <a href="/bipolar" class="text-primary hover:underline font-semibold">bipolar depression</a> include:
+                        TMS uses magnetic pulses to stimulate brain cells in the prefrontal cortex. It is FDA-cleared for some kinds of depression, but not for bipolar depression, where its use is off-label. The FDA gave it a "breakthrough device" label for bipolar depression in 2020, which means early results looked promising. Key benefits for <a href="/bipolar" class="text-primary hover:underline font-semibold">bipolar depression</a> include:
                     </p>
                     <ul class="space-y-2 pl-0 list-none">
                         <li class="flex items-start gap-3">
@@ -780,7 +785,7 @@
                         Navigating a bipolar disorder diagnosis can feel overwhelming, especially when trying to understand where your symptoms fit along the spectrum. Remember that labels like "Bipolar 1" and "Bipolar 2" exist to guide clinical precision and protect your long-term health—not to rank suffering or minimize the very real challenges you face each day.
                     </p>
                     <p>
-                        Whether your greatest battle is preventing the catastrophic disruption of manic episodes or overcoming the quiet, prolonged exhaustion of treatment-resistant depression, recovery is not just possible—it is expected with the right care. By combining comprehensive psychiatric evaluation, tailored mood stabilization, neuroplasticity-focused treatments like <a href="/tms-therapy" class="text-primary hover:underline font-semibold">TMS therapy</a>, and consistent lifestyle rhythms, you can break the cycle of mood extremes and build a stable, fulfilling future.
+                        Whether your greatest battle is preventing the catastrophic disruption of manic episodes or overcoming the quiet, prolonged exhaustion of treatment-resistant depression, many people do get better with the right care. By combining comprehensive psychiatric evaluation, tailored mood stabilization, neuroplasticity-focused treatments like <a href="/tms-therapy" class="text-primary hover:underline font-semibold">TMS therapy</a>, and consistent lifestyle rhythms, you can break the cycle of mood extremes and build a stable, fulfilling future.
                     </p>
                 </section>
 
@@ -794,7 +799,7 @@
                         </div>
                     </div>
                     <div class="flex-1 min-w-0 text-left">
-                        <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
+                        <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">Our medical director</h4>
                         <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
@@ -925,6 +930,9 @@
                 <section class="mb-12" id="sources">
                     <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
                     <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/publications/bipolar-disorder" class="text-primary hover:underline" target="_blank" rel="noopener">National Institute of Mental Health: Bipolar Disorder booklet</a></li>
+                        <li><a href="https://pubmed.ncbi.nlm.nih.gov/12044195/" class="text-primary hover:underline" target="_blank" rel="noopener">Judd et al. 2002: weekly symptoms in bipolar I</a></li>
+                        <li><a href="https://pubmed.ncbi.nlm.nih.gov/12622659/" class="text-primary hover:underline" target="_blank" rel="noopener">Judd et al. 2003: weekly symptoms in bipolar II</a></li>
                         <li><a href="https://www.nimh.nih.gov/health/topics/bipolar-disorder" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Bipolar Disorder</a></li>
                         <li><a href="https://medlineplus.gov/bipolardisorder.html" rel="noopener" target="_blank" class="text-primary hover:underline">MedlinePlus: Bipolar Disorder</a></li>
                     </ul>

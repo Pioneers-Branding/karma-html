@@ -19,87 +19,99 @@
     <meta property="og:url" content="https://www.karmatms.com/do-psychiatrists-do-therapy">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Do Psychiatrists Do Therapy? Understanding Their Role", "description": "Do psychiatrists do therapy? Learn about the role of a psychiatrist, whether they offer talk therapy, and how they differ from psychologists and therapists in California.", "inLanguage": "en-US", "datePublished": "2026-05-11", "dateModified": "2026-05-11", "mainEntityOfPage": "https://www.karmatms.com/do-psychiatrists-do-therapy", "image": "https://www.karmatms.com/images/blog/do-psychiatrists-do-therapy-thumb.webp", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Do Psychiatrists Do Therapy? Understanding Their Role",
+ "description": "Do psychiatrists do therapy? Learn about the role of a psychiatrist, whether they offer talk therapy, and how they differ from psychologists and therapists in California.",
+ "inLanguage": "en-US",
+ "datePublished": "2026-05-11",
+ "dateModified": "2027-01-02",
+ "mainEntityOfPage": "https://www.karmatms.com/do-psychiatrists-do-therapy",
+ "image": "https://www.karmatms.com/images/blog/do-psychiatrists-do-therapy-thumb.webp",
+ "author": {
+  "@type": "Organization",
+  "@id": "https://www.karmatms.com/#organization",
+  "name": "Karma TMS"
+ },
+ "publisher": {
+  "@id": "https://www.karmatms.com/#organization"
+ }
+}
+</script>
     <?php include 'includes/header-links.php'; ?>
 
     <!-- JSON-LD Schema for Article and FAQs -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Article",
-          "headline": "Do Psychiatrists Do Therapy? Understanding Their Role",
-          "description": "Do psychiatrists do therapy? Learn about the role of a psychiatrist, whether they offer talk therapy, and how they differ from psychologists and therapists.",
-          "image": "https://www.karmatms.com/images/blog/do-psychiatrists-do-therapy-photo.webp",
-          "author": {
-            "@type": "Person",
-            "name": "Dr. Keerthy Sunder",
-            "jobTitle": "Double Board-Certified Psychiatrist",
-            "url": "https://www.karmatms.com/about"
-          },
-          "publisher": {
-            "@type": "Organization",
-            "name": "Karma TMS",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://www.karmatms.com/images/logo.png"
-            }
-          },
-          "datePublished": "2026-05-11",
-          "dateModified": "2026-05-11",
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://www.karmatms.com/do-psychiatrists-do-therapy"
-          },
-          "reviewedBy": {
-            "@type": "Person",
-            "name": "Dr. Keerthy Sunder",
-            "honorificSuffix": "MD",
-            "jobTitle": "Double Board-Certified Psychiatrist",
-            "url": "https://www.karmatms.com/about"
-          }
-        },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Is a psychiatrist better than a therapist?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Neither is better; they serve different purposes. A psychiatrist is a medical doctor who can prescribe medication and diagnose complex mental health conditions. A therapist specializes in talk therapy and behavioral interventions. Many patients benefit from seeing both."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can a psychiatrist force you to take medication?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. A psychiatrist can recommend medication and explain its benefits and risks, but the decision to take it is ultimately up to you. Treatment should always be a collaborative process."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Do I need a referral to see a psychiatrist?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "It depends on your insurance. Some health insurance plans require a referral from a primary care physician (PCP) to see a specialist like a psychiatrist, while others allow you to book directly."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What should I say in my first psychiatry appointment?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Be honest about your symptoms, how long you've been experiencing them, your medical history, and any previous treatments or medications you've tried. There's no wrong way to start—just share what you're comfortable with."
-              }
-            }
-          ]
-        }
-      ]
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Do Psychiatrists Do Therapy? Understanding Their Role",
+   "description": "Do psychiatrists do therapy? Learn about the role of a psychiatrist, whether they offer talk therapy, and how they differ from psychologists and therapists.",
+   "image": "https://www.karmatms.com/images/blog/do-psychiatrists-do-therapy-photo.webp",
+   "author": {
+    "@type": "Organization",
+    "@id": "https://www.karmatms.com/#organization",
+    "name": "Karma TMS"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Karma TMS",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://www.karmatms.com/images/logo.png"
     }
-    </script>
+   },
+   "datePublished": "2026-05-11",
+   "dateModified": "2027-01-02",
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.karmatms.com/do-psychiatrists-do-therapy"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is a psychiatrist better than a therapist?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Neither is better; they serve different purposes. A psychiatrist is a medical doctor who can prescribe medication and diagnose complex mental health conditions. A therapist specializes in talk therapy and behavioral interventions. Many patients benefit from seeing both."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a psychiatrist force you to take medication?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. A psychiatrist can recommend medication and explain its benefits and risks, but the decision to take it is ultimately up to you. Treatment should always be a collaborative process."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need a referral to see a psychiatrist?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on your insurance. Some health insurance plans require a referral from a primary care physician (PCP) to see a specialist like a psychiatrist, while others allow you to book directly."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should I say in my first psychiatry appointment?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Be honest about your symptoms, how long you've been experiencing them, your medical history, and any previous treatments or medications you've tried. There's no wrong way to start—just share what you're comfortable with."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 
     <style>
         html {
@@ -322,61 +334,53 @@
     }
     </script>
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "MedicalWebPage",
-      "@id": "https://www.karmatms.com/do-psychiatrists-do-therapy#medicalwebpage",
-      "name": "Do Psychiatrists Do Therapy? Understanding Their Role",
-      "url": "https://www.karmatms.com/do-psychiatrists-do-therapy",
-      "description": "Do psychiatrists do therapy? Learn about the role of a psychiatrist, whether they offer talk therapy, and how they differ from psychologists and therapists in California.",
-      "inLanguage": "en-US",
-      "medicalAudience": {
-        "@type": "MedicalAudience",
-        "audienceType": "Patients"
-      },
-      "about": [
-        {
-          "@type": "MedicalSpecialty",
-          "name": "Psychiatry"
-        },
-        {
-          "@type": "MedicalTherapy",
-          "name": "Psychotherapy"
-        },
-        {
-          "@type": "MedicalTherapy",
-          "name": "Medication Management"
-        }
-      ],
-      "reviewedBy": {
-        "@type": "Person",
-        "name": "Dr. Keerthy Sunder",
-        "honorificSuffix": "MD",
-        "jobTitle": "Double Board-Certified Psychiatrist",
-        "url": "https://www.karmatms.com/about"
-      },
-      "publisher": {
-        "@type": "MedicalOrganization",
-        "name": "Karma TMS PC",
-        "url": "https://www.karmatms.com"
-      },
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          "h1",
-          "h2",
-          ".text-xl"
-        ]
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Dr. Keerthy Sunder",
-        "jobTitle": "Double Board-Certified Psychiatrist",
-        "url": "https://www.karmatms.com/about"
-      },
-      "dateModified": "2026-05-11"
-    }
-    </script>
+{
+ "@context": "https://schema.org",
+ "@type": "MedicalWebPage",
+ "@id": "https://www.karmatms.com/do-psychiatrists-do-therapy#medicalwebpage",
+ "name": "Do Psychiatrists Do Therapy? Understanding Their Role",
+ "url": "https://www.karmatms.com/do-psychiatrists-do-therapy",
+ "description": "Do psychiatrists do therapy? Learn about the role of a psychiatrist, whether they offer talk therapy, and how they differ from psychologists and therapists in California.",
+ "inLanguage": "en-US",
+ "medicalAudience": {
+  "@type": "MedicalAudience",
+  "audienceType": "Patients"
+ },
+ "about": [
+  {
+   "@type": "MedicalSpecialty",
+   "name": "Psychiatry"
+  },
+  {
+   "@type": "MedicalTherapy",
+   "name": "Psychotherapy"
+  },
+  {
+   "@type": "MedicalTherapy",
+   "name": "Medication Management"
+  }
+ ],
+ "publisher": {
+  "@type": "MedicalOrganization",
+  "name": "Karma TMS PC",
+  "url": "https://www.karmatms.com"
+ },
+ "speakable": {
+  "@type": "SpeakableSpecification",
+  "cssSelector": [
+   "h1",
+   "h2",
+   ".text-xl"
+  ]
+ },
+ "author": {
+  "@type": "Organization",
+  "@id": "https://www.karmatms.com/#organization",
+  "name": "Karma TMS"
+ },
+ "dateModified": "2027-01-02"
+}
+</script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -431,13 +435,13 @@
                     </span>
                     <span class="flex items-center gap-1 bg-white-10 px-4 py-1.5 rounded-full backdrop-blur-sm">
                         <i data-lucide="user" class="w-4 h-4"></i>
-                        Dr. Keerthy Sunder
+                        Karma TMS team
                     </span>
                 </div>
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     Do Psychiatrists Do Therapy? Understanding Their Role
                 </h1>
-                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated May 11, 2026</p>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">By the Karma TMS team · Updated Jan 2, 2027</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Learn about the role of a psychiatrist, whether they offer talk therapy, and how they differ from psychologists and therapists.
                 </p>
@@ -491,6 +495,14 @@
                         width="1600" height="667"
                         class="w-full rounded-xl mb-8 shadow-md"
                         style="aspect-ratio: 12 / 5; object-fit: cover; object-position: center 20%;">
+
+                    <div class="bg-purple-50 border-l-4 border-purple-500 p-6 mb-8 rounded-r-xl shadow-sm">
+                        <h2 class="text-xl font-bold text-primary mb-2 mt-0">Do psychiatrists do therapy?</h2>
+                        <p class="text-gray-800 mb-4 leading-relaxed"><strong>Yes, some do.</strong> All psychiatrists train in talk therapy, and some offer full sessions. Many spend most visits on diagnosis and medicine, and work with a therapist who does the weekly talking.</p><p class="text-gray-800 mb-0 leading-relaxed">If you want both from one person, ask before you book: "Does the doctor do therapy, or medicine visits only? How long is each visit?"</p>
+                    </div>
+
+                    <figure style="max-width:560px;margin:2rem auto"><img src="/images/blog/psychiatrist-psychologist-therapist-who-does-what.webp" alt="Comparison chart: a psychiatrist is a medical doctor who diagnoses, prescribes, orders TMS and sometimes does talk therapy. Psychologists and therapists diagnose and do talk therapy but rarely or never prescribe" width="1080" height="940" loading="lazy" style="display:block;width:100%;height:auto;border-radius:12px"><figcaption style="font-size:.9rem;line-height:1.5;color:#4b5563;margin-top:.6rem">What each one can do differs a little from state to state. A few states let some psychologists prescribe.</figcaption></figure>
+
 
                     <p class="text-xl leading-relaxed text-gray-700">
                         When seeking mental health support, navigating the different types of professionals can be confusing. You might wonder: should I see a therapist, a psychologist, or a psychiatrist? A common question that arises is: <strong>Do psychiatrists do therapy?</strong>

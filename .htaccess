@@ -24,6 +24,9 @@ RewriteRule ^exomind-tms(\.php)?/?$ /tms-therapy [R=302,L,NE]
 RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/+index(\.php)?[\s?] [NC]
 RewriteRule ^ / [R=301,L]
 
+# /index.php/anything showed a copy of the home page; send it to the real address
+RewriteRule ^index\.php/+(.*)$ /$1 [R=301,L,NE]
+
 # Landing-page folders: /dir/index.html -> /dir/
 RewriteRule ^(tricare|psychiatry|get-started|inquire|tms-therapy-lp)/index\.html$ /$1/ [R=301,L,NC]
 

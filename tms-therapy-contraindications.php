@@ -19,7 +19,27 @@
     <meta property="og:url" content="https://www.karmatms.com/tms-therapy-contraindications">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "TMS Therapy Contraindications: Who Should Avoid TMS?", "description": "Is TMS therapy safe for everyone? Explore the absolute and relative contraindications of TMS therapy, including metal implants, seizures, and other risk factors.", "inLanguage": "en-US", "datePublished": "2026-06-06", "dateModified": "2026-06-06", "mainEntityOfPage": "https://www.karmatms.com/tms-therapy-contraindications", "image": "https://www.karmatms.com/images/blog/tms-therapy-contraindications-thumb.webp", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "TMS Therapy Contraindications: Who Should Avoid TMS?",
+ "description": "Is TMS therapy safe for everyone? Explore the absolute and relative contraindications of TMS therapy, including metal implants, seizures, and other risk factors.",
+ "inLanguage": "en-US",
+ "datePublished": "2026-06-06",
+ "dateModified": "2027-01-02",
+ "mainEntityOfPage": "https://www.karmatms.com/tms-therapy-contraindications",
+ "image": "https://www.karmatms.com/images/blog/tms-therapy-contraindications-thumb.webp",
+ "author": {
+  "@type": "Organization",
+  "@id": "https://www.karmatms.com/#organization",
+  "name": "Karma TMS"
+ },
+ "publisher": {
+  "@id": "https://www.karmatms.com/#organization"
+ }
+}
+</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -246,45 +266,33 @@
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Article",
-      "headline": "TMS Therapy Contraindications: Who Should Avoid TMS?",
-      "description": "Is TMS therapy safe for everyone? Explore the absolute and relative contraindications of TMS therapy, including metal implants, seizures, and other risk factors.",
-      "image": "images/blog/tms-therapy-contraindications-photo.webp",
-      "author": {
-        "@type": "Person",
-        "name": "Dr. Keerthy Sunder",
-        "jobTitle": "Board-Certified Psychiatrist",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "KarmaTMS"
-        },
-        "url": "https://www.karmatms.com/about"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "KarmaTMS",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "/assets/images/img-135947b0fa55.png"
-        }
-      },
-      "datePublished": "2026-06-06",
-      "dateModified": "2026-06-06",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.karmatms.com/tms-therapy-contraindications"
-      },
-      "reviewedBy": {
-        "@type": "Person",
-        "name": "Dr. Keerthy Sunder",
-        "honorificSuffix": "MD",
-        "jobTitle": "Double Board-Certified Psychiatrist",
-        "url": "https://www.karmatms.com/about"
-      }
-    }
-    </script>
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "TMS Therapy Contraindications: Who Should Avoid TMS?",
+ "description": "Is TMS therapy safe for everyone? Explore the absolute and relative contraindications of TMS therapy, including metal implants, seizures, and other risk factors.",
+ "image": "images/blog/tms-therapy-contraindications-photo.webp",
+ "author": {
+  "@type": "Organization",
+  "@id": "https://www.karmatms.com/#organization",
+  "name": "Karma TMS"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "KarmaTMS",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "/assets/images/img-135947b0fa55.png"
+  }
+ },
+ "datePublished": "2026-06-06",
+ "dateModified": "2027-01-02",
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://www.karmatms.com/tms-therapy-contraindications"
+ }
+}
+</script>
 </head>
 
 <body>
@@ -319,13 +327,13 @@
                     </span>
                     <span class="flex items-center gap-1 bg-white-10 px-4 py-1.5 rounded-full backdrop-blur-sm">
                         <i data-lucide="user" class="w-4 h-4"></i>
-                        Dr. Keerthy Sunder
+                        Karma TMS team
                     </span>
                 </div>
                 <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
                     TMS Therapy Contraindications: Who Should Avoid TMS?
                 </h1>
-                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Jun 6, 2026</p>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">By the Karma TMS team · Updated Jan 2, 2027</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     A comprehensive safety guide explaining absolute and relative contraindications for Transcranial Magnetic Stimulation.
                 </p>
@@ -377,11 +385,19 @@
                         class="w-full rounded-xl mb-8 shadow-md"
                         style="aspect-ratio: 12 / 5; object-fit: cover;">
 
+                    <div class="bg-purple-50 border-l-4 border-purple-500 p-6 mb-8 rounded-r-xl shadow-sm">
+                        <h2 class="text-xl font-bold text-primary mb-2 mt-0">Who should not have TMS?</h2>
+                        <p class="text-gray-800 mb-4 leading-relaxed"><strong>People with metal or an electronic device in or near the head or neck usually cannot have TMS.</strong> That means aneurysm clips or coils, cochlear implants, brain or nerve stimulators, and metal fragments such as shrapnel.</p><p class="text-gray-800 mb-4 leading-relaxed">Some other things call for a closer look first. They do not always rule TMS out:</p><ul class="text-gray-800 mb-4" style="list-style:disc;padding-left:1.25rem"><li>a past seizure or epilepsy</li><li>a pacemaker or defibrillator</li><li>a stroke, brain injury or brain surgery</li><li>medicines that make seizures more likely</li><li>bipolar disorder</li></ul><p class="text-gray-800 mb-0 leading-relaxed">Dental fillings and hip or knee replacements are usually fine.</p>
+                    </div>
+
+                    <figure style="max-width:560px;margin:2rem auto"><img src="/images/blog/metal-implants-and-tms-body-map.webp" alt="Body map of metal and TMS: implants in the head and neck often rule TMS out, a pacemaker or defibrillator is checked case by case, and a hip or knee replacement is usually fine" width="1080" height="1130" loading="lazy" style="display:block;width:100%;height:auto;border-radius:12px"><figcaption style="font-size:.9rem;line-height:1.5;color:#4b5563;margin-top:.6rem">Based on patient guidance from <a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" class="text-primary hover:underline" target="_blank" rel="noopener">Cleveland Clinic</a>.</figcaption></figure>
+
+
                     <p class="text-xl leading-relaxed text-gray-700">
                         <strong>Transcranial Magnetic Stimulation (TMS) has emerged as a groundbreaking, FDA-cleared treatment for individuals struggling with severe conditions.</strong> Whether you are seeking relief from <a href="/depression" class="text-primary hover:underline">Major Depressive Disorder (MDD)</a>, chronic <a href="/anxiety" class="text-primary hover:underline">anxiety disorders</a>, or <a href="/ocd" class="text-primary hover:underline">Obsessive-Compulsive Disorder (OCD)</a>, finding a treatment that actually works is paramount. Because it is non-invasive and drug-free, <a href="/is-tms-therapy-safe" class="text-primary hover:underline">TMS is exceptionally safe</a> for the vast majority of patients. It completely bypasses the systemic issues associated with standard pharmacological routes.
                     </p>
                     <p class="mt-4 text-gray-700">
-                        However, like any medical procedure, it is not suitable for everyone. To guarantee patient safety, medical professionals evaluate candidates against specific criteria called **contraindications**. In this guide, we will break down who should avoid TMS, the difference between absolute and relative contraindications, how it relates to other treatments like <a href="/what-is-prtms" class="text-primary hover:underline">personalized Repetitive TMS (prTMS)</a>, and what safety checks you can expect at our clinic.
+                        However, like any medical procedure, it is not suitable for everyone. To guarantee patient safety, medical professionals evaluate candidates against specific criteria called <strong>contraindications</strong>. In this guide, we will break down who should avoid TMS, the difference between absolute and relative contraindications, how it relates to other treatments like <a href="/what-is-prtms" class="text-primary hover:underline">personalized Repetitive TMS (prTMS)</a>, and what safety checks you can expect at our clinic.
                     </p>
                 </div>
 
@@ -389,7 +405,7 @@
                 <section id="what-are-contraindications" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">What Are Contraindications?</h2>
                     <p class="mb-6">
-                        In medical terms, a **contraindication** is a specific situation, condition, or factor that serves as a reason to withhold a medical treatment due to the harm that it would cause the patient. It represents a strict safety boundary designed to prevent adverse events.
+                        In medical terms, a <strong>contraindication</strong> is a specific situation, condition, or factor that serves as a reason to withhold a medical treatment due to the harm that it would cause the patient. It represents a strict safety boundary designed to prevent adverse events.
                     </p>
                     <p class="mb-6">
                         When evaluating patients for TMS at <a href="/palm-springs" class="text-primary hover:underline">Karma TMS Palm Springs</a> or <a href="/rancho-mirage" class="text-primary hover:underline">Rancho Mirage</a>, our medical team categorizes contraindications to decide if a patient is a <a href="/who-is-a-good-candidate-for-tms-therapy" class="text-primary hover:underline">good candidate for TMS therapy</a>.
@@ -426,7 +442,7 @@
                 <section id="absolute-contraindications" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Absolute Contraindications: Who Cannot Get TMS?</h2>
                     <p class="mb-6">
-                        The primary absolute contraindications for TMS therapy relate to the presence of **non-removable metallic implants in or near the head**. Because TMS works by generating a powerful local magnetic field, any ferromagnetic metal within 30 centimeters (approx. 12 inches) of the magnetic coil can react.
+                        The primary absolute contraindications for TMS therapy relate to the presence of <strong>non-removable metallic implants in or near the head</strong>. Because TMS works by generating a powerful local magnetic field, any ferromagnetic metal within 30 centimeters (approx. 12 inches) of the magnetic coil can react.
                     </p>
 
                     <div class="bg-purple-50 p-6 rounded-xl border border-purple-100 mb-6">
@@ -476,7 +492,7 @@
                         <ul class="space-y-3">
                             <li class="flex items-start gap-2">
                                 <i data-lucide="circle-dot" class="w-4 h-4 text-primary mt-1.5 flex-shrink-0"></i>
-                                <span><strong>History of Seizures or Epilepsy:</strong> Because TMS stimulates brain tissue, it carries a minuscule risk of inducing a seizure (about 1 in 30,000 treatments, which is lower than the seizure risk of many common oral antidepressants). Patients with active epilepsy or history of unprovoked seizures require strict precautions.</span>
+                                <span><strong>History of Seizures or Epilepsy:</strong> Because TMS stimulates brain tissue, it can very rarely cause a seizure. In a <a href="https://pubmed.ncbi.nlm.nih.gov/31104898/" class="text-primary hover:underline" target="_blank" rel="noopener">2019 survey of clinics and labs</a>, there was fewer than 1 seizure in 60,000 sessions for people with no risk factors when safety limits were followed. The risk was higher with epilepsy or a brain injury. Patients with active epilepsy or history of unprovoked seizures require strict precautions.</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <i data-lucide="circle-dot" class="w-4 h-4 text-primary mt-1.5 flex-shrink-0"></i>
@@ -502,7 +518,7 @@
                 <section id="why-metal-matters" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">The Science: Why Does Metal React with TMS?</h2>
                     <p class="mb-6">
-                        According to the <a href="https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation" target="_blank" rel="nofollow noopener noreferrer" class="text-primary hover:underline">Wikipedia entry on Transcranial Magnetic Stimulation</a>, the procedure operates on the principles of **electromagnetic induction** (discovered by Michael Faraday).
+                        According to the <a href="https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation" target="_blank" rel="nofollow noopener noreferrer" class="text-primary hover:underline">Wikipedia entry on Transcranial Magnetic Stimulation</a>, the procedure operates on the principles of <strong>electromagnetic induction</strong> (discovered by Michael Faraday).
                     </p>
                     <p class="mb-6">
                         When the TMS coil is activated, it generates a magnetic pulse that passes through the skull. If this magnetic field encounters a conductive metal implant, it can induce local electric currents inside the metal itself. This induction leads to two primary issues:
@@ -521,7 +537,7 @@
                 <section id="contraindications-vs-side-effects" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6">Contraindications vs. Side Effects: Understanding the Difference</h2>
                     <p class="mb-6">
-                        It is common for patients to confuse **contraindications** (reasons why you should not receive a treatment at all) with **side effects** (mild, temporary reactions to a treatment). 
+                        It is common for patients to confuse <strong>contraindications</strong> (reasons why you should not receive a treatment at all) with <strong>side effects</strong> (mild, temporary reactions to a treatment). 
                     </p>
                     <p class="mb-6">
                         While a contraindication prevents you from undergoing TMS, side effects are merely things you might experience during or after a session. As discussed in our article, <a href="/is-tms-therapy-safe" class="text-primary hover:underline">Is TMS Therapy Safe?</a>, typical side effects are mild and transient, including:
@@ -588,8 +604,8 @@
                      <h2 class="text-3xl font-bold text-primary mb-8 text-center">Is TMS Therapy Safe? Key Facts</h2>
                      <div class="grid md:grid-cols-3 gap-6 text-center">
                         <div class="p-6 bg-purple-100 rounded-xl shadow-sm">
-                            <div class="text-4xl font-extrabold text-primary mb-2">0.003%</div>
-                            <p class="text-purple-900 font-medium">Risk of seizure (extremely rare across clinical trials)</p>
+                            <div class="text-4xl font-extrabold text-primary mb-2">Under 0.002%</div>
+                            <p class="text-purple-900 font-medium">Seizure risk per session, with no risk factors and within safety limits</p>
                         </div>
                         <div class="p-6 bg-purple-100 rounded-xl shadow-sm">
                             <div class="text-4xl font-extrabold text-primary mb-2">100%</div>
@@ -612,7 +628,7 @@
                         </div>
                     </div>
                     <div class="flex-1 min-w-0 text-left">
-                        <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
+                        <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">Our medical director</h4>
                         <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
@@ -649,8 +665,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    Yes, in most cases. Modern pacemakers are located in the chest area, which is far enough from the head to avoid magnetic interference. However, our medical team will evaluate the model of your pacemaker and consult with your cardiologist to ensure complete safety.
-                                </div>
+                                    It has to be checked first. A pacemaker sits in the chest, away from the coil, but it is still an electronic device. Our team will ask for the model and speak to your cardiologist before any decision.</div>
                             </div>
                         </div>
 
@@ -686,6 +701,7 @@
                 <section class="mb-12" id="sources">
                     <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
                     <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://pubmed.ncbi.nlm.nih.gov/31104898/" class="text-primary hover:underline" target="_blank" rel="noopener">Lerner et al. 2019: Seizures from transcranial magnetic stimulation</a></li>
                         <li><a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Brain Stimulation Therapies</a></li>
                         <li><a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" rel="noopener" target="_blank" class="text-primary hover:underline">Cleveland Clinic: Transcranial Magnetic Stimulation (TMS)</a></li>
                     </ul>

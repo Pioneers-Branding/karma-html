@@ -306,7 +306,7 @@
                             <h2 class="text-2xl font-bold text-purple-900 m-0">At a Glance: How Long Does TMS Therapy Last?</h2>
                         </div>
                         <p class="text-gray-700 mb-6">
-                            For search engines and patients seeking immediate answers, here is the executive summary of TMS therapy durations based on clinical standards at our Palm Springs psychiatric center:
+                            The short version, before the details:
                         </p>
                         <div class="grid md:grid-cols-2 gap-4">
                             <div class="bg-white p-4 rounded-lg border border-purple-100 shadow-xs">
@@ -495,7 +495,7 @@
                         <h3 class="font-bold text-purple-900 text-xl mb-3">Duration of Common TMS Side Effects</h3>
                         <ul class="space-y-2 text-gray-700 list-disc pl-5">
                             <li><strong>Scalp Discomfort / Tingling:</strong> Occurs only while pulses are active during the session. Scalp sensitivity typically disappears completely within the first 1 to 2 weeks of care as muscles acclimate.</li>
-                            <li><strong>Mild Mild Headaches:</strong> Lasts 15 to 30 minutes after sessions during week 1 and responds readily to over-the-counter pain relievers like acetaminophen or ibuprofen.</li>
+                            <li><strong>Mild Headaches:</strong> Lasts 15 to 30 minutes after sessions during week 1 and responds readily to over-the-counter pain relievers like acetaminophen or ibuprofen.</li>
                             <li><strong>Light Fatigue:</strong> Some patients experience mild tiredness after early sessions; this resolves as your brain adapts.</li>
                             <li><strong>Zero Systemic Side Effects:</strong> TMS produces <em>no weight gain, no sexual dysfunction, no memory loss, no insomnia, and no dry mouth</em>—side effects commonly seen with oral antidepressants.</li>
                         </ul>

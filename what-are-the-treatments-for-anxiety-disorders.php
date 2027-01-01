@@ -7,9 +7,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Treatments for Anxiety Disorders: Guide | Karma TMS</title>
+    <title>Anxiety Treatment: Therapy, Medicine and TMS | Karma TMS</title>
     <meta name="description"
-        content="Discover effective treatments for anxiety disorders, including CBT, medication management, and non-invasive TMS therapy at Karma TMS.">
+        content="Anxiety treatment explained: CBT, SSRIs, buspirone and TMS. What each one does, how soon it starts to work, and how to choose where to begin.">
     <meta name="keywords"
         content="treatments for anxiety disorders, anxiety treatment, TMS for anxiety, CBT for anxiety, anxiety medication, generalized anxiety disorder treatment, panic disorder treatment">
     <link rel="canonical" href="https://www.karmatms.com/what-are-the-treatments-for-anxiety-disorders">
@@ -22,7 +22,27 @@
     <meta property="og:url" content="https://www.karmatms.com/what-are-the-treatments-for-anxiety-disorders">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What Are the Treatments for Anxiety Disorders? A Complete Guide", "description": "Discover the most effective treatments for anxiety disorders, including cognitive behavioral therapy (CBT), medications, and innovative options like TMS therapy.", "inLanguage": "en-US", "datePublished": "2026-08-14", "dateModified": "2026-08-14", "mainEntityOfPage": "https://www.karmatms.com/what-are-the-treatments-for-anxiety-disorders", "image": "https://www.karmatms.com/images/blog/what-are-the-treatments-for-anxiety-disorders-photo.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "What Are the Treatments for Anxiety Disorders? A Complete Guide",
+ "description": "Discover the most effective treatments for anxiety disorders, including cognitive behavioral therapy (CBT), medications, and innovative options like TMS therapy.",
+ "inLanguage": "en-US",
+ "datePublished": "2026-08-14",
+ "dateModified": "2027-01-02",
+ "mainEntityOfPage": "https://www.karmatms.com/what-are-the-treatments-for-anxiety-disorders",
+ "image": "https://www.karmatms.com/images/blog/what-are-the-treatments-for-anxiety-disorders-photo.png",
+ "author": {
+  "@type": "Organization",
+  "@id": "https://www.karmatms.com/#organization",
+  "name": "Karma TMS"
+ },
+ "publisher": {
+  "@id": "https://www.karmatms.com/#organization"
+ }
+}
+</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -162,41 +182,29 @@
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Article",
-      "headline": "What Are the Treatments for Anxiety Disorders? A Complete Guide",
-      "description": "Discover the most effective treatments for anxiety disorders, including cognitive behavioral therapy (CBT), medications, and innovative options like TMS therapy.",
-      "image": "images/blog/what-are-the-treatments-for-anxiety-disorders-photo.png",
-      "author": {
-        "@type": "Person",
-        "name": "Dr. Keerthy Sunder",
-        "jobTitle": "Board-Certified Psychiatrist",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "KarmaTMS"
-        },
-        "url": "https://www.karmatms.com/about"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "KarmaTMS"
-      },
-      "datePublished": "2026-08-14",
-      "dateModified": "2026-08-14",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.karmatms.com/what-are-the-treatments-for-anxiety-disorders"
-      },
-      "reviewedBy": {
-        "@type": "Person",
-        "name": "Dr. Keerthy Sunder",
-        "honorificSuffix": "MD",
-        "jobTitle": "Double Board-Certified Psychiatrist",
-        "url": "https://www.karmatms.com/about"
-      }
-    }
-    </script>
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "What Are the Treatments for Anxiety Disorders? A Complete Guide",
+ "description": "Discover the most effective treatments for anxiety disorders, including cognitive behavioral therapy (CBT), medications, and innovative options like TMS therapy.",
+ "image": "images/blog/what-are-the-treatments-for-anxiety-disorders-photo.png",
+ "author": {
+  "@type": "Organization",
+  "@id": "https://www.karmatms.com/#organization",
+  "name": "Karma TMS"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "KarmaTMS"
+ },
+ "datePublished": "2026-08-14",
+ "dateModified": "2027-01-02",
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://www.karmatms.com/what-are-the-treatments-for-anxiety-disorders"
+ }
+}
+</script>
 
     <!-- FAQ Schema -->
     <script type="application/ld+json">
@@ -273,13 +281,13 @@
                     </span>
                     <span class="flex items-center gap-1 bg-white-10 px-4 py-1.5 rounded-full backdrop-blur-sm">
                         <i data-lucide="user" class="w-4 h-4"></i>
-                        Dr. Keerthy Sunder
+                        Karma TMS team
                     </span>
                 </div>
                 <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
                     What Are the Treatments for Anxiety Disorders?
                 </h1>
-                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Aug 14, 2026</p>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">By the Karma TMS team · Updated Jan 2, 2027</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     From proven psychotherapies and medications to innovative drug-free solutions like TMS, discover the comprehensive guide to overcoming anxiety.
                 </p>
@@ -321,7 +329,7 @@
             </aside>
 
             <!-- Article Content -->
-            <article class="lg:col-span-3 prose prose-lg max-w-none text-gray-700" style="grid-column: span 3 / span 3;">
+            <article class="lg:col-span-3 prose prose-lg max-w-none text-gray-700">
                 <!-- Introduction -->
                 <div class="mb-12" id="intro">
                     <img src="images/blog/what-are-the-treatments-for-anxiety-disorders-photo.png"
@@ -329,6 +337,14 @@
                         width="1600" height="667"
                         class="w-full rounded-xl mb-8 shadow-md"
                         style="aspect-ratio: 12 / 5; object-fit: cover; border-radius: 0.75rem;">
+
+                    <div class="bg-purple-50 border-l-4 border-purple-500 p-6 mb-8 rounded-r-xl shadow-sm">
+                        <h2 class="text-xl font-bold text-primary mb-2 mt-0">What is the best treatment for anxiety?</h2>
+                        <p class="text-gray-800 mb-4 leading-relaxed"><strong>The main anxiety treatments are talk therapy, medicine, or both together.</strong> The talk therapy with the most research behind it is cognitive behavioral therapy (CBT). The medicines used most often are SSRIs and SNRIs.</p><p class="text-gray-800 mb-0 leading-relaxed">Which one to start with depends on your type of anxiety, other health problems and what you prefer. If the first choice does not help enough, there are others to try.</p>
+                    </div>
+
+                    <figure style="max-width:560px;margin:2rem auto"><img src="/images/blog/anxiety-treatments-how-soon-they-work.webp" alt="Timeline of anxiety treatments over 12 weeks: CBT takes 5 to 15 sessions, SSRIs and SNRIs take several weeks, buspirone has its full effect at 3 to 4 weeks, and benzodiazepines work fast but are for short use" width="1080" height="930" loading="lazy" style="display:block;width:100%;height:auto;border-radius:12px"><figcaption style="font-size:.9rem;line-height:1.5;color:#4b5563;margin-top:.6rem">Timing from <a href="https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad" class="text-primary hover:underline" target="_blank" rel="noopener">NIMH</a> and the <a href="https://www.nhs.uk/tests-and-treatments/cognitive-behavioural-therapy-cbt/" class="text-primary hover:underline" target="_blank" rel="noopener">NHS</a>.</figcaption></figure>
+
 
                     <p class="text-xl leading-relaxed text-gray-700">
                         <strong>Anxiety is more than just feeling stressed or worried.</strong> When anxiety begins to interfere with your daily life, relationships, and overall well-being, it crosses the line from a normal human emotion into an anxiety disorder. The good news? Anxiety disorders are highly treatable.
@@ -338,6 +354,13 @@
                     </p>
                 </div>
 
+
+                <!-- Section: first choice by type -->
+                <section id="which-treatment" class="mb-12 scroll-target">
+                    <h2 class="text-3xl font-bold text-primary mb-6" style="color: #572670;">Anxiety treatments side by side</h2>
+                    <div style="overflow-x:auto;margin-bottom:1.5rem"><table style="width:100%;min-width:560px;border-collapse:collapse;font-size:1rem"><thead><tr style="background:#572670;color:#fff;text-align:left"><th scope="col" style="padding:.7rem .8rem">Treatment</th><th scope="col" style="padding:.7rem .8rem">What it does</th><th scope="col" style="padding:.7rem .8rem">Good to know</th></tr></thead><tbody><tr style="border-bottom:1px solid #e5e7eb;vertical-align:top"><td style="padding:.7rem .8rem"><strong>CBT</strong></td><td style="padding:.7rem .8rem">Teaches new ways to think and act when fear comes up. It can include facing the fear in small steps.</td><td style="padding:.7rem .8rem">Needs practice between sessions</td></tr><tr style="border-bottom:1px solid #e5e7eb;vertical-align:top"><td style="padding:.7rem .8rem"><strong>ACT</strong></td><td style="padding:.7rem .8rem">Uses mindfulness and goals, so worry takes up less of your day.</td><td style="padding:.7rem .8rem">Helps with some anxiety disorders</td></tr><tr style="border-bottom:1px solid #e5e7eb;vertical-align:top"><td style="padding:.7rem .8rem"><strong>SSRI or SNRI</strong></td><td style="padding:.7rem .8rem">Antidepressants that also ease anxiety.</td><td style="padding:.7rem .8rem">Can cause headache, nausea or poor sleep at first. Do not stop suddenly</td></tr><tr style="border-bottom:1px solid #e5e7eb;vertical-align:top"><td style="padding:.7rem .8rem"><strong>Buspirone</strong></td><td style="padding:.7rem .8rem">An anxiety medicine that is not a sedative.</td><td style="padding:.7rem .8rem">Less likely to be habit-forming</td></tr><tr style="border-bottom:1px solid #e5e7eb;vertical-align:top"><td style="padding:.7rem .8rem"><strong>Benzodiazepine</strong></td><td style="padding:.7rem .8rem">Calms severe anxiety fast.</td><td style="padding:.7rem .8rem">People can come to depend on it, so it is for short periods</td></tr></tbody></table></div>
+                    <p class="mb-6">Less caffeine, regular sleep and exercise also help, but they do not replace treatment. If anxiety comes with depression, read about <a href="/tms-for-anxious-depression" class="text-primary hover:underline">TMS for anxious depression</a>. To talk through medicine choices, see <a href="/medication-management" class="text-primary hover:underline">medication management</a> or <a href="/anxiety" class="text-primary hover:underline">anxiety care at Karma TMS</a>.</p>
+                </section>
                 <!-- Section: Types of Anxiety -->
                 <section id="types" class="mb-12 scroll-target">
                     <h2 class="text-3xl font-bold text-primary mb-6" style="color: #572670;">Understanding the Types of Anxiety Disorders</h2>
@@ -462,7 +485,7 @@
                         </div>
                     </div>
                     <div class="flex-1 min-w-0 text-left">
-                        <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
+                        <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">Our medical director</h4>
                         <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors" style="color: #111827;">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
@@ -521,7 +544,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    Yes, many individuals manage and effectively "cure" their anxiety symptoms without medication through intensive Cognitive Behavioral Therapy (CBT), lifestyle modifications, stress management techniques, and innovative drug-free treatments like TMS therapy.
+                                    Many people get good control of their anxiety without medicine. They use Cognitive Behavioral Therapy (CBT), lifestyle modifications, stress management techniques, and innovative drug-free treatments like TMS therapy.
                                 </div>
                             </div>
                         </div>
@@ -532,6 +555,8 @@
                 <section class="mb-12" id="sources">
                     <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
                     <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad" class="text-primary hover:underline" target="_blank" rel="noopener">National Institute of Mental Health: Generalized Anxiety Disorder</a></li>
+                        <li><a href="https://www.nhs.uk/tests-and-treatments/cognitive-behavioural-therapy-cbt/" class="text-primary hover:underline" target="_blank" rel="noopener">NHS: Cognitive behavioural therapy</a></li>
                         <li><a href="https://www.nimh.nih.gov/health/topics/anxiety-disorders" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Anxiety Disorders</a></li>
                         <li><a href="https://medlineplus.gov/anxiety.html" rel="noopener" target="_blank" class="text-primary hover:underline">MedlinePlus: Anxiety</a></li>
                         <li><a href="https://www.nimh.nih.gov/health/topics/psychotherapies" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Psychotherapies</a></li>

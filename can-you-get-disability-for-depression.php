@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Can You Get Disability for Depression? | Karma TMS Blog</title>
+    <title>Can You Get Disability for Depression? 2027 Rules | Karma TMS</title>
     <meta name="description"
-        content="Complete guide to disability benefits for depression, including eligibility requirements, application process, and treatment options">
+        content="Yes, if depression stops you working for 12 months or more. The 2027 income limits, the symptoms Social Security looks for, and how to apply.">
     <meta name="keywords"
         content="disability for depression, SSDI for depression, is depression a disability, mental health disability benefits, TMS therapy and disability, severe depression help">
     <link rel="canonical" href="https://www.karmatms.com/can-you-get-disability-for-depression">
@@ -20,7 +20,27 @@
     <meta property="og:url" content="https://www.karmatms.com/can-you-get-disability-for-depression">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Can You Get Disability for Depression? Understanding Your Rights, Benefits, and Treatment Options", "description": "Complete guide to disability benefits for depression, covering SSDI and SSI eligibility, application process, documentation requirements, and treatment options including TMS therapy.", "inLanguage": "en-US", "datePublished": "2025-12-02", "dateModified": "2025-12-02", "mainEntityOfPage": "https://www.karmatms.com/can-you-get-disability-for-depression", "image": "https://www.karmatms.com//assets/images/img-10ee87c8d2d8.png", "author": {"@type": "Person", "name": "Dr. Keerthy Sunder", "worksFor": {"@id": "https://www.karmatms.com/#organization"}, "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Can You Get Disability for Depression? Understanding Your Rights, Benefits, and Treatment Options",
+ "description": "Complete guide to disability benefits for depression, covering SSDI and SSI eligibility, application process, documentation requirements, and treatment options including TMS therapy.",
+ "inLanguage": "en-US",
+ "datePublished": "2025-12-02",
+ "dateModified": "2027-01-02",
+ "mainEntityOfPage": "https://www.karmatms.com/can-you-get-disability-for-depression",
+ "image": "https://www.karmatms.com//assets/images/img-10ee87c8d2d8.png",
+ "author": {
+  "@type": "Organization",
+  "@id": "https://www.karmatms.com/#organization",
+  "name": "Karma TMS"
+ },
+ "publisher": {
+  "@id": "https://www.karmatms.com/#organization"
+ }
+}
+</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -249,44 +269,33 @@
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Article",
-      "headline": "Can You Get Disability for Depression?",
-      "description": "Wondering if you can get disability for depression? Learn about the criteria, application process, and how treatments like TMS can impact your claim.",
-      "image": "https://www.karmatms.com/images/blog/is-depression-a-disability-intro.png",
-      "author": {
-        "@type": "Person",
-        "name": "KarmaTMS",
-        "jobTitle": "Mental Health Clinic",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "KarmaTMS"
-        }
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "KarmaTMS",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "/assets/images/img-135947b0fa55.png"
-        }
-      },
-      "datePublished": "2025-11-20",
-      "dateModified": "2026-02-03",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.karmatms.com/blog/can-you-get-disability-for-depression"
-      },
-      "reviewedBy": {
-        "@type": "Person",
-        "name": "Dr. Keerthy Sunder",
-        "honorificSuffix": "MD",
-        "jobTitle": "Double Board-Certified Psychiatrist",
-        "url": "https://www.karmatms.com/about"
-      }
-    }
-    </script>
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Can You Get Disability for Depression?",
+ "description": "Wondering if you can get disability for depression? Learn about the criteria, application process, and how treatments like TMS can impact your claim.",
+ "image": "https://www.karmatms.com/images/blog/is-depression-a-disability-intro.png",
+ "author": {
+  "@type": "Organization",
+  "@id": "https://www.karmatms.com/#organization",
+  "name": "Karma TMS"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "KarmaTMS",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "/assets/images/img-135947b0fa55.png"
+  }
+ },
+ "datePublished": "2025-11-20",
+ "dateModified": "2027-01-02",
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://www.karmatms.com/blog/can-you-get-disability-for-depression"
+ }
+}
+</script>
 </head>
 
 <body>
@@ -321,13 +330,13 @@
                     </span>
                     <span class="flex items-center gap-1 bg-white-10 px-4 py-1.5 rounded-full backdrop-blur-sm">
                         <i data-lucide="user" class="w-4 h-4"></i>
-                        Dr. Keerthy Sunder
+                        Karma TMS team
                     </span>
                 </div>
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                     Can You Get Disability for Depression? Understanding Your Rights, Benefits, and Treatment Options
                 </h1>
-                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written and medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Dec 2, 2025</p>
+                <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">By the Karma TMS team · Updated Jan 2, 2027</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
                     Understanding your rights and the path to benefits when depression impacts your ability to work.
                 </p>
@@ -376,6 +385,14 @@
                     <img width="922" height="484" src="images/blog/can-you-get-disability-for-depression-intro.png" 
                         alt="Depression and Disability"
                         class="w-full h-auto object-cover rounded-xl mb-8 shadow-md">
+
+                    <div class="bg-purple-50 border-l-4 border-purple-500 p-6 mb-8 rounded-r-xl shadow-sm">
+                        <h2 class="text-xl font-bold text-primary mb-2 mt-0">Can you get disability for depression?</h2>
+                        <p class="text-gray-800 mb-4 leading-relaxed"><strong>Yes, if depression keeps you from working for 12 months or more.</strong> Social Security looks at your medical records, how well you can function, and what you earn. A diagnosis alone is not enough.</p><p class="text-gray-800 mb-0 leading-relaxed">In 2027, earning more than $1,770 a month usually means you do not qualify. SSI pays up to $1,029 a month for one person. SSDI depends on your past wages.</p>
+                    </div>
+
+                    <figure style="max-width:560px;margin:2rem auto"><img src="/images/blog/disability-for-depression-checklist-2027.webp" alt="Checklist of what Social Security checks for depression in 2027: pay under 1,770 dollars a month, lasting 12 months or more, 5 or more of 9 listed symptoms, and 2 marked or 1 extreme limit in daily functioning" width="1080" height="948" loading="lazy" style="display:block;width:100%;height:auto;border-radius:12px"><figcaption style="font-size:.9rem;line-height:1.5;color:#4b5563;margin-top:.6rem">Sources: <a href="https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027" class="text-primary hover:underline" target="_blank" rel="noopener">2027 amounts, Federal Register</a> and <a href="https://www.ecfr.gov/current/title-20/chapter-III/part-404/subpart-P" class="text-primary hover:underline" target="_blank" rel="noopener">listing 12.04, federal rules</a>. Even if you do not match the list, Social Security can still look at whether any job fits what you can do.</figcaption></figure>
+
 
                     <p class="text-xl leading-relaxed text-gray-700">
                        If you're struggling with severe depression, you may be wondering: <strong>"Can you get disability for depression?"</strong> The answer is yes—depression can qualify you for disability benefits through Social Security Disability Insurance (SSDI) or Supplemental Security Income (SSI) if it significantly impairs your ability to work and maintain daily functioning. This comprehensive guide explains eligibility requirements, the application process, necessary documentation, and how innovative treatments like <a href="/tms-therapy" class="text-primary hover:underline font-semibold">TMS therapy</a> can help you manage symptoms and potentially return to work.
@@ -477,7 +494,7 @@
                              <p class="text-gray-600 mb-4 text-sm">SSI is a needs-based program for individuals with limited income and resources, regardless of work history.</p>
                              <ul class="space-y-2 text-sm text-gray-700">
                                  <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 flex-shrink-0 mt-0.5"></i> No work credits required</li>
-                                 <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 flex-shrink-0 mt-0.5"></i> Fixed monthly payment (~$914 in 2024)</li>
+                                 <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 flex-shrink-0 mt-0.5"></i> Up to $1,029 a month for one person in 2027</li>
                                  <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 flex-shrink-0 mt-0.5"></i> Immediate Medicaid eligibility in most states</li>
                                  <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 flex-shrink-0 mt-0.5"></i> Strict income limits</li>
                                  <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 flex-shrink-0 mt-0.5"></i> Resource limits ($2k individual / $3k couple)</li>
@@ -548,7 +565,7 @@
                             <strong>Work History (SSDI):</strong> 20 work credits in the last 10 years (typically).
                         </li>
                         <li class="bg-gray-50 p-4 rounded-lg">
-                            <strong>Inability to Work:</strong> Unable to engage in Substantial Gainful Activity (earning >$1,550/mo in 2024).
+                            <strong>Inability to Work:</strong> Unable to engage in Substantial Gainful Activity (earning more than $1,770 a month in 2027).
                         </li>
                         <li class="bg-gray-50 p-4 rounded-lg">
                             <strong>Duration:</strong> Condition must last or be expected to last 12+ months.
@@ -776,7 +793,7 @@
                         </div>
                     </div>
                     <div class="flex-1 min-w-0 text-left">
-                        <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">About the Author</h4>
+                        <h4 class="text-2xl md:text-3xl font-bold mb-1 ml-2" style="color: #572670;">Our medical director</h4>
                         <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2 ml-2"><a href="/about" class="text-gray-900 hover:text-primary transition-colors">Dr. Keerthy Sunder</a></h3>
                         <p class="text-gray-500 font-medium mb-3 text-base ml-2">Board-Certified Psychiatrist | KarmaTMS</p>
                         <p class="text-gray-600 leading-relaxed text-base md:text-lg">
@@ -827,7 +844,7 @@
                             </button>
                             <div class="accordion-content">
                                 <div class="accordion-inner">
-                                    You can work a limited amount, but if you earn more than the "Substantial Gainful Activity" (SGA) limit (approx. $1,550/month in 2024), you will generally be considered not disabled.
+                                    You can work a limited amount, but if you earn more than the "Substantial Gainful Activity" (SGA) limit ($1,770 a month in 2027), you will generally be considered not disabled.
                                 </div>
                             </div>
                         </div>
@@ -864,6 +881,8 @@
                 <section class="mb-12" id="sources">
                     <h2 class="text-2xl font-bold text-primary mb-4">Sources</h2>
                     <ul class="text-gray-700" style="list-style: disc; padding-left: 1.25rem; line-height: 1.9;">
+                        <li><a href="https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027" class="text-primary hover:underline" target="_blank" rel="noopener">Federal Register: Social Security amounts for 2027</a></li>
+                        <li><a href="https://www.ecfr.gov/current/title-20/chapter-III/part-404/subpart-P" class="text-primary hover:underline" target="_blank" rel="noopener">Code of Federal Regulations: Social Security listing 12.04</a></li>
                         <li><a href="https://www.nimh.nih.gov/health/topics/depression" rel="noopener" target="_blank" class="text-primary hover:underline">National Institute of Mental Health: Depression</a></li>
                         <li><a href="https://www.ada.gov/" rel="noopener" target="_blank" class="text-primary hover:underline">ADA.gov: The Americans with Disabilities Act</a></li>
                         <li><a href="https://www.va.gov/disability/" rel="noopener" target="_blank" class="text-primary hover:underline">U.S. Department of Veterans Affairs: VA Disability Compensation</a></li>
