@@ -4,15 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Does Medi-Cal or Medicaid Cover TMS Therapy? | Karma TMS</title>
+    <title>Does Medicaid (Medi-Cal) Cover TMS Therapy? | Karma TMS</title>
     <meta name="description"
-        content="Does Medi-Cal cover TMS? See how Medi-Cal and Medicaid cover TMS for depression, and how to start with IEHP at Karma TMS in Palm Springs. Call 760-760-5675.">
+        content="Medicaid covers TMS for major depression in most states if you meet the criteria. See how Medi-Cal and IEHP work at Karma TMS, Palm Springs: 760-760-5675.">
     <meta name="keywords"
         content="medicaid tms coverage, does medicaid pay for tms, tms therapy depression medicaid, medi-cal tms coverage, mental health medicaid palm springs">
     <link rel="canonical" href="https://www.karmatms.com/does-medicaid-cover-tms-therapy">
-    <meta property="og:title" content="Does Medi-Cal or Medicaid Cover TMS Therapy? | Karma TMS">
+    <meta property="og:title" content="Does Medicaid (Medi-Cal) Cover TMS Therapy? | Karma TMS">
     <meta property="og:description"
-        content="Does Medi-Cal cover TMS? See how Medi-Cal and Medicaid cover TMS for depression, and how to start with IEHP at Karma TMS in Palm Springs. Call 760-760-5675.">
+        content="Medicaid covers TMS for major depression in most states if you meet the criteria. See how Medi-Cal and IEHP work at Karma TMS, Palm Springs: 760-760-5675.">
     <meta property="og:image"
         content="https://www.karmatms.com/images/blog/is-tms-therapy-covered-by-insurance-intro.png">
     <meta property="og:type" content="article">
@@ -20,8 +20,8 @@
     <meta property="og:url" content="https://www.karmatms.com/does-medicaid-cover-tms-therapy">
     <meta property="og:site_name" content="Karma TMS">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/does-medicaid-cover-tms-therapy#webpage", "url": "https://www.karmatms.com/does-medicaid-cover-tms-therapy", "name": "Does Medi-Cal or Medicaid Cover TMS Therapy? | Karma TMS", "description": "Does Medi-Cal cover TMS? See how Medi-Cal and Medicaid cover TMS for depression, and how to start with IEHP at Karma TMS in Palm Springs. Call 760-760-5675.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "author": {"@type": "Organization", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "dateModified": "2026-02-17"}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Does Medicaid Cover TMS Therapy? 2026 Guide", "item": "https://www.karmatms.com/does-medicaid-cover-tms-therapy"}]}]}</script>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Does Medi-Cal or Medicaid Cover TMS Therapy? A 2026 Guide", "description": "Navigating mental health coverage can be confusing. Here’s everything you need to know about accessing TMS therapy through Medicaid.", "inLanguage": "en-US", "datePublished": "2026-02-17", "dateModified": "2026-02-17", "mainEntityOfPage": "https://www.karmatms.com/does-medicaid-cover-tms-therapy", "image": "https://www.karmatms.com//assets/images/img-4edeb8afa4c5.png", "author": {"@type": "Organization", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.karmatms.com/does-medicaid-cover-tms-therapy#webpage", "url": "https://www.karmatms.com/does-medicaid-cover-tms-therapy", "name": "Does Medicaid (Medi-Cal) Cover TMS Therapy? | Karma TMS", "description": "Medicaid covers TMS for major depression in most states if you meet the criteria. See how Medi-Cal and IEHP work at Karma TMS, Palm Springs: 760-760-5675.", "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": "https://www.karmatms.com/#website", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "author": {"@type": "Organization", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}, "dateModified": "2026-02-17"}, {"@type": "MedicalBusiness", "@id": "https://www.karmatms.com/#organization", "name": "Karma TMS PC", "url": "https://www.karmatms.com/", "telephone": "+1-760-760-5675", "email": "contact@karmatms.com", "address": {"@type": "PostalAddress", "streetAddress": "560 S. Paseo Dorotea, Suite 4-B", "addressLocality": "Palm Springs", "addressRegion": "CA", "postalCode": "92264", "addressCountry": "US"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karmatms.com/"}, {"@type": "ListItem", "position": 2, "name": "Does Medicaid Cover TMS Therapy? 2026 Guide", "item": "https://www.karmatms.com/does-medicaid-cover-tms-therapy"}]}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Does Medicaid or Medi-Cal Cover TMS Therapy?", "description": "Navigating mental health coverage can be confusing. Here’s everything you need to know about accessing TMS therapy through Medicaid.", "inLanguage": "en-US", "datePublished": "2026-02-17", "dateModified": "2026-02-17", "mainEntityOfPage": "https://www.karmatms.com/does-medicaid-cover-tms-therapy", "image": "https://www.karmatms.com//assets/images/img-4edeb8afa4c5.png", "author": {"@type": "Organization", "name": "Karma TMS", "url": "https://www.karmatms.com/"}, "publisher": {"@id": "https://www.karmatms.com/#organization"}, "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://www.karmatms.com/about"}}</script>
     <?php include 'includes/header-links.php'; ?>
 
     <style>
@@ -287,11 +287,11 @@
                     </span>
                 </div>
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-                    Does Medi-Cal or Medicaid Cover TMS Therapy? A 2026 Guide
+                    Does Medicaid or Medi-Cal Cover TMS Therapy?
                 </h1>
                 <p class="text-lg mb-6" style="color: rgba(255, 255, 255, 0.92);">Written by Karma TMS Team · Medically reviewed by <a href="/about" style="color: #ffffff; text-decoration: underline;">Dr. Keerthy Sunder, MD</a> · Updated Feb 17, 2026</p>
                 <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
-                    Navigating mental health coverage can be confusing. Here’s everything you need to know about accessing TMS therapy through Medicaid.
+                    Yes, in most states. Medicaid generally covers TMS for major depressive disorder if you meet the medical necessity criteria.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4">
                     <a href="/contact-us" class="btn bg-white hover:bg-gray-100 font-bold px-8 py-3 text-lg" style="color: #572670 !important;">
