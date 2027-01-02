@@ -10,13 +10,15 @@
 
   root.classList.add("nh-js");
   const seen = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); seen.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
-  for (const s of [".day-head > *", ".day li", ".treat h2", ".treat li", ".doc .nh-wrap > div > *", ".heard h2", ".cover .nh-wrap > div > *", ".cover li", ".start .nh-wrap > div > *"])
+  for (const s of [".day-head > *", ".day li", ".treat h2", ".treat li", ".doc .nh-wrap > div > *", ".heard h2", ".cover .nh-wrap > div > *", ".cover li", ".places li", ".his > *", ".start .nh-wrap > div > *"])
     $$(s).forEach((e) => { e.classList.add("rise"); e.style.setProperty("--d", Math.min([...e.parentNode.children].indexOf(e), 8)); seen.observe(e); });
 
-  const room = document.querySelector(".room"), rooms = document.querySelector(".rooms"), ring = document.querySelector(".ring"); let queued = false;
+  const room = document.querySelector(".room"), rooms = document.querySelector(".rooms"), ring = document.querySelector(".ring"), land = document.querySelector(".land"), dusk = document.querySelector(".stage .desert"); let queued = false;
   const paint = () => {
     queued = false; const h = innerHeight, a = room.getBoundingClientRect(), b = rooms.getBoundingClientRect(), g = Math.min(1, Math.max(0, (h * 0.35 - a.top) / (a.height - h * 0.85)));
     room.style.setProperty("--g", 1 - (1 - g) ** 2);
+    if (scrollY < h * 1.2) dusk.style.setProperty("--p", Math.min(1, scrollY / h));
+    const l = land.getBoundingClientRect(); if (l.top < h && l.bottom > 0) land.style.setProperty("--p", Math.min(1, (h - l.top) / h));
     if (b.top < h && b.bottom > 0) ring.style.setProperty("--turn", `${(-(h - b.top) / (h + b.height)) * 200 + 10}deg`);
   };
   addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(paint); } }, { passive: true }); addEventListener("resize", paint); paint();

@@ -2,6 +2,8 @@
 // Preview of the new home page, shared for review. Kept out of search until it replaces index.php.
 header('X-Robots-Tag: noindex, nofollow');
 $v = fn($f) => "/assets/new-home/$f?v=" . filemtime(__DIR__ . "/assets/new-home/$f");
+// Three layers of desert, back to front, used in the first screen and above the clinics.
+$desert = '<div class="desert" aria-hidden="true"><i class="sun"></i>' . implode('', array_map(fn($n) => '<img class="' . $n . '" src="' . $v("$n.svg") . '" alt="">', ['far', 'mid', 'near'])) . '</div>';
 $tel = '<a class="nh-go" href="tel:760-760-5675">Call 760-760-5675</a>';
 ?>
 <!DOCTYPE html>
@@ -25,7 +27,7 @@ $tel = '<a class="nh-go" href="tel:760-760-5675">Call 760-760-5675</a>';
 <main class="nh">
 
 <div class="story">
-    <div class="rail" aria-hidden="true"><div class="stage"><canvas></canvas>
+    <div class="rail" aria-hidden="true"><div class="stage"><?= $desert ?><canvas></canvas>
         <div class="tag" data-anchor="front"><span>Left prefrontal cortex</span></div>
         <div class="tag" data-anchor="coil"><span>Treatment coil</span></div>
     </div></div>
@@ -97,6 +99,13 @@ $tel = '<a class="nh-go" href="tel:760-760-5675">Call 760-760-5675</a>';
     <p>Dr. Sunder is board-certified in psychiatry and addiction medicine, teaches at the UC Riverside School of Medicine and sits on the board of the Society for Brain Mapping &amp; Therapeutics.</p>
     <p>Treatment starts with a psychiatric evaluation and a safety check, so you know whether TMS is right for you before you commit.</p>
     <a class="under" href="/team">Meet the whole team</a></div>
+    <div class="films his">
+        <button type="button" data-film="xewffol4oOQ" aria-label="Play video: Dr. Sunder shows Sandie Newton how TMS works"><img src="https://i.ytimg.com/vi/xewffol4oOQ/maxresdefault.jpg" alt="" loading="lazy" width="1280" height="720"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Dr. Sunder shows Sandie Newton how TMS works</span></button>
+        <div>
+            <blockquote>“Now is the time to be able to embrace this as another part of the body that needs gentle care.”<cite>Dr. Sunder on the brain, from the interview</cite></blockquote>
+            <button type="button" data-film="KxP-eKwR4N8" aria-label="Play video: Dr. Sunder on music and the brain, at Joshua Tree"><img src="https://i.ytimg.com/vi/KxP-eKwR4N8/hq3.jpg" alt="" loading="lazy" width="480" height="360"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Music and the brain, at Joshua Tree</span></button>
+        </div>
+    </div>
 </div></section>
 
 <section class="heard"><div class="nh-wrap">
@@ -118,16 +127,20 @@ $tel = '<a class="nh-go" href="tel:760-760-5675">Call 760-760-5675</a>';
     </ul>
 </div></section>
 
+<section class="land"><?= $desert ?><div class="nh-wrap">
+    <h2>Three clinics across the desert</h2>
+    <ul class="places">
+        <li><a href="/palm-springs"><b>Palm Springs</b>560 S. Paseo Dorotea, Suite 4-B</a></li>
+        <li><a href="/rancho-mirage"><b>Rancho Mirage</b>35400 Bob Hope Dr., Suite 206-B</a></li>
+        <li><a href="/twentynine-palms"><b>Twentynine Palms</b>72724 29 Palms Hwy., Suite 107-B</a></li>
+    </ul>
+</div></section>
+
 <section class="start" id="start"><div class="nh-wrap">
     <div><h2>Start with a conversation</h2>
         <p>Call us, or leave your details and we will call you back.</p>
         <a class="tel" href="tel:760-760-5675">760-760-5675</a>
         <p>Monday to Friday, 9 am to 5 pm</p>
-        <ul class="places">
-            <li><a href="/palm-springs"><b>Palm Springs</b>560 S. Paseo Dorotea, Suite 4-B</a></li>
-            <li><a href="/rancho-mirage"><b>Rancho Mirage</b>35400 Bob Hope Dr., Suite 206-B</a></li>
-            <li><a href="/twentynine-palms"><b>Twentynine Palms</b>72724 29 Palms Hwy., Suite 107-B</a></li>
-        </ul>
         <p class="fine">In crisis? Call or text 988 any time.</p>
     </div>
     <div class="form"><iframe src="https://api.leadconnectorhq.com/widget/form/A7LynR0MrYIYDzI14jsu" title="Request a callback" loading="lazy"></iframe></div>
